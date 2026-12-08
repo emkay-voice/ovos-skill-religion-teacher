@@ -276,3 +276,53 @@ def test_answers_are_heard_by_name_or_place(skill, monkeypatch):
     other = next(r for r in table.RELIGIONS if r not in p.choices)
     name = skill._teacher().renderer.line("name_" + other)
     assert skill.parse_answer(name, p, "da-DK") == other
+
+
+# ---- the calendar (milestone 2) ---------------------------------------------------
+
+def test_the_dates_are_worked_out_right():
+    """Checked against the published dates of these years."""
+    from datetime import date
+    from ovos_skill_religion_teacher import dates as d
+    assert [d.easter(y) for y in (2024, 2025, 2026)] == [date(2024, 3, 31), date(2025, 4, 20), date(2026, 4, 5)]
+    assert [d.orthodox_easter(y) for y in (2024, 2025, 2026)] == \
+        [date(2024, 5, 5), date(2025, 4, 20), date(2026, 4, 12)]
+    assert [d.pesach(y) for y in (2024, 2025, 2026)] == [date(2024, 4, 23), date(2025, 4, 13), date(2026, 4, 2)]
+    assert [d.hanukkah(y) for y in (2023, 2024, 2025)] == [date(2023, 12, 8), date(2024, 12, 26), date(2025, 12, 15)]
+    assert d.rosh_hashanah(5786) == date(2025, 9, 23)
+    # the moon and the tabular Islamic calendar: within a day of the published dates
+    near = lambda a, b: abs((a - b).days) <= 1
+    assert near(d.holi(2025), date(2025, 3, 14)) and near(d.holi(2024), date(2024, 3, 25))
+    assert near(d.vesak(2024), date(2024, 5, 23)) and near(d.vesak(2025), date(2025, 5, 12))
+    assert near(d.diwali(2024), date(2024, 11, 1)) and near(d.diwali(2027), date(2027, 10, 29))
+    assert near(d.islamic(2025, 9, 1)[0], date(2025, 3, 1))           # Ramadan
+    assert near(d.islamic(2025, 10, 1)[0], date(2025, 3, 30))         # Eid al-Fitr
+    assert near(d.islamic(2024, 12, 10)[0], date(2024, 6, 16))        # Eid al-Adha
+    assert len(d.islamic(2033, 10, 1)) == 2                            # twice in one year
+
+
+def test_approximate_dates_are_said_as_approximate(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    for q in ("hvornår er ramadan i 2027", "hvornår er eid al-fitr i 2027", "hvornår er diwali i 2027",
+              "hvornår er vesak i 2027"):
+        assert "omkring" in skill.answer_question(q)["answer"], q
+    a = skill.answer_question("hvornår er hanukkah i 2026")["answer"]
+    assert "4. december" in a and "5. december" in a and "omkring" not in a
+    lang(monkeypatch, "en-US")
+    assert "around" in skill.answer_question("when is Holi in 2027")["answer"]
+    assert "April 21" in skill.answer_question("when is Passover in 2027")["answer"]
+
+
+def test_a_month_is_said_side_by_side(skill, monkeypatch):
+    lang(monkeypatch, "en-US")
+    a = skill.answer_question("which festivals are there in April 2026")["answer"]
+    assert "Pesach" in a and "Easter" in a
+
+
+def test_the_calendar_shows_the_year(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    shown = []
+    monkeypatch.setattr(ReligionTeacherSkill, "_show_svg", lambda self, svg: shown.append(svg))
+    skill.handle_calendar(Message("x", {"utterance": "vis mig religionernes kalender for 2026"}))
+    assert shown and "Fester i 2026" in shown[0] and "<image" not in shown[0]
+    assert "2026" in " ".join(skill.said)

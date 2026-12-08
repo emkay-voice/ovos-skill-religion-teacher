@@ -1,6 +1,61 @@
 {
  "_about": "Every text the Religion Teacher says or shows, and who has reviewed it: a scholar of religion and someone from each religion or worldview the text is about. A text is reviewed when every one of them has a name and a date. The skill goes in the Emkay store only when every text in every language is reviewed (tools/review.py).",
  "da-DK": {
+  "calendar.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "calendar_ask.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "calendar_intro.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "calendar_next.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "calendar_title.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "calendar_undated.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "cmp_building.dialog": {
    "about": [],
    "scholar": {
@@ -147,6 +202,14 @@
      "date": null
     }
    }
+  },
+  "date.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "demo.intent": {
    "about": [],
@@ -335,7 +398,159 @@
    },
    "community": {}
   },
+  "item_approx.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "item_exact.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "item_hebrew.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "lesson.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_1.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_10.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_11.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_12.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_2.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_3.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_4.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_5.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_6.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_7.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_8.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_9.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_list.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -1460,6 +1675,22 @@
     }
    }
   },
+  "name_ramadan.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_ramadan.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_star_of_david.dialog": {
    "about": [
     "judaism"
@@ -1624,6 +1855,22 @@
      "date": null
     }
    }
+  },
+  "next_month.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "next_year.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "not_reviewed_mark.dialog": {
    "about": [],
@@ -1810,6 +2057,14 @@
    },
    "community": {}
   },
+  "qa_month.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "qa_offer_compare.dialog": {
    "about": [],
    "scholar": {
@@ -1826,7 +2081,23 @@
    },
    "community": {}
   },
+  "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "qa_what.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_when.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -3231,6 +3502,22 @@
    },
    "community": {}
   },
+  "this_month.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "this_year.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "topic_buildings.dialog": {
    "about": [],
    "scholar": {
@@ -3339,6 +3626,128 @@
     "date": null
    },
    "community": {}
+  },
+  "when_christmas.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_easter.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_easter_same.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_exact.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_hebrew.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_islamic.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_moon.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_none_humanist_confirmation.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_ramadan.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
   },
   "write_q_building.dialog": {
    "about": [],
@@ -3405,6 +3814,61 @@
   }
  },
  "en-US": {
+  "calendar.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "calendar_ask.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "calendar_intro.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "calendar_next.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "calendar_title.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "calendar_undated.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "cmp_building.dialog": {
    "about": [],
    "scholar": {
@@ -3551,6 +4015,14 @@
      "date": null
     }
    }
+  },
+  "date.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "demo.intent": {
    "about": [],
@@ -3739,7 +4211,159 @@
    },
    "community": {}
   },
+  "item_approx.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "item_exact.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "item_hebrew.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "lesson.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_1.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_10.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_11.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_12.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_2.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_3.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_4.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_5.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_6.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_7.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_8.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_9.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_list.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -4859,6 +5483,22 @@
     }
    }
   },
+  "name_ramadan.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_ramadan.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_star_of_david.dialog": {
    "about": [
     "judaism"
@@ -5023,6 +5663,22 @@
      "date": null
     }
    }
+  },
+  "next_month.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "next_year.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "not_reviewed_mark.dialog": {
    "about": [],
@@ -5209,6 +5865,14 @@
    },
    "community": {}
   },
+  "qa_month.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "qa_offer_compare.dialog": {
    "about": [],
    "scholar": {
@@ -5225,7 +5889,23 @@
    },
    "community": {}
   },
+  "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "qa_what.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_when.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -6630,6 +7310,22 @@
    },
    "community": {}
   },
+  "this_month.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "this_year.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "topic_buildings.dialog": {
    "about": [],
    "scholar": {
@@ -6738,6 +7434,135 @@
     "date": null
    },
    "community": {}
+  },
+  "when_christmas.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_easter.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_easter_same.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_exact.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_hebrew.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_islamic.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_moon.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_none_humanist_confirmation.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "when_ramadan.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
   },
   "write_q_building.dialog": {
    "about": [],

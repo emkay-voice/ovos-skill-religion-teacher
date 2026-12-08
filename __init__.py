@@ -31,6 +31,7 @@ marked as not yet reviewed by scholars of religion and by people from the
 religions themselves (review.json), and the skill doesn't go in the Emkay
 store before they have been.
 """
+import datetime
 import re
 import time
 from os.path import dirname, join
@@ -44,7 +45,7 @@ from ovos_teacher_core.speech import Renderer
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
-from . import board, table
+from . import board, dates, table
 from .engines import all_engines
 
 #: the order the topics are gone through when nobody asks for one
@@ -56,6 +57,10 @@ ABOUT = {**{f: "festivals" for f in table.FESTIVAL_OF},
          **{s: "stories" for s in table.STORIES}}
 #: a confident answer: the teacher knows these well – but every text is unreviewed
 CONF_ABOUT, CONF_NO_CHOICE = 0.85, 0.95
+#: data fields that hold a date ("2026-12-05"), said "5. december"
+DATE_FIELDS = ("date", "eve", "other")
+#: what "when is …?" can be asked about: the festivals with a date, and Ramadan
+WHEN = list(table.FESTIVAL_OF) + ["ramadan"]
 #: ordinal words for "the first one", "the second", "the third"
 ORDINALS = ("first", "second", "third")
 
@@ -143,15 +148,18 @@ class ReligionTeacherSkill(TeacherSkill):
 
     def initialize(self):
         super().initialize()
-        # only "topic gone through" is kept (CoveredProgress)
+        # only "topic gone through" is kept (CoveredProgress) – until teacher-core
+        # lets a teacher make its own Progress (ovos-teacher-core#29)
         self.progress = CoveredProgress(self.settings.get("learners_file") or None, owner=self.teacher_id)
+        self.register_intent_file("calendar.intent", self.handle_calendar)
 
     def make_engines(self):
         return all_engines()
 
     def run(self, session):
         # teacher-core makes the lessons; ours say the answer side by side
-        # also when it was right (SideBySide)
+        # also when it was right (SideBySide) – until teacher-core can do it
+        # itself (ovos-teacher-core#28)
         if type(session) in SIDE_BY_SIDE:
             session.__class__ = SIDE_BY_SIDE[type(session)]
         super().run(session)
@@ -178,6 +186,9 @@ class ReligionTeacherSkill(TeacherSkill):
             return f'{", ".join(names[:-1])} {joint} {names[-1]}'
         if not isinstance(value, str):
             return None
+        if field in DATE_FIELDS and re.fullmatch(r"\d{4}-\d\d-\d\d", value):
+            d = datetime.date.fromisoformat(value)
+            return words.line("date", {"day": d.day, "month": words.line(f"month_{d.month}")})
         for prefix, key in (("people", "people_"), ("in_", "in_"), ("topic", "cmp_"), ("building_", "the_")):
             if field.startswith(prefix) and words.has(key + value):
                 return words.line(key + value)
@@ -301,6 +312,9 @@ class ReligionTeacherSkill(TeacherSkill):
         if self._found(said, "qa_which_right", lang):
             return {"answer": r.line("qa_which_right"), "conf": CONF_NO_CHOICE,
                     "offer": "qa_offer_compare", "offer_data": {}, "engine": "same_or_different"}
+        found = self.when_question(said, lang, r)
+        if found:
+            return found
         if not self._found(said, "qa_what", lang):
             return None
         best, size = None, 0
@@ -332,8 +346,141 @@ class ReligionTeacherSkill(TeacherSkill):
         return [r.line("step_story_" + item, data), r.line("step_where_" + item, data)]
 
     def after_answer(self, data):
-        """Yes to "shall we learn more?": a lesson in that topic."""
+        """Yes to "shall we learn more?": a lesson in that topic. Yes to "the
+        other festivals that month?": they are said, side by side."""
+        if data.get("month"):
+            r = self._teacher().renderer
+            self.say(self.month_line(data["year"], data["month"], r, but=data.get("festival")))
+            return
         eid = data.get("engine")
         learner = self._learner()
         if learner and eid in self.engines:
             self.run(Lesson(self._teacher(), learner, eid))
+
+    # ---- the calendar: when are the festivals? -------------------------------------------
+    def _year_in(self, said: str, lang) -> int:
+        """The year asked about: "i 2027", "næste år" – else None (the next time it comes)."""
+        m = re.search(r"\b(20\d\d)\b", said)
+        if m:
+            return int(m.group(1))
+        this = datetime.date.today().year
+        if self._found(said, "next_year", lang):
+            return this + 1
+        if self._found(said, "this_year", lang):
+            return this
+        return None
+
+    def _month_in(self, said: str, lang):
+        today = datetime.date.today()
+        if self._found(said, "next_month", lang):
+            return (today.month % 12) + 1
+        if self._found(said, "this_month", lang):
+            return today.month
+        best, size = None, 0
+        for n in range(1, 13):
+            for _, length in self._found(said, f"month_{n}", lang):
+                if length > size:
+                    best, size = n, length
+        return best
+
+    def when_question(self, said: str, lang, r):
+        """ "Hvornår er ramadan i år?", "when is Diwali in 2027?" – and "hvilke
+        højtider er der i december?". None if it is neither."""
+        if self._found(said, "qa_month", lang):
+            month = self._month_in(said, lang)
+            if month:
+                today = datetime.date.today()
+                # no year said: the next time that month comes ("næste måned" in December is January next year)
+                year = self._year_in(said, lang) or (today.year if month >= today.month else today.year + 1)
+                return {"answer": self.month_line(year, month, r), "conf": CONF_ABOUT}
+        if not self._found(said, "qa_when", lang):
+            return None
+        best, size = None, 0
+        for item in WHEN:
+            for _, n in self._found(said, "name_" + item, lang):
+                if n > size:
+                    best, size = item, n
+        if not best:
+            return None
+        year = self._year_in(said, lang)
+        found = self.when_of(best, year)
+        lines = [self.when_line(w, r) for w in found]
+        if not lines:
+            return None
+        out = {"answer": " ".join(lines), "conf": CONF_ABOUT}
+        day = found[0].day
+        if day:
+            out.update({"offer": "qa_offer_month", "offer_data": {"month": r.line(f"month_{day.month}")},
+                        "month": day.month, "year": day.year, "festival": best})
+        return out
+
+    def when_of(self, festival: str, year=None) -> list:
+        """The festival in ``year`` – or, with no year asked for, the next time it comes."""
+        if year:
+            return dates.when(festival, year)
+        today = datetime.date.today()
+        for y in (today.year, today.year + 1):
+            found = [w for w in dates.when(festival, y) if w.day is None or w.day >= today]
+            if found:
+                return found[:1]
+        return dates.when(festival, today.year)
+
+    def when_line(self, w, r) -> str:
+        """One festival's date, said with how sure it is and how it is worked out."""
+        data = {"festival": w.festival, "year": w.day.year if w.day else "",
+                "date": w.day.isoformat() if w.day else "",
+                "eve": (w.day - datetime.timedelta(days=1)).isoformat() if w.day else "",
+                "other": w.other.isoformat() if w.other else ""}
+        if w.sure == dates.NONE:
+            key = "when_none_" + w.festival
+            return r.line(key if r.has(key) else "when_none", data)
+        if w.festival in ("christmas", "easter", "ramadan"):
+            key = "when_" + w.festival
+            if w.festival == "easter" and w.other == w.day:
+                key = "when_easter_same"
+            return r.line(key, data)
+        return r.line({"hebrew": "when_hebrew", "islamic": "when_islamic", "moon": "when_moon"}
+                      .get(w.method, "when_exact"), data)
+
+    def month_line(self, year: int, month: int, r, but=None) -> str:
+        """The festivals in a month, side by side: "I december 2026: hanukkah fra
+        aftenen den 4. december og julen den 25. december." """
+        found = [w for w in dates.in_month(year, month) if w.festival != but]
+        data = {"month": r.line(f"month_{month}"), "year": year}
+        if not found:
+            return r.line("month_none_other" if but else "month_none", data)
+        items = []
+        for w in found:
+            d = {"festival": w.festival, "date": w.day.isoformat(),
+                 "eve": (w.day - datetime.timedelta(days=1)).isoformat()}
+            key = "item_hebrew" if w.method == "hebrew" else "item_exact" if w.sure == dates.EXACT else "item_approx"
+            items.append(r.line(key, d))
+        return r.line("month_other" if but else "month_list", {**data, "items": r.join(items)})
+
+    def handle_calendar(self, message):
+        """ "Vis religionernes kalender": the year on the screen – every festival
+        in its month, each with its symbol – and the next three said."""
+        r = self._teacher().renderer
+        today = datetime.date.today()
+        year = self._year_in(_norm(message.data.get("utterance", "")), self.lang) or today.year
+        found = [w for w in dates.in_year(year) if w.day]
+        months = [r.line(f"month_{n}") for n in range(1, 13)]
+        marks = [{"month": w.day.month, "religion": table.FESTIVAL_OF.get(w.festival, "islam"),
+                  "label": r.line("name_" + w.festival)} for w in found]
+        undated = [w for w in dates.in_year(year) if not w.day]
+        drawing = {"scene": "year", "months": months, "marks": marks,
+                   "undated": [{"religion": table.FESTIVAL_OF[w.festival]} for w in undated],
+                   "undated_text": r.line("calendar_undated", {"items": r.join(
+                       [r.line("name_" + w.festival) for w in undated])})}
+        b = {"title": r.line("calendar_title", {"year": year}), "lines": [], "drawing": drawing, "step": -1}
+        self._show_svg(self.draw_board(b))
+        self.say(r.line("calendar_intro", {"year": year}))
+        # the next three from today – into next year if need be
+        ahead = found + [w for w in dates.in_year(year + 1) if w.day]
+        coming = [w for w in ahead if w.day >= today][:3] if year == today.year else found[:3]
+        if coming:
+            self.say(r.line("calendar_next"))
+            for w in coming:
+                self.say(self.when_line(w, r))
+        self.say(r.line("calendar_ask"))
+

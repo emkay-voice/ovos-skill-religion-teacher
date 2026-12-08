@@ -15,12 +15,11 @@ with the others – what is in common, and what is different? Made for
 [Emkay](https://github.com/emkay-voice/emkay), works on any
 [OpenVoiceOS](https://openvoiceos.org).
 
-This is milestone 1 of the plan in the Emkay project: the comparison table
-and **level 1, "festivals and stories"** (about 6–9 years), for **Judaism,
-Christianity, Islam, Hinduism, Buddhism and humanism**, in Danish and
-English. Levels 2–4 (what people believe, religion in the world, and for
-grown-ups), the calendar ("when is Ramadan this year?") and the other
-religions and worldviews come later.
+So far: the comparison table and **level 1, "festivals and stories"**
+(about 6–9 years), for **Judaism, Christianity, Islam, Hinduism, Buddhism
+and humanism**, and **the calendar** – "when is Ramadan this year?" – in
+Danish and English. Levels 2–4 (what people believe, religion in the world,
+and for grown-ups) and the other religions and worldviews come later.
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
 the shared library behind Emkay's teachers: I show you, we do one together,
@@ -35,6 +34,9 @@ you practise.
 - "Teach me about in common or different"
 - "Lær mig om religioner", "lær mig om fester", "lær mig om fælles eller forskelligt"
 - "What is Diwali?", "what is a synagogue?", "who was Noah?" – asked of the whole assistant
+- "When is Ramadan this year?", "when is Hanukkah?", "when is Easter next year?", "hvornår er diwali i 2027?"
+- "Which festivals are there in December?", "hvilke højtider er der i næste måned?"
+- "Show me the religions' calendar" – the year on the screen, every festival in its month
 - "Which religion is the right one?" – see [The rules](#the-rules)
 - "Show me all the examples from the religion teacher" – every topic with one example
 - "What have we gone through in religion?"
@@ -99,6 +101,25 @@ From the plan, and held by the tests where a test can hold them:
   people believe different things, and it is a good question to talk about
   with your family and others you trust. Then it offers to tell what
   religions and worldviews have in common, and what is different.
+
+## The calendar
+
+Every date is worked out on the device, for any year – nothing is looked up
+on the internet ([dates.py](dates.py)):
+
+| | How | Said as |
+|---|---|---|
+| Christmas | 25 December (and the Orthodox 7 January) | exact |
+| Easter | the first Sunday after the first full moon after the spring equinox, and the Orthodox Easter by the Julian rule | exact |
+| Hanukkah, Pesach | the Hebrew calendar, which is fixed arithmetic | exact – beginning the evening before |
+| Ramadan, Eid al-Fitr, Eid al-Adha | the tabular Islamic calendar | approximate: the months begin when the new moon is seen, so a day either way |
+| Diwali, Holi, Vesak, Asalha Puja | the new and full moons (Meeus' algorithm), in South Asian time | approximate: places can celebrate a day apart |
+| Humanist naming ceremony and confirmation | – | no fixed date |
+
+Every answer says how sure it is and how it is worked out, and approximate
+dates are always said as approximate. The tests check the dates against the
+published ones for recent years. After "when is …?" the teacher offers the
+other festivals that month, side by side.
 
 ## Questions to the assistant
 

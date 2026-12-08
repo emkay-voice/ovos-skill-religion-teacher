@@ -11,6 +11,8 @@ person, a prophet or a holy figure, and no photos:
   up once it has been said
 * "in common or different?": two circles that overlap, the overlap lit up
   for "in common", the two outer parts for "different"
+* the year: twelve months side by side with each festival's symbol in its
+  month, and the celebrations with no fixed date under them
 
 Every religion and worldview is drawn the same way: the same size, the same
 white line on the same tile. A small line at the bottom says that the texts
@@ -205,12 +207,45 @@ def picture(b: dict, label, symbol_of) -> str:
     return ""
 
 
+def year(d: dict, symbol_of) -> str:
+    """A year: twelve months side by side, each festival a small symbol in its
+    month – every religion the same size – and under them the celebrations
+    with no fixed date, so every tradition is on the page."""
+    undated = d.get("undated") or []
+    x0, y0, w = 40, 150, (WIDTH - 80) / 12
+    h = HEIGHT - 200 - (70 if undated else 0)
+    out = []
+    for i, name in enumerate(d["months"]):
+        x = x0 + i * w
+        out.append(f'<rect x="{x + 3:.0f}" y="{y0}" width="{w - 6:.0f}" height="{h}" rx="14" fill="{CARD}" '
+                   f'stroke="{LINE}" stroke-width="2"/>')
+        out.append(_text(x + w / 2, y0 + 30, name[:3], 20, DIM))
+        here = [m for m in d["marks"] if m["month"] == i + 1]
+        for j, m in enumerate(here):
+            cy = y0 + 76 + j * 90
+            out.append(symbol(symbol_of(m["religion"]), x + w / 2, cy, 22))
+            words = m["label"].split(" ", 1) if len(m["label"]) > 9 else [m["label"]]
+            for k, part in enumerate(words):
+                out.append(_text(x + w / 2, cy + 42 + k * 15, part, 13, WHITE, bold=False))
+    if undated:
+        y = y0 + h + 14
+        out.append(f'<rect x="{x0 + 3}" y="{y}" width="{WIDTH - 86}" height="52" rx="14" fill="{CARD}" '
+                   f'stroke="{LINE}" stroke-width="2"/>')
+        out.append(symbol(symbol_of(undated[0]["religion"]), x0 + 36, y + 26, 18))
+        out.append(f'<text x="{x0 + 66}" y="{y + 33}" {FONT} font-size="19" fill="{WHITE}">'
+                   f'{escape(d.get("undated_text", ""))}</text>')
+    return "".join(out)
+
+
 def svg(b: dict, label, symbol_of, unreviewed: str = "") -> str:
     """teacher-core's board, the picture in a strip under it when the problem
     has one, and a small "not reviewed yet" line at the bottom."""
     extra = picture(b, label, symbol_of)
     note = (f'<text x="{WIDTH - 36}" y="{HEIGHT - 8}" {FONT} font-size="15" fill="{DIM}" '
             f'fill-opacity="0.8" text-anchor="end">{escape(unreviewed)}</text>') if unreviewed else ""
+    if (b.get("drawing") or {}).get("scene") == "year":
+        page = core.svg({"title": b.get("title"), "lines": []}, WIDTH, HEIGHT)
+        return page.replace("</svg>", year(b["drawing"], symbol_of) + note + "</svg>")
     if not extra:
         return core.svg(b, WIDTH, HEIGHT).replace("</svg>", note + "</svg>")
     top = core.svg(b, WIDTH, HEIGHT - STRIP)
