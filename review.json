@@ -10051,6 +10051,21 @@
    },
    "community": {}
   },
+  "subject.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "the_chinese_temple.dialog": {
    "about": [
     "chinese"
@@ -20980,6 +20995,14 @@
    }
   },
   "subject.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "subject.voc": {
    "about": [],
    "scholar": {
     "by": null,

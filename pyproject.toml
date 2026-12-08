@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-religion-teacher"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Religions and worldviews side by side, for children: festivals, the same story in three religions, symbols and buildings – describing, never preaching. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -22,7 +22,7 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
-    "ovos-teacher-core[skill]>=0.1.0a35",
+    "ovos-teacher-core[skill]>=0.1.0a38",
     "ovos-workshop>=0.0.15,<10.0.0",
     "PyYAML",
 ]

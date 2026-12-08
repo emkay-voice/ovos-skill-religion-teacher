@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om kristendom (135)
+## Teksterne om kristendom (136)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -581,6 +581,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_symbol_cross.dialog**
 
 > Korset er kristendommens tegn. Det minder mange kristne om, at Jesus døde på et kors – og som kristne tror, opstod han igen.  
+
+**subject.voc**
+
+> religion  
+> kristendom  
+> kristendomskundskab  
+> religioner  
+> tro  
 
 **the_church.dialog**
 
