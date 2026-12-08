@@ -40,7 +40,7 @@ from ovos_teacher_core import report, speech
 from ovos_teacher_core.engine import CHOICE
 from ovos_teacher_core.progress import TopicsProgress
 from ovos_teacher_core.skill import TeacherSkill, default_parse
-from ovos_teacher_core.speech import AnswerReader, Renderer
+from ovos_teacher_core.speech import Renderer
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
@@ -84,19 +84,6 @@ def _norm(text: str) -> str:
     return f" {' '.join(text.split())} "
 
 
-class ChoiceFirstReader(AnswerReader):
-    """"no god" is the choice no god, not the command "no" – until teacher-core
-    lets a named choice win itself (ovos-teacher-core#36)."""
-
-    def read(self, utterance, problem=None):
-        kind, value = super().read(utterance, problem)
-        if kind == "command" and value in ("yes", "no") and getattr(problem, "kind", None) == CHOICE:
-            answer = self.parse_answer(utterance, problem, self.lang)
-            if answer is not None:
-                return "answer", answer
-        return kind, value
-
-
 class ReligionTeacherSkill(TeacherSkill):
     teacher_id = "religion"
 
@@ -126,11 +113,6 @@ class ReligionTeacherSkill(TeacherSkill):
 
     def make_engines(self):
         return all_engines()
-
-    def _teacher(self, lang=None):
-        t = super()._teacher(lang)
-        t.reader = ChoiceFirstReader(t.reader.lang, self.parse_answer, t.reader.locale_roots)
-        return t
 
     # ---- how values are said and written ---------------------------------------
     def _words(self, lang) -> Renderer:

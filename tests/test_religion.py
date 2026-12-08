@@ -86,11 +86,7 @@ def engines():
 
 
 def test_texts(engines):
-    # hint_not_it's {not_it} is filled in by teacher-core (hint_for) – the
-    # check doesn't know that yet (ovos-teacher-core#35)
-    left = [line for line in check_dialogs(engines, LOCALE, LANGS)
-            if "hint_not_it.dialog asks for ['not_it']" not in line]
-    assert left == []
+    assert check_dialogs(engines, LOCALE, LANGS) == []
     assert check_locale(LOCALE, LANGS) == []
     assert check_curriculum(CURRICULUM, engines) == []
 
