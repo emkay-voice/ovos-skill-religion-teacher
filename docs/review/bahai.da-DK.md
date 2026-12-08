@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om bahá'í (32)
+## Teksterne om bahá'í (34)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -60,6 +60,17 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > bahá u lláh  
 > bahaullah  
 > baha ullah  
+
+**name_bahaullah_1863.dialog**
+
+> Bahá'u'lláhs erklæring i Bagdad  
+
+**name_bahaullah_1863.voc**
+
+> bahá u lláhs erklæring  
+> bahaullahs erklæring  
+> bahaullah  
+> bagdad  
 
 **name_house_of_worship.dialog**
 

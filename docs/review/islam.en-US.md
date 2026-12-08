@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Islam (71)
+## The texts about Islam (90)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -85,6 +85,16 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > eid  
 > eid ul fitr  
 
+**name_first_revelation.dialog**
+
+> Muhammad's first revelation  
+
+**name_first_revelation.voc**
+
+> muhammad's first revelation  
+> muhammad  
+> the revelation  
+
 **name_ibrahim.dialog**
 
 > Ibrahim  
@@ -105,6 +115,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > muslims  
 > the muslims  
 > islamic  
+
+**name_mecca.dialog**
+
+> Mecca  
+
+**name_mecca.voc**
+
+> mecca  
+> makkah  
 
 **name_moses.dialog**
 
@@ -184,6 +203,38 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > ramadan  
 > the month of fasting  
 
+**name_salat.dialog**
+
+> salat, the daily prayer  
+
+**name_salat.voc**
+
+> salat  
+> the daily prayer  
+
+**name_shia.dialog**
+
+> Shia Islam  
+
+**name_shia.voc**
+
+> shia  
+> shias  
+> shia islam  
+> shiite  
+> shia muslims  
+
+**name_sunni.dialog**
+
+> Sunni Islam  
+
+**name_sunni.voc**
+
+> sunni  
+> sunnis  
+> sunni islam  
+> sunni muslims  
+
 **people_muslims.dialog**
 
 > Muslims  
@@ -191,6 +242,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **q_story_name.dialog**
 
 > {Story} has another name in Islam. What is he called there: {choices}?  
+
+**qa_diff_sunni_shia.dialog**
+
+> Sunni and Shia are the two largest branches of Islam. The split began after the Prophet Muhammad's death, over who should lead the believers: many Shia Muslims believe it should have been Ali, the Prophet's son-in-law. Most Muslims are Sunni, and many Shia Muslims live in Iran and Iraq. Both read the Quran and pray to God.  
 
 **rule_islam.dialog**
 
@@ -276,6 +331,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > The Quran is the holy book of Islam. Muslims believe it was revealed to the Prophet Muhammad, and many learn parts of it by heart in Arabic.  
 
+**step_why_branch_shia.dialog**
+
+> Shia Islam is the second largest branch of Islam, found especially in Iran and Iraq. Many Shia Muslims believe that Ali, the Prophet's son-in-law, should have led the believers after him.  
+
+**step_why_branch_sunni.dialog**
+
+> Sunni Islam is the largest branch of Islam. The split with Shia began after the Prophet Muhammad's death, over who should lead the believers.  
+
 **step_why_building_mosque.dialog**
 
 > A mosque is the place where many Muslims gather to pray – especially at midday on Friday. People take their shoes off before going into the prayer hall.  
@@ -308,6 +371,26 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Pesach, or Passover, belongs to Judaism. It is celebrated in spring, and at a festive meal many Jews tell how Moses led the Israelites out of slavery in Egypt.  
 
+**step_why_phen_mecca.dialog**
+
+> A holy place: Mecca is the holiest city of Islam. Many Muslims travel there on the Hajj, the pilgrimage.  
+
+**step_why_phen_salat.dialog**
+
+> A ritual: salat is the Islamic prayer five times a day, facing Mecca.  
+
+**step_why_state_in.dialog**
+
+> India is a secular state by its constitution, although many Indians are religious – most of them Hindus, and many Muslims, Christians, Sikhs and others.  
+
+**step_why_state_ir.dialog**
+
+> Iran is an Islamic republic: its constitution makes Shia Islam the state religion.  
+
+**step_why_state_sa.dialog**
+
+> In Saudi Arabia Islam is the state religion, and the country's basic law builds on the Quran and the Prophet's Sunnah.  
+
 **step_why_symbol_crescent_star.dialog**
 
 > The crescent and star are seen on many mosques and flags and are often connected with Islam. The sign is not in the Quran, and some Muslims don't use it.  
@@ -315,6 +398,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **the_mosque.dialog**
 
 > the mosque  
+
+**topic_branches.voc**
+
+> branches  
+> branch  
+> sunni and shia  
+> catholics and protestants  
+> branches of religions  
 
 **topic_buildings.voc**
 
@@ -346,7 +437,7 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > {Story} in Islam?  
 
-## Sentences put together from templates (176)
+## Sentences put together from templates (185)
 
 - Different: In Buddhism there is the uposatha days, and in Islam Ramadan.
 - Different: In Christianity there is Lent, and in Islam Ramadan.
@@ -435,6 +526,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - Look at the sign: the crescent and star. Where does it belong: humanism, Islam or Hinduism?
 - Look at the sign: the crescent and star. Where does it belong: the Bahá'í Faith, Islam or Christianity?
 - Look at the sign: the crescent and star. Where does it belong: the Chinese traditions, Islam or Sikhism?
+- Shia Islam – which religion is it a branch of: Buddhism, Christianity or Islam?
+- Shia Islam – which religion is it a branch of: Hinduism, Buddhism or Islam?
+- Shia Islam – which religion is it a branch of: Judaism, Islam or Christianity?
+- Shia Islam – which religion is it a branch of: Judaism, Islam or Hinduism?
+- Sunni Islam – which religion is it a branch of: Buddhism, Christianity or Islam?
+- Sunni Islam – which religion is it a branch of: Christianity, Judaism or Islam?
+- Sunni Islam – which religion is it a branch of: Islam, Buddhism or Christianity?
+- Sunni Islam – which religion is it a branch of: Islam, Hinduism or Christianity?
+- Sunni Islam – which religion is it a branch of: Islam, Hinduism or Judaism?
 - The Prophet Muhammad – which religion does he belong to: Christianity, Islam or Judaism?
 - The Prophet Muhammad – which religion does he belong to: Hinduism, Islam or Christianity?
 - The Prophet Muhammad – which religion does he belong to: Hinduism, Islam or the Bahá'í Faith?

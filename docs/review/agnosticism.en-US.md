@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about agnosticism (5)
+## The texts about agnosticism (7)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -45,6 +45,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_god_agnosticism.dialog**
 
 > Many agnostics think you can't know whether there is a god.  
+
+**step_why_statement_not_decide_truth.dialog**
+
+> True: scholars of religion describe what people believe and do, without deciding whether it is true – it is called methodological agnosticism.  
+
+**step_why_statement_not_to_believe.dialog**
+
+> True: freedom of religion is for atheists, agnostics and humanists too – you may believe, change your belief or not believe.  
 
 ## Sentences put together from templates (8)
 

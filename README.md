@@ -24,10 +24,13 @@ So far, in Danish and English:
   agnosticism** where the question is about God
 - **level 1, "festivals and stories"** (about 6–9 years), with the first six
 - **level 2, "what do people believe?"** (about 10–13 years), with everyone
+- **level 3, "religion in the world"** (about 14–18 years) – history,
+  branches, state and religion, freedom of religion, criticism, and
+  conflicts and extremism – as a **draft**: the plan puts it after the
+  review, and these are the texts that need it most
+- **level 4, for grown-ups** – myth, ritual and holy places compared, how
+  scholars of religion work, and interreligious dialogue – also a draft
 - **the calendar** – "when is Ramadan this year?"
-
-Levels 3 and 4 (religion in the world, and for grown-ups) come after the
-texts have been reviewed.
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
 the shared library behind Emkay's teachers: I show you, we do one together,
@@ -52,6 +55,14 @@ you practise.
 - "What have we gone through in religion?"
 - "It's Sofie's turn"
 - During a lesson: "hint", "say it again", "I don't know", "stop"
+
+## A guide for teachers and parents
+
+[docs/guide/](docs/guide) – what the teacher does, topic by topic with a
+lesson as it goes and the screens, the curriculum map, the comparison table,
+the calendar, the questions it answers, and its rules – also as a
+[PDF](docs/guide/emkay-religion-teacher-guide.pdf). Most of it is made from
+the teacher itself by `python tools/make_guide.py --pdf`.
 
 ## The comparison table
 
@@ -132,6 +143,32 @@ From the plan, and held by the tests where a test can hold them:
   people believe different things, and it is a good question to talk about
   with your family and others you trust. Then it offers to tell what
   religions and worldviews have in common, and what is different.
+
+## Level 3: religion in the world (draft)
+
+| Topic | What is asked |
+|---|---|
+| History | Which came first: the Reformation or the oldest Vedas? – said with their years, and only for events far enough apart to be sure |
+| Branches | Sunni, Theravada, Reform Judaism – a branch of which religion? |
+| State and religion | Denmark, Sweden, France, the USA, India, Germany, Iran …: a state church, a state religion, a secular state, or cooperation? |
+| Freedom of religion | true or false – also the right to have no religion, and its limits |
+| Criticism of and from religion | true or false – criticising ideas isn't attacking people; religions have both driven and opposed change |
+| Conflicts and extremism | true or false – said calmly, with more than one view, and never so that a whole religion is blamed |
+
+"What is the difference between Sunni and Shia?" and "… Catholics and
+Protestants?" are answered in the pipeline too, as are "what is
+secularism?" and "what is freedom of religion?".
+
+## Level 4: for grown-ups (draft)
+
+| Topic | What is asked |
+|---|---|
+| Myth, ritual and holy places | Ragnarök, salat, Bodh Gaya … – a myth, a ritual or a holy place? (A myth, in the study of religion, is a holy story – the word doesn't say it's untrue, and the teacher says so.) |
+| How scholars of religion work | true or false – describing, not deciding who is right; source criticism; insider and outsider |
+| Interreligious dialogue | true or false – understanding, not agreeing |
+
+Every fact on these levels – the years, the constitutions – has its source in
+[world.yaml](world.yaml), still to be checked by the reviewers.
 
 ## The calendar
 
@@ -215,7 +252,7 @@ OVOS Localize like every other skill.
 **Education**
 
 ## Tags
-#education #teacher #kids #religion #worldviews #calendar
+#education #teacher #kids #religion #worldviews #calendar #religious-studies
 
 ## License
 

@@ -1,0 +1,112 @@
+# Levels 3 and 4: religion in the world, and for grown-ups.
+#
+# Ids and facts only; the words are in locale/. Every fact a learner is
+# asked about has its source. None of it is reviewed yet (review.json), and
+# the sources are named here but still have to be checked against by the
+# reviewers (checked: null).
+
+# ---- level 3: history – which came first? ----
+# year: negative is before the common era; about: said as "about". Two
+# events are only compared when they are far enough apart to be sure.
+events:
+  vedas_oldest:           {about: true, year: -1500, source: "the dating of the oldest Vedic hymns in the study of religion (about 1500–1200 BCE)"}
+  buddha_life:          {about: true, year: -500,  source: "the Buddha's life, about the 5th century BCE"}
+  confucius_life:       {about: true, year: -500,  source: "Confucius, 551–479 BCE (traditional dates)"}
+  jesus_death:           {about: true, year: 30,    source: "the death of Jesus, about 30 CE"}
+  second_temple:   {year: 70,    source: "the destruction of the Second Temple in Jerusalem, 70 CE"}
+  first_revelation:        {year: 610,   source: "the first revelation to Muhammad, 610 CE (Islamic tradition)"}
+  kojiki:          {year: 712,   source: "the Kojiki, completed 712 CE"}
+  iceland_1000:         {about: true, year: 1000,  source: "Iceland's Althing accepts Christianity, about 1000 CE"}
+  schism:          {year: 1054,  source: "the split between the Western and Eastern churches, 1054"}
+  nanak_born:      {year: 1469,  source: "Guru Nanak, born 1469"}
+  reformation:     {year: 1517,  source: "Luther's theses, 1517"}
+  danish_reformation: {year: 1536, source: "the Reformation in Denmark, 1536"}
+  danish_freedom:  {year: 1849,  source: "the Danish constitution of 1849, freedom of religion"}
+  bahaullah_1863:       {year: 1863,  source: "Bahá'u'lláh's declaration in Baghdad, 1863"}
+  humanists_international: {year: 1952, source: "IHEU (today Humanists International) founded in Amsterdam, 1952"}
+  asatru_iceland:  {year: 1972,  source: "Ásatrúarfélagið founded in Iceland, 1972"}
+
+# ---- level 3: branches within a religion ----
+branches:
+  catholic: christianity
+  protestant: christianity
+  orthodox: christianity
+  sunni: islam
+  shia: islam
+  orthodox_judaism: judaism
+  conservative_judaism: judaism
+  reform_judaism: judaism
+  theravada: buddhism
+  mahayana: buddhism
+  vajrayana: buddhism
+  vaishnavism: hinduism
+  shaivism: hinduism
+
+# ---- level 3: state and religion ----
+# state_church: a church the state supports by its constitution
+# state_religion: one religion is the official religion of the state
+# secular: state and religion are kept apart
+# cooperation: no state church, but the state works with the churches (e.g. collects church tax)
+states:
+  dk: {kind: state_church, source: "Danmarks Riges Grundlov § 4 and § 67", checked: null}
+  "no": {kind: state_church, source: "Kongeriket Norges Grunnlov § 16", checked: null}
+  gb: {kind: state_church, source: "the Church of England, established in England (the monarch is its Supreme Governor)", checked: null}
+  se: {kind: secular, source: "the Church of Sweden was separated from the state in 2000 (lag 1998:1591)", checked: null}
+  fr: {kind: secular, source: "Loi du 9 décembre 1905 (laïcité)", checked: null}
+  us: {kind: secular, source: "the US Constitution, First Amendment", checked: null}
+  in: {kind: secular, source: "the Constitution of India, preamble (\"secular\", 1976)", checked: null}
+  de: {kind: cooperation, source: "Grundgesetz art. 140 with the Weimar constitution art. 137 (church tax)", checked: null}
+  ir: {kind: state_religion, source: "the Constitution of the Islamic Republic of Iran, art. 12", checked: null}
+  sa: {kind: state_religion, source: "the Basic Law of Governance of Saudi Arabia, art. 1", checked: null}
+
+# ---- levels 3 and 4: statements – true or false? ----
+# topic -> statement -> (true or false, source)
+statements:
+  freedom:
+    not_to_believe:   {answer: "true",  source: "UN International Covenant on Civil and Political Rights, art. 18; General Comment 22"}
+    dk_freedom:       {answer: "true",  source: "Danmarks Riges Grundlov § 4 and § 67"}
+    anything_goes:    {answer: "false", source: "ICCPR art. 18(3): limits to protect safety, order, health, morals and others' rights"}
+    secular_means:    {answer: "true",  source: "the meaning of secular state"}
+  critique:
+    critique_is_hate: {answer: "false", source: "the difference between criticising ideas and attacking people"}
+    self_critique:    {answer: "true",  source: "reform movements within religions, e.g. the Reformation"}
+    blasphemy_2017:   {answer: "true",  source: "Folketinget repealed the blasphemy clause (straffeloven § 140) on 2 June 2017"}
+    both_sides:       {answer: "true",  source: "e.g. religious abolitionists and the civil rights movement – and religious defenders of slavery"}
+  extremism:
+    many_kinds:       {answer: "true",  source: "extremism is found in religious and non-religious ideologies"}
+    speaks_for_all:   {answer: "false", source: "an extremist doesn't speak for a whole religion"}
+    not_only_faith:   {answer: "true",  source: "conflicts called religious often also concern land, power and history"}
+    northern_ireland: {answer: "false", source: "the Northern Ireland conflict also concerned nationality and civil rights"}
+  methods:
+    not_decide_truth: {answer: "true",  source: "methodological agnosticism in the study of religion"}
+    oldest_best:      {answer: "false", source: "source criticism: age alone doesn't make a source reliable"}
+    text_and_practice: {answer: "true", source: "lived religion and texts are both studied"}
+    insider_outsider: {answer: "true",  source: "the insider/outsider problem in the study of religion"}
+  dialogue:
+    must_agree:       {answer: "false", source: "interreligious dialogue is about understanding, not agreement"}
+    keep_own:         {answer: "true",  source: "interreligious dialogue"}
+    talk_and_listen:  {answer: "true",  source: "interreligious dialogue"}
+
+# ---- level 4: myth, ritual or holy place? ----
+# In the study of religion a myth is a holy story – it doesn't mean untrue.
+phenomena:
+  creation_genesis: {kind: myth, religions: [judaism, christianity]}
+  ragnarok:         {kind: myth, religions: [norse]}
+  ramayana:         {kind: myth, religions: [hinduism]}
+  amaterasu:        {kind: myth, religions: [shinto]}
+  baptism:          {kind: ritual, religions: [christianity]}
+  salat:            {kind: ritual, religions: [islam]}
+  seder:            {kind: ritual, religions: [judaism]}
+  puja:             {kind: ritual, religions: [hinduism]}
+  blot:             {kind: ritual, religions: [norse]}
+  alms_round:       {kind: ritual, religions: [buddhism]}
+  langar:           {kind: ritual, religions: [sikhism]}
+  naming:           {kind: ritual, religions: [humanism]}
+  mecca:            {kind: holy_place, religions: [islam]}
+  varanasi:         {kind: holy_place, religions: [hinduism]}
+  bodh_gaya:        {kind: holy_place, religions: [buddhism]}
+  golden_temple:    {kind: holy_place, religions: [sikhism]}
+  ise:              {kind: holy_place, religions: [shinto]}
+  uluru:            {kind: holy_place, religions: [indigenous]}
+  western_wall:     {kind: holy_place, religions: [judaism]}
+  bethlehem:        {kind: holy_place, religions: [christianity]}

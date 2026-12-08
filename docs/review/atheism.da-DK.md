@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om ateisme (6)
+## Teksterne om ateisme (7)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -50,6 +50,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_god_atheism.dialog**
 
 > Ateister tror ikke på nogen gud – det er det, ordet betyder.  
+
+**step_why_statement_not_to_believe.dialog**
+
+> Sandt: Religionsfriheden gælder også for ateister, agnostikere og humanister – man må tro, skifte tro eller ikke tro.  
 
 ## Sætninger sat sammen af skabeloner (7)
 

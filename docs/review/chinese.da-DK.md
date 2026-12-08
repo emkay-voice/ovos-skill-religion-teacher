@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om de kinesiske traditioner (30)
+## Teksterne om de kinesiske traditioner (32)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -71,6 +71,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > konfucius  
 > confucius  
 > kong fuzi  
+
+**name_confucius_life.dialog**
+
+> Konfucius' liv  
+
+**name_confucius_life.voc**
+
+> konfucius liv  
+> konfucius  
 
 **name_laozi.dialog**
 

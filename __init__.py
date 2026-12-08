@@ -47,10 +47,13 @@ from ovos_utils.process_utils import RuntimeRequirements
 
 from . import board, dates, table
 from .engines import all_engines
+from .engines.world import BRANCHES
 
 #: the order the topics are gone through when nobody asks for one
 ORDER = ["festivals", "symbols", "buildings", "stories", "same_or_different",
-         "gods", "scriptures", "founders", "fasting", "coming_of_age"]
+         "gods", "scriptures", "founders", "fasting", "coming_of_age",
+         "timeline", "branches", "states", "freedom", "critique", "extremism",
+         "phenomena", "methods", "dialogue"]
 #: what a question to the assistant can be about, and the topic offered afterwards
 ABOUT = {**{f: "festivals" for f in table.FESTIVAL_OF},
          **{b: "buildings" for b in table.BUILDING_OF},
@@ -59,7 +62,12 @@ ABOUT = {**{f: "festivals" for f in table.FESTIVAL_OF},
          **{b: "scriptures" for b in table.SCRIPTURE_OF},
          **{p: "founders" for p in table.FOUNDERS},
          **{f: "fasting" for f in table.FAST_OF if f != "fasting_days"},
-         **{r: "coming_of_age" for r in table.RITE_OF if r not in table.FESTIVAL_OF}}
+         **{r: "coming_of_age" for r in table.RITE_OF if r not in table.FESTIVAL_OF},
+         **{b: "branches" for b in BRANCHES},
+         "secular_state": "states", "freedom_of_religion": "freedom"}
+#: "what is the difference between …?" – the pairs with an answer of their own
+DIFFERENCES = {frozenset({"sunni", "shia"}): "qa_diff_sunni_shia",
+               frozenset({"catholic", "protestant"}): "qa_diff_catholic_protestant"}
 #: a confident answer: the teacher knows these well – but every text is unreviewed
 CONF_ABOUT, CONF_NO_CHOICE = 0.85, 0.95
 #: data fields that hold a date ("2026-12-05"), said "5. december"
@@ -191,12 +199,16 @@ class ReligionTeacherSkill(TeacherSkill):
                 return names[0] if names else ""
             joint = words.line("word_or" if field == "choices" else "word_and")
             return f'{", ".join(names[:-1])} {joint} {names[-1]}'
+        if field.startswith("when_") and isinstance(value, str) and re.fullmatch(r"~?-?\d+", value):
+            year = int(value.lstrip("~"))
+            key = ("year_about_" if value.startswith("~") else "year_") + ("bce" if year < 0 else "ce")
+            return words.line(key, {"n": abs(year)})
         if not isinstance(value, str):
             return None
         if field in DATE_FIELDS and re.fullmatch(r"\d{4}-\d\d-\d\d", value):
             d = datetime.date.fromisoformat(value)
             return words.line("date", {"day": d.day, "month": words.line(f"month_{d.month}")})
-        for prefix, key in (("people", "people_"), ("in_", "in_"), ("topic", "cmp_"), ("building_", "the_"),
+        for prefix, key in (("people", "people_"), ("in_", "in_"), ("theme", "cmp_"), ("building_", "the_"),
                             ("view_", "god_view_"), ("rule_", "rule_")):
             if field.startswith(prefix) and words.has(key + value):
                 return words.line(key + value)
@@ -340,6 +352,12 @@ class ReligionTeacherSkill(TeacherSkill):
                 return {"answer": " ".join([r.line("step_why_god_" + best, data), r.line("step_side_gods", data)]),
                         "conf": CONF_ABOUT, "offer": "qa_offer_learn",
                         "offer_data": {"topic": r.line("topic_gods")}, "engine": "gods"}
+        if self._found(said, "qa_diff", lang):
+            named = {b for b in BRANCHES if self._found(said, "name_" + b, lang)}
+            for pair, key in DIFFERENCES.items():
+                if pair <= named:
+                    return {"answer": r.line(key), "conf": CONF_ABOUT, "offer": "qa_offer_learn",
+                            "offer_data": {"topic": r.line("topic_branches")}, "engine": "branches"}
         if not self._found(said, "qa_what", lang):
             return None
         best, size = None, 0
@@ -372,6 +390,13 @@ class ReligionTeacherSkill(TeacherSkill):
             if item in of:
                 data = {kind: item, "answer": of[item], "people": table.PEOPLE[of[item]]}
                 return [r.line(f"step_why_{kind}_{item}", data), r.line(f"step_side_{kind}s", data)]
+        if item in BRANCHES:
+            data = {"branch": item, "answer": BRANCHES[item]}
+            return [r.line("step_why_branch_" + item, data), r.line("step_side_branches", data)]
+        if item == "secular_state":
+            return [r.line("about_secular"), r.line("step_side_states")]
+        if item == "freedom_of_religion":
+            return [r.line("about_freedom_of_religion")]
         data = {"story": item}
         return [r.line("step_story_" + item, data), r.line("step_where_" + item, data)]
 

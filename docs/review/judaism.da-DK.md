@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om jødedom (76)
+## Teksterne om jødedom (94)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -61,6 +61,24 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > bar mitzvah  
 > bat mitzvah  
 > bar og bat mitzvah  
+
+**name_conservative_judaism.dialog**
+
+> konservativ jødedom  
+
+**name_conservative_judaism.voc**
+
+> konservativ jødedom  
+> masorti  
+
+**name_creation_genesis.dialog**
+
+> skabelsesberetningen i Første Mosebog  
+
+**name_creation_genesis.voc**
+
+> skabelsesberetningen  
+> skabelsen  
 
 **name_hanukkah.dialog**
 
@@ -138,6 +156,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > nuh  
 > nooh  
 
+**name_orthodox_judaism.dialog**
+
+> ortodoks jødedom  
+
+**name_orthodox_judaism.voc**
+
+> ortodoks jødedom  
+> ortodokse jøder  
+
 **name_pesach.dialog**
 
 > pesach  
@@ -147,6 +174,25 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > pesach  
 > pesah  
 > den jødiske påske  
+
+**name_reform_judaism.dialog**
+
+> reformjødedom  
+
+**name_reform_judaism.voc**
+
+> reformjødedom  
+> progressiv jødedom  
+> liberal jødedom  
+
+**name_seder.dialog**
+
+> seder-måltidet  
+
+**name_seder.voc**
+
+> seder  
+> seder måltidet  
 
 **name_star_of_david.dialog**
 
@@ -178,6 +224,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > tanach  
 > toraen  
 > tora  
+
+**name_western_wall.dialog**
+
+> Grædemuren i Jerusalem  
+
+**name_western_wall.voc**
+
+> grædemuren  
+> vestmuren  
 
 **name_yom_kippur.dialog**
 
@@ -317,6 +372,18 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Tanakh er jødedommens hellige skrifter: Toraen, profeterne og skrifterne. Toraen læses højt i synagogen.  
 
+**step_why_branch_conservative_judaism.dialog**
+
+> Konservativ jødedom ligger mellem ortodoks og reformjødedom: den holder fast ved loven, men mener, at den kan udvikle sig.  
+
+**step_why_branch_orthodox_judaism.dialog**
+
+> I ortodoks jødedom følger mange de jødiske love tæt, som de er blevet fortolket gennem tiden.  
+
+**step_why_branch_reform_judaism.dialog**
+
+> Reformjødedom opstod i 1800-tallet i Tyskland. Mange tilpasser traditionen til nutiden, og kvinder kan være rabbinere.  
+
 **step_why_building_synagogue.dialog**
 
 > En synagoge er stedet, hvor mange jøder samles for at bede, læse i de hellige skrifter og mødes.  
@@ -340,6 +407,18 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_pesach.dialog**
 
 > Pesach hører til jødedommen. Den fejres om foråret, og ved et festmåltid fortæller mange jøder om, hvordan Moses førte israelitterne ud af slaveriet i Egypten.  
+
+**step_why_phen_creation_genesis.dialog**
+
+> En myte: Skabelsesberetningen fortæller, hvordan Gud skabte verden på seks dage og hvilede den syvende. Den er hellig i jødedommen og kristendommen.  
+
+**step_why_phen_seder.dialog**
+
+> Et ritual: Seder-måltidet holdes den første aften i pesach, hvor familien fortæller om udvandringen fra Egypten.  
+
+**step_why_phen_western_wall.dialog**
+
+> Et helligt sted: Grædemuren er en del af muren om den gamle tempelplads i Jerusalem, og mange jøder beder ved den.  
 
 **step_why_rite_bar_bat_mitzvah.dialog**
 
@@ -367,7 +446,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > I {year} begynder {festival} om aftenen den {eve}, og første dag er den {date}. Den jødiske kalender kan regnes præcist ud.  
 
-## Sætninger sat sammen af skabeloner (136)
+## Sætninger sat sammen af skabeloner (149)
 
 - Den her bygning hedder synagoge. Hvor hører den hjemme: bahá'í, islam eller jødedom?
 - Den her bygning hedder synagoge. Hvor hører den hjemme: buddhisme, humanisme eller jødedom?
@@ -487,12 +566,25 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Hvor hører pesach hjemme: islam, buddhisme eller jødedom?
 - Hvor hører pesach hjemme: islam, humanisme eller jødedom?
 - Hvor hører pesach hjemme: jødedom, humanisme eller hinduisme?
+- Konservativ jødedom – hvilken religion er det en retning i: buddhisme, islam eller jødedom?
+- Konservativ jødedom – hvilken religion er det en retning i: hinduisme, kristendom eller jødedom?
+- Konservativ jødedom – hvilken religion er det en retning i: jødedom, kristendom eller buddhisme?
+- Konservativ jødedom – hvilken religion er det en retning i: jødedom, kristendom eller hinduisme?
+- Konservativ jødedom – hvilken religion er det en retning i: kristendom, buddhisme eller jødedom?
+- Konservativ jødedom – hvilken religion er det en retning i: kristendom, islam eller jødedom?
+- Ortodoks jødedom – hvilken religion er det en retning i: buddhisme, hinduisme eller jødedom?
+- Ortodoks jødedom – hvilken religion er det en retning i: islam, hinduisme eller jødedom?
+- Ortodoks jødedom – hvilken religion er det en retning i: jødedom, islam eller kristendom?
 - Pesach – hører den hjemme i buddhisme, islam eller jødedom?
 - Pesach – hører den hjemme i hinduisme, shinto eller jødedom?
 - Pesach – hører den hjemme i humanisme, hinduisme eller jødedom?
 - Pesach – hører den hjemme i islam, buddhisme eller jødedom?
 - Pesach – hører den hjemme i islam, humanisme eller jødedom?
 - Pesach – hører den hjemme i jødedom, humanisme eller hinduisme?
+- Reformjødedom – hvilken religion er det en retning i: buddhisme, jødedom eller islam?
+- Reformjødedom – hvilken religion er det en retning i: islam, jødedom eller buddhisme?
+- Reformjødedom – hvilken religion er det en retning i: jødedom, buddhisme eller hinduisme?
+- Reformjødedom – hvilken religion er det en retning i: jødedom, buddhisme eller islam?
 - Se tegnet: Davidsstjernen. Hvor hører det hjemme: buddhisme, islam eller jødedom?
 - Se tegnet: Davidsstjernen. Hvor hører det hjemme: hinduisme, kristendom eller jødedom?
 - Se tegnet: Davidsstjernen. Hvor hører det hjemme: hinduisme, shinto eller jødedom?

@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Judaism (76)
+## The texts about Judaism (94)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -62,6 +62,24 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > bar mitzvah  
 > bat mitzvah  
 > bar and bat mitzvah  
+
+**name_conservative_judaism.dialog**
+
+> Conservative Judaism  
+
+**name_conservative_judaism.voc**
+
+> conservative judaism  
+> masorti  
+
+**name_creation_genesis.dialog**
+
+> the creation story in Genesis  
+
+**name_creation_genesis.voc**
+
+> the creation story  
+> creation  
 
 **name_hanukkah.dialog**
 
@@ -134,6 +152,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > nuh  
 > nooh  
 
+**name_orthodox_judaism.dialog**
+
+> Orthodox Judaism  
+
+**name_orthodox_judaism.voc**
+
+> orthodox judaism  
+> orthodox jews  
+
 **name_pesach.dialog**
 
 > Pesach  
@@ -143,6 +170,25 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > pesach  
 > pesah  
 > passover  
+
+**name_reform_judaism.dialog**
+
+> Reform Judaism  
+
+**name_reform_judaism.voc**
+
+> reform judaism  
+> progressive judaism  
+> liberal judaism  
+
+**name_seder.dialog**
+
+> the Seder meal  
+
+**name_seder.voc**
+
+> seder  
+> the seder meal  
 
 **name_star_of_david.dialog**
 
@@ -174,6 +220,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > tanach  
 > torah  
 > the torah  
+
+**name_western_wall.dialog**
+
+> the Western Wall in Jerusalem  
+
+**name_western_wall.voc**
+
+> the western wall  
+> wailing wall  
 
 **name_yom_kippur.dialog**
 
@@ -312,6 +367,18 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > The Tanakh is the holy scripture of Judaism: the Torah, the Prophets and the Writings. The Torah is read aloud in the synagogue.  
 
+**step_why_branch_conservative_judaism.dialog**
+
+> Conservative Judaism lies between Orthodox and Reform Judaism: it holds on to the law, but believes it can develop.  
+
+**step_why_branch_orthodox_judaism.dialog**
+
+> In Orthodox Judaism many follow the Jewish laws closely, as they have been interpreted through the ages.  
+
+**step_why_branch_reform_judaism.dialog**
+
+> Reform Judaism began in the 1800s in Germany. Many adapt the tradition to the present, and women can be rabbis.  
+
 **step_why_building_synagogue.dialog**
 
 > A synagogue is the place where many Jews gather to pray, read the holy scriptures and meet.  
@@ -335,6 +402,18 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_pesach.dialog**
 
 > Pesach, or Passover, belongs to Judaism. It is celebrated in spring, and at a festive meal many Jews tell how Moses led the Israelites out of slavery in Egypt.  
+
+**step_why_phen_creation_genesis.dialog**
+
+> A myth: the creation story tells how God created the world in six days and rested on the seventh. It is holy in Judaism and Christianity.  
+
+**step_why_phen_seder.dialog**
+
+> A ritual: the Seder meal is held on the first evening of Pesach, when the family tells of the exodus from Egypt.  
+
+**step_why_phen_western_wall.dialog**
+
+> A holy place: the Western Wall is part of the wall around the old Temple Mount in Jerusalem, and many Jews pray there.  
 
 **step_why_rite_bar_bat_mitzvah.dialog**
 
@@ -362,8 +441,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > In {year}, {festival} begins in the evening of {eve}, and the first day is {date}. The Jewish calendar can be worked out exactly.  
 
-## Sentences put together from templates (136)
+## Sentences put together from templates (149)
 
+- Conservative Judaism – which religion is it a branch of: Buddhism, Islam or Judaism?
+- Conservative Judaism – which religion is it a branch of: Christianity, Buddhism or Judaism?
+- Conservative Judaism – which religion is it a branch of: Christianity, Islam or Judaism?
+- Conservative Judaism – which religion is it a branch of: Hinduism, Christianity or Judaism?
+- Conservative Judaism – which religion is it a branch of: Judaism, Christianity or Buddhism?
+- Conservative Judaism – which religion is it a branch of: Judaism, Christianity or Hinduism?
 - Different: In Buddhism, people celebrate Vesak and Asalha Puja; in Judaism, Hanukkah and Pesach.
 - Different: In Christianity, people celebrate Christmas and Easter; in Judaism, Hanukkah and Pesach.
 - Different: In Judaism there is Yom Kippur, and in Hinduism fasting on certain days.
@@ -412,12 +497,19 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - Look at the sign: the Star of David. Where does it belong: Judaism, humanism or Hinduism?
 - Look at the sign: the Star of David. Where does it belong: Shinto, Judaism or Sikhism?
 - Look at the sign: the Star of David. Where does it belong: humanism, Hinduism or Judaism?
+- Orthodox Judaism – which religion is it a branch of: Buddhism, Hinduism or Judaism?
+- Orthodox Judaism – which religion is it a branch of: Islam, Hinduism or Judaism?
+- Orthodox Judaism – which religion is it a branch of: Judaism, Islam or Christianity?
 - Pesach – does it belong to Buddhism, Islam or Judaism?
 - Pesach – does it belong to Hinduism, Shinto or Judaism?
 - Pesach – does it belong to Islam, Buddhism or Judaism?
 - Pesach – does it belong to Islam, humanism or Judaism?
 - Pesach – does it belong to Judaism, humanism or Hinduism?
 - Pesach – does it belong to humanism, Hinduism or Judaism?
+- Reform Judaism – which religion is it a branch of: Buddhism, Judaism or Islam?
+- Reform Judaism – which religion is it a branch of: Islam, Judaism or Buddhism?
+- Reform Judaism – which religion is it a branch of: Judaism, Buddhism or Hinduism?
+- Reform Judaism – which religion is it a branch of: Judaism, Buddhism or Islam?
 - The story of Abraham is told in Christianity and in Islam. Where else is it told: Buddhism, Hinduism or Judaism?
 - The story of Abraham is told in Christianity and in Islam. Where else is it told: Buddhism, Judaism or Hinduism?
 - The story of Abraham is told in Christianity and in Islam. Where else is it told: Buddhism, humanism or Judaism?

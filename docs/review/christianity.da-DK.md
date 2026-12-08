@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om kristendom (94)
+## Teksterne om kristendom (135)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -52,6 +52,24 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > abraham  
 > ibrahim  
 
+**name_baptism.dialog**
+
+> dåben  
+
+**name_baptism.voc**
+
+> dåb  
+> dåben  
+
+**name_bethlehem.dialog**
+
+> Fødselskirken i Betlehem  
+
+**name_bethlehem.voc**
+
+> betlehem  
+> fødselskirken  
+
 **name_bible.dialog**
 
 > Bibelen  
@@ -60,6 +78,17 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > bibelen  
 > bibel  
+
+**name_catholic.dialog**
+
+> katolicisme  
+
+**name_catholic.voc**
+
+> katolicisme  
+> katolsk  
+> katolikker  
+> den katolske kirke  
 
 **name_christianity.dialog**
 
@@ -103,6 +132,25 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > kirkelig konfirmation  
 > konfirmationen i kirken  
 
+**name_cooperation.dialog**
+
+> samarbejde mellem stat og kirker  
+
+**name_cooperation.voc**
+
+> samarbejde  
+> samarbejde mellem stat og kirker  
+> kirkeskat  
+
+**name_creation_genesis.dialog**
+
+> skabelsesberetningen i Første Mosebog  
+
+**name_creation_genesis.voc**
+
+> skabelsesberetningen  
+> skabelsen  
+
 **name_cross.dialog**
 
 > korset  
@@ -140,6 +188,16 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > ibrahim  
 > ibrahiim  
 
+**name_iceland_1000.dialog**
+
+> Islands overgang til kristendommen  
+
+**name_iceland_1000.voc**
+
+> island  
+> islands overgang  
+> islands overgang til kristendommen  
+
 **name_jesus.dialog**
 
 > Jesus  
@@ -149,6 +207,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > jesus  
 > jesus kristus  
 > isa  
+
+**name_jesus_death.dialog**
+
+> Jesus' død  
+
+**name_jesus_death.voc**
+
+> jesus død  
+> jesus  
 
 **name_lent.dialog**
 
@@ -201,15 +268,71 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > nuh  
 > nooh  
 
+**name_orthodox.dialog**
+
+> den ortodokse kirke  
+
+**name_orthodox.voc**
+
+> den ortodokse kirke  
+> ortodoks kristendom  
+> ortodokse kristne  
+
+**name_orthodox_judaism.dialog**
+
+> ortodoks jødedom  
+
+**name_orthodox_judaism.voc**
+
+> ortodoks jødedom  
+> ortodokse jøder  
+
 **name_pesach.voc**
 
 > pesach  
 > pesah  
 > den jødiske påske  
 
+**name_protestant.dialog**
+
+> protestantisme  
+
+**name_protestant.voc**
+
+> protestantisme  
+> protestantisk  
+> protestanter  
+> lutheranere  
+
+**name_schism.dialog**
+
+> splittelsen mellem den vestlige og den østlige kirke  
+
+**name_schism.voc**
+
+> splittelsen  
+> skismaet  
+> den store splittelse  
+> kirkesplittelsen  
+
+**name_state_church.dialog**
+
+> en kirke, som staten støtter  
+
+**name_state_church.voc**
+
+> statskirke  
+> folkekirke  
+> en kirke som staten støtter  
+> kirke som staten støtter  
+
 **people_christians.dialog**
 
 > kristne  
+
+**qa_diff_catholic_protestant.dialog**
+
+> Katolikker og protestanter er begge kristne. Protestantismen opstod ved reformationen i 1500-tallet, hvor blandt andre Martin Luther kritiserede kirken. Den katolske kirke har paven som overhoved; de protestantiske kirker har ikke én leder. Den danske folkekirke er protestantisk.  
 
 **rule_christianity.dialog**
 
@@ -347,6 +470,22 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Bibelen er kristendommens hellige bog. Den har Det Gamle Testamente, som næsten er det samme som jødernes Tanakh, og Det Nye Testamente om Jesus.  
 
+**step_why_branch_catholic.dialog**
+
+> Katolicisme er den største retning i kristendommen, med paven i Rom som overhoved.  
+
+**step_why_branch_orthodox.dialog**
+
+> Den ortodokse kirke er især udbredt i Østeuropa, Grækenland og Rusland. Den og den katolske kirke gik hver sin vej i 1054.  
+
+**step_why_branch_orthodox_judaism.dialog**
+
+> I ortodoks jødedom følger mange de jødiske love tæt, som de er blevet fortolket gennem tiden.  
+
+**step_why_branch_protestant.dialog**
+
+> Protestantisme opstod ved reformationen i 1500-tallet. Den danske folkekirke er luthersk, altså protestantisk.  
+
 **step_why_building_church.dialog**
 
 > En kirke er stedet, hvor mange kristne samles til gudstjeneste, dåb, bryllup og jul.  
@@ -387,6 +526,18 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Pesach hører til jødedommen. Den fejres om foråret, og ved et festmåltid fortæller mange jøder om, hvordan Moses førte israelitterne ud af slaveriet i Egypten.  
 
+**step_why_phen_baptism.dialog**
+
+> Et ritual: Ved dåben bliver man optaget i den kristne kirke – i Danmark som regel som lille barn.  
+
+**step_why_phen_bethlehem.dialog**
+
+> Et helligt sted: Fødselskirken i Betlehem står, hvor kristen tradition siger, at Jesus blev født.  
+
+**step_why_phen_creation_genesis.dialog**
+
+> En myte: Skabelsesberetningen fortæller, hvordan Gud skabte verden på seks dage og hvilede den syvende. Den er hellig i jødedommen og kristendommen.  
+
 **step_why_rite_confirmation.dialog**
 
 > Ved konfirmationen bekræfter mange unge kristne den dåb, de fik som små. I Danmark er de fleste omkring 13 eller 14 år.  
@@ -395,6 +546,38 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Humanistisk konfirmation er for unge, der vil fejre at blive voksne uden religion – med et forløb om livet og en fest.  
 
+**step_why_state_de.dialog**
+
+> Tyskland har ingen statskirke, men stat og kirker samarbejder: staten opkræver kirkeskat for de kirker, der vil det.  
+
+**step_why_state_dk.dialog**
+
+> I Danmark er den evangelisk-lutherske kirke folkekirken og støttes af staten, står der i grundloven. Grundloven giver også religionsfrihed.  
+
+**step_why_state_in.dialog**
+
+> Indien er en sekulær stat efter sin forfatning, selv om mange indere er religiøse – de fleste hinduer, og mange muslimer, kristne, sikher og andre.  
+
+**step_why_state_no.dialog**
+
+> I Norge er Den norske kirke folkekirken og støttes af staten, står der i grundloven – og der er religionsfrihed.  
+
+**step_why_state_se.dialog**
+
+> Sverige skilte kirke og stat i år 2000. Svenska kyrkan er nu et trossamfund som de andre, bare det største.  
+
+**step_why_statement_dk_freedom.dialog**
+
+> Sandt: Grundloven gør folkekirken til statens kirke og giver samtidig alle ret til at dyrke deres tro – eller ingen.  
+
+**step_why_statement_northern_ireland.dialog**
+
+> Falsk: Den kaldes ofte en konflikt mellem katolikker og protestanter, men den handlede også om, hvilket land Nordirland skulle høre til, og om lige rettigheder.  
+
+**step_why_statement_self_critique.dialog**
+
+> Sandt: Reformationen begyndte som kritik inde fra kirken, og i mange religioner diskuterer troende i dag, hvordan traditionen skal forstås.  
+
 **step_why_symbol_cross.dialog**
 
 > Korset er kristendommens tegn. Det minder mange kristne om, at Jesus døde på et kors – og som kristne tror, opstod han igen.  
@@ -402,6 +585,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **the_church.dialog**
 
 > kirken  
+
+**topic_branches.voc**
+
+> retninger  
+> retning  
+> sunni og shia  
+> katolikker og protestanter  
+> retninger i religionerne  
 
 **topic_buildings.voc**
 
@@ -441,7 +632,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Humanistisk konfirmation har ingen fast dato. Mange holder den om foråret.  
 
-## Sætninger sat sammen af skabeloner (177)
+## Sætninger sat sammen af skabeloner (194)
 
 - Den her bygning hedder kirke. Hvor hører den hjemme: hinduisme, buddhisme eller kristendom?
 - Den her bygning hedder kirke. Hvor hører den hjemme: hinduisme, kristendom eller jødedom?
@@ -457,6 +648,11 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Den her bygning hedder kirke. Hvor hører den hjemme: kristendom, nordisk religion eller shinto?
 - Den her bygning hedder kirke. Hvor hører den hjemme: nordisk religion, bahá'í eller kristendom?
 - Den her bygning hedder kirke. Hvor hører den hjemme: sikhisme, kristendom eller nordisk religion?
+- Den ortodokse kirke – hvilken religion er det en retning i: hinduisme, jødedom eller kristendom?
+- Den ortodokse kirke – hvilken religion er det en retning i: hinduisme, kristendom eller islam?
+- Den ortodokse kirke – hvilken religion er det en retning i: islam, buddhisme eller kristendom?
+- Den ortodokse kirke – hvilken religion er det en retning i: kristendom, buddhisme eller hinduisme?
+- Den ortodokse kirke – hvilken religion er det en retning i: kristendom, buddhisme eller islam?
 - Forskelligt: Den siges med hver deres ord – i humanismen som en regel, man kan nå frem til ved at tænke selv og i kristendommen af Jesus i Bibelen.
 - Forskelligt: Den siges med hver deres ord – i kristendommen af Jesus i Bibelen og i bahá'í i Bahá'u'lláhs skrifter.
 - Forskelligt: Den siges med hver deres ord – i kristendommen af Jesus i Bibelen og i humanismen som en regel, man kan nå frem til ved at tænke selv.
@@ -576,6 +772,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Hvor hører påsken hjemme: jødedom, kristendom eller hinduisme?
 - Hvor hører påsken hjemme: jødedom, sikhisme eller kristendom?
 - Hvor hører påsken hjemme: kristendom, buddhisme eller nordisk religion?
+- Islands overgang til kristendommen: omkring år 1000. Grundlæggelsen af det islandske asatrosamfund: år 1972.
+- Islands overgang til kristendommen: omkring år 1000. Guru Nanaks fødsel: år 1469.
+- Islands overgang til kristendommen: omkring år 1000. Muhammeds første åbenbaring: år 610.
+- Islands overgang til kristendommen: omkring år 1000. Religionsfrihed i Danmarks grundlov: år 1849.
 - Jesus – hvilken religion hører han til: bahá'í, kristendom eller buddhisme?
 - Jesus – hvilken religion hører han til: de kinesiske traditioner, jødedom eller kristendom?
 - Jesus – hvilken religion hører han til: kristendom, buddhisme eller de kinesiske traditioner?
@@ -595,6 +795,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Julen – hører den hjemme i kristendom, islam eller humanisme?
 - Julen – hører den hjemme i kristendom, shinto eller sikhisme?
 - Julen – hører den hjemme i shinto, de kinesiske traditioner eller kristendom?
+- Katolicisme – hvilken religion er det en retning i: jødedom, islam eller kristendom?
+- Katolicisme – hvilken religion er det en retning i: kristendom, buddhisme eller jødedom?
+- Katolicisme – hvilken religion er det en retning i: kristendom, jødedom eller buddhisme?
+- Katolicisme – hvilken religion er det en retning i: kristendom, jødedom eller islam?
+- Protestantisme – hvilken religion er det en retning i: buddhisme, hinduisme eller kristendom?
+- Protestantisme – hvilken religion er det en retning i: jødedom, hinduisme eller kristendom?
+- Protestantisme – hvilken religion er det en retning i: jødedom, kristendom eller hinduisme?
+- Protestantisme – hvilken religion er det en retning i: kristendom, buddhisme eller jødedom?
 - Påsken – hører den hjemme i hinduisme, kristendom eller jødedom?
 - Påsken – hører den hjemme i humanisme, buddhisme eller kristendom?
 - Påsken – hører den hjemme i islam, kristendom eller buddhisme?

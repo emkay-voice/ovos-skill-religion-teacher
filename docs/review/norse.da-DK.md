@@ -19,13 +19,32 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om nordisk religion (22)
+## Teksterne om nordisk religion (30)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
 **in_norse.dialog**
 
 > i nordisk religion  
+
+**name_asatru_iceland.dialog**
+
+> grundlæggelsen af det islandske asatrosamfund  
+
+**name_asatru_iceland.voc**
+
+> asatrosamfundet  
+> asatru i island  
+> asatrúarfélagið  
+
+**name_blot.dialog**
+
+> blót  
+
+**name_blot.voc**
+
+> blot  
+> blót  
 
 **name_midsummer_blot.dialog**
 
@@ -74,6 +93,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > asatroende  
 > nordisk tro  
 
+**name_ragnarok.dialog**
+
+> Ragnarok  
+
+**name_ragnarok.voc**
+
+> ragnarok  
+
 **people_norse_people.dialog**
 
 > asetroende  
@@ -121,6 +148,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_midwinter_blot.dialog**
 
 > Midvinterblot hører til nordisk religion. Den fejres ved vintersolhverv, når dagene igen bliver længere, og mange asetroende samles, ofte udendørs. Det gamle ord jul kommer fra den fest.  
+
+**step_why_phen_blot.dialog**
+
+> Et ritual: Et blót er en ofring i nordisk religion – i dag ofte med mad og drikke og en skål for guderne.  
+
+**step_why_phen_ragnarok.dialog**
+
+> En myte: I nordisk mytologi er Ragnarok gudernes sidste kamp, hvor verden går under – og en ny verden rejser sig.  
 
 **step_why_symbol_mjolnir.dialog**
 

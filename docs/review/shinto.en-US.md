@@ -20,13 +20,31 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Shinto (28)
+## The texts about Shinto (34)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
 **in_shinto.dialog**
 
 > in Shinto  
+
+**name_amaterasu.dialog**
+
+> the story of the sun goddess Amaterasu  
+
+**name_amaterasu.voc**
+
+> amaterasu  
+> the sun goddess  
+
+**name_ise.dialog**
+
+> the Ise Shrine  
+
+**name_ise.voc**
+
+> ise  
+> the ise shrine  
 
 **name_seijin_shiki.dialog**
 
@@ -124,6 +142,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_god_shinto.dialog**
 
 > In Shinto many believe in kami: many divine powers in nature, in places and in the ancestors.  
+
+**step_why_phen_amaterasu.dialog**
+
+> A myth: in Shinto it is told that the sun goddess Amaterasu hid in a cave so the world went dark, until the other kami lured her out.  
+
+**step_why_phen_ise.dialog**
+
+> A holy place: the Ise Shrine is one of Shinto's most important shrines, dedicated to the sun goddess Amaterasu.  
 
 **step_why_rite_seijin_shiki.dialog**
 

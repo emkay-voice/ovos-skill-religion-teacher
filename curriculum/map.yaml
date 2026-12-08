@@ -3,7 +3,8 @@
 # (about 10–13), from g4 to g7, with every religion and worldview. Our own reading of what a religion lesson for this age
 # can cover, side by side – not a country's curriculum, and not the Danish
 # school subject kristendomskundskab, which has Christianity at its centre.
-# Levels 3 and 4 come later (claude/religion-teacher-plan.md).
+# Level 3, "religion in the world" (about 14–18), from g8 to g10, and level 4
+# for grown-ups (a).
 k:
   - goal: festivals_one_each
     practise: [festivals/one_each]
@@ -52,3 +53,29 @@ g6:
 g7:
   - goal: beliefs_side_by_side
     practise: [same_or_different/beliefs]
+g8:
+  - goal: timeline
+    practise: [timeline/basic]
+  - goal: branches
+    practise: [branches/all]
+  - goal: states
+    practise: [states/nordic]
+  - goal: freedom
+    practise: [freedom/all]
+g9:
+  - goal: timeline_more
+    practise: [timeline/all]
+  - goal: states_more
+    practise: [states/all]
+  - goal: critique
+    practise: [critique/all]
+g10:
+  - goal: extremism
+    practise: [extremism/all]
+a:
+  - goal: phenomena
+    practise: [phenomena/all]
+  - goal: methods
+    practise: [methods/all]
+  - goal: dialogue
+    practise: [dialogue/all]

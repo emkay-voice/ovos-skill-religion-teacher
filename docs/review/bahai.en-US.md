@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about the Bahá'í Faith (32)
+## The texts about the Bahá'í Faith (34)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -61,6 +61,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > bahá u lláh  
 > bahaullah  
 > baha ullah  
+
+**name_bahaullah_1863.dialog**
+
+> Bahá'u'lláh's declaration in Baghdad  
+
+**name_bahaullah_1863.voc**
+
+> bahá u lláh's declaration  
+> bahaullah's declaration  
+> bahaullah  
+> baghdad  
 
 **name_house_of_worship.dialog**
 

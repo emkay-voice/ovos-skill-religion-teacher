@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Sikhism (34)
+## The texts about Sikhism (43)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -46,6 +46,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > bandi chhor divas  
 > bandi chhor  
+
+**name_golden_temple.dialog**
+
+> the Golden Temple in Amritsar  
+
+**name_golden_temple.voc**
+
+> the golden temple  
+> amritsar  
 
 **name_gurdwara.dialog**
 
@@ -85,6 +94,25 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > khanda  
 > the khanda  
 > the sikh symbol  
+
+**name_langar.dialog**
+
+> langar, the shared meal at the gurdwara  
+
+**name_langar.voc**
+
+> langar  
+> the shared meal  
+
+**name_nanak_born.dialog**
+
+> the birth of Guru Nanak  
+
+**name_nanak_born.voc**
+
+> the birth of guru nanak  
+> guru nanak  
+> nanak  
 
 **name_sikhism.dialog**
 
@@ -154,9 +182,21 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many Sikhs believe in one God, who is in everything and everyone.  
 
+**step_why_phen_golden_temple.dialog**
+
+> A holy place: the Golden Temple in Amritsar is Sikhism's most important gurdwara, and its langar feeds tens of thousands every day.  
+
+**step_why_phen_langar.dialog**
+
+> A ritual: in langar everyone eats together on the floor and gets the same food, whoever they are – a sign that people are equal.  
+
 **step_why_rite_amrit_sanchar.dialog**
 
 > Amrit Sanchar is the Sikh initiation into the Khalsa. It can be taken at any age, when one feels ready, and afterwards one wears the five Ks.  
+
+**step_why_state_in.dialog**
+
+> India is a secular state by its constitution, although many Indians are religious – most of them Hindus, and many Muslims, Christians, Sikhs and others.  
 
 **step_why_symbol_khanda.dialog**
 

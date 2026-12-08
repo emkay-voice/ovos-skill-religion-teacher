@@ -20,13 +20,32 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Norse religion (22)
+## The texts about Norse religion (30)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
 **in_norse.dialog**
 
 > in Norse religion  
+
+**name_asatru_iceland.dialog**
+
+> the founding of the Icelandic Ásatrú society  
+
+**name_asatru_iceland.voc**
+
+> the asatru society  
+> asatru in iceland  
+> ásatrúarfélagið  
+
+**name_blot.dialog**
+
+> a blót  
+
+**name_blot.voc**
+
+> blot  
+> blót  
 
 **name_midsummer_blot.dialog**
 
@@ -73,6 +92,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > heathenry  
 > norse paganism  
 > heathens  
+
+**name_ragnarok.dialog**
+
+> Ragnarök  
+
+**name_ragnarok.voc**
+
+> ragnarok  
+> ragnarök  
 
 **people_norse_people.dialog**
 
@@ -121,6 +149,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_midwinter_blot.dialog**
 
 > The midwinter blót belongs to Norse religion. It is held at the winter solstice, when the days start getting longer again, and many followers gather, often outdoors. The old word Yule comes from this festival.  
+
+**step_why_phen_blot.dialog**
+
+> A ritual: a blót is an offering in Norse religion – today often with food and drink and a toast to the gods.  
+
+**step_why_phen_ragnarok.dialog**
+
+> A myth: in Norse mythology Ragnarök is the gods' last battle, when the world ends – and a new world rises.  
 
 **step_why_symbol_mjolnir.dialog**
 

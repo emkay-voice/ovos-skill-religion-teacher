@@ -20,13 +20,22 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Buddhism (37)
+## The texts about Buddhism (54)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
 **in_buddhism.dialog**
 
 > in Buddhism  
+
+**name_alms_round.dialog**
+
+> the monks' morning alms round  
+
+**name_alms_round.voc**
+
+> alms round  
+> the morning alms round  
 
 **name_asalha_puja.dialog**
 
@@ -37,6 +46,23 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > asalha puja  
 > asalha  
 > dhamma day  
+
+**name_bodh_gaya.dialog**
+
+> Bodh Gaya  
+
+**name_bodh_gaya.voc**
+
+> bodh gaya  
+
+**name_buddha_life.dialog**
+
+> the Buddha's life  
+
+**name_buddha_life.voc**
+
+> the buddha's life  
+> buddha  
 
 **name_buddhism.dialog**
 
@@ -60,6 +86,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > dharmachakra  
 > wheel of dharma  
 
+**name_mahayana.dialog**
+
+> Mahayana  
+
+**name_mahayana.voc**
+
+> mahayana  
+> mahayana buddhism  
+
 **name_shinbyu.dialog**
 
 > Shinbyu  
@@ -80,6 +115,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > buddha  
 > the buddha  
 
+**name_theravada.dialog**
+
+> Theravada  
+
+**name_theravada.voc**
+
+> theravada  
+> theravada buddhism  
+
 **name_tipitaka.dialog**
 
 > the Tipitaka  
@@ -97,6 +141,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > uposatha  
 > uposatha days  
+
+**name_vajrayana.dialog**
+
+> Vajrayana  
+
+**name_vajrayana.voc**
+
+> vajrayana  
+> tibetan buddhism  
 
 **name_vesak.dialog**
 
@@ -155,6 +208,18 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > The Tipitaka, the three baskets, is Buddhism's oldest collection of the Buddha's teaching. Many Mahayana Buddhists also have other scriptures, the sutras.  
 
+**step_why_branch_mahayana.dialog**
+
+> Mahayana is the largest branch of Buddhism, especially in China, Korea, Japan and Vietnam.  
+
+**step_why_branch_theravada.dialog**
+
+> Theravada is the oldest branch of Buddhism, especially in Sri Lanka, Thailand and Myanmar.  
+
+**step_why_branch_vajrayana.dialog**
+
+> Vajrayana is the Buddhist branch found especially in Tibet, Bhutan and Mongolia.  
+
 **step_why_building_chinese_temple.dialog**
 
 > A Chinese temple can be Taoist, Buddhist or for the folk religion. Many burn incense and pray for luck and help for the family.  
@@ -175,6 +240,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > It varies: Buddhism isn't about a creator god. Many Buddhists follow the Buddha's teaching, and in some schools divine beings are honoured too.  
 
+**step_why_phen_alms_round.dialog**
+
+> A ritual: in the morning Buddhist monks in Thailand, for example, walk round and receive food, and those who give do a good deed.  
+
+**step_why_phen_bodh_gaya.dialog**
+
+> A holy place: in Bodh Gaya the Buddha became enlightened under a tree, tradition tells, and many Buddhists travel there.  
+
 **step_why_rite_shinbyu.dialog**
 
 > Shinbyu is a Buddhist custom, especially in Myanmar: a boy becomes a novice in a monastery for a while, just as Prince Siddhartha left his palace.  
@@ -191,7 +264,7 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > the Buddhist temple  
 
-## Sentences put together from templates (147)
+## Sentences put together from templates (158)
 
 - Asalha Puja – does it belong to Buddhism, Christianity or Judaism?
 - Asalha Puja – does it belong to Buddhism, Christianity or humanism?
@@ -259,10 +332,19 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - Look at the sign: the dharma wheel. Where does it belong: Shinto, Christianity or Buddhism?
 - Look at the sign: the dharma wheel. Where does it belong: humanism, Buddhism or Hinduism?
 - Look at the sign: the dharma wheel. Where does it belong: the Bahá'í Faith, Judaism or Buddhism?
+- Mahayana – which religion is it a branch of: Buddhism, Hinduism or Christianity?
+- Mahayana – which religion is it a branch of: Christianity, Buddhism or Islam?
+- Mahayana – which religion is it a branch of: Hinduism, Christianity or Buddhism?
+- Mahayana – which religion is it a branch of: Judaism, Buddhism or Islam?
 - Siddhartha Gautama, the Buddha – which religion does he belong to: Buddhism, Sikhism or Islam?
 - Siddhartha Gautama, the Buddha – which religion does he belong to: Buddhism, Sikhism or the Bahá'í Faith?
 - Siddhartha Gautama, the Buddha – which religion does he belong to: Buddhism, the Bahá'í Faith or Christianity?
 - Siddhartha Gautama, the Buddha – which religion does he belong to: Judaism, Buddhism or the Bahá'í Faith?
+- Theravada – which religion is it a branch of: Christianity, Judaism or Buddhism?
+- Theravada – which religion is it a branch of: Hinduism, Judaism or Buddhism?
+- Theravada – which religion is it a branch of: Islam, Buddhism or Christianity?
+- Theravada – which religion is it a branch of: Islam, Christianity or Buddhism?
+- Theravada – which religion is it a branch of: Judaism, Buddhism or Islam?
 - This building is called a Buddhist temple. Where does it belong: Buddhism, Christianity or Judaism?
 - This building is called a Buddhist temple. Where does it belong: Buddhism, Christianity or humanism?
 - This building is called a Buddhist temple. Where does it belong: Buddhism, Hinduism or Christianity?
@@ -278,6 +360,8 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - This building is called a Buddhist temple. Where does it belong: Norse religion, Christianity or Buddhism?
 - This building is called a Buddhist temple. Where does it belong: humanism, Buddhism or Hinduism?
 - This building is called a Buddhist temple. Where does it belong: the Bahá'í Faith, Islam or Buddhism?
+- Vajrayana – which religion is it a branch of: Buddhism, Christianity or Hinduism?
+- Vajrayana – which religion is it a branch of: Buddhism, Christianity or Islam?
 - Vesak – does it belong to Buddhism, Hinduism or Judaism?
 - Vesak – does it belong to Buddhism, Islam or humanism?
 - Vesak – does it belong to Christianity, Judaism or Buddhism?

@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om humanisme (28)
+## Teksterne om humanisme (34)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -60,6 +60,24 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > humanistisk konfirmation  
 > borgerlig konfirmation  
+
+**name_humanists_international.dialog**
+
+> grundlæggelsen af Humanists International  
+
+**name_humanists_international.voc**
+
+> humanists international  
+> den humanistiske internationale  
+
+**name_naming.dialog**
+
+> den humanistiske navnefest  
+
+**name_naming.voc**
+
+> humanistisk navnefest  
+> navnefest  
 
 **name_naming_ceremony.dialog**
 
@@ -135,9 +153,17 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Den humanistiske navnefest hører til humanismen. Et nyt barn bliver budt velkommen og får sit navn – uden religion – sammen med familie og venner.  
 
+**step_why_phen_naming.dialog**
+
+> Et ritual: Også uden religion har mennesker ritualer – den humanistiske navnefest er et.  
+
 **step_why_rite_humanist_confirmation.dialog**
 
 > Humanistisk konfirmation er for unge, der vil fejre at blive voksne uden religion – med et forløb om livet og en fest.  
+
+**step_why_statement_not_to_believe.dialog**
+
+> Sandt: Religionsfriheden gælder også for ateister, agnostikere og humanister – man må tro, skifte tro eller ikke tro.  
 
 **step_why_symbol_happy_human.dialog**
 

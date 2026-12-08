@@ -51,6 +51,10 @@ OWNER.update({p: {r} for r, p in _T["people"].items()})
 for table in ("fast", "coming_of_age"):
     OWNER.update({v: {r} for r, v in _T[table].items() if v not in ("none", "varies")})
 OWNER.update({p: {r} for p, r in _T["founders"].items()})
+with open(join(ROOT, "world.yaml"), encoding="utf-8") as _f:
+    _W = yaml.safe_load(_f)
+OWNER.update({b: {r} for b, r in _W["branches"].items()})
+OWNER.update({p: set(v["religions"]) for p, v in _W["phenomena"].items()})
 for story, s in _T["stories"].items():
     OWNER[story] = set(s["in"])
     OWNER.update({n: {r} for r, n in s.get("name", {}).items()})

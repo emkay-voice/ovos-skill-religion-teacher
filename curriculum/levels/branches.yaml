@@ -1,0 +1,5 @@
+# branches: a branch – which religion is it part of?
+- id: all
+  grade: g8
+  params: {branches: [catholic, protestant, orthodox, sunni, shia, orthodox_judaism, conservative_judaism,
+                      reform_judaism, theravada, mahayana, vajrayana, vaishnavism, shaivism]}

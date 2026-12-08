@@ -1,0 +1,4 @@
+# critique: criticism of religion, and religions' criticism of society – soberly, both ways.
+- id: all
+  grade: g9
+  params: {statements: [critique_is_hate, self_critique, blasphemy_2017, both_sides]}

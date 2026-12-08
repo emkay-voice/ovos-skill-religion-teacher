@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om agnosticisme (5)
+## Teksterne om agnosticisme (7)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -46,6 +46,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_god_agnosticism.dialog**
 
 > Mange agnostikere mener, at man ikke kan vide, om der findes en gud.  
+
+**step_why_statement_not_decide_truth.dialog**
+
+> Sandt: Religionsforskere beskriver, hvad mennesker tror og gør, uden at afgøre, om det er sandt – det kaldes metodisk agnosticisme.  
+
+**step_why_statement_not_to_believe.dialog**
+
+> Sandt: Religionsfriheden gælder også for ateister, agnostikere og humanister – man må tro, skifte tro eller ikke tro.  
 
 ## Sætninger sat sammen af skabeloner (8)
 

@@ -1,0 +1,7 @@
+# states: state and religion – the Nordic countries first, then the world.
+- id: nordic
+  grade: g8
+  params: {countries: [dk, "no", se, fr, us]}
+- id: all
+  grade: g9
+  params: {countries: [dk, "no", gb, se, fr, us, in, de, ir, sa]}

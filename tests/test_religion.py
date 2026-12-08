@@ -103,16 +103,24 @@ def test_every_religion_is_asked_about_as_often(engines):
                 {r for r in table.RELIGIONS if eid == "buildings" or r != "indigenous"}
             assert set(answers) == expected, (eid, lvl.id, set(answers) ^ expected)
     for e in engines:
-        places = Counter()
+        # "in common or different", "one God, many, none", true or false and
+        # "myth, ritual, holy place" are said in a fixed order
+        if e.id in ("same_or_different", "gods", "phenomena") or e.id in world_topics():
+            continue
+        places, n = Counter(), 0
         for lvl in e.levels:
             for seed in range(600):
                 p = e.generate(lvl.id, seed)
-                # "in common or different" and "one God, many, none" are said in a fixed order
-                if e.id not in ("same_or_different", "gods"):
-                    places[p.choices.index(p.answer)] += 1
+                places[p.choices.index(p.answer)] += 1
+                n = len(p.choices)
         total = sum(places.values())
-        for n in places.values():
-            assert 0.25 < n / total < 0.42, (e.id, places)
+        for k in places.values():
+            assert abs(k / total - 1 / n) < 0.08, (e.id, places)
+
+
+def world_topics():
+    from ovos_skill_religion_teacher.engines import world
+    return set(world.STATEMENTS)
 
 
 def test_every_answer_is_said_side_by_side(engines):
@@ -397,3 +405,53 @@ def test_the_review_packs_are_up_to_date():
     for path, text in pack.packs().items():
         with open(path, encoding="utf-8") as f:
             assert f.read() == text, f"{path} is out of date: run python tools/review_pack.py"
+
+
+# ---- levels 3 and 4 --------------------------------------------------------------
+
+def test_every_fact_in_the_world_has_a_source():
+    from ovos_skill_religion_teacher.engines import world
+    for name, e in world.EVENTS.items():
+        assert e.get("source") and isinstance(e["year"], int), name
+    for cc, s in world.STATES.items():
+        assert s["kind"] in world.STATE_KINDS and s.get("source"), cc
+    for topic, items in world.STATEMENTS.items():
+        for sid, i in items.items():
+            assert i["answer"] in ("true", "false") and i.get("source"), (topic, sid)
+    for p, v in world.PHENOMENA.items():
+        assert v["kind"] in world.PHENOMENON_KINDS and v["religions"], p
+
+
+def test_which_came_first_is_never_too_close(engines):
+    from ovos_skill_religion_teacher.engines import world
+    e = next(e for e in engines if e.id == "timeline")
+    for lvl in e.levels:
+        for seed in range(200):
+            p = e.generate(lvl.id, seed)
+            ya, yb = (world.EVENTS[x]["year"] for x in p.choices)
+            assert abs(ya - yb) >= world.APART
+
+
+def test_the_years_are_said_as_years(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    assert skill.say_value("~-1500", "when_a", "da-DK") == "omkring 1500 før vor tidsregning"
+    assert skill.say_value("1517", "when_b", "da-DK") == "år 1517"
+    lang(monkeypatch, "en-US")
+    assert skill.say_value("~30", "when_a", "en-US") == "about 30 CE"
+
+
+def test_level_3_questions_to_the_assistant(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    a = skill.answer_question("hvad er forskellen på sunni og shia")["answer"]
+    assert "Ali" in a and "Koranen" in a
+    assert "Frankrig" in skill.answer_question("hvad er sekularisme")["answer"]
+    lang(monkeypatch, "en-US")
+    a = skill.answer_question("what is the difference between catholics and protestants")["answer"]
+    assert "Reformation" in a
+
+
+def test_a_topic_name_is_said_as_it_is(skill, monkeypatch):
+    """ "Fester – så kører vi": the lesson's {topic} is the topic's name, not a comparison."""
+    lang(monkeypatch, "da-DK")
+    assert skill.say_value("fester", "topic", "da-DK") is None
+    assert skill.say_value("festivals", "theme", "da-DK") == "at holde fester"

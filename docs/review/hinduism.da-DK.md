@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om hinduisme (38)
+## Teksterne om hinduisme (60)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -30,6 +30,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **in_hinduism.dialog**
 
 > i hinduismen  
+
+**name_asalha_puja.dialog**
+
+> asalha puja  
+
+**name_asalha_puja.voc**
+
+> asalha puja  
+> asalha  
 
 **name_diwali.dialog**
 
@@ -92,6 +101,32 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > symbolet om  
 > aum  
 
+**name_puja.dialog**
+
+> puja  
+
+**name_puja.voc**
+
+> puja  
+
+**name_ramayana.dialog**
+
+> Ramayana  
+
+**name_ramayana.voc**
+
+> ramayana  
+> rama og sita  
+
+**name_shaivism.dialog**
+
+> shaivisme  
+
+**name_shaivism.voc**
+
+> shaivisme  
+> shiva tilbedere  
+
 **name_upanayana.dialog**
 
 > upanayana  
@@ -100,6 +135,24 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > upanayana  
 > den hellige snor  
+
+**name_vaishnavism.dialog**
+
+> vaishnavisme  
+
+**name_vaishnavism.voc**
+
+> vaishnavisme  
+> vishnu tilbedere  
+
+**name_varanasi.dialog**
+
+> Varanasi ved Ganges  
+
+**name_varanasi.voc**
+
+> varanasi  
+> ganges  
 
 **name_vedas.dialog**
 
@@ -110,6 +163,16 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > vedaerne  
 > vedaer  
 > veda  
+
+**name_vedas_oldest.dialog**
+
+> de ældste vedaer  
+
+**name_vedas_oldest.voc**
+
+> de ældste vedaer  
+> vedaerne  
+> vedaer  
 
 **people_hindus.dialog**
 
@@ -122,6 +185,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_own_stories_hinduism.dialog**
 
 > Hinduismen har sine egne fortællinger – fx om Rama og Sita og om Krishna.  
+
+**step_side_asalha_puja.dialog**
+
+> Flere traditioner husker en vigtig lære: Ved festen shavuot husker mange jøder, at Moses fik loven på bjerget Sinaj.  
 
 **step_side_bandi_chhor_divas.dialog**
 
@@ -159,6 +226,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Vaisakhi er også en høstfest i Punjab, som mange hinduer fejrer. Og forår fejres i mange traditioner: mange jøder fejrer pesach og mange kristne påske.  
 
+**step_why_asalha_puja.dialog**
+
+> Asalha puja hører til buddhismen. Ved fuldmåne om sommeren husker mange buddhister – især i lande som Thailand og Sri Lanka – første gang, Buddha underviste.  
+
 **step_why_bandi_chhor_divas.dialog**
 
 > Bandi Chhor Divas hører til sikhismen. Den falder samme dag som diwali og minder om, at Guru Hargobind blev sat fri fra fængsel. Mange tænder lys ved gurdwaraen.  
@@ -166,6 +237,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_book_vedas.dialog**
 
 > Vedaerne er hinduismens ældste hellige tekster, flere tusind år gamle. Mange hinduer læser også Bhagavad Gita og fortællingerne Ramayana og Mahabharata.  
+
+**step_why_branch_shaivism.dialog**
+
+> I shaivisme tilbeder mange især guden Shiva.  
+
+**step_why_branch_vaishnavism.dialog**
+
+> I vaishnavisme tilbeder mange især guden Vishnu – og Rama og Krishna, som mange ser som Vishnus former.  
 
 **step_why_building_mandir.dialog**
 
@@ -183,9 +262,25 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Holi hører til hinduismen. Det er farvernes fest om foråret, hvor mange kaster med farvet pulver og vand og fejrer, at det gode vinder over det onde.  
 
+**step_why_phen_puja.dialog**
+
+> Et ritual: Puja er hinduistisk tilbedelse med blomster, lys, røgelse og mad, hjemme eller i templet.  
+
+**step_why_phen_ramayana.dialog**
+
+> En myte: Ramayana er det store hinduistiske epos om prins Rama, hans hustru Sita og kampen mod dæmonkongen Ravana.  
+
+**step_why_phen_varanasi.dialog**
+
+> Et helligt sted: Varanasi ved floden Ganges er en af hinduismens helligste byer, og mange bader i floden.  
+
 **step_why_rite_upanayana.dialog**
 
 > Upanayana er en hinduistisk ceremoni, hvor nogle drenge – og i dag også nogle piger – får en hellig snor og begynder at lære de hellige tekster.  
+
+**step_why_state_in.dialog**
+
+> Indien er en sekulær stat efter sin forfatning, selv om mange indere er religiøse – de fleste hinduer, og mange muslimer, kristne, sikher og andre.  
 
 **step_why_symbol_om.dialog**
 
@@ -195,7 +290,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > mandiren  
 
-## Sætninger sat sammen af skabeloner (121)
+## Sætninger sat sammen af skabeloner (129)
 
 - Den her bygning hedder mandir. Hvor hører den hjemme: bahá'í, hinduisme eller nordisk religion?
 - Den her bygning hedder mandir. Hvor hører den hjemme: buddhisme, bahá'í eller hinduisme?
@@ -318,3 +413,11 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Se tegnet: om. Hvor hører det hjemme: islam, hinduisme eller jødedom?
 - Se tegnet: om. Hvor hører det hjemme: islam, kristendom eller hinduisme?
 - Se tegnet: om. Hvor hører det hjemme: kristendom, humanisme eller hinduisme?
+- Shaivisme – hvilken religion er det en retning i: hinduisme, buddhisme eller jødedom?
+- Shaivisme – hvilken religion er det en retning i: islam, jødedom eller hinduisme?
+- Shaivisme – hvilken religion er det en retning i: kristendom, hinduisme eller islam?
+- Shaivisme – hvilken religion er det en retning i: kristendom, islam eller hinduisme?
+- Shaivisme – hvilken religion er det en retning i: kristendom, jødedom eller hinduisme?
+- Vaishnavisme – hvilken religion er det en retning i: hinduisme, islam eller kristendom?
+- Vaishnavisme – hvilken religion er det en retning i: islam, hinduisme eller jødedom?
+- Vaishnavisme – hvilken religion er det en retning i: jødedom, kristendom eller hinduisme?

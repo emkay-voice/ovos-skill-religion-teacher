@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about the Chinese traditions (30)
+## The texts about the Chinese traditions (32)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -69,6 +69,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > confucius  
 > kong fuzi  
+
+**name_confucius_life.dialog**
+
+> the life of Confucius  
+
+**name_confucius_life.voc**
+
+> the life of confucius  
+> confucius  
 
 **name_laozi.dialog**
 

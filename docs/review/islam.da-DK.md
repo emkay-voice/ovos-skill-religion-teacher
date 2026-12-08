@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om islam (71)
+## Teksterne om islam (90)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -84,6 +84,16 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > id al fitr  
 > sukkerfesten  
 
+**name_first_revelation.dialog**
+
+> Muhammeds første åbenbaring  
+
+**name_first_revelation.voc**
+
+> muhammeds første åbenbaring  
+> muhammed  
+> åbenbaringen  
+
 **name_ibrahim.dialog**
 
 > Ibrahim  
@@ -105,6 +115,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > muslimerne  
 > muslimsk  
 > muslimske  
+
+**name_mecca.dialog**
+
+> Mekka  
+
+**name_mecca.voc**
+
+> mekka  
+> mecca  
 
 **name_moses.dialog**
 
@@ -189,6 +208,35 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > ramadan måneden  
 > fastemåneden  
 
+**name_salat.dialog**
+
+> salat, den daglige bøn  
+
+**name_salat.voc**
+
+> salat  
+> den daglige bøn  
+
+**name_shia.dialog**
+
+> shia  
+
+**name_shia.voc**
+
+> shia  
+> shiamuslimer  
+> shiitter  
+
+**name_sunni.dialog**
+
+> sunni  
+
+**name_sunni.voc**
+
+> sunni  
+> sunnimuslimer  
+> sunnier  
+
 **people_muslims.dialog**
 
 > muslimer  
@@ -196,6 +244,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **q_story_name.dialog**
 
 > {Story} hedder noget andet i islam. Hvad hedder han dér: {choices}?  
+
+**qa_diff_sunni_shia.dialog**
+
+> Sunni og shia er de to største retninger i islam. Splittelsen begyndte efter profeten Muhammeds død, i et spørgsmål om, hvem der skulle lede de troende: mange shiamuslimer mener, at det skulle have været Ali, profetens svigersøn. De fleste muslimer er sunnimuslimer, og mange shiamuslimer bor i Iran og Irak. Begge læser Koranen og beder til Gud.  
 
 **rule_islam.dialog**
 
@@ -281,6 +333,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Koranen er islams hellige bog. Muslimer tror, at den blev åbenbaret for profeten Muhammed, og mange lærer dele af den udenad på arabisk.  
 
+**step_why_branch_shia.dialog**
+
+> Shia er den næststørste retning i islam, især udbredt i Iran og Irak. Mange shiamuslimer mener, at Ali, profetens svigersøn, skulle have ledet de troende efter ham.  
+
+**step_why_branch_sunni.dialog**
+
+> Sunni er den største retning i islam. Splittelsen med shia begyndte efter profeten Muhammeds død, i et spørgsmål om, hvem der skulle lede de troende.  
+
 **step_why_building_mosque.dialog**
 
 > En moské er stedet, hvor mange muslimer samles for at bede – særligt fredag middag. Man tager skoene af, før man går ind i bederummet.  
@@ -313,6 +373,26 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Pesach hører til jødedommen. Den fejres om foråret, og ved et festmåltid fortæller mange jøder om, hvordan Moses førte israelitterne ud af slaveriet i Egypten.  
 
+**step_why_phen_mecca.dialog**
+
+> Et helligt sted: Mekka er islams helligste by. Mange muslimer valfarter dertil på hajj, pilgrimsrejsen.  
+
+**step_why_phen_salat.dialog**
+
+> Et ritual: Salat er islams bøn fem gange om dagen, med ansigtet vendt mod Mekka.  
+
+**step_why_state_in.dialog**
+
+> Indien er en sekulær stat efter sin forfatning, selv om mange indere er religiøse – de fleste hinduer, og mange muslimer, kristne, sikher og andre.  
+
+**step_why_state_ir.dialog**
+
+> Iran er en islamisk republik: forfatningen gør islam i den shiamuslimske retning til statsreligion.  
+
+**step_why_state_sa.dialog**
+
+> I Saudi-Arabien er islam statsreligion, og landets grundlov bygger på Koranen og profetens sunna.  
+
 **step_why_symbol_crescent_star.dialog**
 
 > Halvmånen og stjernen ses på mange moskéer og flag og forbindes ofte med islam. Tegnet står ikke i Koranen, og nogle muslimer bruger det ikke.  
@@ -320,6 +400,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **the_mosque.dialog**
 
 > moskéen  
+
+**topic_branches.voc**
+
+> retninger  
+> retning  
+> sunni og shia  
+> katolikker og protestanter  
+> retninger i religionerne  
 
 **topic_buildings.voc**
 
@@ -351,7 +439,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > {Story} i islam?  
 
-## Sætninger sat sammen af skabeloner (176)
+## Sætninger sat sammen af skabeloner (185)
 
 - Den her bygning hedder moské. Hvor hører den hjemme: buddhisme, hinduisme eller islam?
 - Den her bygning hedder moské. Hvor hører den hjemme: buddhisme, humanisme eller islam?
@@ -529,3 +617,12 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Se tegnet: halvmånen og stjernen. Hvor hører det hjemme: kristendom, humanisme eller islam?
 - Se tegnet: halvmånen og stjernen. Hvor hører det hjemme: kristendom, islam eller jødedom?
 - Se tegnet: halvmånen og stjernen. Hvor hører det hjemme: sikhisme, shinto eller islam?
+- Shia – hvilken religion er det en retning i: buddhisme, kristendom eller islam?
+- Shia – hvilken religion er det en retning i: hinduisme, buddhisme eller islam?
+- Shia – hvilken religion er det en retning i: jødedom, islam eller hinduisme?
+- Shia – hvilken religion er det en retning i: jødedom, islam eller kristendom?
+- Sunni – hvilken religion er det en retning i: buddhisme, kristendom eller islam?
+- Sunni – hvilken religion er det en retning i: islam, buddhisme eller kristendom?
+- Sunni – hvilken religion er det en retning i: islam, hinduisme eller jødedom?
+- Sunni – hvilken religion er det en retning i: islam, hinduisme eller kristendom?
+- Sunni – hvilken religion er det en retning i: kristendom, jødedom eller islam?

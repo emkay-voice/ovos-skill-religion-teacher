@@ -1,0 +1,4 @@
+# freedom: freedom of religion and secularism – true or false?
+- id: all
+  grade: g8
+  params: {statements: [not_to_believe, dk_freedom, anything_goes, secular_means]}

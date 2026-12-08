@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about humanism (28)
+## The texts about humanism (34)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -57,6 +57,23 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > humanist confirmation  
 > civil confirmation  
+
+**name_humanists_international.dialog**
+
+> the founding of Humanists International  
+
+**name_humanists_international.voc**
+
+> humanists international  
+
+**name_naming.dialog**
+
+> the humanist naming ceremony  
+
+**name_naming.voc**
+
+> humanist naming ceremony  
+> naming ceremony  
 
 **name_naming_ceremony.dialog**
 
@@ -132,9 +149,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > The humanist naming ceremony belongs to humanism. A new child is welcomed and given its name – without religion – with family and friends.  
 
+**step_why_phen_naming.dialog**
+
+> A ritual: people have rituals without religion too – the humanist naming ceremony is one.  
+
 **step_why_rite_humanist_confirmation.dialog**
 
 > Humanist confirmation is for young people who want to celebrate growing up without religion – with a course about life and a party.  
+
+**step_why_statement_not_to_believe.dialog**
+
+> True: freedom of religion is for atheists, agnostics and humanists too – you may believe, change your belief or not believe.  
 
 **step_why_symbol_happy_human.dialog**
 
@@ -144,7 +169,7 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Humanist confirmation has no fixed date. Many hold it in spring.  
 
-## Sentences put together from templates (102)
+## Sentences put together from templates (110)
 
 - Different: In Buddhism, people celebrate Vesak and Asalha Puja; in humanism, the humanist naming ceremony and humanist confirmation.
 - Different: In Islam there is Ramadan. Many humanists don't fast as part of their faith or worldview.
@@ -200,6 +225,7 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - Look at the sign: the happy human. Where does it belong: humanism, Judaism or Hinduism?
 - Look at the sign: the happy human. Where does it belong: humanism, Judaism or Islam?
 - Look at the sign: the happy human. Where does it belong: humanism, the Bahá'í Faith or Sikhism?
+- Muhammad's first revelation: 610 CE. The founding of Humanists International: 1952 CE.
 - One of them has no holy building. Which one: Buddhism, Judaism or humanism?
 - One of them has no holy building. Which one: Buddhism, humanism or Christianity?
 - One of them has no holy building. Which one: Islam, humanism or Buddhism?
@@ -211,6 +237,13 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - One of them has no holy building. Which one: humanism, Judaism or Hinduism?
 - One of them has no holy building. Which one: humanism, Judaism or Islam?
 - One of them has no holy building. Which one: humanism, the Bahá'í Faith or Sikhism?
+- The Buddha's life: about 500 BCE. The founding of Humanists International: 1952 CE.
+- The birth of Guru Nanak: 1469 CE. The founding of Humanists International: 1952 CE.
+- The death of Jesus: about 30 CE. The founding of Humanists International: 1952 CE.
+- The founding of Humanists International: 1952 CE. The Buddha's life: about 500 BCE.
+- The founding of Humanists International: 1952 CE. The Reformation in Denmark: 1536 CE.
+- The founding of Humanists International: 1952 CE. The death of Jesus: about 30 CE.
+- The founding of Humanists International: 1952 CE. The split between the Western and Eastern churches: 1054 CE.
 - The humanist naming ceremony – does it belong to Buddhism, Hinduism or humanism?
 - The humanist naming ceremony – does it belong to Buddhism, Islam or humanism?
 - The humanist naming ceremony – does it belong to Buddhism, humanism or Hinduism?

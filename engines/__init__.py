@@ -162,7 +162,7 @@ class SameOrDifferent(TableEngine):
 
     def problem(self, a: str, b: str, topic: str) -> Problem:
         answer = compare(a, b, topic)
-        data = {"a": a, "b": b, "in_a": a, "in_b": b, "topic": topic, "answer": answer,
+        data = {"a": a, "b": b, "in_a": a, "in_b": b, "theme": topic, "answer": answer,
                 "people_a": PEOPLE[a], "people_b": PEOPLE[b]}
         common, different = self.sides(a, b, topic, answer, data)
         # the answer's side first, then the other side
@@ -304,5 +304,6 @@ class Gods(TableEngine):
 
 
 def all_engines():
+    from .world import world_engines
     return [Festivals(), Buildings(), Symbols(), Stories(), SameOrDifferent(),
-            Gods(), Scriptures(), Founders(), Fasting(), ComingOfAge()]
+            Gods(), Scriptures(), Founders(), Fasting(), ComingOfAge()] + world_engines()

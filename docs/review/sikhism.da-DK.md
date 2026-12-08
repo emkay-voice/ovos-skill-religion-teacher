@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om sikhisme (34)
+## Teksterne om sikhisme (43)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -45,6 +45,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > bandi chhor divas  
 > bandi chhor  
+
+**name_golden_temple.dialog**
+
+> Det Gyldne Tempel i Amritsar  
+
+**name_golden_temple.voc**
+
+> det gyldne tempel  
+> amritsar  
 
 **name_gurdwara.dialog**
 
@@ -84,6 +93,25 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > khanda  
 > khandaen  
 > sikhernes tegn  
+
+**name_langar.dialog**
+
+> langar, fællesmåltidet i gurdwaraen  
+
+**name_langar.voc**
+
+> langar  
+> fællesmåltidet  
+
+**name_nanak_born.dialog**
+
+> Guru Nanaks fødsel  
+
+**name_nanak_born.voc**
+
+> guru nanaks fødsel  
+> guru nanak  
+> nanak  
 
 **name_sikhism.dialog**
 
@@ -157,9 +185,21 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange sikher tror på én Gud, som er i alt og alle.  
 
+**step_why_phen_golden_temple.dialog**
+
+> Et helligt sted: Det Gyldne Tempel i Amritsar er sikhismens vigtigste gurdwara, og dets langar giver mad til titusinder hver dag.  
+
+**step_why_phen_langar.dialog**
+
+> Et ritual: I langar spiser alle sammen på gulvet og får samme mad, uanset hvem de er – et tegn på, at mennesker er lige.  
+
 **step_why_rite_amrit_sanchar.dialog**
 
 > Amrit sanchar er sikhernes indvielse i Khalsa-fællesskabet. Man kan tage den i alle aldre, når man føler sig klar, og derefter bærer man de fem K'er.  
+
+**step_why_state_in.dialog**
+
+> Indien er en sekulær stat efter sin forfatning, selv om mange indere er religiøse – de fleste hinduer, og mange muslimer, kristne, sikher og andre.  
 
 **step_why_symbol_khanda.dialog**
 

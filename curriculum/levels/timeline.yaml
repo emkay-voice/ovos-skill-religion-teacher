@@ -1,0 +1,9 @@
+# timeline: which came first? Two events far enough apart to be sure.
+- id: basic
+  grade: g8
+  params: {events: [vedas_oldest, buddha_life, jesus_death, first_revelation, nanak_born, bahaullah_1863, reformation]}
+- id: all
+  grade: g9
+  params: {events: [vedas_oldest, buddha_life, confucius_life, jesus_death, second_temple, first_revelation, kojiki,
+                    iceland_1000, schism, nanak_born, reformation, danish_reformation, danish_freedom, bahaullah_1863,
+                    humanists_international, asatru_iceland]}

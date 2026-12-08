@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Indigenous religions (7)
+## The texts about Indigenous religions (10)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -39,6 +39,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > indigenous peoples  
 > nature religions  
 
+**name_uluru.dialog**
+
+> Uluru  
+
+**name_uluru.voc**
+
+> uluru  
+
 **people_indigenous_people.dialog**
 
 > people in Indigenous religions  
@@ -54,6 +62,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_god_indigenous.dialog**
 
 > It varies from people to people: many believe in spirits in nature and in the ancestors, some in a creator.  
+
+**step_why_phen_uluru.dialog**
+
+> A holy place: Uluru in Australia is holy to the Anangu people, and since 2019 visitors may not climb it.  
 
 ## Sentences put together from templates (4)
 

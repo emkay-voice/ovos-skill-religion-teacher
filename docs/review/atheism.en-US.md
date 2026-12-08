@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about atheism (6)
+## The texts about atheism (7)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -49,6 +49,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_god_atheism.dialog**
 
 > Atheists don't believe in any god – that is what the word means.  
+
+**step_why_statement_not_to_believe.dialog**
+
+> True: freedom of religion is for atheists, agnostics and humanists too – you may believe, change your belief or not believe.  
 
 ## Sentences put together from templates (7)
 

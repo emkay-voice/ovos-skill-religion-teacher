@@ -19,13 +19,31 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om shinto (28)
+## Teksterne om shinto (34)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
 **in_shinto.dialog**
 
 > i shinto  
+
+**name_amaterasu.dialog**
+
+> fortællingen om solgudinden Amaterasu  
+
+**name_amaterasu.voc**
+
+> amaterasu  
+> solgudinden  
+
+**name_ise.dialog**
+
+> Ise-helligdommen  
+
+**name_ise.voc**
+
+> ise  
+> ise helligdommen  
 
 **name_seijin_shiki.dialog**
 
@@ -126,6 +144,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_god_shinto.dialog**
 
 > I shinto tror mange på kami: mange guddommelige kræfter i naturen, i steder og i forfædrene.  
+
+**step_why_phen_amaterasu.dialog**
+
+> En myte: I shinto fortælles det, at solgudinden Amaterasu gemte sig i en hule, så verden blev mørk, indtil de andre kami lokkede hende ud.  
+
+**step_why_phen_ise.dialog**
+
+> Et helligt sted: Ise-helligdommen er en af shintos vigtigste helligdomme, viet til solgudinden Amaterasu.  
 
 **step_why_rite_seijin_shiki.dialog**
 

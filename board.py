@@ -250,6 +250,26 @@ def picture(b: dict, label, symbol_of) -> str:
         else:
             big += building(d.get("building"), 140, y + STRIP - 48, 128)
         return big + _tiles(d["tiles"], 260, WIDTH - 40, y, label, lit)
+    if scene == "timeline":
+        # two cards on a line, the oldest to the left once the years are said
+        from textwrap import wrap
+        y0, x0, x1 = y + 80, 230, WIDTH - 230
+        out = [f'<path d="M{x0 - 120} {y0} H{x1 + 120}" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>']
+        ids, years = [d["a"], d["b"]], d.get("years") or [0, 0]
+        known = _revealed(b)
+        order = sorted(range(2), key=lambda i: years[i]) if known else [0, 1]
+        for slot, i in enumerate(order):
+            x = x0 + slot * (x1 - x0)
+            on = known and ids[i] == d.get("answer")
+            out.append(f'<circle cx="{x}" cy="{y0}" r="14" fill="{ACCENT if on else DIM}"/>')
+            rows = wrap(label(ids[i]), 26)[:3]
+            for k, row in enumerate(rows):
+                out.append(_text(x, y0 - 22 - (len(rows) - 1 - k) * 22, row, 19, ACCENT if on else WHITE))
+            if known:
+                yr = years[i]
+                out.append(_text(x, y0 + 50, f"{abs(yr)} {label('bce')}" if yr < 0 else str(yr), 26,
+                                 ACCENT if on else DIM))
+        return "".join(out)
     if scene == "venn":
         cy, r, cx = y + (STRIP - 30) / 2, 82, WIDTH / 2
         a, b2 = d["a"], d["b"]

@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Hinduism (43)
+## The texts about Hinduism (66)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -39,6 +39,16 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **in_hinduism.dialog**
 
 > in Hinduism  
+
+**name_asalha_puja.dialog**
+
+> Asalha Puja  
+
+**name_asalha_puja.voc**
+
+> asalha puja  
+> asalha  
+> dhamma day  
 
 **name_diwali.dialog**
 
@@ -97,6 +107,32 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > om symbol  
 > aum  
 
+**name_puja.dialog**
+
+> puja  
+
+**name_puja.voc**
+
+> puja  
+
+**name_ramayana.dialog**
+
+> the Ramayana  
+
+**name_ramayana.voc**
+
+> ramayana  
+> rama and sita  
+
+**name_shaivism.dialog**
+
+> Shaivism  
+
+**name_shaivism.voc**
+
+> shaivism  
+> shaiva  
+
 **name_upanayana.dialog**
 
 > Upanayana  
@@ -105,6 +141,24 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > upanayana  
 > sacred thread ceremony  
+
+**name_vaishnavism.dialog**
+
+> Vaishnavism  
+
+**name_vaishnavism.voc**
+
+> vaishnavism  
+> vaishnava  
+
+**name_varanasi.dialog**
+
+> Varanasi on the Ganges  
+
+**name_varanasi.voc**
+
+> varanasi  
+> ganges  
 
 **name_vedas.dialog**
 
@@ -115,6 +169,16 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > vedas  
 > the vedas  
 > veda  
+
+**name_vedas_oldest.dialog**
+
+> the oldest Vedas  
+
+**name_vedas_oldest.voc**
+
+> the oldest vedas  
+> the vedas  
+> vedas  
 
 **people_hindus.dialog**
 
@@ -138,6 +202,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_own_stories_hinduism.dialog**
 
 > Hinduism has its own stories – of Rama and Sita and of Krishna, for example.  
+
+**step_side_asalha_puja.dialog**
+
+> Several traditions remember an important teaching: at the festival of Shavuot many Jews remember that Moses received the law on Mount Sinai.  
 
 **step_side_bandi_chhor_divas.dialog**
 
@@ -175,6 +243,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Vaisakhi is also a harvest festival in Punjab that many Hindus celebrate. And spring is celebrated in many traditions: many Jews celebrate Pesach and many Christians Easter.  
 
+**step_why_asalha_puja.dialog**
+
+> Asalha Puja belongs to Buddhism. At the full moon in summer many Buddhists – especially in countries like Thailand and Sri Lanka – remember the first time the Buddha taught.  
+
 **step_why_bandi_chhor_divas.dialog**
 
 > Bandi Chhor Divas belongs to Sikhism. It falls on the same day as Diwali and remembers how Guru Hargobind was set free from prison. Many light lamps at the gurdwara.  
@@ -182,6 +254,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_book_vedas.dialog**
 
 > The Vedas are Hinduism's oldest holy texts, several thousand years old. Many Hindus also read the Bhagavad Gita and the stories of the Ramayana and the Mahabharata.  
+
+**step_why_branch_shaivism.dialog**
+
+> In Shaivism many worship especially the god Shiva.  
+
+**step_why_branch_vaishnavism.dialog**
+
+> In Vaishnavism many worship especially the god Vishnu – and Rama and Krishna, whom many see as forms of Vishnu.  
 
 **step_why_building_mandir.dialog**
 
@@ -203,6 +283,22 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Holi belongs to Hinduism. It is the festival of colours in spring, when many throw coloured powder and water and celebrate that good wins over evil.  
 
+**step_why_phen_mecca.dialog**
+
+> A holy place: Mecca is the holiest city of Islam. Many Muslims travel there on the Hajj, the pilgrimage.  
+
+**step_why_phen_puja.dialog**
+
+> A ritual: puja is Hindu worship with flowers, light, incense and food, at home or in the temple.  
+
+**step_why_phen_ramayana.dialog**
+
+> A myth: the Ramayana is the great Hindu epic about Prince Rama, his wife Sita and the fight against the demon king Ravana.  
+
+**step_why_phen_varanasi.dialog**
+
+> A holy place: Varanasi on the river Ganges is one of the holiest cities of Hinduism, and many bathe in the river.  
+
 **step_why_rite_seijin_shiki.dialog**
 
 > Seijin Shiki is the Japanese celebration of young people becoming adults. It is an official holiday, and many visit a Shinto shrine.  
@@ -210,6 +306,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_rite_upanayana.dialog**
 
 > Upanayana is a Hindu ceremony where some boys – and today also some girls – receive a sacred thread and begin learning the holy texts.  
+
+**step_why_state_in.dialog**
+
+> India is a secular state by its constitution, although many Indians are religious – most of them Hindus, and many Muslims, Christians, Sikhs and others.  
 
 **step_why_symbol_om.dialog**
 
@@ -228,7 +328,7 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > religious festivals  
 > festivals and holidays  
 
-## Sentences put together from templates (121)
+## Sentences put together from templates (129)
 
 - Different: In Buddhism, people celebrate Vesak and Asalha Puja; in Hinduism, Diwali and Holi.
 - Different: In Buddhism, people read the Tipitaka; in Hinduism, the Vedas.
@@ -300,6 +400,11 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - Look at the sign: Om. Where does it belong: Islam, Hinduism or Judaism?
 - Look at the sign: Om. Where does it belong: the Bahá'í Faith, Hinduism or Shinto?
 - Look at the sign: Om. Where does it belong: the Chinese traditions, humanism or Hinduism?
+- Shaivism – which religion is it a branch of: Christianity, Hinduism or Islam?
+- Shaivism – which religion is it a branch of: Christianity, Islam or Hinduism?
+- Shaivism – which religion is it a branch of: Christianity, Judaism or Hinduism?
+- Shaivism – which religion is it a branch of: Hinduism, Buddhism or Judaism?
+- Shaivism – which religion is it a branch of: Islam, Judaism or Hinduism?
 - This building is called a mandir. Where does it belong: Buddhism, Hinduism or Islam?
 - This building is called a mandir. Where does it belong: Buddhism, Islam or Hinduism?
 - This building is called a mandir. Where does it belong: Buddhism, Judaism or Hinduism?
@@ -311,6 +416,9 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - This building is called a mandir. Where does it belong: Islam, Hinduism or Judaism?
 - This building is called a mandir. Where does it belong: the Bahá'í Faith, Hinduism or Norse religion?
 - This building is called a mandir. Where does it belong: the Chinese traditions, humanism or Hinduism?
+- Vaishnavism – which religion is it a branch of: Hinduism, Islam or Christianity?
+- Vaishnavism – which religion is it a branch of: Islam, Hinduism or Judaism?
+- Vaishnavism – which religion is it a branch of: Judaism, Christianity or Hinduism?
 - Where does Diwali belong: Christianity, Buddhism or Hinduism?
 - Where does Diwali belong: Christianity, Hinduism or Judaism?
 - Where does Diwali belong: Christianity, the Bahá'í Faith or Hinduism?

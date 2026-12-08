@@ -1,0 +1,4 @@
+# dialogue (grown-ups): interreligious dialogue.
+- id: all
+  grade: a
+  params: {statements: [must_agree, keep_own, talk_and_listen]}

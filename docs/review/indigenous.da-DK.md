@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om oprindelige folks religioner (7)
+## Teksterne om oprindelige folks religioner (10)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -38,6 +38,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > naturreligioner  
 > naturreligion  
 
+**name_uluru.dialog**
+
+> Uluru  
+
+**name_uluru.voc**
+
+> uluru  
+
 **people_indigenous_people.dialog**
 
 > mennesker i oprindelige folks religioner  
@@ -53,6 +61,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_god_indigenous.dialog**
 
 > Det er forskelligt fra folk til folk: Mange tror på ånder i naturen og i forfædrene, nogle på en skaber.  
+
+**step_why_phen_uluru.dialog**
+
+> Et helligt sted: Uluru i Australien er helligt for anangu-folket, og siden 2019 må besøgende ikke klatre op.  
 
 ## Sætninger sat sammen af skabeloner (4)
 

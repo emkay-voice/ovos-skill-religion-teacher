@@ -47,4 +47,4 @@ ovos_skill_religion_teacher = ""
 "ovos_skill_religion_teacher.engines" = "engines"
 
 [tool.setuptools.package-data]
-ovos_skill_religion_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "table.yaml", "*.json", "*.png", "*.svg"]
+ovos_skill_religion_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "table.yaml", "world.yaml", "*.json", "*.png", "*.svg"]

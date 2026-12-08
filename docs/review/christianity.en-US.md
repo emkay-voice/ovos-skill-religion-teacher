@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Christianity (92)
+## The texts about Christianity (136)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -53,6 +53,23 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > abraham  
 > ibrahim  
 
+**name_baptism.dialog**
+
+> baptism  
+
+**name_baptism.voc**
+
+> baptism  
+
+**name_bethlehem.dialog**
+
+> the Church of the Nativity in Bethlehem  
+
+**name_bethlehem.voc**
+
+> bethlehem  
+> church of the nativity  
+
 **name_bible.dialog**
 
 > the Bible  
@@ -61,6 +78,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > the bible  
 > bible  
+
+**name_catholic.dialog**
+
+> Catholicism  
+
+**name_catholic.voc**
+
+> catholicism  
+> catholic  
+> catholics  
+> the catholic church  
 
 **name_christianity.dialog**
 
@@ -103,6 +131,25 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > confirmation in church  
 > church confirmation  
 
+**name_cooperation.dialog**
+
+> cooperation between state and churches  
+
+**name_cooperation.voc**
+
+> cooperation  
+> cooperation between state and churches  
+> church tax  
+
+**name_creation_genesis.dialog**
+
+> the creation story in Genesis  
+
+**name_creation_genesis.voc**
+
+> the creation story  
+> creation  
+
 **name_cross.dialog**
 
 > the cross  
@@ -139,6 +186,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > ibrahim  
 > ibraheem  
 
+**name_iceland_1000.dialog**
+
+> Iceland becoming Christian  
+
+**name_iceland_1000.voc**
+
+> iceland  
+> iceland becoming christian  
+
 **name_jesus.dialog**
 
 > Jesus  
@@ -148,6 +204,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > jesus  
 > jesus christ  
 > isa  
+
+**name_jesus_death.dialog**
+
+> the death of Jesus  
+
+**name_jesus_death.voc**
+
+> the death of jesus  
+> jesus  
 
 **name_lent.dialog**
 
@@ -197,9 +262,62 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > nuh  
 > nooh  
 
+**name_orthodox.dialog**
+
+> the Orthodox Church  
+
+**name_orthodox.voc**
+
+> the orthodox church  
+> orthodox christianity  
+> orthodox christians  
+
+**name_orthodox_judaism.dialog**
+
+> Orthodox Judaism  
+
+**name_orthodox_judaism.voc**
+
+> orthodox judaism  
+> orthodox jews  
+
+**name_protestant.dialog**
+
+> Protestantism  
+
+**name_protestant.voc**
+
+> protestantism  
+> protestant  
+> protestants  
+> lutherans  
+
+**name_schism.dialog**
+
+> the split between the Western and Eastern churches  
+
+**name_state_church.dialog**
+
+> a church the state supports  
+
+**name_state_church.voc**
+
+> state church  
+> national church  
+> a church the state supports  
+> established church  
+
 **people_christians.dialog**
 
 > Christians  
+
+**q_statement_dk_freedom.dialog**
+
+> In Denmark there is freedom of religion, although the national church is supported by the state. True or false?  
+
+**qa_diff_catholic_protestant.dialog**
+
+> Catholics and Protestants are both Christians. Protestantism began with the Reformation in the 1500s, when Martin Luther and others criticised the church. The Catholic Church has the Pope as its head; the Protestant churches have no single leader. The Danish national church is Protestant.  
 
 **rule_christianity.dialog**
 
@@ -301,6 +419,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many traditions celebrate children: many Christians have baptism, and humanists have the naming ceremony.  
 
+**step_side_states.dialog**
+
+> The relation between state and religion differs from country to country – and freedom of religion can be found both with and without a state church.  
+
 **step_side_vaisakhi.dialog**
 
 > Vaisakhi is also a harvest festival in Punjab that many Hindus celebrate. And spring is celebrated in many traditions: many Jews celebrate Pesach and many Christians Easter.  
@@ -336,6 +458,22 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_book_bible.dialog**
 
 > The Bible is the holy book of Christianity. It has the Old Testament, which is almost the same as the Jewish Tanakh, and the New Testament about Jesus.  
+
+**step_why_branch_catholic.dialog**
+
+> Catholicism is the largest branch of Christianity, with the Pope in Rome as its head.  
+
+**step_why_branch_orthodox.dialog**
+
+> The Orthodox Church is found especially in Eastern Europe, Greece and Russia. It and the Catholic Church went separate ways in 1054.  
+
+**step_why_branch_orthodox_judaism.dialog**
+
+> In Orthodox Judaism many follow the Jewish laws closely, as they have been interpreted through the ages.  
+
+**step_why_branch_protestant.dialog**
+
+> Protestantism began with the Reformation in the 1500s. The Danish national church is Lutheran, which is Protestant.  
 
 **step_why_building_church.dialog**
 
@@ -373,6 +511,18 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Pesach, or Passover, belongs to Judaism. It is celebrated in spring, and at a festive meal many Jews tell how Moses led the Israelites out of slavery in Egypt.  
 
+**step_why_phen_baptism.dialog**
+
+> A ritual: in baptism you are received into the Christian church – in Denmark usually as a baby.  
+
+**step_why_phen_bethlehem.dialog**
+
+> A holy place: the Church of the Nativity in Bethlehem stands where Christian tradition says Jesus was born.  
+
+**step_why_phen_creation_genesis.dialog**
+
+> A myth: the creation story tells how God created the world in six days and rested on the seventh. It is holy in Judaism and Christianity.  
+
 **step_why_rite_confirmation.dialog**
 
 > At confirmation many young Christians confirm the baptism they had as babies. In Denmark most are about 13 or 14.  
@@ -380,6 +530,42 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_rite_humanist_confirmation.dialog**
 
 > Humanist confirmation is for young people who want to celebrate growing up without religion – with a course about life and a party.  
+
+**step_why_state_de.dialog**
+
+> Germany has no state church, but state and churches cooperate: the state collects church tax for the churches that want it.  
+
+**step_why_state_dk.dialog**
+
+> In Denmark the Evangelical Lutheran church is the national church and is supported by the state, the constitution says. The constitution also gives freedom of religion.  
+
+**step_why_state_gb.dialog**
+
+> In England the Church of England is the established church, and the monarch is its Supreme Governor. In Scotland and Wales it is different.  
+
+**step_why_state_in.dialog**
+
+> India is a secular state by its constitution, although many Indians are religious – most of them Hindus, and many Muslims, Christians, Sikhs and others.  
+
+**step_why_state_no.dialog**
+
+> In Norway the Church of Norway is the national church and is supported by the state, the constitution says – and there is freedom of religion.  
+
+**step_why_state_se.dialog**
+
+> Sweden separated church and state in 2000. The Church of Sweden is now a faith community like the others, only the largest.  
+
+**step_why_statement_dk_freedom.dialog**
+
+> True: the constitution makes the national church the state's church and at the same time gives everyone the right to practise their faith – or none.  
+
+**step_why_statement_northern_ireland.dialog**
+
+> False: it is often called a conflict between Catholics and Protestants, but it was also about which country Northern Ireland should belong to, and about equal rights.  
+
+**step_why_statement_self_critique.dialog**
+
+> True: the Reformation began as criticism from inside the church, and in many religions believers today discuss how their tradition should be understood.  
 
 **step_why_symbol_cross.dialog**
 
@@ -389,6 +575,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > the church  
 
+**topic_branches.voc**
+
+> branches  
+> branch  
+> sunni and shia  
+> catholics and protestants  
+> branches of religions  
+
 **topic_buildings.voc**
 
 > buildings  
@@ -396,6 +590,13 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > churches and mosques  
 > holy buildings  
 > places of worship  
+
+**topic_states.voc**
+
+> state and religion  
+> state church  
+> religion and society  
+> secularism  
 
 **topic_stories.voc**
 
@@ -427,8 +628,12 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Humanist confirmation has no fixed date. Many hold it in spring.  
 
-## Sentences put together from templates (177)
+## Sentences put together from templates (190)
 
+- Catholicism – which religion is it a branch of: Christianity, Buddhism or Judaism?
+- Catholicism – which religion is it a branch of: Christianity, Judaism or Buddhism?
+- Catholicism – which religion is it a branch of: Christianity, Judaism or Islam?
+- Catholicism – which religion is it a branch of: Judaism, Islam or Christianity?
 - Christmas – does it belong to Buddhism, Islam or Christianity?
 - Christmas – does it belong to Christianity, Buddhism or Judaism?
 - Christmas – does it belong to Christianity, Buddhism or humanism?
@@ -517,6 +722,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - Look at the sign: the cross. Where does it belong: Shinto, the Bahá'í Faith or Christianity?
 - Look at the sign: the cross. Where does it belong: Sikhism, Christianity or Shinto?
 - Look at the sign: the cross. Where does it belong: humanism, Buddhism or Christianity?
+- Protestantism – which religion is it a branch of: Buddhism, Hinduism or Christianity?
+- Protestantism – which religion is it a branch of: Christianity, Buddhism or Judaism?
+- Protestantism – which religion is it a branch of: Judaism, Christianity or Hinduism?
+- Protestantism – which religion is it a branch of: Judaism, Hinduism or Christianity?
+- The Orthodox Church – which religion is it a branch of: Christianity, Buddhism or Hinduism?
+- The Orthodox Church – which religion is it a branch of: Christianity, Buddhism or Islam?
+- The Orthodox Church – which religion is it a branch of: Hinduism, Christianity or Islam?
+- The Orthodox Church – which religion is it a branch of: Hinduism, Judaism or Christianity?
+- The Orthodox Church – which religion is it a branch of: Islam, Buddhism or Christianity?
 - The story of Abraham is told in Judaism and in Islam. Where else is it told: Buddhism, Christianity or Hinduism?
 - The story of Abraham is told in Judaism and in Islam. Where else is it told: Christianity, humanism or Buddhism?
 - The story of Abraham is told in Judaism and in Islam. Where else is it told: Christianity, humanism or Hinduism?

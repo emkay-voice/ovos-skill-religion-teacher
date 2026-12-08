@@ -19,13 +19,23 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om buddhisme (37)
+## Teksterne om buddhisme (54)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
 **in_buddhism.dialog**
 
 > i buddhismen  
+
+**name_alms_round.dialog**
+
+> munkenes morgenrunde efter mad  
+
+**name_alms_round.voc**
+
+> morgenrunde  
+> munkenes morgenrunde  
+> almisse  
 
 **name_asalha_puja.dialog**
 
@@ -35,6 +45,23 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > asalha puja  
 > asalha  
+
+**name_bodh_gaya.dialog**
+
+> Bodh Gaya  
+
+**name_bodh_gaya.voc**
+
+> bodh gaya  
+
+**name_buddha_life.dialog**
+
+> Buddhas liv  
+
+**name_buddha_life.voc**
+
+> buddhas liv  
+> buddha  
 
 **name_buddhism.dialog**
 
@@ -61,6 +88,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > dhammahjulet  
 > dharma hjulet  
 
+**name_mahayana.dialog**
+
+> mahayana  
+
+**name_mahayana.voc**
+
+> mahayana  
+> mahayana buddhisme  
+
 **name_shinbyu.dialog**
 
 > shinbyu  
@@ -80,6 +116,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > siddhartha gautama  
 > buddha  
 
+**name_theravada.dialog**
+
+> theravada  
+
+**name_theravada.voc**
+
+> theravada  
+> theravada buddhisme  
+
 **name_tipitaka.dialog**
 
 > tipitaka  
@@ -97,6 +142,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > uposatha  
 > uposatha dagene  
+
+**name_vajrayana.dialog**
+
+> vajrayana  
+
+**name_vajrayana.voc**
+
+> vajrayana  
+> tibetansk buddhisme  
 
 **name_vesak.dialog**
 
@@ -154,6 +208,18 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Tipitaka, de tre kurve, er buddhismens ældste samling af Buddhas lære. Mange mahayana-buddhister har desuden andre skrifter, sutraerne.  
 
+**step_why_branch_mahayana.dialog**
+
+> Mahayana er den største retning i buddhismen, især i Kina, Korea, Japan og Vietnam.  
+
+**step_why_branch_theravada.dialog**
+
+> Theravada er den ældste retning i buddhismen, især i Sri Lanka, Thailand og Myanmar.  
+
+**step_why_branch_vajrayana.dialog**
+
+> Vajrayana er den buddhistiske retning, der især findes i Tibet, Bhutan og Mongoliet.  
+
 **step_why_building_chinese_temple.dialog**
 
 > Et kinesisk tempel kan være taoistisk, buddhistisk eller for folkereligionen. Mange tænder røgelse og beder om held og hjælp for familien.  
@@ -174,6 +240,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Det er forskelligt: Buddhismen handler ikke om en skabergud. Mange buddhister følger Buddhas lære, og i nogle retninger ærer man også guddommelige væsener.  
 
+**step_why_phen_alms_round.dialog**
+
+> Et ritual: Om morgenen går buddhistiske munke i fx Thailand rundt og får mad, og de, der giver, gør en god gerning.  
+
+**step_why_phen_bodh_gaya.dialog**
+
+> Et helligt sted: I Bodh Gaya blev Buddha oplyst under et træ, fortæller traditionen, og mange buddhister rejser dertil.  
+
 **step_why_rite_shinbyu.dialog**
 
 > Shinbyu er en buddhistisk skik, især i Myanmar: En dreng bliver for en tid novice i et kloster, ligesom prins Siddhartha forlod sit palads.  
@@ -190,7 +264,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > det buddhistiske tempel  
 
-## Sætninger sat sammen af skabeloner (147)
+## Sætninger sat sammen af skabeloner (158)
 
 - Asalha puja – hører den hjemme i buddhisme, islam eller kristendom?
 - Asalha puja – hører den hjemme i buddhisme, kristendom eller humanisme?
@@ -310,6 +384,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Hvor hører vesak hjemme: jødedom, kristendom eller buddhisme?
 - Hvor hører vesak hjemme: kristendom, jødedom eller buddhisme?
 - Hvor hører vesak hjemme: shinto, buddhisme eller bahá'í?
+- Mahayana – hvilken religion er det en retning i: buddhisme, hinduisme eller kristendom?
+- Mahayana – hvilken religion er det en retning i: hinduisme, kristendom eller buddhisme?
+- Mahayana – hvilken religion er det en retning i: jødedom, buddhisme eller islam?
+- Mahayana – hvilken religion er det en retning i: kristendom, buddhisme eller islam?
 - Se tegnet: dharmahjulet. Hvor hører det hjemme: bahá'í, jødedom eller buddhisme?
 - Se tegnet: dharmahjulet. Hvor hører det hjemme: buddhisme, hinduisme eller jødedom?
 - Se tegnet: dharmahjulet. Hvor hører det hjemme: buddhisme, hinduisme eller kristendom?
@@ -329,6 +407,13 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Siddhartha Gautama, Buddha – hvilken religion hører han til: buddhisme, sikhisme eller bahá'í?
 - Siddhartha Gautama, Buddha – hvilken religion hører han til: buddhisme, sikhisme eller islam?
 - Siddhartha Gautama, Buddha – hvilken religion hører han til: jødedom, buddhisme eller bahá'í?
+- Theravada – hvilken religion er det en retning i: hinduisme, jødedom eller buddhisme?
+- Theravada – hvilken religion er det en retning i: islam, buddhisme eller kristendom?
+- Theravada – hvilken religion er det en retning i: islam, kristendom eller buddhisme?
+- Theravada – hvilken religion er det en retning i: jødedom, buddhisme eller islam?
+- Theravada – hvilken religion er det en retning i: kristendom, jødedom eller buddhisme?
+- Vajrayana – hvilken religion er det en retning i: buddhisme, kristendom eller hinduisme?
+- Vajrayana – hvilken religion er det en retning i: buddhisme, kristendom eller islam?
 - Vesak – hører den hjemme i buddhisme, hinduisme eller jødedom?
 - Vesak – hører den hjemme i buddhisme, islam eller humanisme?
 - Vesak – hører den hjemme i de kinesiske traditioner, sikhisme eller buddhisme?

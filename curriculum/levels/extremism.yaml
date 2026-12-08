@@ -1,0 +1,4 @@
+# extremism: conflicts and extremism, never blaming a whole religion.
+- id: all
+  grade: g10
+  params: {statements: [many_kinds, speaks_for_all, not_only_faith, northern_ireland]}
