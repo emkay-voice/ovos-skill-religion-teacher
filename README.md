@@ -189,6 +189,12 @@ store before that. I'd like to ask a university's study of religion and the
 religious communities and humanist organisations themselves to read them
 through, so each can recognise itself.
 
+For each religion and worldview there is a **review pack** in
+[docs/review/](docs/review) – one page per language with every text about
+it, and every sentence the templates make with it, and what I'd like the
+reviewers to look at. `python tools/review_pack.py` writes them, and the
+tests check they are up to date.
+
 `python tools/transcript.py da-DK "fester" "Sofie" "1. klasse" "jødedom" …`
 prints a whole lesson as it is said, for reading it through
 (`--boards DIR` also writes the screens as pictures).

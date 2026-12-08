@@ -40,13 +40,17 @@ ABOUT_TEXT = ("Every text the Religion Teacher says or shows, and who has review
 
 with open(join(ROOT, "table.yaml"), encoding="utf-8") as _f:
     _T = yaml.safe_load(_f)
-RELIGIONS = _T["religions"]
+RELIGIONS = _T["religions"] + _T["positions"]
 #: id -> the religions it belongs to
 OWNER = {r: {r} for r in RELIGIONS}
 OWNER.update({p: {r} for r, p in _T["people"].items()})
 for table in ("building", "symbol", "scripture"):
     OWNER.update({v: {r} for r, v in _T[table].items() if v})
 OWNER.update({f: {r} for r, fs in _T["festivals"].items() for f in fs})
+OWNER.update({p: {r} for r, p in _T["people"].items()})
+for table in ("fast", "coming_of_age"):
+    OWNER.update({v: {r} for r, v in _T[table].items() if v not in ("none", "varies")})
+OWNER.update({p: {r} for p, r in _T["founders"].items()})
 for story, s in _T["stories"].items():
     OWNER[story] = set(s["in"])
     OWNER.update({n: {r} for r, n in s.get("name", {}).items()})
@@ -76,7 +80,9 @@ def about(lang: str, name: str) -> list:
         for phrase in _words(lang, f"name_{i}.voc") + _words(lang, f"people_{i}.dialog") + \
                 _words(lang, f"in_{i}.dialog"):
             phrase = " ".join(re.sub(r"[^\w\s]", " ", phrase).split())
-            if phrase and re.search(rf"\b{re.escape(phrase)}\b", text):
+            # a longer word also in its other forms: "sikher" in "sikhernes"
+            end = "" if len(phrase) >= 4 else r"\b"
+            if phrase and re.search(rf"\b{re.escape(phrase)}{end}", text):
                 found |= owners
     return [r for r in RELIGIONS if r in found]
 

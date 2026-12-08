@@ -388,3 +388,12 @@ def test_a_wrong_choice_is_never_also_right(engines):
                 item = next((v for k, v in p.data.items() if k in ("festival", "book", "founder", "fast", "rite")), None)
                 for c in p.choices:
                     assert c not in table.NOT_OFFERED.get(item, ()), (e.id, item, p.choices)
+
+
+def test_the_review_packs_are_up_to_date():
+    spec = importlib.util.spec_from_file_location("review_pack", join(ROOT, "tools", "review_pack.py"))
+    pack = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pack)
+    for path, text in pack.packs().items():
+        with open(path, encoding="utf-8") as f:
+            assert f.read() == text, f"{path} is out of date: run python tools/review_pack.py"
