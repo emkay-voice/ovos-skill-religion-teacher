@@ -24,9 +24,10 @@ from os.path import dirname, join
 
 from ovos_teacher_core import curriculum as cur
 from ovos_teacher_core.engine import BOTH, SCREEN, VOICE
+from ovos_teacher_core.lesson import Lesson
 from ovos_utils.fakebus import FakeBus
 
-from ovos_skill_religion_teacher import ReligionTeacherSkill, SideBySideLesson, dates, table
+from ovos_skill_religion_teacher import ReligionTeacherSkill, dates, table
 from ovos_skill_religion_teacher.engines import world
 
 ROOT = dirname(dirname(os.path.abspath(__file__)))
@@ -91,7 +92,7 @@ def lesson(eid, level):
     t = teacher()
     t.practice_count = 2
     learner = t.progress.add("Ida", BY_ID[eid].level(level).grade)
-    session = SideBySideLesson(t, learner, eid, level=level, mode="lesson", count=2, seed=11)
+    session = Lesson(t, learner, eid, level=level, mode="lesson", count=2, seed=11)
     turn, asked, out, boards = session.start(), 0, [], []
     while True:
         for said, b in zip(turn.lines, turn.boards or [None] * len(turn.lines)):

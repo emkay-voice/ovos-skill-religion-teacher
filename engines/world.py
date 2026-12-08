@@ -40,12 +40,13 @@ def _choices(answer, others, rng, n=3):
     return picked
 
 
-def _hint(answer, choices, rng):
-    return Step("hint_not_it", {"not_it": rng.choice([c for c in choices if c != answer])})
+#: a first hint that takes one wrong choice away (teacher-core picks which)
+HINT = Step("hint_not_it")
 
 
 class WorldEngine(Engine):
     voice_fit = VOICE
+    explain_after_right = True  # the other side of it is said after a right answer too
     levels = []
 
 
@@ -97,7 +98,7 @@ class Branches(WorldEngine):
         return Problem(question="branch", data=data, answer=answer, kind=CHOICE, choices=choices, display="?",
                        drawing={"scene": "choose", "tiles": choices, "answer": answer},
                        steps=[Step("why_branch_" + branch, data), Step("side_branches", data)],
-                       hints=[_hint(answer, choices, rng)])
+                       hints=[HINT])
 
 
 class States(WorldEngine):
@@ -116,7 +117,7 @@ class States(WorldEngine):
         return Problem(question="state", data=data, answer=answer, kind=CHOICE, choices=choices, display="?",
                        drawing={"scene": "names", "tiles": choices, "answer": answer},
                        steps=[Step("why_state_" + country, data), Step("side_states", data)],
-                       hints=[_hint(answer, choices, rng)])
+                       hints=[HINT])
 
 
 class Statements(WorldEngine):

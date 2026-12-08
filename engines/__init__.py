@@ -35,13 +35,14 @@ def _choices(answer, others, rng, n=3, item=None):
     return picked
 
 
-def _hint(answer, choices, rng):
-    """A first hint that takes one wrong choice away."""
-    return Step("hint_not_it", {"not_it": rng.choice([c for c in choices if c != answer])})
+#: a first hint that takes one wrong choice away – teacher-core picks one that
+#: isn't the one just said
+HINT = Step("hint_not_it")
 
 
 class TableEngine(Engine):
     grade_from, grade_to = GRADE_FROM, GRADE_TO
+    explain_after_right = True  # side by side: what others do is said after a right answer too
     voice_fit = BOTH          # it works by voice; the screen shows the symbols and buildings
     levels = []               # curriculum/levels/<engine>.yaml
 
@@ -63,7 +64,7 @@ class Festivals(TableEngine):
         return Problem(question="festival", data=data, answer=answer, kind=CHOICE, choices=choices,
                        display="?", drawing={"scene": "choose", "tiles": choices, "answer": answer},
                        steps=[Step("why_" + festival, data), Step("side_" + festival, data)],
-                       hints=[_hint(answer, choices, rng)])
+                       hints=[HINT])
 
 
 class Buildings(TableEngine):
@@ -87,7 +88,7 @@ class Buildings(TableEngine):
                        display="?", drawing={"scene": "building", "building": building, "tiles": choices, "answer": religion},
                        steps=[Step("why_building_" + (building or "none_" + religion), data),
                               Step("side_buildings", data)],
-                       hints=[_hint(religion, choices, rng)])
+                       hints=[HINT])
 
 
 class Symbols(TableEngine):
@@ -106,7 +107,7 @@ class Symbols(TableEngine):
         return Problem(question="symbol", data=data, answer=religion, kind=CHOICE, choices=choices,
                        display="?", drawing={"scene": "symbol", "symbol": symbol, "tiles": choices, "answer": religion},
                        steps=[Step("why_symbol_" + symbol, data), Step("side_symbols", data)],
-                       hints=[_hint(religion, choices, rng)])
+                       hints=[HINT])
 
 
 class Stories(TableEngine):
@@ -141,7 +142,7 @@ class Stories(TableEngine):
                        display="?", drawing=drawing,
                        steps=[Step("story_" + story, data), Step("where_" + story, data),
                               Step("diff_" + story, data)],
-                       hints=[_hint(answer, choices, rng)])
+                       hints=[HINT])
 
 
 class SameOrDifferent(TableEngine):
@@ -251,7 +252,7 @@ class ToReligion(TableEngine):
         return Problem(question=self.KIND, data=data, answer=answer, kind=CHOICE, choices=choices,
                        display="?", drawing={"scene": "choose", "tiles": choices, "answer": answer},
                        steps=[Step(f"why_{self.KIND}_{item}", data), Step(f"side_{self.KIND}s", data)],
-                       hints=[_hint(answer, choices, rng)])
+                       hints=[HINT])
 
 
 class Scriptures(ToReligion):
@@ -300,7 +301,7 @@ class Gods(TableEngine):
         return Problem(question="god", data=data, answer=answer, kind=CHOICE, choices=choices, display="?",
                        drawing={"scene": "names", "tiles": choices, "answer": answer},
                        steps=[Step("why_god_" + religion, data), Step("side_gods", data)],
-                       hints=[Step("hint_not_it", {"not_it": [c for c in choices if c != answer][-1]})])
+                       hints=[HINT])
 
 
 def all_engines():

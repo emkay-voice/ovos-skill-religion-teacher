@@ -68,18 +68,18 @@ Where does a festival belong?
 > **Emkay:** Where does humanist confirmation belong: Sikhism, the Bahá'í Faith or humanism?  
 > *Learner:* Sikhism  
 > **Emkay:** Not quite.  
-> **Emkay:** A little hint: it isn't Sikhism.  
+> **Emkay:** A little hint: it isn't the Bahá'í Faith.  
 > **Emkay:** Try once more.  
 > *Learner:* humanism  
 > **Emkay:** Right! You got there.  
 > **Emkay:** Humanist confirmation belongs to humanism. Young people who don't want to be confirmed in church can instead take a course about life and thinking for themselves – and then have a party. It is common in Norway, for example.  
 > **Emkay:** Many young Christians are confirmed in church, and many young Jews have a bar or bat mitzvah.  
 > **Emkay:** Next one.  
-> **Emkay:** Eid al-Adha – does it belong to Islam, Hinduism or Shinto?  
-> *Learner:* Islam  
-> **Emkay:** Right! It's Islam.  
-> **Emkay:** Eid al-Adha belongs to Islam. It remembers Ibrahim, who was ready to do what God asked of him. Many Muslims share food with family, friends and those who have less.  
-> **Emkay:** Ibrahim is called Abraham in Judaism and Christianity – the story of him is told in all three. Islamic festivals follow the moon and come about eleven days earlier each year.  
+> **Emkay:** Shichi-go-san – does it belong to Shinto, Sikhism or Buddhism?  
+> *Learner:* Shinto  
+> **Emkay:** Right! It's Shinto.  
+> **Emkay:** Shichi-go-san means seven-five-three and belongs to Shinto. On November 15 many families take children aged three, five and seven to a shrine and pray for a good life for them.  
+> **Emkay:** Many traditions celebrate children: many Christians have baptism, and humanists have the naming ceremony.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  
 
@@ -120,17 +120,17 @@ Who uses this symbol? It is drawn on the board, and said.
 > **Emkay:** Look at the sign: the happy human. Where does it belong: Sikhism, the Bahá'í Faith or humanism?  
 > *Learner:* Sikhism  
 > **Emkay:** Not quite.  
-> **Emkay:** A little hint: it isn't Sikhism.  
+> **Emkay:** A little hint: it isn't the Bahá'í Faith.  
 > **Emkay:** Try once more.  
 > *Learner:* humanism  
 > **Emkay:** Right! You got there.  
 > **Emkay:** The happy human, a figure with its arms raised, is a sign many humanists use. It stands for a life where people think for themselves and look after each other.  
 > **Emkay:** Each tradition has its signs, and here they are all shown the same size – none matters more than the others.  
 > **Emkay:** Next one.  
-> **Emkay:** Look at the sign: the cross. Where does it belong: Christianity, humanism or Shinto?  
-> *Learner:* Christianity  
-> **Emkay:** Right! It's Christianity.  
-> **Emkay:** The cross is the sign of Christianity. It reminds many Christians that Jesus died on a cross – and, as Christians believe, rose again.  
+> **Emkay:** Look at the sign: the torii gate. Where does it belong: Shinto, Sikhism or Buddhism?  
+> *Learner:* Shinto  
+> **Emkay:** Right! It's Shinto.  
+> **Emkay:** The torii, the gate of a shrine, is the sign many connect with Shinto. Walking through it, you step into a holy place.  
 > **Emkay:** Each tradition has its signs, and here they are all shown the same size – none matters more than the others.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  
@@ -172,17 +172,17 @@ Who gathers in a mosque? And who has no holy building at all?
 > **Emkay:** One of them has no holy building. Which one: Sikhism, the Bahá'í Faith or humanism?  
 > *Learner:* Sikhism  
 > **Emkay:** Not quite.  
-> **Emkay:** A little hint: it isn't Sikhism.  
+> **Emkay:** A little hint: it isn't the Bahá'í Faith.  
 > **Emkay:** Try once more.  
 > *Learner:* humanism  
 > **Emkay:** Right! You got there.  
 > **Emkay:** Humanism has no holy building. Many humanists meet wherever there is room – a village hall or a park, for example – for celebrations and conversations.  
 > **Emkay:** Many traditions have a place to meet – from the synagogue, the church and the mosque to the gurdwara and the shrine. Some have no holy building, such as humanism and Norse religion.  
 > **Emkay:** Next one.  
-> **Emkay:** This building is called a church. Where does it belong: Christianity, humanism or Norse religion?  
-> *Learner:* Christianity  
-> **Emkay:** Right! It's Christianity.  
-> **Emkay:** A church is the place where many Christians gather for services, baptisms, weddings and Christmas.  
+> **Emkay:** One of them has no holy building. Which one: Norse religion, Sikhism or Buddhism?  
+> *Learner:* Norse religion  
+> **Emkay:** Right! It's Norse religion.  
+> **Emkay:** Norse religion seldom has a fixed building. Many followers meet out in nature – by a lake, in a forest or on a hill.  
 > **Emkay:** Many traditions have a place to meet – from the synagogue, the church and the mosque to the gurdwara and the shrine. Some have no holy building, such as humanism and Norse religion.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  
@@ -226,7 +226,7 @@ The same story in three religions. * `third`: the story is told in two religions
 > **Emkay:** Moses has another name in Islam. What is he called there: Musa, Nuh or Ibrahim?  
 > *Learner:* Nuh  
 > **Emkay:** Hmm, not that one.  
-> **Emkay:** A little hint: it isn't Nuh.  
+> **Emkay:** A little hint: it isn't Ibrahim.  
 > **Emkay:** Try once more.  
 > *Learner:* Musa  
 > **Emkay:** Yes, Musa! Good that you kept going.  
@@ -234,12 +234,12 @@ The same story in three religions. * `third`: the story is told in two religions
 > **Emkay:** It is in the Book of Exodus, in the Jewish Tanakh and the Christian Bible. In the Quran he is called Musa, and he is the prophet named most often.  
 > **Emkay:** Many Jews remember the story every year at Pesach. Christians read it in the Old Testament, and many Muslims call Musa one of the great prophets.  
 > **Emkay:** Next one.  
-> **Emkay:** The story of Abraham is told in Christianity and in Islam. Where else is it told: humanism, Judaism or Hinduism?  
+> **Emkay:** The story of Noah is told in Christianity and in Islam. Where else is it told: Judaism, Buddhism or humanism?  
 > *Learner:* Judaism  
 > **Emkay:** Exactly!  
-> **Emkay:** Abraham lived a very long time ago. The stories say that he believed in one God and left his home for a new land.  
-> **Emkay:** He is in the Book of Genesis, in the Jewish Tanakh and the Christian Bible. In the Quran he is called Ibrahim, and a sura bears his name.  
-> **Emkay:** Many Jews, Christians and Muslims call him a forefather in faith. Islam also tells that Ibrahim and his son Ismail built the Kaaba in Mecca.  
+> **Emkay:** In the story of Noah, God tells Noah to build a big boat, an ark. Noah takes his family and the animals with him, and they come through a great flood.  
+> **Emkay:** The story is in the Book of Genesis, which is part of both the Jewish Tanakh and the Christian Bible. The Quran tells of Nuh – among other places in the sura called Nuh.  
+> **Emkay:** There are differences too: in Genesis the story ends with a rainbow. The Quran also tells how Nuh warned his people for a long time.  
 > **Emkay:** You got 2 out of 2 right, Ida.  
 > **Emkay:** Thanks for today!  
 
@@ -343,10 +343,10 @@ God, gods, or none? Only clear answers are asked; the others are explained when 
 > **Emkay:** Many Muslims believe in one God, Allah – the Arabic word for God.  
 > **Emkay:** Religions and worldviews answer differently: one God, many gods, no god – or that you can't know.  
 > **Emkay:** Next one.  
-> **Emkay:** Many Christians – do they believe in one God, many gods or no god?  
-> *Learner:* one God  
-> **Emkay:** Right! It's one God.  
-> **Emkay:** Many Christians believe in one God – and that God is Father, Son and Holy Spirit, yet still one.  
+> **Emkay:** Many atheists – do they believe in one God, many gods or no god?  
+> *Learner:* no god  
+> **Emkay:** Right! It's no god.  
+> **Emkay:** Atheists don't believe in any god – that is what the word means.  
 > **Emkay:** Religions and worldviews answer differently: one God, many gods, no god – or that you can't know.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  
@@ -388,17 +388,17 @@ Whose holy scripture is the Guru Granth Sahib?
 > **Emkay:** Whose holy scripture is the Tao Te Ching: Sikhism, the Bahá'í Faith or the Chinese traditions?  
 > *Learner:* Sikhism  
 > **Emkay:** Not quite.  
-> **Emkay:** A little hint: it isn't Sikhism.  
+> **Emkay:** A little hint: it isn't the Bahá'í Faith.  
 > **Emkay:** Try once more.  
 > *Learner:* the Chinese traditions  
 > **Emkay:** Right! You got there.  
 > **Emkay:** The Tao Te Ching is an old Chinese book about the Tao, the way, which the story says Laozi wrote. The sayings of Confucius also come from the Chinese traditions.  
 > **Emkay:** Many religions have holy scriptures – but not every one: Shinto, Norse religion and many Indigenous peoples pass on their stories in other ways, and humanists have no holy book.  
 > **Emkay:** Next one.  
-> **Emkay:** Whose holy scripture is the Quran: Islam, Hinduism or Sikhism?  
-> *Learner:* Islam  
-> **Emkay:** Right! It's Islam.  
-> **Emkay:** The Quran is the holy book of Islam. Muslims believe it was revealed to the Prophet Muhammad, and many learn parts of it by heart in Arabic.  
+> **Emkay:** Whose holy scripture is the Bible: Buddhism, Christianity or the Bahá'í Faith?  
+> *Learner:* Christianity  
+> **Emkay:** Right! It's Christianity.  
+> **Emkay:** The Bible is the holy book of Christianity. It has the Old Testament, which is almost the same as the Jewish Tanakh, and the New Testament about Jesus.  
 > **Emkay:** Many religions have holy scriptures – but not every one: Shinto, Norse religion and many Indigenous peoples pass on their stories in other ways, and humanists have no holy book.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  
@@ -439,17 +439,17 @@ Guru Nanak – which religion is he part of? Names only, never a picture.
 > **Emkay:** Siddhartha Gautama, the Buddha – which religion does he belong to: the Bahá'í Faith, Buddhism or Christianity?  
 > *Learner:* the Bahá'í Faith  
 > **Emkay:** Not quite.  
-> **Emkay:** A little hint: it isn't the Bahá'í Faith.  
+> **Emkay:** A little hint: it isn't Christianity.  
 > **Emkay:** Try once more.  
 > *Learner:* Buddhism  
 > **Emkay:** Right! You got there.  
 > **Emkay:** Siddhartha Gautama was a prince in India about 2500 years ago. He looked for an answer to why people suffer, and was called the Buddha, the awakened one.  
 > **Emkay:** Some traditions are traced back to one person. Others, like Judaism, Hinduism, Shinto and Norse religion, grew over a very long time.  
 > **Emkay:** Next one.  
-> **Emkay:** Confucius – which religion does he belong to: the Chinese traditions, Islam or Judaism?  
+> **Emkay:** Laozi – which religion does he belong to: Judaism, the Bahá'í Faith or the Chinese traditions?  
 > *Learner:* the Chinese traditions  
 > **Emkay:** Right! It's the Chinese traditions.  
-> **Emkay:** Confucius was a teacher in China about 2500 years ago. He taught respect in the family, good manners and how to be a good person.  
+> **Emkay:** Laozi was a wise man in China about 2500 years ago. The story says he wrote the Tao Te Ching, and he is seen as the founder of Taoism.  
 > **Emkay:** Some traditions are traced back to one person. Others, like Judaism, Hinduism, Shinto and Norse religion, grew over a very long time.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  
@@ -490,17 +490,17 @@ Who keeps Yom Kippur as a fast – and Lent, Ramadan, the Bahá'í fast?
 > **Emkay:** Who keeps Ramadan: Sikhism, the Bahá'í Faith or Islam?  
 > *Learner:* Sikhism  
 > **Emkay:** Not quite.  
-> **Emkay:** A little hint: it isn't Sikhism.  
+> **Emkay:** A little hint: it isn't the Bahá'í Faith.  
 > **Emkay:** Try once more.  
 > *Learner:* Islam  
 > **Emkay:** Right! You got there.  
 > **Emkay:** Ramadan is the month of fasting in Islam. Many adult Muslims don't eat or drink from sunrise to sunset, and in the evening the family eats together.  
 > **Emkay:** Fasting is known in many traditions, but in different ways – from a day to a month, and from no food at all to giving something up. Many Sikhs and humanists don't fast as part of their faith or worldview.  
 > **Emkay:** Next one.  
-> **Emkay:** Who keeps the Bahá'í Fast: the Bahá'í Faith, Hinduism or Judaism?  
-> *Learner:* the Bahá'í Faith  
-> **Emkay:** Right! It's the Bahá'í Faith.  
-> **Emkay:** The Bahá'í Fast lasts 19 days in March, before the new year, Naw-Rúz. Many adult Bahá'ís don't eat or drink from sunrise to sunset.  
+> **Emkay:** Who keeps Yom Kippur: Islam, Judaism or the Bahá'í Faith?  
+> *Learner:* Judaism  
+> **Emkay:** Right! It's Judaism.  
+> **Emkay:** Yom Kippur is the Day of Atonement, the holiest day in Judaism. Many adult Jews fast for about 25 hours and pray for forgiveness.  
 > **Emkay:** Fasting is known in many traditions, but in different ways – from a day to a month, and from no food at all to giving something up. Many Sikhs and humanists don't fast as part of their faith or worldview.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  
@@ -541,17 +541,17 @@ Growing up: bar and bat mitzvah, confirmation, amrit sanchar …
 > **Emkay:** Where does Upanayana belong: the Bahá'í Faith, Hinduism or Judaism?  
 > *Learner:* the Bahá'í Faith  
 > **Emkay:** Not quite.  
-> **Emkay:** A little hint: it isn't the Bahá'í Faith.  
+> **Emkay:** A little hint: it isn't Judaism.  
 > **Emkay:** Try once more.  
 > *Learner:* Hinduism  
 > **Emkay:** Right! You got there.  
 > **Emkay:** Upanayana is a Hindu ceremony where some boys – and today also some girls – receive a sacred thread and begin learning the holy texts.  
 > **Emkay:** Not every tradition has one ceremony: in Islam and the Bahá'í Faith there is no fixed celebration – many young people simply begin to pray and fast as they grow older.  
 > **Emkay:** Next one.  
-> **Emkay:** Where does bar and bat mitzvah belong: humanism, Judaism or the Bahá'í Faith?  
-> *Learner:* Judaism  
-> **Emkay:** Right! It's Judaism.  
-> **Emkay:** Bar mitzvah for boys at 13 and bat mitzvah for girls at 12 or 13: the young person becomes an adult in the faith, and many read aloud from the Torah in the synagogue.  
+> **Emkay:** Where does Seijin Shiki belong: Islam, Buddhism or Shinto?  
+> *Learner:* Shinto  
+> **Emkay:** Right! It's Shinto.  
+> **Emkay:** Seijin Shiki is the Japanese celebration of young people becoming adults. It is an official holiday, and many visit a Shinto shrine.  
 > **Emkay:** Not every tradition has one ceremony: in Islam and the Bahá'í Faith there is no fixed celebration – many young people simply begin to pray and fast as they grow older.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  
@@ -646,17 +646,17 @@ A branch – which religion is it part of?
 > **Emkay:** Vajrayana – which religion is it a branch of: Christianity, Buddhism or Islam?  
 > *Learner:* Christianity  
 > **Emkay:** Not quite.  
-> **Emkay:** A little hint: it isn't Christianity.  
+> **Emkay:** A little hint: it isn't Islam.  
 > **Emkay:** Try once more.  
 > *Learner:* Buddhism  
 > **Emkay:** Right! You got there.  
 > **Emkay:** Vajrayana is the Buddhist branch found especially in Tibet, Bhutan and Mongolia.  
 > **Emkay:** Almost every religion has branches – and within each branch, too, people live their faith differently.  
 > **Emkay:** Next one.  
-> **Emkay:** The Orthodox Church – which religion is it a branch of: Islam, Christianity or Buddhism?  
-> *Learner:* Christianity  
-> **Emkay:** Right! It's Christianity.  
-> **Emkay:** The Orthodox Church is found especially in Eastern Europe, Greece and Russia. It and the Catholic Church went separate ways in 1054.  
+> **Emkay:** Sunni Islam – which religion is it a branch of: Hinduism, Buddhism or Islam?  
+> *Learner:* Islam  
+> **Emkay:** Right! It's Islam.  
+> **Emkay:** Sunni Islam is the largest branch of Islam. The split with Shia began after the Prophet Muhammad's death, over who should lead the believers.  
 > **Emkay:** Almost every religion has branches – and within each branch, too, people live their faith differently.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  
@@ -698,17 +698,17 @@ State and religion in a country.
 > **Emkay:** How is it in Iran: a church the state supports, cooperation between state and churches or an official state religion?  
 > *Learner:* a church the state supports  
 > **Emkay:** Not quite.  
-> **Emkay:** A little hint: it isn't a church the state supports.  
+> **Emkay:** A little hint: it isn't cooperation between state and churches.  
 > **Emkay:** Try once more.  
 > *Learner:* an official state religion  
 > **Emkay:** Right! You got there.  
 > **Emkay:** Iran is an Islamic republic: its constitution makes Shia Islam the state religion.  
 > **Emkay:** The relation between state and religion differs from country to country – and freedom of religion can be found both with and without a state church.  
 > **Emkay:** Next one.  
-> **Emkay:** How is it in England: a church the state supports, a secular state or an official state religion?  
-> *Learner:* a church the state supports  
-> **Emkay:** Right! It's a church the state supports.  
-> **Emkay:** In England the Church of England is the established church, and the monarch is its Supreme Governor. In Scotland and Wales it is different.  
+> **Emkay:** How is it in the USA: a secular state, an official state religion or cooperation between state and churches?  
+> *Learner:* a secular state  
+> **Emkay:** Right! It's a secular state.  
+> **Emkay:** The USA is a secular state: the constitution says the state may have no official religion, and that there is freedom of religion.  
 > **Emkay:** The relation between state and religion differs from country to country – and freedom of religion can be found both with and without a state church.  
 > **Emkay:** 2 of 2 right today, Ida.  
 > **Emkay:** Thanks for today!  

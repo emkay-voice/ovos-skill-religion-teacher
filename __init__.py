@@ -20,8 +20,8 @@ The rules (claude/religion-teacher-plan.md) hold everywhere:
 * **No pictures of prophets or holy figures**, and no photos of people – our
   own drawn symbols and buildings (board.py).
 * **Never asks about the learner's own faith, and keeps nothing about it.**
-  Only that a topic was gone through is kept (CoveredProgress) – no answers,
-  no score.
+  Only that a topic was gone through is kept (teacher-core's
+  TopicsProgress) – no answers, no score.
 * **"Which religion is the right one?"** gets the kind non-choice: people
   believe different things, and it is a good question to talk about with
   your family and others you trust.
@@ -36,12 +36,11 @@ import re
 import time
 from os.path import dirname, join
 
-from ovos_teacher_core import adaptive, report
+from ovos_teacher_core import report, speech
 from ovos_teacher_core.engine import CHOICE
-from ovos_teacher_core.lesson import Lesson, Quiz
-from ovos_teacher_core.progress import Progress
+from ovos_teacher_core.progress import TopicsProgress
 from ovos_teacher_core.skill import TeacherSkill, default_parse
-from ovos_teacher_core.speech import Renderer
+from ovos_teacher_core.speech import AnswerReader, Renderer
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
@@ -85,61 +84,17 @@ def _norm(text: str) -> str:
     return f" {' '.join(text.split())} "
 
 
-class CoveredProgress(Progress):
-    """Progress that keeps only which topics were gone through, and when.
+class ChoiceFirstReader(AnswerReader):
+    """"no god" is the choice no god, not the command "no" – until teacher-core
+    lets a named choice win itself (ovos-teacher-core#36)."""
 
-    Within a lesson the teacher still moves up and down the levels as usual,
-    but that state lives in memory only. In the learners file this teacher's
-    part is just ``{"festivals": {"covered_at": 1765000000}}`` – never an
-    answer, a score or a mistake."""
-
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
-        self._scratch = {}
-
-    def state(self, learner, teacher, engine):
-        if teacher != self.owner:
-            return super().state(learner, teacher, engine)
-        return self._scratch.setdefault((id(learner), engine),
-                                        {"level": None, "levels": {}, "mistakes": {}, "mistakes_talked": {}})
-
-    def record(self, learner, teacher, engine, level, result, mistake=None):
-        super().record(learner, teacher, engine, level, result, mistake)
-        if teacher == self.owner:
-            learner.setdefault("teachers", {}).setdefault(teacher, {})[engine] = {"covered_at": int(time.time())}
-
-    def due(self, learner, teacher, now=None):
-        return [] if teacher == self.owner else super().due(learner, teacher, now)
-
-    def tried(self, learner, teacher, engine):
-        if teacher != self.owner:
-            return super().tried(learner, teacher, engine)
-        st = self._scratch.get((id(learner), engine))
-        return sum(lv["tried"] for lv in st["levels"].values()) if st else 0
-
-
-class SideBySide:
-    """A right answer is not the end of it: what is in common and what is
-    different – or how others do it – is said every time, not only when the
-    answer was wrong. Mixed into teacher-core's Lesson and Quiz."""
-
-    def solve(self, engine, p, streak=0):
-        result, mistake = yield from super().solve(engine, p, streak)
-        if adaptive.is_right(result):
-            self.steps(p)
-        return result, mistake
-
-
-class SideBySideLesson(SideBySide, Lesson):
-    pass
-
-
-class SideBySideQuiz(SideBySide, Quiz):
-    pass
-
-
-#: teacher-core's sessions, and ours that say the answer side by side
-SIDE_BY_SIDE = {Lesson: SideBySideLesson, Quiz: SideBySideQuiz}
+    def read(self, utterance, problem=None):
+        kind, value = super().read(utterance, problem)
+        if kind == "command" and value in ("yes", "no") and getattr(problem, "kind", None) == CHOICE:
+            answer = self.parse_answer(utterance, problem, self.lang)
+            if answer is not None:
+                return "answer", answer
+        return kind, value
 
 
 class ReligionTeacherSkill(TeacherSkill):
@@ -163,21 +118,19 @@ class ReligionTeacherSkill(TeacherSkill):
 
     def initialize(self):
         super().initialize()
-        # only "topic gone through" is kept (CoveredProgress) – until teacher-core
-        # lets a teacher make its own Progress (ovos-teacher-core#29)
-        self.progress = CoveredProgress(self.settings.get("learners_file") or None, owner=self.teacher_id)
         self.register_intent_file("calendar.intent", self.handle_calendar)
+
+    def make_progress(self, path, owner):
+        # only "topic gone through" is kept – no answers, no score, no level
+        return TopicsProgress(path, owner=owner)
 
     def make_engines(self):
         return all_engines()
 
-    def run(self, session):
-        # teacher-core makes the lessons; ours say the answer side by side
-        # also when it was right (SideBySide) – until teacher-core can do it
-        # itself (ovos-teacher-core#28)
-        if type(session) in SIDE_BY_SIDE:
-            session.__class__ = SIDE_BY_SIDE[type(session)]
-        super().run(session)
+    def _teacher(self, lang=None):
+        t = super()._teacher(lang)
+        t.reader = ChoiceFirstReader(t.reader.lang, self.parse_answer, t.reader.locale_roots)
+        return t
 
     # ---- how values are said and written ---------------------------------------
     def _words(self, lang) -> Renderer:
@@ -249,15 +202,8 @@ class ReligionTeacherSkill(TeacherSkill):
             offered = table.RELIGIONS
         elif set(offered) <= set(table.GOD_ANSWERS):
             offered = table.GOD_ANSWERS
-        found = []
-        for choice in offered:
-            for at, size in self._found(said, "name_" + choice, lang):
-                found.append((at, size, choice))
-        kept = []
-        for at, size, choice in sorted(found, key=lambda f: -f[1]):
-            if not any(a <= at < a + s or at <= a < at + size for a, s, _ in kept):
-                kept.append((at, size, choice))
-        named = {c for _, _, c in kept}
+        kept = speech.found(said, {c: self._phrases("name_" + c, lang) for c in offered})
+        named = {c for c, _, _ in kept}
         if len(named) == 1:
             return named.pop()
         if not named:
@@ -333,11 +279,11 @@ class ReligionTeacherSkill(TeacherSkill):
         r = self._teacher().renderer
         if self._found(said, "qa_which_right", lang):
             return {"answer": r.line("qa_which_right"), "conf": CONF_NO_CHOICE,
-                    "offer": "qa_offer_compare", "offer_data": {}, "engine": "same_or_different"}
+                    "offer": "qa_offer_compare", "offer_data": {}, "kind": "own", "engine": "same_or_different"}
         if self._found(said, "qa_you_believe", lang):
             # the assistant's own faith: it has none – it tells what people believe
             return {"answer": r.line("qa_you_believe"), "conf": CONF_NO_CHOICE,
-                    "offer": "qa_offer_compare", "offer_data": {}, "engine": "gods"}
+                    "offer": "qa_offer_compare", "offer_data": {}, "kind": "own", "engine": "gods"}
         found = self.when_question(said, lang, r)
         if found:
             return found
@@ -351,13 +297,13 @@ class ReligionTeacherSkill(TeacherSkill):
                 data = {"religion": best, "people": table.PEOPLE[best]}
                 return {"answer": " ".join([r.line("step_why_god_" + best, data), r.line("step_side_gods", data)]),
                         "conf": CONF_ABOUT, "offer": "qa_offer_learn",
-                        "offer_data": {"topic": r.line("topic_gods")}, "engine": "gods"}
+                        "offer_data": {"topic": r.line("topic_gods")}, "kind": "own", "engine": "gods"}
         if self._found(said, "qa_diff", lang):
             named = {b for b in BRANCHES if self._found(said, "name_" + b, lang)}
             for pair, key in DIFFERENCES.items():
                 if pair <= named:
                     return {"answer": r.line(key), "conf": CONF_ABOUT, "offer": "qa_offer_learn",
-                            "offer_data": {"topic": r.line("topic_branches")}, "engine": "branches"}
+                            "offer_data": {"topic": r.line("topic_branches")}, "kind": "own", "engine": "branches"}
         if not self._found(said, "qa_what", lang):
             return None
         best, size = None, 0
@@ -370,7 +316,7 @@ class ReligionTeacherSkill(TeacherSkill):
         lines = self.about(best, r)
         eid = ABOUT[best]
         return {"answer": " ".join(lines), "conf": CONF_ABOUT, "offer": "qa_offer_learn",
-                "offer_data": {"topic": r.line("topic_" + eid)}, "engine": eid}
+                "offer_data": {"topic": r.line("topic_" + eid)}, "kind": "own", "engine": eid}
 
     def about(self, item: str, r) -> list:
         """What is said about a festival, building, symbol or story – the same
@@ -407,10 +353,7 @@ class ReligionTeacherSkill(TeacherSkill):
             r = self._teacher().renderer
             self.say(self.month_line(data["year"], data["month"], r, but=data.get("festival")))
             return
-        eid = data.get("engine")
-        learner = self._learner()
-        if learner and eid in self.engines:
-            self.run(Lesson(self._teacher(), learner, eid))
+        super().after_answer(data)
 
     # ---- the calendar: when are the festivals? -------------------------------------------
     def _year_in(self, said: str, lang) -> int:
