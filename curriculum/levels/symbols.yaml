@@ -1,0 +1,4 @@
+# symbols: drawn on the board – symbols only, never a person.
+- id: all
+  grade: k
+  params: {religions: [judaism, christianity, islam, hinduism, buddhism, humanism]}

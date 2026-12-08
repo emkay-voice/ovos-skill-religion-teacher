@@ -1,0 +1,26 @@
+{
+ "controlpanel": 1,
+ "id": "religion-teacher",
+ "title": "religion.title",
+ "group": "everyday",
+ "order": 66,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.religion.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "religion.intro"
+  },
+  {
+   "type": "text",
+   "text": "religion.not_reviewed"
+  },
+  {
+   "type": "text",
+   "text": "religion.rules"
+  },
+  {
+   "type": "teacher-core"
+  }
+ ]
+}

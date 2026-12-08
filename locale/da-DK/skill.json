@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-religion-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-religion-teacher",
+ "package_name": "ovos-skill-religion-teacher",
+ "pip_spec": "ovos-skill-religion-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Religionslærer",
+ "description": "Religioner og livssyn side om side for børn – fester, den samme fortælling i tre religioner, symboler og bygninger. Beskrivende, aldrig forkyndende. Teksterne er ikke gennemset af religionsforskere og repræsentanter endnu.",
+ "examples": [
+  "Lær mig om religioner",
+  "Lær mig om fester",
+  "Lær mig om fælles eller forskelligt",
+  "Hvad er diwali?",
+  "Hvem var Noa?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "religion"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png"
+}

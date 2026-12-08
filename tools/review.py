@@ -1,0 +1,130 @@
+"""review.json: every text the Religion Teacher says or shows, and who has
+reviewed it.
+
+A text about a religion or worldview is reviewed when a scholar of religion
+*and* someone from each religion it is about have read it:
+
+    "da-DK": {"step_why_pesach.dialog": {
+        "about": ["judaism", "christianity"],
+        "scholar": {"by": null, "date": null},
+        "community": {"judaism": {"by": null, "date": null},
+                      "christianity": {"by": null, "date": null}}}}
+
+What a text is about is worked out from its name (``why_pesach`` is about
+Judaism) and from the religions, festivals, buildings and stories it names –
+so a text that compares two religions needs both. Texts about none of them
+(the intents, "fælles eller forskelligt?") need the scholar only.
+
+    python tools/review.py           # add new texts, update "about", keep every review given
+    python tools/review.py --check   # exit 1 if review.json is out of date (the tests do this)
+
+The skill goes in the Emkay store only when every text is reviewed: the
+publish workflow refuses a release before (and so does Klondike, without a
+release).
+"""
+import json
+import re
+import sys
+from os import listdir
+from os.path import dirname, isdir, join
+
+import yaml
+
+ROOT = dirname(dirname(__file__))
+LOCALE = join(ROOT, "locale")
+PATH = join(ROOT, "review.json")
+ABOUT_TEXT = ("Every text the Religion Teacher says or shows, and who has reviewed it: a scholar of religion "
+              "and someone from each religion or worldview the text is about. A text is reviewed when every "
+              "one of them has a name and a date. The skill goes in the Emkay store only when every text in "
+              "every language is reviewed (tools/review.py).")
+
+with open(join(ROOT, "table.yaml"), encoding="utf-8") as _f:
+    _T = yaml.safe_load(_f)
+RELIGIONS = _T["religions"]
+#: id -> the religions it belongs to
+OWNER = {r: {r} for r in RELIGIONS}
+OWNER.update({p: {r} for r, p in _T["people"].items()})
+for table in ("building", "symbol", "scripture"):
+    OWNER.update({v: {r} for r, v in _T[table].items() if v})
+OWNER.update({f: {r} for r, fs in _T["festivals"].items() for f in fs})
+for story, s in _T["stories"].items():
+    OWNER[story] = set(s["in"])
+    OWNER.update({n: {r} for r, n in s.get("name", {}).items()})
+
+
+def _words(lang: str, name: str) -> list:
+    path = join(LOCALE, lang, name)
+    try:
+        with open(path, encoding="utf-8") as f:
+            return [ln.strip().lower() for ln in f if ln.strip() and not ln.startswith("#")]
+    except FileNotFoundError:
+        return []
+
+
+def about(lang: str, name: str) -> list:
+    """The religions and worldviews a text is about."""
+    found = set()
+    stem = name.rsplit(".", 1)[0]
+    for i in OWNER:
+        if re.search(rf"(^|_){re.escape(i)}($|_)", stem):
+            found |= OWNER[i]
+    text = " " + " ".join(_words(lang, name)) + " "
+    text = re.sub(r"[^\w\s]", " ", text)
+    for i, owners in OWNER.items():
+        # what the religion, its people and its things are called and heard as
+        # (not name_<id>.dialog: "om" is also a Danish word – its .voc is careful)
+        for phrase in _words(lang, f"name_{i}.voc") + _words(lang, f"people_{i}.dialog") + \
+                _words(lang, f"in_{i}.dialog"):
+            phrase = " ".join(re.sub(r"[^\w\s]", " ", phrase).split())
+            if phrase and re.search(rf"\b{re.escape(phrase)}\b", text):
+                found |= owners
+    return [r for r in RELIGIONS if r in found]
+
+
+def _empty():
+    return {"by": None, "date": None}
+
+
+def build(old: dict) -> dict:
+    """review.json as it should be, keeping every review already given."""
+    out = {"_about": ABOUT_TEXT}
+    for lang in sorted(d for d in listdir(LOCALE) if isdir(join(LOCALE, d))):
+        files = {}
+        for name in sorted(listdir(join(LOCALE, lang))):
+            was = (old.get(lang) or {}).get(name) or {}
+            topics = about(lang, name)
+            files[name] = {"about": topics,
+                           "scholar": was.get("scholar") or _empty(),
+                           "community": {r: (was.get("community") or {}).get(r) or _empty() for r in topics}}
+        out[lang] = files
+    return out
+
+
+def reviewed(state: dict) -> bool:
+    people = [state["scholar"]] + [state["community"][r] for r in state["about"]]
+    return all(p.get("by") and p.get("date") for p in people)
+
+
+def left(review: dict) -> list:
+    """The texts not reviewed yet: ["da-DK/step_why_pesach.dialog", …]."""
+    return [f"{lang}/{name}" for lang, files in review.items() if not lang.startswith("_")
+            for name, state in files.items() if not reviewed(state)]
+
+
+def load() -> dict:
+    try:
+        with open(PATH, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {}
+
+
+if __name__ == "__main__":
+    old = load()
+    new = build(old)
+    if "--check" in sys.argv:
+        sys.exit(0 if new == old else "review.json is out of date: run python tools/review.py")
+    with open(PATH, "w", encoding="utf-8") as f:
+        json.dump(new, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"{len(left(new))} texts not reviewed yet")

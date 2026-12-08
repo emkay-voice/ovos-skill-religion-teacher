@@ -1,0 +1,156 @@
+# <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Religion Teacher
+
+> **Concept** – an idea being tried out: built, but not yet used day to day.
+> It may change a lot, or be dropped. Not in the Emkay store yet.
+
+> **Not reviewed** – none of the texts have been read through by scholars of
+> religion or by people from the religions and worldviews themselves yet.
+> Until they have, this teacher is for trying out only, and it doesn't go in
+> the Emkay store. See [Review](#review).
+
+Religions and worldviews, side by side, by voice – for children. No religion
+is put at the centre and none is ranked: it is a religion lesson where every
+religion and worldview is treated the same way, and one is always compared
+with the others – what is in common, and what is different? Made for
+[Emkay](https://github.com/emkay-voice/emkay), works on any
+[OpenVoiceOS](https://openvoiceos.org).
+
+This is milestone 1 of the plan in the Emkay project: the comparison table
+and **level 1, "festivals and stories"** (about 6–9 years), for **Judaism,
+Christianity, Islam, Hinduism, Buddhism and humanism**, in Danish and
+English. Levels 2–4 (what people believe, religion in the world, and for
+grown-ups), the calendar ("when is Ramadan this year?") and the other
+religions and worldviews come later.
+
+It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
+the shared library behind Emkay's teachers: I show you, we do one together,
+you practise.
+
+[![Build](https://github.com/emkay-voice/ovos-skill-religion-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-religion-teacher/actions/workflows/publish.yml)
+
+## Examples
+
+- "Teach me about religions" – the first topic of the child's level not gone through yet
+- "Teach me about festivals", "teach me about symbols", "teach me about buildings", "teach me about stories"
+- "Teach me about in common or different"
+- "Lær mig om religioner", "lær mig om fester", "lær mig om fælles eller forskelligt"
+- "What is Diwali?", "what is a synagogue?", "who was Noah?" – asked of the whole assistant
+- "Which religion is the right one?" – see [The rules](#the-rules)
+- "Show me all the examples from the religion teacher" – every topic with one example
+- "What have we gone through in religion?"
+- "It's Sofie's turn"
+- During a lesson: "hint", "say it again", "I don't know", "stop"
+
+## The comparison table
+
+The heart of the teacher is [table.yaml](table.yaml): religion × property.
+Every problem is made from it – nothing is written per problem.
+
+| | Building | Symbol | Festivals | Holy scriptures |
+|---|---|---|---|---|
+| Judaism | synagogue | Star of David | Hanukkah, Pesach | Tanakh |
+| Christianity | church | cross | Christmas, Easter | the Bible |
+| Islam | mosque | crescent and star | Eid al-Fitr, Eid al-Adha | the Quran |
+| Hinduism | mandir | Om | Diwali, Holi | the Vedas |
+| Buddhism | Buddhist temple | dharma wheel | Vesak, Asalha Puja | the Tipitaka |
+| Humanism | – | the happy human | naming ceremony, humanist confirmation | – |
+
+And the same story in three religions: Noah (Nuh), Abraham (Ibrahim) and
+Moses (Musa) – in Genesis and Exodus, in the Jewish Tanakh and the Christian
+Bible, and in the Quran.
+
+## Level 1: festivals and stories
+
+| Topic | What is asked |
+|---|---|
+| Festivals | Where does Pesach belong? One from each religion and worldview first, then all twelve |
+| Symbols | Whose sign is this? The symbol is drawn on the screen |
+| Buildings | Who gathers here? And who has no holy building? |
+| Stories | The story of Noah is told in Judaism and Christianity – where else? What is Abraham called in Islam? |
+| In common or different | Judaism and Islam – and the story of Noah: in common or different? |
+
+The three choices are drawn at random from the table, so no religion comes
+first more often than another. Whatever the answer – right or wrong – the
+teacher then says it side by side: what the festival is and how others do
+it, or what is in common *and* what is different.
+
+## The rules
+
+From the plan, and held by the tests where a test can hold them:
+
+- **Describing, never preaching.** "Christians believe that …", "in Islam
+  …", "many Buddhists …" – never that something *is* true or false.
+- **No favourite.** The same room, the same warmth and the same kind of
+  example for every religion and worldview: two festivals each, one symbol,
+  one building (or none), drawn the same size in the same style.
+- **Always side by side** – what is in common and what is different.
+- **"Many" and "some", never "all"** Muslims, Christians, Jews … A test
+  checks every text.
+- **No pictures of prophets or holy figures**, where a tradition avoids
+  them, and no photos of people at all – only our own simple drawings of
+  symbols and buildings.
+- **Holy texts are referred to, not quoted** (book, chapter, sura). If a
+  quotation is ever added, it will be from a translation without copyright,
+  and say which one.
+- **Never asks about the child's own faith, and keeps nothing about it.**
+  Only which topics have been gone through is kept – never an answer, a
+  score or a mistake. A test checks both.
+- **"Which religion is the right one?"** – the teacher doesn't choose:
+  people believe different things, and it is a good question to talk about
+  with your family and others you trust. Then it offers to tell what
+  religions and worldviews have in common, and what is different.
+
+## Questions to the assistant
+
+"Hvad er diwali?", "hvad er en synagoge?", "hvem var Noa?", "what is Eid
+al-Adha?" – asked of the whole assistant, the teacher answers through OVOS'
+common query with the same lines the lessons say (so they are reviewed
+once), side by side, then "shall we learn more?". Parents can switch the
+answers off ("Answer questions").
+
+## The screen
+
+What is said is written on the screen as it is said (teacher-core's board).
+Under it: the choices as tiles side by side, each with its symbol; the symbol
+or building asked about; and for "in common or different?" two circles that
+overlap, where the overlap lights up for "in common". A small line at the
+bottom says the texts are not reviewed yet.
+
+## Review
+
+Every text is in [review.json](review.json). A text about a religion or
+worldview counts as reviewed when a scholar of religion *and* someone from
+each religion it is about have read it – a text comparing Hanukkah with
+Diwali needs someone Jewish and someone Hindu. [tools/review.py](tools/review.py)
+works out what each text is about and keeps the reviews already given.
+Releases are blocked until every text in every language is reviewed – the
+workflow's `reviewed` job – so the skill reaches neither PyPI nor the Emkay
+store before that. I'd like to ask a university's study of religion and the
+religious communities and humanist organisations themselves to read them
+through, so each can recognise itself.
+
+`python tools/transcript.py da-DK "fester" "Sofie" "1. klasse" "jødedom" …`
+prints a whole lesson as it is said, for reading it through
+(`--boards DIR` also writes the screens as pictures).
+
+## When a child tells something serious
+
+The lessons never ask about the child's own life. If a child tells something
+serious anyway, teacher-core's shared safety layer takes over
+([docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md)),
+as in every teacher.
+
+## Languages
+
+Danish and English first; the rest come once the texts are reviewed, through
+OVOS Localize like every other skill.
+
+## Category
+**Education**
+
+## Tags
+#education #teacher #kids #religion #worldviews
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.

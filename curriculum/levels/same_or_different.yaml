@@ -1,0 +1,7 @@
+# same_or_different: two religions and one topic – in common or different?
+- id: basic
+  grade: g2
+  params: {topics: [festivals, building, symbol, story_noah, story_abraham, story_moses]}
+- id: all
+  grade: g3
+  params: {topics: [festivals, building, symbol, scripture, story_noah, story_abraham, story_moses]}

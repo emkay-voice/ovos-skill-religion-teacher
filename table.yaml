@@ -1,0 +1,60 @@
+# The comparison table: religion (or worldview) × property.
+#
+# This is the heart of the Religion Teacher. The level 1 problems are made
+# from it: "where does pesach belong?", "who gathers in a mosque?", "judaism
+# and islam – and the story of Noah: in common or different?".
+#
+# Only ids here; what they are called and what is said about them is in
+# locale/<lang>/ (name_<id>, why_<id>, side_<id> …).
+#
+# The order of `religions` is the plan's order of listing and nothing more –
+# never a ranking. Every religion and worldview gets the same room: one
+# building (or none), one symbol, two festivals or celebrations, one holy
+# scripture (or none). tests/test_religion.py holds the table to that.
+#
+# None of this is reviewed yet by scholars of religion or by people from the
+# religions themselves (review.json).
+
+religions: [judaism, christianity, islam, hinduism, buddhism, humanism]
+
+# what the people are called: "many Jews …" (people_<religion> in locale/)
+people: {judaism: jews, christianity: christians, islam: muslims, hinduism: hindus,
+         buddhism: buddhists, humanism: humanists}
+
+# the building where many meet; humanism has no holy building
+building: {judaism: synagogue, christianity: church, islam: mosque, hinduism: mandir,
+           buddhism: vihara, humanism: null}
+
+# a symbol many know them by – drawn on the board (board.py), never a person
+symbol: {judaism: star_of_david, christianity: cross, islam: crescent_star, hinduism: om,
+         buddhism: dharma_wheel, humanism: happy_human}
+
+# holy scriptures; humanism has none
+scripture: {judaism: tanakh, christianity: bible, islam: quran, hinduism: vedas,
+            buddhism: tipitaka, humanism: null}
+
+# two festivals or celebrations each
+festivals:
+  judaism: [hanukkah, pesach]
+  christianity: [christmas, easter]
+  islam: [eid_al_fitr, eid_al_adha]
+  hinduism: [diwali, holi]
+  buddhism: [vesak, asalha_puja]
+  humanism: [naming_ceremony, humanist_confirmation]
+
+# the same story in three religions. `in`: where it is told; `name`: what the
+# person is called there when it isn't the same; `where`: the book it is in.
+# Holy texts are only referred to here (book, chapter, sura) – never quoted.
+stories:
+  noah:
+    in: [judaism, christianity, islam]
+    name: {islam: nuh}
+    where: {judaism: genesis, christianity: genesis, islam: quran_nuh}
+  abraham:
+    in: [judaism, christianity, islam]
+    name: {islam: ibrahim}
+    where: {judaism: genesis, christianity: genesis, islam: quran_ibrahim}
+  moses:
+    in: [judaism, christianity, islam]
+    name: {islam: musa}
+    where: {judaism: exodus, christianity: exodus, islam: quran_musa}

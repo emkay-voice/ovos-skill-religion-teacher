@@ -1,0 +1,4 @@
+# buildings: who gathers where – and who has no holy building.
+- id: all
+  grade: g1
+  params: {religions: [judaism, christianity, islam, hinduism, buddhism, humanism]}

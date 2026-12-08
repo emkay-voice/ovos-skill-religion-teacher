@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-religion-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-religion-teacher",
+ "package_name": "ovos-skill-religion-teacher",
+ "pip_spec": "ovos-skill-religion-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Religion Teacher",
+ "description": "Religions and worldviews side by side, for children – festivals, the same story in three religions, symbols and buildings. Describing, never preaching. The texts are not yet reviewed by scholars of religion and representatives.",
+ "examples": [
+  "Teach me about religions",
+  "Teach me about festivals",
+  "Teach me about in common or different",
+  "What is Diwali?",
+  "Who was Noah?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "religion"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png"
+}

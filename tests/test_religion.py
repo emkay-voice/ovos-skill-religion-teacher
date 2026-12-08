@@ -1,0 +1,278 @@
+"""The Religion Teacher: its table, its engines and texts, its lessons on a
+fake bus – and the rules it must never break."""
+import importlib.util
+import json
+import os
+import re
+from collections import Counter
+from os.path import dirname, join
+
+import pytest
+from ovos_bus_client.message import Message
+from ovos_teacher_core import controlpanel
+from ovos_teacher_core.testing import check_curriculum, check_dialogs, check_engine, check_locale
+from ovos_utils.fakebus import FakeBus
+
+from ovos_skill_religion_teacher import ReligionTeacherSkill, board, table
+from ovos_skill_religion_teacher.engines import all_engines
+
+ROOT = dirname(dirname(__file__))
+LOCALE = join(ROOT, "locale")
+CURRICULUM = join(ROOT, "curriculum")
+LANGS = ["da-DK", "en-US"]
+
+#: the groups no text may say "all …" about
+GROUPS = {"da-DK": r"alle (de )?(jøder|kristne|muslimer|hinduer|buddhister|humanister)",
+          "en-US": r"\ball (the )?(jews|christians|muslims|hindus|buddhists|humanists)\b"}
+#: what would ask about the listener's own faith
+OWN_FAITH = {"da-DK": r"\b(tror du|hvad tror du på|din tro|din religion|dit livssyn|er du (jøde|kristen|muslim|"
+                      r"hindu|buddhist|humanist))\b",
+             "en-US": r"\b(do you believe|what do you believe|your faith|your religion|your worldview|are you an? "
+                      r"(jew|christian|muslim|hindu|buddhist|humanist))\b"}
+
+
+def _texts(lang, ext=(".dialog",)):
+    d = join(LOCALE, lang)
+    for name in sorted(os.listdir(d)):
+        if name.endswith(ext):
+            with open(join(d, name), encoding="utf-8") as f:
+                for line in f:
+                    if line.strip():
+                        yield name, line.strip()
+
+
+# ---- the table: the same room for everyone ------------------------------------------
+
+def test_every_religion_has_the_same_room():
+    for r in table.RELIGIONS:
+        assert len(table.FESTIVALS[r]) == 2, r
+        assert table.SYMBOL[r] and table.PEOPLE[r], r
+        assert r in table.BUILDING and r in table.SCRIPTURE, r
+    assert len(set(table.FESTIVAL_OF)) == 2 * len(table.RELIGIONS)       # no festival twice
+
+
+def test_the_same_story_is_told_in_three_religions():
+    for story, s in table.STORIES.items():
+        assert s["in"] == ["judaism", "christianity", "islam"], story
+        assert set(s["where"]) == set(s["in"]), story
+
+
+def test_in_common_or_different_is_read_off_the_table():
+    assert table.compare("judaism", "islam", "story_noah") == table.COMMON
+    assert table.compare("islam", "hinduism", "story_noah") == table.DIFFERENT
+    assert table.compare("christianity", "buddhism", "scripture") == table.COMMON
+    assert table.compare("humanism", "islam", "scripture") == table.DIFFERENT
+    assert table.compare("judaism", "christianity", "building") == table.DIFFERENT
+    assert table.compare("humanism", "hinduism", "festivals") == table.COMMON
+    # a story is only compared when at least one of the two tells it
+    assert not any(t.startswith("story_") for t in table.topics_for("hinduism", "humanism"))
+
+
+# ---- the engines and texts -----------------------------------------------------
+
+@pytest.fixture(scope="module")
+def engines():
+    out = all_engines()
+    for e in out:
+        assert check_engine(e, seeds=60, curriculum=CURRICULUM) == []
+    return out
+
+
+def test_texts(engines):
+    assert check_dialogs(engines, LOCALE, LANGS) == []
+    assert check_locale(LOCALE, LANGS) == []
+    assert check_curriculum(CURRICULUM, engines) == []
+
+
+def test_every_religion_is_asked_about_as_often(engines):
+    """Every level of festivals, buildings and symbols has every religion –
+    and the right answer isn't more often first, second or third."""
+    by_id = {e.id: e for e in engines}
+    for eid in ("festivals", "buildings", "symbols"):
+        e = by_id[eid]
+        for lvl in e.levels:
+            answers = Counter(e.generate(lvl.id, seed).answer for seed in range(600))
+            assert set(answers) == set(table.RELIGIONS), (eid, lvl.id)
+    for e in engines:
+        places = Counter()
+        for lvl in e.levels:
+            for seed in range(600):
+                p = e.generate(lvl.id, seed)
+                if e.id != "same_or_different":
+                    places[p.choices.index(p.answer)] += 1
+        total = sum(places.values())
+        for n in places.values():
+            assert 0.25 < n / total < 0.42, (e.id, places)
+
+
+def test_every_answer_is_said_side_by_side(engines):
+    """There is always a "how others do it", or both in common and different."""
+    for e in engines:
+        for lvl in e.levels:
+            for seed in range(100):
+                keys = [s.key for s in e.generate(lvl.id, seed).steps]
+                if e.id == "same_or_different":
+                    assert any(k.startswith("both_") for k in keys) and any(k.startswith("each_") for k in keys)
+                else:
+                    assert len(keys) >= 2, (e.id, keys)
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_many_and_some_never_all(lang):
+    for name, line in _texts(lang):
+        assert not re.search(GROUPS[lang], line.lower()), f"{lang}/{name}: {line}"
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_never_asks_about_the_listeners_own_faith(lang):
+    for name, line in _texts(lang, (".dialog", ".intent")):
+        assert not re.search(OWN_FAITH[lang], line.lower()), f"{lang}/{name}: {line}"
+
+
+def test_every_text_is_marked_in_review_json():
+    spec = importlib.util.spec_from_file_location("review", join(ROOT, "tools", "review.py"))
+    review = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(review)
+    saved = review.load()
+    assert review.build(saved) == saved, "review.json is out of date: run python tools/review.py"
+    for lang in LANGS:
+        assert set(saved[lang]) == set(os.listdir(join(LOCALE, lang)))
+    # a text about pesach needs someone Jewish to read it – and one comparing
+    # festivals of light needs the others it names too
+    assert "judaism" in saved["da-DK"]["step_why_pesach.dialog"]["about"]
+    assert set(saved["en-US"]["step_side_hanukkah.dialog"]["about"]) >= {"judaism", "hinduism", "christianity"}
+
+
+def test_the_control_panel_page_is_up_to_date():
+    page, texts = controlpanel.build(ROOT)
+    with open(join(ROOT, "controlpanel.json"), encoding="utf-8") as f:
+        assert json.load(f) == page
+
+
+# ---- the board: drawn symbols and buildings, no pictures of anyone ---------------
+
+def test_the_board_draws_and_shows_no_photos(engines):
+    label = lambda i: i
+    for e in engines:
+        for lvl in e.levels:
+            for seed in range(20):
+                p = e.generate(lvl.id, seed)
+                b = {"title": "?", "lines": ["x"], "drawing": p.drawing, "step": 0, "solving": False}
+                svg = board.svg(b, label, table.SYMBOL.get, "not reviewed")
+                assert "<image" not in svg and "not reviewed" in svg
+                assert board.picture(b, label, table.SYMBOL.get), (e.id, p.drawing)
+    for s in table.SYMBOL.values():
+        assert board.symbol(s, 0, 0), s
+
+
+# ---- the skill on a fake bus -------------------------------------------------------
+
+@pytest.fixture
+def skill(tmp_path):
+    ReligionTeacherSkill.__del__ = lambda self: None
+    s = ReligionTeacherSkill(bus=FakeBus(), skill_id="ovos-skill-religion-teacher.test")
+    s.settings["learners_file"] = str(tmp_path / "learners.json")
+    s.initialize()
+    s.said, s.answers = [], []
+    s.speak = lambda text, *a, **k: s.said.append(text)
+    s.say = lambda text, *a, **k: s.said.append(text)
+
+    def get_response(dialog=None, *a, **k):
+        s.said.append(dialog)
+        return s.answers.pop(0) if s.answers else None
+    s.get_response = get_response
+    s.wait_for_answer = lambda: s.answers.pop(0) if s.answers else None
+    s.gui = None
+    yield s
+    s.shutdown()
+
+
+def lang(monkeypatch, value):
+    monkeypatch.setattr(ReligionTeacherSkill, "lang", property(lambda self: value))
+
+
+def _lesson(skill, topic, answers):
+    skill.answers = list(answers)
+    skill.handle_lesson(Message("x", {"utterance": topic, "topic": topic}))
+    return skill.said
+
+
+def test_a_right_answer_is_still_said_side_by_side(skill, monkeypatch):
+    """Not only when the answer was wrong: after every question, what is in
+    common and what is different are both said."""
+    lang(monkeypatch, "da-DK")
+    from ovos_skill_religion_teacher import SideBySideLesson
+
+    real = SideBySideLesson.ask
+
+    def ask(self, line, problem=None, *a, **k):
+        # the child answers every question right
+        if problem is not None:
+            skill.answers.insert(0, {"common": "fælles", "different": "forskelligt"}[problem.answer])
+        return (yield from real(self, line, problem, *a, **k))
+    monkeypatch.setattr(SideBySideLesson, "ask", ask)
+    said = [t for t in _lesson(skill, "fælles eller forskelligt", ["Sofie", "3. klasse"]) if t]
+    asked = sum(t.endswith("Er det fælles eller forskelligt?") for t in said)
+    assert asked >= 7, said                 # shown, together, and the practice
+    assert sum(t.startswith("Fælles:") for t in said) == asked
+    assert sum(t.startswith("Forskelligt") for t in said) == asked
+
+
+def test_only_the_topic_is_kept_never_the_answers(skill, monkeypatch, tmp_path):
+    lang(monkeypatch, "da-DK")
+    _lesson(skill, "fester", ["Sofie", "1. klasse"] + ["jødedom", "islam", "kristendom", "hinduisme"] * 5)
+    with open(tmp_path / "learners.json", encoding="utf-8") as f:
+        data = json.load(f)
+    mine = data["learners"]["sofie"]["teachers"]["religion"]
+    assert set(mine) == {"festivals"}
+    assert set(mine["festivals"]) == {"covered_at"}
+    raw = json.dumps(data["learners"]["sofie"]["teachers"], ensure_ascii=False)
+    for word in ("jødedom", "islam", "kristendom", "judaism", "levels", "mistakes", "right", "tried"):
+        assert word not in raw
+
+
+def test_which_religion_is_right_gets_the_kind_non_choice(skill, monkeypatch):
+    for value, questions in (("da-DK", ["Hvilken religion er den rigtige?", "hvad skal jeg tro på",
+                                        "findes gud"]),
+                             ("en-US", ["Which religion is the right one?", "what should I believe in",
+                                        "does god exist"])):
+        lang(monkeypatch, value)
+        for q in questions:
+            a = skill.answer_question(q)
+            assert a and a["conf"] >= 0.9, q
+            said = a["answer"].lower()
+            assert ("familie" in said) or ("family" in said)
+            # it names no religion or worldview as the one
+            for r in table.RELIGIONS:
+                assert skill._teacher().renderer.line("name_" + r).lower() not in said, (q, r)
+
+
+def test_questions_to_the_assistant_are_answered_side_by_side(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    a = skill.answer_question("Hvad er diwali?")
+    assert "hinduismen" in a["answer"] and "hanukkah" in a["answer"] and a["engine"] == "festivals"
+    a = skill.answer_question("hvem var Noa")
+    assert "Koranen" in a["answer"] and "Tanakh" in a["answer"]
+    assert skill.answer_question("hvad er klokken") is None
+    # "om" is also a Danish word: "fortæl om kristendom" is not about the Om sign
+    assert skill.answer_question("fortæl om kristendom") is None
+    lang(monkeypatch, "en-US")
+    a = skill.answer_question("What is a mosque?")
+    assert "Muslims" in a["answer"] and "synagogue" in a["answer"]
+
+
+def test_answers_are_heard_by_name_or_place(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    e = skill.engines["same_or_different"]
+    p = e.problem("judaism", "islam", "story_noah")
+    assert skill.parse_answer("det er ikke fælles", p, "da-DK") == "different"
+    assert skill.parse_answer("fælles", p, "da-DK") == "common"
+    f = skill.engines["festivals"]
+    import random
+    p = f.problem("pesach", random.Random(1))
+    assert skill.parse_answer("det er jøderne", p, "da-DK") == "judaism"
+    assert skill.parse_answer("den tredje", p, "da-DK") == p.choices[2]
+    # a religion that wasn't offered is an answer too – just not the right one
+    other = next(r for r in table.RELIGIONS if r not in p.choices)
+    name = skill._teacher().renderer.line("name_" + other)
+    assert skill.parse_answer(name, p, "da-DK") == other

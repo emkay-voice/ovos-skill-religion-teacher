@@ -1,0 +1,8 @@
+# festivals: one from each religion and worldview first, then all twelve.
+- id: one_each
+  grade: k
+  params: {festivals: [hanukkah, christmas, eid_al_fitr, diwali, vesak, naming_ceremony]}
+- id: all
+  grade: g2
+  params: {festivals: [hanukkah, pesach, christmas, easter, eid_al_fitr, eid_al_adha, diwali, holi,
+                       vesak, asalha_puja, naming_ceremony, humanist_confirmation]}

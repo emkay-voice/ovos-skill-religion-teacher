@@ -1,0 +1,6806 @@
+{
+ "_about": "Every text the Religion Teacher says or shows, and who has reviewed it: a scholar of religion and someone from each religion or worldview the text is about. A text is reviewed when every one of them has a name and a date. The skill goes in the Emkay store only when every text in every language is reviewed (tools/review.py).",
+ "da-DK": {
+  "cmp_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_scripture.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_story_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "cmp_story_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "cmp_story_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "cmp_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "controlpanel.json": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism",
+    "buddhism",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "demo.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "explain.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "first.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "hint_compare.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "hint_not_it.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "in_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_christianity.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_islam.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_judaism.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "intro_buildings.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_stories.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "intro_symbols.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "lesson.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_abraham.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_asalha_puja.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_asalha_puja.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bible.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_buddhism.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_christianity.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_christianity.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_christmas.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_christmas.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_church.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_church.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_common.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_common.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_crescent_star.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_crescent_star.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_cross.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_cross.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_dharma_wheel.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_dharma_wheel.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_different.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_diwali.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_diwali.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_easter.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_easter.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_eid_al_adha.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_eid_al_adha.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_eid_al_fitr.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_eid_al_fitr.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_hanukkah.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_hanukkah.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_happy_human.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_happy_human.voc": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_hinduism.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_holi.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_holi.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_humanism.voc": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_humanist_confirmation.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_humanist_confirmation.voc": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_ibrahim.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_ibrahim.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_islam.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_islam.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_judaism.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_judaism.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mandir.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mandir.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_moses.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mosque.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mosque.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_musa.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_musa.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_naming_ceremony.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_naming_ceremony.voc": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_noah.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nuh.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nuh.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_om.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_om.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_pesach.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_pesach.voc": {
+   "about": [
+    "judaism",
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_quran.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_star_of_david.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_star_of_david.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_synagogue.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_synagogue.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_tanakh.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_tipitaka.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vedas.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vesak.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vesak.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vihara.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vihara.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "not_reviewed_mark.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "people_buddhists.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_christians.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_hindus.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_humanists.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_jews.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_muslims.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "progress.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "progress_covered.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "progress_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_festival.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_no_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_story_name.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "q_story_third.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_compare.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_learn.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_what.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_which_right.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_which_right.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "quick.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "quiz.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "second.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "skill.json": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_both_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_meet.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_scripture.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_story.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_diff_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_diff_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_diff_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_building_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_scripture.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_scripture_judaism_christianity.dialog": {
+   "about": [
+    "judaism",
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_scripture_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_story.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_story_islam_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_story_islam_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_story_islam_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_story_jc.dialog": {
+   "about": [
+    "judaism",
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_own_stories_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_own_stories_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_own_stories_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_asalha_puja.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_buildings.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism",
+    "buddhism",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_christmas.dialog": {
+   "about": [
+    "christianity",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_diwali.dialog": {
+   "about": [
+    "judaism",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_easter.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_eid_al_adha.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_eid_al_fitr.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_hanukkah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_holi.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_humanist_confirmation.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_naming_ceremony.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_pesach.dialog": {
+   "about": [
+    "judaism",
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_symbols.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "buddhism",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_vesak.dialog": {
+   "about": [
+    "christianity",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_story_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_story_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_story_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_where_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_where_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_where_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_asalha_puja.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_church.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_mandir.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_mosque.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_none_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_synagogue.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_vihara.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_christmas.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_diwali.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_easter.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_eid_al_adha.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_eid_al_fitr.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_hanukkah.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_holi.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_humanist_confirmation.dialog": {
+   "about": [
+    "christianity",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_naming_ceremony.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_pesach.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_crescent_star.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_cross.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_dharma_wheel.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_happy_human.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_om.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_star_of_david.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_vesak.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "subject.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "the_church.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_mandir.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_mosque.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_synagogue.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_vihara.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "third.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_buildings.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_buildings.voc": {
+   "about": [
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "topic_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_festivals.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_same_or_different.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_stories.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_stories.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "topic_symbols.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_symbols.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_festival.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_no_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_story_name.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "write_q_story_third.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  }
+ },
+ "en-US": {
+  "cmp_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_scripture.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_story_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "cmp_story_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "cmp_story_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "cmp_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "controlpanel.json": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism",
+    "buddhism",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "demo.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "explain.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "first.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "hint_compare.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "hint_not_it.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "in_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_christianity.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_islam.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_judaism.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "intro_buildings.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_stories.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "intro_symbols.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "lesson.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_abraham.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_asalha_puja.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_asalha_puja.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bible.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_buddhism.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_christianity.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_christianity.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_christmas.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_christmas.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_church.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_church.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_common.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_common.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_crescent_star.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_crescent_star.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_cross.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_cross.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_dharma_wheel.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_dharma_wheel.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_different.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_diwali.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_diwali.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_easter.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_easter.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_eid_al_adha.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_eid_al_adha.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_eid_al_fitr.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_eid_al_fitr.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_hanukkah.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_hanukkah.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_happy_human.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_happy_human.voc": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_hinduism.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_holi.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_holi.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_humanism.voc": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_humanist_confirmation.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_humanist_confirmation.voc": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_ibrahim.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_ibrahim.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_islam.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_islam.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_judaism.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_judaism.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mandir.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mandir.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_moses.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mosque.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mosque.voc": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_musa.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_musa.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_naming_ceremony.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_naming_ceremony.voc": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_noah.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nuh.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nuh.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_om.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_om.voc": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_pesach.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_pesach.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_quran.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_star_of_david.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_star_of_david.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_synagogue.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_synagogue.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_tanakh.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_tipitaka.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vedas.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vesak.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vesak.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vihara.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vihara.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "not_reviewed_mark.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "people_buddhists.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_christians.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_hindus.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_humanists.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_jews.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_muslims.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "progress.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "progress_covered.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "progress_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_festival.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_no_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_story_name.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "q_story_third.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_compare.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_learn.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_what.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_which_right.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_which_right.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "quick.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "quiz.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "second.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "skill.json": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_both_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_meet.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_scripture.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_story.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_diff_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_diff_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_diff_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_building_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_scripture.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_scripture_judaism_christianity.dialog": {
+   "about": [
+    "judaism",
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_scripture_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_story.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_story_islam_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_story_islam_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_story_islam_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_story_jc.dialog": {
+   "about": [
+    "judaism",
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_own_stories_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_own_stories_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_own_stories_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_asalha_puja.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_buildings.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism",
+    "buddhism",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_christmas.dialog": {
+   "about": [
+    "christianity",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_diwali.dialog": {
+   "about": [
+    "judaism",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_easter.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_eid_al_adha.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_eid_al_fitr.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_hanukkah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_holi.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_humanist_confirmation.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_naming_ceremony.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_pesach.dialog": {
+   "about": [
+    "judaism",
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_symbols.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "buddhism",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_vesak.dialog": {
+   "about": [
+    "christianity",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_story_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_story_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_story_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_where_abraham.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_where_moses.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_where_noah.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_asalha_puja.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_church.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_mandir.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_mosque.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_none_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_synagogue.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_vihara.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_christmas.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_diwali.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_easter.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_eid_al_adha.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_eid_al_fitr.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_hanukkah.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_holi.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_humanist_confirmation.dialog": {
+   "about": [
+    "christianity",
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_naming_ceremony.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_pesach.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_crescent_star.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_cross.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_dharma_wheel.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_happy_human.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_om.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_star_of_david.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_vesak.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "subject.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "the_church.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_mandir.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_mosque.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_synagogue.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_vihara.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "third.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_buildings.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_buildings.voc": {
+   "about": [
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "topic_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_festivals.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_same_or_different.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_stories.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_stories.voc": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "topic_symbols.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_symbols.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_festival.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_no_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_story_name.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "write_q_story_third.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  }
+ }
+}

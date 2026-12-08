@@ -1,0 +1,8 @@
+# stories: the same story in three religions – which is the third? Then also
+# what the person is called in islam.
+- id: third
+  grade: g1
+  params: {stories: [noah, abraham, moses], asks: [third]}
+- id: names
+  grade: g2
+  params: {stories: [noah, abraham, moses], asks: [third, name]}
