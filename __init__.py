@@ -49,18 +49,25 @@ from . import board, dates, table
 from .engines import all_engines
 
 #: the order the topics are gone through when nobody asks for one
-ORDER = ["festivals", "symbols", "buildings", "stories", "same_or_different"]
+ORDER = ["festivals", "symbols", "buildings", "stories", "same_or_different",
+         "gods", "scriptures", "founders", "fasting", "coming_of_age"]
 #: what a question to the assistant can be about, and the topic offered afterwards
 ABOUT = {**{f: "festivals" for f in table.FESTIVAL_OF},
          **{b: "buildings" for b in table.BUILDING_OF},
          **{s: "symbols" for s in table.SYMBOL_OF},
-         **{s: "stories" for s in table.STORIES}}
+         **{s: "stories" for s in table.STORIES},
+         **{b: "scriptures" for b in table.SCRIPTURE_OF},
+         **{p: "founders" for p in table.FOUNDERS},
+         **{f: "fasting" for f in table.FAST_OF if f != "fasting_days"},
+         **{r: "coming_of_age" for r in table.RITE_OF if r not in table.FESTIVAL_OF}}
 #: a confident answer: the teacher knows these well – but every text is unreviewed
 CONF_ABOUT, CONF_NO_CHOICE = 0.85, 0.95
 #: data fields that hold a date ("2026-12-05"), said "5. december"
 DATE_FIELDS = ("date", "eve", "other")
 #: what "when is …?" can be asked about: the festivals with a date, and Ramadan
-WHEN = list(table.FESTIVAL_OF) + ["ramadan"]
+WHEN = list(table.FESTIVAL_OF) + ["ramadan", "yom_kippur", "lent", "nineteen_day_fast"]
+#: which religion a festival or fast in the calendar belongs to
+CALENDAR_OF = {**table.FESTIVAL_OF, **table.FAST_OF}
 #: ordinal words for "the first one", "the second", "the third"
 ORDINALS = ("first", "second", "third")
 
@@ -189,7 +196,8 @@ class ReligionTeacherSkill(TeacherSkill):
         if field in DATE_FIELDS and re.fullmatch(r"\d{4}-\d\d-\d\d", value):
             d = datetime.date.fromisoformat(value)
             return words.line("date", {"day": d.day, "month": words.line(f"month_{d.month}")})
-        for prefix, key in (("people", "people_"), ("in_", "in_"), ("topic", "cmp_"), ("building_", "the_")):
+        for prefix, key in (("people", "people_"), ("in_", "in_"), ("topic", "cmp_"), ("building_", "the_"),
+                            ("view_", "god_view_"), ("rule_", "rule_")):
             if field.startswith(prefix) and words.has(key + value):
                 return words.line(key + value)
         if words.has("name_" + value):
@@ -227,6 +235,8 @@ class ReligionTeacherSkill(TeacherSkill):
         offered = list(problem.choices)
         if set(offered) <= set(table.RELIGIONS):
             offered = table.RELIGIONS
+        elif set(offered) <= set(table.GOD_ANSWERS):
+            offered = table.GOD_ANSWERS
         found = []
         for choice in offered:
             for at, size in self._found(said, "name_" + choice, lang):
@@ -312,9 +322,24 @@ class ReligionTeacherSkill(TeacherSkill):
         if self._found(said, "qa_which_right", lang):
             return {"answer": r.line("qa_which_right"), "conf": CONF_NO_CHOICE,
                     "offer": "qa_offer_compare", "offer_data": {}, "engine": "same_or_different"}
+        if self._found(said, "qa_you_believe", lang):
+            # the assistant's own faith: it has none – it tells what people believe
+            return {"answer": r.line("qa_you_believe"), "conf": CONF_NO_CHOICE,
+                    "offer": "qa_offer_compare", "offer_data": {}, "engine": "gods"}
         found = self.when_question(said, lang, r)
         if found:
             return found
+        if self._found(said, "qa_believe", lang):
+            best, size = None, 0
+            for rel in table.RELIGIONS + table.POSITIONS:
+                for _, n in self._found(said, "name_" + rel, lang):
+                    if n > size:
+                        best, size = rel, n
+            if best:
+                data = {"religion": best, "people": table.PEOPLE[best]}
+                return {"answer": " ".join([r.line("step_why_god_" + best, data), r.line("step_side_gods", data)]),
+                        "conf": CONF_ABOUT, "offer": "qa_offer_learn",
+                        "offer_data": {"topic": r.line("topic_gods")}, "engine": "gods"}
         if not self._found(said, "qa_what", lang):
             return None
         best, size = None, 0
@@ -342,6 +367,11 @@ class ReligionTeacherSkill(TeacherSkill):
         if item in table.SYMBOL_OF:
             data = {"symbol": item, "answer": table.SYMBOL_OF[item]}
             return [r.line("step_why_symbol_" + item, data), r.line("step_side_symbols", data)]
+        for kind, of in (("book", table.SCRIPTURE_OF), ("founder", table.FOUNDERS), ("fast", table.FAST_OF),
+                         ("rite", table.RITE_OF)):
+            if item in of:
+                data = {kind: item, "answer": of[item], "people": table.PEOPLE[of[item]]}
+                return [r.line(f"step_why_{kind}_{item}", data), r.line(f"step_side_{kind}s", data)]
         data = {"story": item}
         return [r.line("step_story_" + item, data), r.line("step_where_" + item, data)]
 
@@ -439,8 +469,9 @@ class ReligionTeacherSkill(TeacherSkill):
             if w.festival == "easter" and w.other == w.day:
                 key = "when_easter_same"
             return r.line(key, data)
-        return r.line({"hebrew": "when_hebrew", "islamic": "when_islamic", "moon": "when_moon"}
-                      .get(w.method, "when_exact"), data)
+        return r.line({"hebrew": "when_hebrew", "islamic": "when_islamic", "moon": "when_moon",
+                       "sun": "when_sun", "solstice": "when_solstice", "vaisakhi": "when_vaisakhi",
+                       "lent": "when_lent"}.get(w.method, "when_exact"), data)
 
     def month_line(self, year: int, month: int, r, but=None) -> str:
         """The festivals in a month, side by side: "I december 2026: hanukkah fra
@@ -463,9 +494,10 @@ class ReligionTeacherSkill(TeacherSkill):
         r = self._teacher().renderer
         today = datetime.date.today()
         year = self._year_in(_norm(message.data.get("utterance", "")), self.lang) or today.year
-        found = [w for w in dates.in_year(year) if w.day]
+        # the festivals – the fasts are asked about, but would crowd the year
+        found = [w for w in dates.in_year(year) if w.day and w.festival in table.FESTIVAL_OF]
         months = [r.line(f"month_{n}") for n in range(1, 13)]
-        marks = [{"month": w.day.month, "religion": table.FESTIVAL_OF.get(w.festival, "islam"),
+        marks = [{"month": w.day.month, "religion": CALENDAR_OF.get(w.festival, "islam"),
                   "label": r.line("name_" + w.festival)} for w in found]
         undated = [w for w in dates.in_year(year) if not w.day]
         drawing = {"scene": "year", "months": months, "marks": marks,

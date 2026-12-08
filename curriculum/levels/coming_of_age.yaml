@@ -1,0 +1,6 @@
+# coming_of_age: when a young person becomes an adult in the faith.
+- id: all
+  grade: g6
+  params: {items: [bar_bat_mitzvah, confirmation, amrit_sanchar, upanayana, shinbyu, seijin_shiki,
+                   humanist_confirmation],
+           religions: [judaism, christianity, islam, hinduism, buddhism, sikhism, shinto, humanism, bahai]}

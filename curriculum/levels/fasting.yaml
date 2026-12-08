@@ -1,0 +1,5 @@
+# fasting: which fast belongs where.
+- id: all
+  grade: g5
+  params: {items: [yom_kippur, lent, ramadan, nineteen_day_fast, uposatha],
+           religions: [judaism, christianity, islam, bahai, buddhism, hinduism, sikhism]}

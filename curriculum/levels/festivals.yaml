@@ -6,3 +6,9 @@
   grade: g2
   params: {festivals: [hanukkah, pesach, christmas, easter, eid_al_fitr, eid_al_adha, diwali, holi,
                        vesak, asalha_puja, naming_ceremony, humanist_confirmation]}
+- id: more
+  grade: g4
+  params: {festivals: [hanukkah, pesach, christmas, easter, eid_al_fitr, eid_al_adha, diwali, holi,
+                       vesak, asalha_puja, naming_ceremony, humanist_confirmation, vaisakhi,
+                       bandi_chhor_divas, naw_ruz, ridvan, chinese_new_year, qingming, shogatsu,
+                       shichi_go_san, midwinter_blot, midsummer_blot]}

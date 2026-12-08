@@ -1,0 +1,9 @@
+# scriptures: whose holy scripture is it? The first six first, then all.
+- id: first
+  grade: g4
+  params: {items: [tanakh, bible, quran, vedas, tipitaka],
+           religions: [judaism, christianity, islam, hinduism, buddhism, humanism]}
+- id: all
+  grade: g5
+  params: {items: [tanakh, bible, quran, vedas, tipitaka, guru_granth_sahib, bahai_writings, tao_te_ching],
+           religions: [judaism, christianity, islam, hinduism, buddhism, humanism, sikhism, bahai, chinese, shinto]}

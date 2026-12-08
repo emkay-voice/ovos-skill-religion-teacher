@@ -1,8 +1,9 @@
 # Level 1, "festivals and stories" (about 6–9 years), on the shared grade
-# ladder from k to g3. Our own reading of what a religion lesson for this age
+# ladder from k to g3, for the first six; level 2, "what do people believe?"
+# (about 10–13), from g4 to g7, with every religion and worldview. Our own reading of what a religion lesson for this age
 # can cover, side by side – not a country's curriculum, and not the Danish
 # school subject kristendomskundskab, which has Christianity at its centre.
-# Levels 2–4 come later (claude/religion-teacher-plan.md).
+# Levels 3 and 4 come later (claude/religion-teacher-plan.md).
 k:
   - goal: festivals_one_each
     practise: [festivals/one_each]
@@ -23,3 +24,31 @@ g2:
 g3:
   - goal: same_or_different_more
     practise: [same_or_different/all]
+g4:
+  - goal: festivals_more
+    practise: [festivals/more]
+  - goal: symbols_more
+    practise: [symbols/more]
+  - goal: buildings_more
+    practise: [buildings/more]
+  - goal: gods
+    practise: [gods/basic]
+  - goal: scriptures
+    practise: [scriptures/first]
+g5:
+  - goal: gods_more
+    practise: [gods/all]
+  - goal: scriptures_more
+    practise: [scriptures/all]
+  - goal: founders
+    practise: [founders/all]
+  - goal: fasting
+    practise: [fasting/all]
+g6:
+  - goal: coming_of_age
+    practise: [coming_of_age/all]
+  - goal: same_or_different_level_2
+    practise: [same_or_different/more]
+g7:
+  - goal: beliefs_side_by_side
+    practise: [same_or_different/beliefs]

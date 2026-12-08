@@ -6,14 +6,15 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Religionslærer",
- "description": "Religioner og livssyn side om side for børn – fester, den samme fortælling i tre religioner, symboler og bygninger. Beskrivende, aldrig forkyndende. Teksterne er ikke gennemset af religionsforskere og repræsentanter endnu.",
+ "description": "Religioner og livssyn side om side for børn – fester, fortællinger, symboler og bygninger, hvad man tror, hellige skrifter, faste og kalenderen. Beskrivende, aldrig forkyndende. Teksterne er ikke gennemset af religionsforskere og repræsentanter endnu.",
  "examples": [
   "Lær mig om religioner",
   "Lær mig om fester",
   "Lær mig om fælles eller forskelligt",
   "Hvornår er ramadan i år?",
   "Hvad er diwali?",
-  "Hvem var Noa?"
+  "Hvem var Noa?",
+  "Hvad tror buddhister på?"
  ],
  "tags": [
   "emkay",

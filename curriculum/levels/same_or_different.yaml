@@ -5,3 +5,11 @@
 - id: all
   grade: g3
   params: {topics: [festivals, building, symbol, scripture, story_noah, story_abraham, story_moses]}
+- id: more
+  grade: g6
+  params: {topics: [festivals, building, symbol, scripture, god, fasting, golden_rule],
+           religions: [judaism, christianity, islam, hinduism, buddhism, humanism, sikhism, bahai, chinese, shinto, norse, indigenous, atheism, agnosticism]}
+- id: beliefs
+  grade: g7
+  params: {topics: [god, fasting, golden_rule, scripture],
+           religions: [judaism, christianity, islam, hinduism, buddhism, humanism, sikhism, bahai, chinese, shinto, norse, indigenous, atheism, agnosticism]}

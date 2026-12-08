@@ -2,3 +2,6 @@
 - id: all
   grade: k
   params: {religions: [judaism, christianity, islam, hinduism, buddhism, humanism]}
+- id: more
+  grade: g4
+  params: {religions: [judaism, christianity, islam, hinduism, buddhism, humanism, sikhism, bahai, chinese, shinto, norse, indigenous]}

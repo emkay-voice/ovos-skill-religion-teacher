@@ -44,11 +44,18 @@ def _texts(lang, ext=(".dialog",)):
 # ---- the table: the same room for everyone ------------------------------------------
 
 def test_every_religion_has_the_same_room():
+    """Two festivals, a symbol, a building (or none), scriptures (or none), and
+    an answer about God – for everyone. Indigenous religions are so many
+    peoples that no festival or sign could stand for them all; that is said,
+    not left out (why_building_none_indigenous, why_god_indigenous)."""
     for r in table.RELIGIONS:
-        assert len(table.FESTIVALS[r]) == 2, r
-        assert table.SYMBOL[r] and table.PEOPLE[r], r
-        assert r in table.BUILDING and r in table.SCRIPTURE, r
-    assert len(set(table.FESTIVAL_OF)) == 2 * len(table.RELIGIONS)       # no festival twice
+        assert r in table.BUILDING and r in table.SCRIPTURE and r in table.GOD and r in table.FAST, r
+        assert table.PEOPLE[r], r
+        if r != "indigenous":
+            assert len(table.FESTIVALS[r]) == 2 and table.SYMBOL[r], r
+    for r in table.POSITIONS:
+        assert table.GOD[r] in table.GOD_ANSWERS and table.PEOPLE[r], r
+    assert sum(len(f) for f in table.FESTIVALS.values()) == len(set(table.FESTIVAL_OF))   # no festival twice
 
 
 def test_the_same_story_is_told_in_three_religions():
@@ -92,13 +99,16 @@ def test_every_religion_is_asked_about_as_often(engines):
         e = by_id[eid]
         for lvl in e.levels:
             answers = Counter(e.generate(lvl.id, seed).answer for seed in range(600))
-            assert set(answers) == set(table.RELIGIONS), (eid, lvl.id)
+            expected = set(table.FIRST) if lvl.grade in ("k", "g1", "g2", "g3") else \
+                {r for r in table.RELIGIONS if eid == "buildings" or r != "indigenous"}
+            assert set(answers) == expected, (eid, lvl.id, set(answers) ^ expected)
     for e in engines:
         places = Counter()
         for lvl in e.levels:
             for seed in range(600):
                 p = e.generate(lvl.id, seed)
-                if e.id != "same_or_different":
+                # "in common or different" and "one God, many, none" are said in a fixed order
+                if e.id not in ("same_or_different", "gods"):
                     places[p.choices.index(p.answer)] += 1
         total = sum(places.values())
         for n in places.values():
@@ -162,7 +172,9 @@ def test_the_board_draws_and_shows_no_photos(engines):
                 assert "<image" not in svg and "not reviewed" in svg
                 assert board.picture(b, label, table.SYMBOL.get), (e.id, p.drawing)
     for s in table.SYMBOL.values():
-        assert board.symbol(s, 0, 0), s
+        assert not s or board.symbol(s, 0, 0), s
+    for b in table.BUILDING.values():
+        assert board.building(b, 0, 100), b
 
 
 # ---- the skill on a fake bus -------------------------------------------------------
@@ -243,7 +255,7 @@ def test_which_religion_is_right_gets_the_kind_non_choice(skill, monkeypatch):
             said = a["answer"].lower()
             assert ("familie" in said) or ("family" in said)
             # it names no religion or worldview as the one
-            for r in table.RELIGIONS:
+            for r in table.RELIGIONS + table.POSITIONS:
                 assert skill._teacher().renderer.line("name_" + r).lower() not in said, (q, r)
 
 
@@ -326,3 +338,53 @@ def test_the_calendar_shows_the_year(skill, monkeypatch):
     skill.handle_calendar(Message("x", {"utterance": "vis mig religionernes kalender for 2026"}))
     assert shown and "Fester i 2026" in shown[0] and "<image" not in shown[0]
     assert "2026" in " ".join(skill.said)
+
+
+# ---- level 2 (milestone 3) ---------------------------------------------------------
+
+def test_god_is_only_asked_where_the_answer_is_clear(engines):
+    gods = next(e for e in engines if e.id == "gods")
+    for lvl in gods.levels:
+        for r in lvl.params["religions"]:
+            assert table.GOD[r] in table.GOD_ANSWERS, r
+    for r in ("hinduism", "buddhism", "chinese", "indigenous"):
+        assert table.GOD[r] == "varies"
+
+
+def test_no_holy_building_is_never_two_choices(engines):
+    e = next(e for e in engines if e.id == "buildings")
+    for lvl in e.levels:
+        for seed in range(300):
+            p = e.generate(lvl.id, seed)
+            if p.question == "no_building":
+                assert sum(1 for c in p.choices if not table.BUILDING[c]) == 1, p.choices
+
+
+def test_the_assistant_has_no_faith_of_its_own(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    a = skill.answer_question("tror du på gud")
+    assert a["conf"] >= 0.9 and "computer" in a["answer"]
+    a = skill.answer_question("hvad tror buddhister på")
+    assert "Det er forskelligt" in a["answer"] and "Buddha" in a["answer"]
+    lang(monkeypatch, "en-US")
+    assert "computer" in skill.answer_question("do you believe in god")["answer"]
+    assert "Allah" in skill.answer_question("what do Muslims believe")["answer"]
+
+
+def test_level_2_questions_to_the_assistant(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    assert "langar" in skill.answer_question("hvad er en gurdwara")["answer"]
+    assert "Punjab" in skill.answer_question("hvem var Guru Nanak")["answer"]
+    a = skill.answer_question("hvornår er yom kippur i 2026")["answer"]
+    assert "20. september" in a and "21. september" in a
+    assert "omkring" in skill.answer_question("hvornår er kinesisk nytår i 2027")["answer"]
+
+
+def test_a_wrong_choice_is_never_also_right(engines):
+    for e in engines:
+        for lvl in e.levels:
+            for seed in range(200):
+                p = e.generate(lvl.id, seed)
+                item = next((v for k, v in p.data.items() if k in ("festival", "book", "founder", "fast", "rite")), None)
+                for c in p.choices:
+                    assert c not in table.NOT_OFFERED.get(item, ()), (e.id, item, p.choices)

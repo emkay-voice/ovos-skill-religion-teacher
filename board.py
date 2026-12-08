@@ -81,6 +81,39 @@ def symbol(name: str, cx: float, cy: float, r: float = 40, width: float = None) 
                         for a in range(0, 360, 45))
         return (f'<circle cx="{cx}" cy="{cy}" r="{r * 0.8:.1f}" {ink}/><path d="{spokes}" {ink}/>'
                 f'<circle cx="{cx}" cy="{cy}" r="{r * 0.18:.1f}" fill="#ffffff"/>{knobs}')
+    if name == "khanda":
+        # a double-edged sword, a ring round it, a curved sword on each side
+        return (f'<path d="M{cx} {cy - r} V{cy + r * 0.55} M{cx - r * 0.12} {cy + r * 0.55} H{cx + r * 0.12}" '
+                f'{INK} stroke-width="{w * 1.3:.1f}"/>'
+                f'<circle cx="{cx}" cy="{cy - r * 0.05:.1f}" r="{r * 0.45:.1f}" {ink}/>'
+                f'<path d="M{cx + r * 0.3:.1f} {cy + r * 0.95:.1f} C{cx - r * 1.0:.1f} {cy + r * 0.5:.1f} '
+                f'{cx - r * 1.0:.1f} {cy - r * 0.4:.1f} {cx - r * 0.55:.1f} {cy - r * 0.75:.1f} '
+                f'M{cx - r * 0.3:.1f} {cy + r * 0.95:.1f} C{cx + r * 1.0:.1f} {cy + r * 0.5:.1f} '
+                f'{cx + r * 1.0:.1f} {cy - r * 0.4:.1f} {cx + r * 0.55:.1f} {cy - r * 0.75:.1f}" {ink}/>')
+    if name == "nine_star":
+        pts = " ".join(f"{cx + (r if i % 2 == 0 else r * 0.62) * math.sin(math.radians(i * 20)):.1f},"
+                       f"{cy - (r if i % 2 == 0 else r * 0.62) * math.cos(math.radians(i * 20)):.1f}"
+                       for i in range(18))
+        return f'<polygon points="{pts}" {ink}/>'
+    if name == "yin_yang":
+        rr = r * 0.9
+        return (f'<circle cx="{cx}" cy="{cy}" r="{rr:.1f}" fill="#ffffff"/>'
+                f'<path d="M{cx} {cy - rr:.1f} A{rr:.1f} {rr:.1f} 0 0 0 {cx} {cy + rr:.1f} '
+                f'A{rr / 2:.1f} {rr / 2:.1f} 0 0 0 {cx} {cy} A{rr / 2:.1f} {rr / 2:.1f} 0 0 1 {cx} {cy - rr:.1f} Z" '
+                f'fill="{CARD}"/>'
+                f'<circle cx="{cx}" cy="{cy}" r="{rr:.1f}" fill="none" stroke="#ffffff" stroke-width="{w * 0.6:.1f}"/>'
+                f'<circle cx="{cx}" cy="{cy - rr / 2:.1f}" r="{rr * 0.14:.1f}" fill="#ffffff"/>'
+                f'<circle cx="{cx}" cy="{cy + rr / 2:.1f}" r="{rr * 0.14:.1f}" fill="{CARD}"/>')
+    if name == "torii":
+        return (f'<path d="M{cx - r} {cy - r * 0.7:.1f} Q{cx} {cy - r * 0.95:.1f} {cx + r} {cy - r * 0.7:.1f} '
+                f'M{cx - r * 0.75:.1f} {cy - r * 0.35:.1f} H{cx + r * 0.75:.1f} '
+                f'M{cx - r * 0.55:.1f} {cy - r * 0.78:.1f} V{cy + r} M{cx + r * 0.55:.1f} {cy - r * 0.78:.1f} '
+                f'V{cy + r}" {ink}/>')
+    if name == "mjolnir":
+        return (f'<path d="M{cx - r * 0.75:.1f} {cy - r * 0.75:.1f} H{cx + r * 0.75:.1f} L{cx + r * 0.6:.1f} '
+                f'{cy - r * 0.15:.1f} H{cx - r * 0.6:.1f} Z" fill="#ffffff"/>'
+                f'<path d="M{cx} {cy - r * 0.15:.1f} V{cy + r * 0.85:.1f}" {INK} stroke-width="{w * 1.4:.1f}"/>'
+                f'<circle cx="{cx}" cy="{cy + r * 0.92:.1f}" r="{w * 0.9:.1f}" fill="#ffffff"/>')
     if name == "happy_human":
         # a plain figure with its arms raised – our own simple drawing
         return (f'<circle cx="{cx}" cy="{cy - r * 0.55:.1f}" r="{r * 0.2:.1f}" fill="#ffffff"/>'
@@ -137,6 +170,37 @@ def building(name, cx: float, base: float, h: float = 120) -> str:
                 f'<path d="M{cx - w * 0.08} {base - h * 0.55} V{base - h * 0.64} H{cx + w * 0.08} V{base - h * 0.55} '
                 f'M{cx} {base - h * 0.64} V{top} M{cx - w * 0.06} {base - h * 0.74} H{cx + w * 0.06} '
                 f'M{cx - w * 0.045} {base - h * 0.84} H{cx + w * 0.045}" {ink}/>')
+    if name == "gurdwara":
+        return (f'<path d="M{x0 + w * 0.05} {base} V{base - h * 0.35} H{x1 - w * 0.25} V{base}" {ink}/>'
+                f'<path d="M{cx - w * 0.3} {base - h * 0.35} C{cx - w * 0.3} {base - h * 0.62} {cx - w * 0.1} '
+                f'{base - h * 0.65} {cx - w * 0.1} {base - h * 0.78} C{cx - w * 0.1} {base - h * 0.65} {cx + w * 0.1} '
+                f'{base - h * 0.62} {cx + w * 0.1} {base - h * 0.35}" {ink}/>'
+                f'<path d="M{cx - w * 0.1} {base - h * 0.78} V{base - h * 0.86}" {ink}/>'
+                f'<path d="M{cx - w * 0.2} {base} V{base - h * 0.18} H{cx} V{base}" {ink}/>'
+                f'<path d="M{x1 - w * 0.08} {base} V{top} M{x1 - w * 0.08} {top} L{x1 + w * 0.08} {top + h * 0.07} '
+                f'L{x1 - w * 0.08} {top + h * 0.14}" {ink}/>')
+    if name == "house_of_worship":
+        return (f'<path d="M{x0 + w * 0.05} {base} H{x1 - w * 0.05} M{x0 + w * 0.12} {base} V{base - h * 0.35} '
+                f'H{x1 - w * 0.12} V{base}" {ink}/>'
+                f'<path d="M{x0 + w * 0.12} {base - h * 0.35} Q{cx} {top - h * 0.12} {x1 - w * 0.12} {base - h * 0.35}" {ink}/>'
+                + "".join(f'<path d="M{x0 + w * (0.12 + 0.19 * i)} {base} V{base - h * 0.35}" {ink}/>'
+                          for i in range(1, 4)))
+    if name == "chinese_temple":
+        return (f'<path d="M{x0 + w * 0.15} {base} V{base - h * 0.35} H{x1 - w * 0.15} V{base}" {ink}/>'
+                f'<path d="M{x0 - w * 0.02} {base - h * 0.32} Q{x0 + w * 0.1} {base - h * 0.42} {cx - w * 0.3} '
+                f'{base - h * 0.45} H{cx + w * 0.3} Q{x1 - w * 0.1} {base - h * 0.42} {x1 + w * 0.02} '
+                f'{base - h * 0.32}" {ink}/>'
+                f'<path d="M{cx - w * 0.28} {base - h * 0.45} V{base - h * 0.62} H{cx + w * 0.28} V{base - h * 0.45}" {ink}/>'
+                f'<path d="M{x0 + w * 0.08} {base - h * 0.6} Q{x0 + w * 0.2} {base - h * 0.7} {cx - w * 0.2} '
+                f'{base - h * 0.74} H{cx + w * 0.2} Q{x1 - w * 0.2} {base - h * 0.7} {x1 - w * 0.08} '
+                f'{base - h * 0.6}" {ink}/>'
+                f'<path d="M{cx - w * 0.1} {base} V{base - h * 0.2} H{cx + w * 0.1} V{base}" {ink}/>')
+    if name == "shrine":
+        return (f'<path d="M{x0} {top + h * 0.12} Q{cx} {top - h * 0.02} {x1} {top + h * 0.12} '
+                f'M{x0 + w * 0.12} {top + h * 0.3} H{x1 - w * 0.12} '
+                f'M{x0 + w * 0.2} {top + h * 0.08} V{base} M{x1 - w * 0.2} {top + h * 0.08} V{base}" {ink}/>'
+                f'<path d="M{cx - w * 0.18} {base} V{base - h * 0.3} H{cx + w * 0.18} V{base} '
+                f'M{cx - w * 0.24} {base - h * 0.3} L{cx} {base - h * 0.45} L{cx + w * 0.24} {base - h * 0.3}" {ink}/>')
     # no holy building
     return (f'<path d="M{x0 + w * 0.1} {base} V{base - h * 0.55} L{cx} {top + h * 0.1} L{x1 - w * 0.1} '
             f'{base - h * 0.55} V{base} Z" fill="none" stroke="{DIM}" stroke-width="4" '
@@ -221,12 +285,16 @@ def year(d: dict, symbol_of) -> str:
                    f'stroke="{LINE}" stroke-width="2"/>')
         out.append(_text(x + w / 2, y0 + 30, name[:3], 20, DIM))
         here = [m for m in d["marks"] if m["month"] == i + 1]
+        # a busy month gets smaller marks, so every festival fits
+        step = min(90, (h - 70) / max(len(here), 1))
+        size = 22 if step >= 80 else 15
         for j, m in enumerate(here):
-            cy = y0 + 76 + j * 90
-            out.append(symbol(symbol_of(m["religion"]), x + w / 2, cy, 22))
+            cy = y0 + 60 + size + j * step
+            out.append(symbol(symbol_of(m["religion"]), x + w / 2, cy, size))
             words = m["label"].split(" ", 1) if len(m["label"]) > 9 else [m["label"]]
-            for k, part in enumerate(words):
-                out.append(_text(x + w / 2, cy + 42 + k * 15, part, 13, WHITE, bold=False))
+            for k, part in enumerate(words if step >= 80 else [m["label"][:12]]):
+                font = (13 if step >= 80 else 11) if len(part) <= 10 else 9
+                out.append(_text(x + w / 2, cy + size + 18 + k * 15, part, font, WHITE, bold=False))
     if undated:
         y = y0 + h + 14
         out.append(f'<rect x="{x0 + 3}" y="{y}" width="{WIDTH - 86}" height="52" rx="14" fill="{CARD}" '

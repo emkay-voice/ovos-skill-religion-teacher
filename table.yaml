@@ -15,25 +15,40 @@
 # None of this is reviewed yet by scholars of religion or by people from the
 # religions themselves (review.json).
 
-religions: [judaism, christianity, islam, hinduism, buddhism, humanism]
+religions: [judaism, christianity, islam, hinduism, buddhism, humanism,
+            sikhism, bahai, chinese, shinto, norse, indigenous]
+
+# level 1 is about the first six; level 2 brings in the rest
+first: [judaism, christianity, islam, hinduism, buddhism, humanism]
+
+# worldviews that are an answer about God, not a tradition with festivals and
+# buildings: they are only in `god`
+positions: [atheism, agnosticism]
 
 # what the people are called: "many Jews …" (people_<religion> in locale/)
 people: {judaism: jews, christianity: christians, islam: muslims, hinduism: hindus,
-         buddhism: buddhists, humanism: humanists}
+         buddhism: buddhists, humanism: humanists, sikhism: sikhs, bahai: bahais,
+         chinese: chinese_people, shinto: shinto_people, norse: norse_people,
+         indigenous: indigenous_people, atheism: atheists, agnosticism: agnostics}
 
 # the building where many meet; humanism has no holy building
 building: {judaism: synagogue, christianity: church, islam: mosque, hinduism: mandir,
-           buddhism: vihara, humanism: null}
+           buddhism: vihara, humanism: null, sikhism: gurdwara, bahai: house_of_worship,
+           chinese: chinese_temple, shinto: shrine, norse: null, indigenous: null}
 
 # a symbol many know them by – drawn on the board (board.py), never a person
+# (Indigenous religions: so many peoples that no one sign is theirs)
 symbol: {judaism: star_of_david, christianity: cross, islam: crescent_star, hinduism: om,
-         buddhism: dharma_wheel, humanism: happy_human}
+         buddhism: dharma_wheel, humanism: happy_human, sikhism: khanda, bahai: nine_star,
+         chinese: yin_yang, shinto: torii, norse: mjolnir, indigenous: null}
 
 # holy scriptures; humanism has none
 scripture: {judaism: tanakh, christianity: bible, islam: quran, hinduism: vedas,
-            buddhism: tipitaka, humanism: null}
+            buddhism: tipitaka, humanism: null, sikhism: guru_granth_sahib, bahai: bahai_writings,
+            chinese: tao_te_ching, shinto: null, norse: null, indigenous: null}
 
-# two festivals or celebrations each
+# two festivals or celebrations each – Indigenous religions are so many
+# peoples that no two festivals could stand for them all
 festivals:
   judaism: [hanukkah, pesach]
   christianity: [christmas, easter]
@@ -41,6 +56,44 @@ festivals:
   hinduism: [diwali, holi]
   buddhism: [vesak, asalha_puja]
   humanism: [naming_ceremony, humanist_confirmation]
+  sikhism: [vaisakhi, bandi_chhor_divas]
+  bahai: [naw_ruz, ridvan]
+  chinese: [chinese_new_year, qingming]
+  shinto: [shogatsu, shichi_go_san]
+  norse: [midwinter_blot, midsummer_blot]
+  indigenous: []
+
+# ---- level 2: what do people believe? ----
+
+# God, gods, or none. Only clear answers are asked about; for Hinduism,
+# Buddhism, the Chinese traditions and Indigenous religions the answer is
+# "it depends" – they are explained, never quizzed (varies).
+god: {judaism: one, christianity: one, islam: one, sikhism: one, bahai: one,
+      shinto: many, norse: many, humanism: none, atheism: none, agnosticism: dont_know,
+      hinduism: varies, buddhism: varies, chinese: varies, indigenous: varies}
+
+# the people a religion is traced back to. Judaism, Hinduism, Shinto, Norse
+# and Indigenous religions grew over a long time with no one founder (Moses
+# and Abraham are told of in three religions, so they aren't asked about here)
+founders: {jesus: christianity, muhammad: islam, siddhartha: buddhism, guru_nanak: sikhism,
+           bahaullah: bahai, laozi: chinese, confucius: chinese}
+
+# fasting: a fast many keep, `none` where many don't fast as part of their
+# faith, `varies` where it can't be said in one word
+fast: {judaism: yom_kippur, christianity: lent, islam: ramadan, bahai: nineteen_day_fast,
+       hinduism: fasting_days, buddhism: uposatha, humanism: none, sikhism: none,
+       chinese: varies, shinto: varies, norse: varies, indigenous: varies}
+
+# growing up: a ceremony many have when a young person becomes an adult in
+# the faith (`none`: no one fixed ceremony)
+coming_of_age: {judaism: bar_bat_mitzvah, christianity: confirmation, sikhism: amrit_sanchar,
+                hinduism: upanayana, buddhism: shinbyu, shinto: seijin_shiki,
+                humanism: humanist_confirmation, islam: none, bahai: none,
+                chinese: none, norse: none, indigenous: varies}
+
+# the golden rule – treat others as you would like to be treated – said in
+# their own words, and where (never quoted: the words are our own)
+golden_rule: [judaism, christianity, islam, hinduism, buddhism, sikhism, bahai, chinese, humanism]
 
 # the same story in three religions. `in`: where it is told; `name`: what the
 # person is called there when it isn't the same; `where`: the book it is in.
@@ -58,3 +111,18 @@ stories:
     in: [judaism, christianity, islam]
     name: {islam: musa}
     where: {judaism: exodus, christianity: exodus, islam: quran_musa}
+
+# never offered as a wrong choice for this item, because it would not be
+# wrong: Vaisakhi is also a Hindu harvest festival, many in Japan visit a
+# Buddhist temple at the new year, Isa (Jesus) is a prophet in Islam, many
+# Hindus see the Buddha as an avatar of Vishnu, the Tanakh is in the
+# Christian Bible as the Old Testament
+not_offered:
+  vaisakhi: [hinduism]
+  shogatsu: [buddhism]
+  chinese_new_year: [buddhism]
+  qingming: [buddhism]
+  jesus: [islam]
+  siddhartha: [hinduism]
+  tanakh: [christianity]
+  bible: [judaism]

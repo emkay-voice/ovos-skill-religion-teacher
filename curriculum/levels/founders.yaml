@@ -1,0 +1,5 @@
+# founders: the people religions are traced back to – names only, no pictures.
+- id: all
+  grade: g5
+  params: {items: [jesus, muhammad, siddhartha, guru_nanak, bahaullah, laozi, confucius],
+           religions: [judaism, christianity, islam, hinduism, buddhism, sikhism, bahai, chinese]}

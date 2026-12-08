@@ -15,11 +15,19 @@ with the others – what is in common, and what is different? Made for
 [Emkay](https://github.com/emkay-voice/emkay), works on any
 [OpenVoiceOS](https://openvoiceos.org).
 
-So far: the comparison table and **level 1, "festivals and stories"**
-(about 6–9 years), for **Judaism, Christianity, Islam, Hinduism, Buddhism
-and humanism**, and **the calendar** – "when is Ramadan this year?" – in
-Danish and English. Levels 2–4 (what people believe, religion in the world,
-and for grown-ups) and the other religions and worldviews come later.
+So far, in Danish and English:
+
+- the comparison table, with **Judaism, Christianity, Islam, Hinduism,
+  Buddhism and humanism**, and since level 2 also **Sikhism, the Bahá'í
+  Faith, the Chinese traditions (Taoism and Confucianism), Shinto, Norse
+  religion (Ásatrú) and Indigenous religions** – and **atheism and
+  agnosticism** where the question is about God
+- **level 1, "festivals and stories"** (about 6–9 years), with the first six
+- **level 2, "what do people believe?"** (about 10–13 years), with everyone
+- **the calendar** – "when is Ramadan this year?"
+
+Levels 3 and 4 (religion in the world, and for grown-ups) come after the
+texts have been reviewed.
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
 the shared library behind Emkay's teachers: I show you, we do one together,
@@ -38,6 +46,8 @@ you practise.
 - "Which festivals are there in December?", "hvilke højtider er der i næste måned?"
 - "Show me the religions' calendar" – the year on the screen, every festival in its month
 - "Which religion is the right one?" – see [The rules](#the-rules)
+- "What do Buddhists believe?", "hvad er en gurdwara?", "hvem var Guru Nanak?", "when is Yom Kippur?"
+- "Do you believe in God?" – the assistant has no faith of its own, and says so
 - "Show me all the examples from the religion teacher" – every topic with one example
 - "What have we gone through in religion?"
 - "It's Sofie's turn"
@@ -70,6 +80,27 @@ Bible, and in the Quran.
 | Buildings | Who gathers here? And who has no holy building? |
 | Stories | The story of Noah is told in Judaism and Christianity – where else? What is Abraham called in Islam? |
 | In common or different | Judaism and Islam – and the story of Noah: in common or different? |
+
+## Level 2: what do people believe?
+
+Every religion and worldview in the table, and the same kinds of question:
+
+| Topic | What is asked |
+|---|---|
+| God, gods or none | Many Sikhs – do they believe in one God, many gods or no god? Asked only where the answer is clear; for Hinduism, Buddhism, the Chinese traditions and Indigenous religions the answer is "it varies", and that is explained, never quizzed |
+| Holy scriptures | Whose holy scripture is the Guru Granth Sahib? |
+| Founders | Guru Nanak – which religion does he belong to? Names only: no pictures of founders or prophets, and the Prophet Muhammad's text says why |
+| Fasting | Yom Kippur, Lent, Ramadan, the Bahá'í Fast, the uposatha days |
+| Growing up in the faith | Bar and bat mitzvah, confirmation, Amrit Sanchar, Upanayana, Shinbyu, Seijin Shiki, humanist confirmation |
+| Festivals, symbols, buildings | as on level 1, with every tradition |
+| In common or different | now also what they believe about God, fasting and the golden rule – said in each tradition's own words, and where |
+
+A wrong choice is never one that would also be right: Vaisakhi is also a
+Hindu harvest festival, so Hinduism is never offered as the wrong answer for
+it; Jesus is a prophet in Islam, so Islam is never the wrong answer for him
+(table.yaml's `not_offered`). Indigenous religions are so many peoples that
+no one festival or sign could stand for them all – the teacher says so
+rather than pick one.
 
 The three choices are drawn at random from the table, so no religion comes
 first more often than another. Whatever the answer – right or wrong – the
@@ -114,6 +145,14 @@ on the internet ([dates.py](dates.py)):
 | Hanukkah, Pesach | the Hebrew calendar, which is fixed arithmetic | exact – beginning the evening before |
 | Ramadan, Eid al-Fitr, Eid al-Adha | the tabular Islamic calendar | approximate: the months begin when the new moon is seen, so a day either way |
 | Diwali, Holi, Vesak, Asalha Puja | the new and full moons (Meeus' algorithm), in South Asian time | approximate: places can celebrate a day apart |
+| Yom Kippur | the Hebrew calendar | exact – beginning the evening before |
+| Lent | Ash Wednesday, 46 days before Easter | exact |
+| Vaisakhi | 14 April (some keep the 13th) | approximate |
+| Bandi Chhor Divas | with Diwali | approximate |
+| Naw-Rúz, Ridván, the Bahá'í Fast | the spring equinox as in Tehran; Ridván 31 days after, the Fast the 19 days before | approximate |
+| Chinese New Year, Qingming | the new moon from 21 January to 20 February; the sun 15° past the equinox | approximate |
+| Shogatsu, Shichi-go-san | 1 January, 15 November | exact |
+| The Norse blóts | the winter and summer solstice – each group chooses its day | approximate |
 | Humanist naming ceremony and confirmation | – | no fixed date |
 
 Every answer says how sure it is and how it is worked out, and approximate
@@ -170,7 +209,7 @@ OVOS Localize like every other skill.
 **Education**
 
 ## Tags
-#education #teacher #kids #religion #worldviews
+#education #teacher #kids #religion #worldviews #calendar
 
 ## License
 

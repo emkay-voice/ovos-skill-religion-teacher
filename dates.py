@@ -13,6 +13,15 @@ Every calendar is computed, never looked up, so nothing needs the internet:
 * **Hindu and Buddhist**: lunisolar; we find the full or new moon
   (Meeus' algorithm) and say the date is approximate – communities and
   countries can celebrate a day apart.
+* **Sikh**: Vaisakhi on 14 April (some keep the 13th), Bandi Chhor Divas
+  with Diwali.
+* **Bahá'í**: Naw-Rúz on the spring equinox (as in Tehran), Ridván 31 days
+  later, and the fast the 19 days before Naw-Rúz.
+* **Chinese**: the New Year at the new moon from 21 January to 20 February
+  (Beijing time), Qingming when the sun has gone 15° past the equinox.
+* **Shinto**: Shogatsu on 1 January, Shichi-go-san on 15 November.
+* **Norse**: the blóts at the winter and summer solstice – kept on
+  different days by different groups, so approximate.
 * **Humanist** celebrations have no fixed date.
 
 Dates are ``datetime.date``; ``in_year(year)`` gives every festival in a
@@ -195,6 +204,47 @@ def diwali(year: int) -> date:
     return next(n for n in moons(year, False) if date(year, 10, 17) <= n <= date(year, 11, 15))
 
 
+# ---- the sun: equinoxes and solstices (Meeus, chapter 27 – the mean values) --------
+
+def _season(year: int, which: str) -> datetime:
+    y = (year - 2000) / 1000
+    jde = {"march": 2451623.80984 + 365242.37404 * y + 0.05169 * y ** 2 - 0.00411 * y ** 3 - 0.00057 * y ** 4,
+           "june": 2451716.56767 + 365241.62603 * y + 0.00325 * y ** 2 + 0.00888 * y ** 3 - 0.00030 * y ** 4,
+           "december": 2451900.05952 + 365242.74049 * y - 0.06223 * y ** 2 - 0.00823 * y ** 3
+           + 0.00032 * y ** 4}[which]
+    return datetime(2000, 1, 1, 12, tzinfo=timezone.utc) + timedelta(days=jde - 2451545.0)
+
+
+TEHRAN = timezone(timedelta(hours=3, minutes=30))
+BEIJING = timezone(timedelta(hours=8))
+
+
+def naw_ruz(year: int) -> date:
+    """The day of the spring equinox in Tehran – the next day if it comes after sunset (about 18:15)."""
+    eq = _season(year, "march").astimezone(TEHRAN)
+    return eq.date() + timedelta(days=1 if (eq.hour, eq.minute) >= (18, 15) else 0)
+
+
+def qingming(year: int) -> date:
+    """The sun 15° past the spring equinox – about 15.2 days after it – in Beijing."""
+    return (_season(year, "march") + timedelta(days=15.22)).astimezone(BEIJING).date()
+
+
+def chinese_new_year(year: int) -> date:
+    """The new moon from 21 January to 20 February, in Beijing time."""
+    k0 = math.floor((year - 2000) * 12.3685) - 1
+    for i in range(4):
+        d = moon_phase(k0 + i).astimezone(BEIJING).date()
+        if date(year, 1, 21) <= d <= date(year, 2, 20):
+            return d
+    raise ValueError(year)
+
+
+def yom_kippur(year: int) -> date:
+    """10 Tishrei: Rosh Hashanah + 9 days."""
+    return rosh_hashanah(year + 3761) + timedelta(days=9)
+
+
 # ---- every festival in a year --------------------------------------------------------
 
 def in_year(year: int) -> List[When]:
@@ -207,7 +257,20 @@ def in_year(year: int) -> List[When]:
            When("vesak", vesak(year), APPROX, "moon"),
            When("asalha_puja", asalha_puja(year), APPROX, "moon"),
            When("naming_ceremony", None, NONE, "none"),
-           When("humanist_confirmation", None, NONE, "none")]
+           When("humanist_confirmation", None, NONE, "none"),
+           When("vaisakhi", date(year, 4, 14), APPROX, "vaisakhi"),
+           When("bandi_chhor_divas", diwali(year), APPROX, "moon"),
+           When("naw_ruz", naw_ruz(year), APPROX, "sun"),
+           When("ridvan", naw_ruz(year) + timedelta(days=31), APPROX, "sun"),
+           When("nineteen_day_fast", naw_ruz(year) - timedelta(days=19), APPROX, "sun"),
+           When("chinese_new_year", chinese_new_year(year), APPROX, "moon"),
+           When("qingming", qingming(year), APPROX, "sun"),
+           When("shogatsu", date(year, 1, 1), EXACT, "fixed"),
+           When("shichi_go_san", date(year, 11, 15), EXACT, "fixed"),
+           When("midwinter_blot", _season(year, "december").date(), APPROX, "solstice"),
+           When("midsummer_blot", _season(year, "june").date(), APPROX, "solstice"),
+           When("yom_kippur", yom_kippur(year), EXACT, "hebrew", eve=True),
+           When("lent", easter(year) - timedelta(days=46), EXACT, "lent")]
     for festival, month, day in (("ramadan", 9, 1), ("eid_al_fitr", 10, 1), ("eid_al_adha", 12, 10)):
         for d in islamic(year, month, day):
             out.append(When(festival, d, APPROX, "islamic"))

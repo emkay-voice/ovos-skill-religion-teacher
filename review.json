@@ -1,6 +1,14 @@
 {
  "_about": "Every text the Religion Teacher says or shows, and who has reviewed it: a scholar of religion and someone from each religion or worldview the text is about. A text is reviewed when every one of them has a name and a date. The skill goes in the Emkay store only when every text in every language is reviewed (tools/review.py).",
  "da-DK": {
+  "answer_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "calendar.intent": {
    "about": [],
    "scholar": {
@@ -64,7 +72,31 @@
    },
    "community": {}
   },
+  "cmp_fasting.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "cmp_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_golden_rule.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -170,7 +202,13 @@
     "islam",
     "hinduism",
     "buddhism",
-    "humanism"
+    "humanism",
+    "sikhism",
+    "bahai",
+    "chinese",
+    "shinto",
+    "norse",
+    "indigenous"
    ],
    "scholar": {
     "by": null,
@@ -198,6 +236,30 @@
      "date": null
     },
     "humanism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    },
+    "bahai": {
+     "by": null,
+     "date": null
+    },
+    "chinese": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    },
+    "indigenous": {
      "by": null,
      "date": null
     }
@@ -235,6 +297,38 @@
    },
    "community": {}
   },
+  "god_view_dont_know.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "god_view_many.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "god_view_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "god_view_one.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "hint_compare.dialog": {
    "about": [],
    "scholar": {
@@ -251,6 +345,37 @@
    },
    "community": {}
   },
+  "in_agnosticism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "in_atheism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "in_bahai.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "in_buddhism.dialog": {
    "about": [
     "buddhism"
@@ -261,6 +386,21 @@
    },
    "community": {
     "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_chinese.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
      "by": null,
      "date": null
     }
@@ -311,6 +451,21 @@
     }
    }
   },
+  "in_indigenous.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "in_islam.dialog": {
    "about": [
     "islam"
@@ -341,7 +496,68 @@
     }
    }
   },
+  "in_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_shinto.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_sikhism.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "intro_buildings.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_coming_of_age.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_fasting.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -357,7 +573,31 @@
    },
    "community": {}
   },
+  "intro_founders.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_gods.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "intro_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_scriptures.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -608,6 +848,38 @@
     }
    }
   },
+  "name_agnosticism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_agnosticism.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_amrit_sanchar.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_amrit_sanchar.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_asalha_puja.dialog": {
    "about": [
     "buddhism"
@@ -638,7 +910,160 @@
     }
    }
   },
+  "name_atheism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_atheism.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_bahai.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bahai.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bahai_writings.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bahai_writings.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bahaullah.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_bahaullah.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_bandi_chhor_divas.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bandi_chhor_divas.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bar_bat_mitzvah.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_bar_bat_mitzvah.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_bible.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bible.voc": {
    "about": [
     "christianity"
    ],
@@ -678,6 +1103,96 @@
    },
    "community": {
     "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese_new_year.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese_new_year.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese_temple.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese_temple.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
      "by": null,
      "date": null
     }
@@ -782,6 +1297,52 @@
    "community": {}
   },
   "name_common.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_confirmation.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_confirmation.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_confucius.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_confucius.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -925,6 +1486,22 @@
     }
    }
   },
+  "name_dont_know.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_dont_know.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_easter.dialog": {
    "about": [
     "christianity"
@@ -1014,6 +1591,90 @@
      "date": null
     }
    }
+  },
+  "name_fasting_days.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_gurdwara.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_gurdwara.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_guru_granth_sahib.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_guru_granth_sahib.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_guru_nanak.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_guru_nanak.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_hanukkah.dialog": {
    "about": [
@@ -1135,6 +1796,36 @@
     }
    }
   },
+  "name_house_of_worship.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_house_of_worship.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_humanism.dialog": {
    "about": [
     "humanism"
@@ -1245,6 +1936,36 @@
     }
    }
   },
+  "name_indigenous.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_indigenous.voc": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_islam.dialog": {
    "about": [
     "islam"
@@ -1274,6 +1995,22 @@
      "date": null
     }
    }
+  },
+  "name_jesus.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_jesus.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_judaism.dialog": {
    "about": [
@@ -1305,6 +2042,82 @@
     }
    }
   },
+  "name_khanda.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_khanda.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_laozi.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_laozi.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_lent.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_lent.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_mandir.dialog": {
    "about": [
     "hinduism"
@@ -1330,6 +2143,112 @@
    },
    "community": {
     "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_many.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_many.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_midsummer_blot.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_midsummer_blot.voc": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_midwinter_blot.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_midwinter_blot.voc": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mjolnir.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mjolnir.voc": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
      "by": null,
      "date": null
     }
@@ -1415,6 +2334,22 @@
     }
    }
   },
+  "name_muhammad.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_muhammad.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_musa.dialog": {
    "about": [
     "judaism",
@@ -1495,6 +2430,96 @@
     }
    }
   },
+  "name_naw_ruz.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_naw_ruz.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nine_star.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nine_star.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nineteen_day_fast.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nineteen_day_fast.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_noah.dialog": {
    "about": [
     "judaism",
@@ -1540,6 +2565,52 @@
      "date": null
     },
     "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_none.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_norse.voc": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
      "by": null,
      "date": null
     }
@@ -1625,6 +2696,22 @@
     }
    }
   },
+  "name_one.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_one.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_pesach.dialog": {
    "about": [
     "judaism"
@@ -1660,7 +2747,52 @@
     }
    }
   },
+  "name_qingming.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_qingming.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_quran.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_quran.voc": {
    "about": [
     "islam"
    ],
@@ -1690,6 +2822,234 @@
     "date": null
    },
    "community": {}
+  },
+  "name_ridvan.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_ridvan.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_seijin_shiki.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_seijin_shiki.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_shichi_go_san.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shichi_go_san.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shinbyu.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_shinbyu.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_shinto.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shinto.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shogatsu.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shogatsu.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shrine.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shrine.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_siddhartha.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_siddhartha.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_sikhism.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_sikhism.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
   },
   "name_star_of_david.dialog": {
    "about": [
@@ -1766,6 +3126,51 @@
     }
    }
   },
+  "name_tanakh.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_tao_te_ching.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_tao_te_ching.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_tipitaka.dialog": {
    "about": [
     "buddhism"
@@ -1781,7 +3186,129 @@
     }
    }
   },
+  "name_tipitaka.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_torii.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_torii.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_upanayana.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_upanayana.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_uposatha.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_uposatha.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_vaisakhi.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vaisakhi.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_vedas.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vedas.voc": {
    "about": [
     "hinduism"
    ],
@@ -1856,6 +3383,52 @@
     }
    }
   },
+  "name_yin_yang.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_yin_yang.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_yom_kippur.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_yom_kippur.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "next_month.voc": {
    "about": [],
    "scholar": {
@@ -1880,6 +3453,37 @@
    },
    "community": {}
   },
+  "people_agnostics.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "people_atheists.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "people_bahais.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "people_buddhists.dialog": {
    "about": [
     "buddhism"
@@ -1890,6 +3494,21 @@
    },
    "community": {
     "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_chinese_people.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
      "by": null,
      "date": null
     }
@@ -1940,6 +3559,21 @@
     }
    }
   },
+  "people_indigenous_people.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "people_jews.dialog": {
    "about": [
     "judaism"
@@ -1970,6 +3604,51 @@
     }
    }
   },
+  "people_norse_people.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_shinto_people.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_sikhs.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "progress.intent": {
    "about": [],
    "scholar": {
@@ -1994,7 +3673,23 @@
    },
    "community": {}
   },
+  "q_book.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "q_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_fast.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -2010,7 +3705,31 @@
    },
    "community": {}
   },
+  "q_founder.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "q_no_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_rite.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -2050,6 +3769,14 @@
    "community": {}
   },
   "q_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_believe.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -2121,6 +3848,22 @@
    },
    "community": {}
   },
+  "qa_you_believe.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_you_believe.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "quick.intent": {
    "about": [],
    "scholar": {
@@ -2137,6 +3880,141 @@
    },
    "community": {}
   },
+  "rule_bahai.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_chinese.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_christianity.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_islam.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_judaism.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_sikhism.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "second.voc": {
    "about": [],
    "scholar": {
@@ -2150,7 +4028,8 @@
     "judaism",
     "christianity",
     "islam",
-    "hinduism"
+    "hinduism",
+    "buddhism"
    ],
    "scholar": {
     "by": null,
@@ -2172,10 +4051,46 @@
     "hinduism": {
      "by": null,
      "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
     }
    }
   },
+  "step_both_ask.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_fasting.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "step_both_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_golden_rule.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -2298,7 +4213,45 @@
    },
    "community": {}
   },
-  "step_each_building_none.dialog": {
+  "step_each_building_none_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_building_none_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_fasting.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_fasting_none.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -2313,6 +4266,45 @@
     "date": null
    },
    "community": {}
+  },
+  "step_each_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_golden_rule.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_same_view.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_same_view_none.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
   },
   "step_each_scripture.dialog": {
    "about": [],
@@ -2342,13 +4334,50 @@
     }
    }
   },
-  "step_each_scripture_none.dialog": {
-   "about": [],
+  "step_each_scripture_none_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
    "scholar": {
     "by": null,
     "date": null
    },
-   "community": {}
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_scripture_none_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_scripture_none_shinto.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
   },
   "step_each_story.dialog": {
    "about": [],
@@ -2536,14 +4565,64 @@
     }
    }
   },
+  "step_side_bandi_chhor_divas.dialog": {
+   "about": [
+    "hinduism",
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_books.dialog": {
+   "about": [
+    "humanism",
+    "shinto",
+    "norse",
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    },
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_buildings.dialog": {
    "about": [
     "judaism",
     "christianity",
     "islam",
-    "hinduism",
-    "buddhism",
-    "humanism"
+    "humanism",
+    "sikhism",
+    "norse"
    ],
    "scholar": {
     "by": null,
@@ -2562,15 +4641,40 @@
      "by": null,
      "date": null
     },
-    "hinduism": {
-     "by": null,
-     "date": null
-    },
-    "buddhism": {
-     "by": null,
-     "date": null
-    },
     "humanism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_chinese_new_year.dialog": {
+   "about": [
+    "bahai",
+    "chinese",
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    },
+    "chinese": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
      "by": null,
      "date": null
     }
@@ -2599,7 +4703,8 @@
   "step_side_diwali.dialog": {
    "about": [
     "judaism",
-    "hinduism"
+    "hinduism",
+    "sikhism"
    ],
    "scholar": {
     "by": null,
@@ -2611,6 +4716,10 @@
      "date": null
     },
     "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
      "by": null,
      "date": null
     }
@@ -2691,6 +4800,64 @@
     }
    }
   },
+  "step_side_fasts.dialog": {
+   "about": [
+    "humanism",
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_founders.dialog": {
+   "about": [
+    "judaism",
+    "hinduism",
+    "shinto",
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_gods.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "step_side_hanukkah.dialog": {
    "about": [
     "judaism",
@@ -2766,6 +4933,56 @@
     }
    }
   },
+  "step_side_midsummer_blot.dialog": {
+   "about": [
+    "christianity",
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_midwinter_blot.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "hinduism",
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_naming_ceremony.dialog": {
    "about": [
     "judaism",
@@ -2801,6 +5018,21 @@
     }
    }
   },
+  "step_side_naw_ruz.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_pesach.dialog": {
    "about": [
     "judaism",
@@ -2821,13 +5053,130 @@
     }
    }
   },
+  "step_side_qingming.dialog": {
+   "about": [
+    "christianity",
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_ridvan.dialog": {
+   "about": [
+    "christianity",
+    "islam",
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_rites.dialog": {
+   "about": [
+    "islam",
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_shichi_go_san.dialog": {
+   "about": [
+    "christianity",
+    "humanism",
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_shogatsu.dialog": {
+   "about": [
+    "buddhism",
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_symbols.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_side_vaisakhi.dialog": {
    "about": [
     "judaism",
     "christianity",
-    "islam",
-    "buddhism",
-    "humanism"
+    "hinduism",
+    "sikhism"
    ],
    "scholar": {
     "by": null,
@@ -2842,15 +5191,11 @@
      "by": null,
      "date": null
     },
-    "islam": {
+    "hinduism": {
      "by": null,
      "date": null
     },
-    "buddhism": {
-     "by": null,
-     "date": null
-    },
-    "humanism": {
+    "sikhism": {
      "by": null,
      "date": null
     }
@@ -3041,6 +5386,171 @@
     }
    }
   },
+  "step_why_bandi_chhor_divas.dialog": {
+   "about": [
+    "hinduism",
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_bahai_writings.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_bible.dialog": {
+   "about": [
+    "judaism",
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_guru_granth_sahib.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_quran.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_tanakh.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_tao_te_ching.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_tipitaka.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_vedas.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_chinese_temple.dialog": {
+   "about": [
+    "buddhism",
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_building_church.dialog": {
    "about": [
     "christianity"
@@ -3051,6 +5561,36 @@
    },
    "community": {
     "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_gurdwara.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_house_of_worship.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
      "by": null,
      "date": null
     }
@@ -3101,6 +5641,51 @@
     }
    }
   },
+  "step_why_building_none_indigenous.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_none_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_shrine.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_building_synagogue.dialog": {
    "about": [
     "judaism"
@@ -3126,6 +5711,21 @@
    },
    "community": {
     "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_chinese_new_year.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
      "by": null,
      "date": null
     }
@@ -3216,6 +5816,366 @@
     }
    }
   },
+  "step_why_fast_lent.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_fast_nineteen_day_fast.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_fast_ramadan.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_fast_uposatha.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_fast_yom_kippur.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_bahaullah.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_confucius.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_founder_guru_nanak.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_founder_jesus.dialog": {
+   "about": [
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_laozi.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_muhammad.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_siddhartha.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_god_agnosticism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_god_atheism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_god_bahai.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_chinese.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_christianity.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_indigenous.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_islam.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_judaism.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_shinto.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_sikhism.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_hanukkah.dialog": {
    "about": [
     "judaism"
@@ -3266,6 +6226,41 @@
     }
    }
   },
+  "step_why_midsummer_blot.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_midwinter_blot.dialog": {
+   "about": [
+    "christianity",
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_naming_ceremony.dialog": {
    "about": [
     "humanism"
@@ -3276,6 +6271,21 @@
    },
    "community": {
     "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_naw_ruz.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
      "by": null,
      "date": null
     }
@@ -3301,6 +6311,164 @@
      "date": null
     },
     "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_qingming.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_ridvan.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_amrit_sanchar.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_rite_bar_bat_mitzvah.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_confirmation.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_humanist_confirmation.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_seijin_shiki.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_shinbyu.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_upanayana.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_shichi_go_san.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_shogatsu.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
      "by": null,
      "date": null
     }
@@ -3366,6 +6534,51 @@
     }
    }
   },
+  "step_why_symbol_khanda.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_mjolnir.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_nine_star.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_symbol_om.dialog": {
    "about": [
     "hinduism"
@@ -3396,6 +6609,51 @@
     }
    }
   },
+  "step_why_symbol_torii.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_yin_yang.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_vaisakhi.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_vesak.dialog": {
    "about": [
     "buddhism"
@@ -3419,6 +6677,21 @@
    },
    "community": {}
   },
+  "the_chinese_temple.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "the_church.dialog": {
    "about": [
     "christianity"
@@ -3429,6 +6702,36 @@
    },
    "community": {
     "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_gurdwara.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_house_of_worship.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
      "by": null,
      "date": null
     }
@@ -3459,6 +6762,21 @@
    },
    "community": {
     "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_shrine.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
      "by": null,
      "date": null
     }
@@ -3546,6 +6864,38 @@
     }
    }
   },
+  "topic_coming_of_age.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_coming_of_age.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_fasting.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_fasting.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "topic_festivals.dialog": {
    "about": [],
    "scholar": {
@@ -3562,6 +6912,38 @@
    },
    "community": {}
   },
+  "topic_founders.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_founders.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_gods.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_gods.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "topic_same_or_different.dialog": {
    "about": [],
    "scholar": {
@@ -3571,6 +6953,22 @@
    "community": {}
   },
   "topic_same_or_different.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_scriptures.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_scriptures.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -3703,6 +7101,21 @@
    },
    "community": {}
   },
+  "when_lent.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "when_moon.dialog": {
    "about": [],
    "scholar": {
@@ -3749,7 +7162,54 @@
     }
    }
   },
+  "when_solstice.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_sun.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_vaisakhi.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "write_q_book.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "write_q_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_fast.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -3765,7 +7225,31 @@
    },
    "community": {}
   },
+  "write_q_founder.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "write_q_no_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_rite.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -3814,6 +7298,14 @@
   }
  },
  "en-US": {
+  "answer_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "calendar.intent": {
    "about": [],
    "scholar": {
@@ -3877,7 +7369,31 @@
    },
    "community": {}
   },
+  "cmp_fasting.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "cmp_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "cmp_golden_rule.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -3983,7 +7499,13 @@
     "islam",
     "hinduism",
     "buddhism",
-    "humanism"
+    "humanism",
+    "sikhism",
+    "bahai",
+    "chinese",
+    "shinto",
+    "norse",
+    "indigenous"
    ],
    "scholar": {
     "by": null,
@@ -4011,6 +7533,30 @@
      "date": null
     },
     "humanism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    },
+    "bahai": {
+     "by": null,
+     "date": null
+    },
+    "chinese": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    },
+    "indigenous": {
      "by": null,
      "date": null
     }
@@ -4048,6 +7594,38 @@
    },
    "community": {}
   },
+  "god_view_dont_know.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "god_view_many.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "god_view_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "god_view_one.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "hint_compare.dialog": {
    "about": [],
    "scholar": {
@@ -4064,6 +7642,37 @@
    },
    "community": {}
   },
+  "in_agnosticism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "in_atheism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "in_bahai.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "in_buddhism.dialog": {
    "about": [
     "buddhism"
@@ -4074,6 +7683,21 @@
    },
    "community": {
     "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_chinese.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
      "by": null,
      "date": null
     }
@@ -4124,6 +7748,21 @@
     }
    }
   },
+  "in_indigenous.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "in_islam.dialog": {
    "about": [
     "islam"
@@ -4154,7 +7793,68 @@
     }
    }
   },
+  "in_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_shinto.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "in_sikhism.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "intro_buildings.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_coming_of_age.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_fasting.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -4170,7 +7870,31 @@
    },
    "community": {}
   },
+  "intro_founders.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_gods.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "intro_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "intro_scriptures.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -4421,6 +8145,38 @@
     }
    }
   },
+  "name_agnosticism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_agnosticism.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_amrit_sanchar.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_amrit_sanchar.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_asalha_puja.dialog": {
    "about": [
     "buddhism"
@@ -4451,7 +8207,160 @@
     }
    }
   },
+  "name_atheism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_atheism.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_bahai.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bahai.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bahai_writings.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bahai_writings.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bahaullah.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_bahaullah.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_bandi_chhor_divas.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bandi_chhor_divas.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bar_bat_mitzvah.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_bar_bat_mitzvah.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_bible.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_bible.voc": {
    "about": [
     "christianity"
    ],
@@ -4491,6 +8400,96 @@
    },
    "community": {
     "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese_new_year.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese_new_year.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese_temple.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_chinese_temple.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
      "by": null,
      "date": null
     }
@@ -4595,6 +8594,52 @@
    "community": {}
   },
   "name_common.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_confirmation.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_confirmation.voc": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_confucius.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_confucius.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -4738,6 +8783,22 @@
     }
    }
   },
+  "name_dont_know.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_dont_know.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_easter.dialog": {
    "about": [
     "christianity"
@@ -4827,6 +8888,90 @@
      "date": null
     }
    }
+  },
+  "name_fasting_days.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_gurdwara.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_gurdwara.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_guru_granth_sahib.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_guru_granth_sahib.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_guru_nanak.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_guru_nanak.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_hanukkah.dialog": {
    "about": [
@@ -4948,6 +9093,36 @@
     }
    }
   },
+  "name_house_of_worship.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_house_of_worship.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_humanism.dialog": {
    "about": [
     "humanism"
@@ -5058,6 +9233,36 @@
     }
    }
   },
+  "name_indigenous.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_indigenous.voc": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_islam.dialog": {
    "about": [
     "islam"
@@ -5087,6 +9292,22 @@
      "date": null
     }
    }
+  },
+  "name_jesus.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_jesus.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_judaism.dialog": {
    "about": [
@@ -5118,6 +9339,68 @@
     }
    }
   },
+  "name_khanda.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_khanda.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_laozi.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_laozi.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_lent.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_lent.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_mandir.dialog": {
    "about": [
     "hinduism"
@@ -5143,6 +9426,112 @@
    },
    "community": {
     "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_many.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_many.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_midsummer_blot.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_midsummer_blot.voc": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_midwinter_blot.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_midwinter_blot.voc": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mjolnir.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_mjolnir.voc": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
      "by": null,
      "date": null
     }
@@ -5228,6 +9617,22 @@
     }
    }
   },
+  "name_muhammad.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_muhammad.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_musa.dialog": {
    "about": [
     "judaism",
@@ -5308,6 +9713,96 @@
     }
    }
   },
+  "name_naw_ruz.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_naw_ruz.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nine_star.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nine_star.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nineteen_day_fast.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_nineteen_day_fast.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_noah.dialog": {
    "about": [
     "judaism",
@@ -5353,6 +9848,52 @@
      "date": null
     },
     "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_none.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_none.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_norse.voc": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
      "by": null,
      "date": null
     }
@@ -5438,6 +9979,22 @@
     }
    }
   },
+  "name_one.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_one.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_pesach.dialog": {
    "about": [
     "judaism"
@@ -5468,7 +10025,52 @@
     }
    }
   },
+  "name_qingming.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_qingming.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_quran.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_quran.voc": {
    "about": [
     "islam"
    ],
@@ -5498,6 +10100,234 @@
     "date": null
    },
    "community": {}
+  },
+  "name_ridvan.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_ridvan.voc": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_seijin_shiki.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_seijin_shiki.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_shichi_go_san.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shichi_go_san.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shinbyu.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_shinbyu.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_shinto.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shinto.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shogatsu.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shogatsu.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shrine.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_shrine.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_siddhartha.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_siddhartha.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_sikhism.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_sikhism.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
   },
   "name_star_of_david.dialog": {
    "about": [
@@ -5574,6 +10404,51 @@
     }
    }
   },
+  "name_tanakh.voc": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_tao_te_ching.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_tao_te_ching.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_tipitaka.dialog": {
    "about": [
     "buddhism"
@@ -5589,7 +10464,129 @@
     }
    }
   },
+  "name_tipitaka.voc": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_torii.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_torii.voc": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_upanayana.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_upanayana.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_uposatha.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_uposatha.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_vaisakhi.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vaisakhi.voc": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "name_vedas.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_vedas.voc": {
    "about": [
     "hinduism"
    ],
@@ -5664,6 +10661,52 @@
     }
    }
   },
+  "name_yin_yang.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_yin_yang.voc": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "name_yom_kippur.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_yom_kippur.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "next_month.voc": {
    "about": [],
    "scholar": {
@@ -5688,6 +10731,37 @@
    },
    "community": {}
   },
+  "people_agnostics.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "people_atheists.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "people_bahais.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "people_buddhists.dialog": {
    "about": [
     "buddhism"
@@ -5698,6 +10772,21 @@
    },
    "community": {
     "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_chinese_people.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
      "by": null,
      "date": null
     }
@@ -5748,6 +10837,21 @@
     }
    }
   },
+  "people_indigenous_people.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "people_jews.dialog": {
    "about": [
     "judaism"
@@ -5778,6 +10882,51 @@
     }
    }
   },
+  "people_norse_people.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_shinto_people.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "people_sikhs.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "progress.intent": {
    "about": [],
    "scholar": {
@@ -5802,7 +10951,23 @@
    },
    "community": {}
   },
+  "q_book.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "q_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_fast.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -5818,7 +10983,31 @@
    },
    "community": {}
   },
+  "q_founder.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "q_no_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_rite.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -5858,6 +11047,14 @@
    "community": {}
   },
   "q_symbol.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_believe.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -5929,6 +11126,22 @@
    },
    "community": {}
   },
+  "qa_you_believe.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_you_believe.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "quick.intent": {
    "about": [],
    "scholar": {
@@ -5945,6 +11158,141 @@
    },
    "community": {}
   },
+  "rule_bahai.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_chinese.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_christianity.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_islam.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_judaism.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "rule_sikhism.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "second.voc": {
    "about": [],
    "scholar": {
@@ -5958,7 +11306,8 @@
     "judaism",
     "christianity",
     "islam",
-    "hinduism"
+    "hinduism",
+    "buddhism"
    ],
    "scholar": {
     "by": null,
@@ -5980,10 +11329,46 @@
     "hinduism": {
      "by": null,
      "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
     }
    }
   },
+  "step_both_ask.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_fasting.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "step_both_festivals.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_both_golden_rule.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -6106,7 +11491,45 @@
    },
    "community": {}
   },
-  "step_each_building_none.dialog": {
+  "step_each_building_none_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_building_none_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_fasting.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_fasting_none.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -6121,6 +11544,45 @@
     "date": null
    },
    "community": {}
+  },
+  "step_each_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_golden_rule.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_same_view.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_each_same_view_none.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
   },
   "step_each_scripture.dialog": {
    "about": [],
@@ -6150,13 +11612,50 @@
     }
    }
   },
-  "step_each_scripture_none.dialog": {
-   "about": [],
+  "step_each_scripture_none_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
    "scholar": {
     "by": null,
     "date": null
    },
-   "community": {}
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_scripture_none_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_each_scripture_none_shinto.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
   },
   "step_each_story.dialog": {
    "about": [],
@@ -6344,14 +11843,65 @@
     }
    }
   },
+  "step_side_bandi_chhor_divas.dialog": {
+   "about": [
+    "hinduism",
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_books.dialog": {
+   "about": [
+    "humanism",
+    "shinto",
+    "norse",
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    },
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_buildings.dialog": {
    "about": [
     "judaism",
     "christianity",
     "islam",
-    "hinduism",
-    "buddhism",
-    "humanism"
+    "humanism",
+    "sikhism",
+    "shinto",
+    "norse"
    ],
    "scholar": {
     "by": null,
@@ -6370,15 +11920,44 @@
      "by": null,
      "date": null
     },
-    "hinduism": {
-     "by": null,
-     "date": null
-    },
-    "buddhism": {
-     "by": null,
-     "date": null
-    },
     "humanism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_chinese_new_year.dialog": {
+   "about": [
+    "bahai",
+    "chinese",
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    },
+    "chinese": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
      "by": null,
      "date": null
     }
@@ -6407,7 +11986,8 @@
   "step_side_diwali.dialog": {
    "about": [
     "judaism",
-    "hinduism"
+    "hinduism",
+    "sikhism"
    ],
    "scholar": {
     "by": null,
@@ -6419,6 +11999,10 @@
      "date": null
     },
     "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
      "by": null,
      "date": null
     }
@@ -6499,6 +12083,64 @@
     }
    }
   },
+  "step_side_fasts.dialog": {
+   "about": [
+    "humanism",
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_founders.dialog": {
+   "about": [
+    "judaism",
+    "hinduism",
+    "shinto",
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_gods.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "step_side_hanukkah.dialog": {
    "about": [
     "judaism",
@@ -6574,6 +12216,56 @@
     }
    }
   },
+  "step_side_midsummer_blot.dialog": {
+   "about": [
+    "christianity",
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_midwinter_blot.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "hinduism",
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_naming_ceremony.dialog": {
    "about": [
     "judaism",
@@ -6609,6 +12301,21 @@
     }
    }
   },
+  "step_side_naw_ruz.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_pesach.dialog": {
    "about": [
     "judaism",
@@ -6629,13 +12336,130 @@
     }
    }
   },
+  "step_side_qingming.dialog": {
+   "about": [
+    "christianity",
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_ridvan.dialog": {
+   "about": [
+    "christianity",
+    "islam",
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_rites.dialog": {
+   "about": [
+    "islam",
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_shichi_go_san.dialog": {
+   "about": [
+    "christianity",
+    "humanism",
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "humanism": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_side_shogatsu.dialog": {
+   "about": [
+    "buddhism",
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_symbols.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_side_vaisakhi.dialog": {
    "about": [
     "judaism",
     "christianity",
-    "islam",
-    "buddhism",
-    "humanism"
+    "hinduism",
+    "sikhism"
    ],
    "scholar": {
     "by": null,
@@ -6650,15 +12474,11 @@
      "by": null,
      "date": null
     },
-    "islam": {
+    "hinduism": {
      "by": null,
      "date": null
     },
-    "buddhism": {
-     "by": null,
-     "date": null
-    },
-    "humanism": {
+    "sikhism": {
      "by": null,
      "date": null
     }
@@ -6849,6 +12669,171 @@
     }
    }
   },
+  "step_why_bandi_chhor_divas.dialog": {
+   "about": [
+    "hinduism",
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_bahai_writings.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_bible.dialog": {
+   "about": [
+    "judaism",
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_guru_granth_sahib.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_quran.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_tanakh.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_tao_te_ching.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_tipitaka.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_book_vedas.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_chinese_temple.dialog": {
+   "about": [
+    "buddhism",
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    },
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_building_church.dialog": {
    "about": [
     "christianity"
@@ -6859,6 +12844,36 @@
    },
    "community": {
     "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_gurdwara.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_house_of_worship.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
      "by": null,
      "date": null
     }
@@ -6909,6 +12924,51 @@
     }
    }
   },
+  "step_why_building_none_indigenous.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_none_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_building_shrine.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_building_synagogue.dialog": {
    "about": [
     "judaism"
@@ -6934,6 +12994,21 @@
    },
    "community": {
     "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_chinese_new_year.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
      "by": null,
      "date": null
     }
@@ -7024,6 +13099,373 @@
     }
    }
   },
+  "step_why_fast_lent.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_fast_nineteen_day_fast.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_fast_ramadan.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_fast_uposatha.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_fast_yom_kippur.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_bahaullah.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_confucius.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_founder_guru_nanak.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_jesus.dialog": {
+   "about": [
+    "christianity",
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_laozi.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_muhammad.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_founder_siddhartha.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_god_agnosticism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_god_atheism.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_why_god_bahai.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_buddhism.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_chinese.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_christianity.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_hinduism.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_humanism.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_indigenous.dialog": {
+   "about": [
+    "indigenous"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "indigenous": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_islam.dialog": {
+   "about": [
+    "islam"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_judaism.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_norse.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_shinto.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_god_sikhism.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_hanukkah.dialog": {
    "about": [
     "judaism"
@@ -7074,6 +13516,36 @@
     }
    }
   },
+  "step_why_midsummer_blot.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_midwinter_blot.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_naming_ceremony.dialog": {
    "about": [
     "humanism"
@@ -7084,6 +13556,21 @@
    },
    "community": {
     "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_naw_ruz.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
      "by": null,
      "date": null
     }
@@ -7109,6 +13596,171 @@
      "date": null
     },
     "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_qingming.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_ridvan.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_amrit_sanchar.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_bar_bat_mitzvah.dialog": {
+   "about": [
+    "judaism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_confirmation.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_humanist_confirmation.dialog": {
+   "about": [
+    "humanism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "humanism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_seijin_shiki.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_shinbyu.dialog": {
+   "about": [
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_rite_upanayana.dialog": {
+   "about": [
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_shichi_go_san.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_shogatsu.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
      "by": null,
      "date": null
     }
@@ -7174,6 +13826,51 @@
     }
    }
   },
+  "step_why_symbol_khanda.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_mjolnir.dialog": {
+   "about": [
+    "norse"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "norse": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_nine_star.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_symbol_om.dialog": {
    "about": [
     "hinduism"
@@ -7204,6 +13901,51 @@
     }
    }
   },
+  "step_why_symbol_torii.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_symbol_yin_yang.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "step_why_vaisakhi.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_why_vesak.dialog": {
    "about": [
     "buddhism"
@@ -7227,6 +13969,21 @@
    },
    "community": {}
   },
+  "the_chinese_temple.dialog": {
+   "about": [
+    "chinese"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "chinese": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "the_church.dialog": {
    "about": [
     "christianity"
@@ -7237,6 +13994,36 @@
    },
    "community": {
     "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_gurdwara.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_house_of_worship.dialog": {
+   "about": [
+    "bahai"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "bahai": {
      "by": null,
      "date": null
     }
@@ -7267,6 +14054,21 @@
    },
    "community": {
     "islam": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "the_shrine.dialog": {
+   "about": [
+    "shinto"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "shinto": {
      "by": null,
      "date": null
     }
@@ -7354,6 +14156,38 @@
     }
    }
   },
+  "topic_coming_of_age.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_coming_of_age.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_fasting.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_fasting.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "topic_festivals.dialog": {
    "about": [],
    "scholar": {
@@ -7370,6 +14204,38 @@
    },
    "community": {}
   },
+  "topic_founders.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_founders.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_gods.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_gods.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "topic_same_or_different.dialog": {
    "about": [],
    "scholar": {
@@ -7379,6 +14245,22 @@
    "community": {}
   },
   "topic_same_or_different.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_scriptures.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_scriptures.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -7518,6 +14400,21 @@
     }
    }
   },
+  "when_lent.dialog": {
+   "about": [
+    "christianity"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "when_moon.dialog": {
    "about": [],
    "scholar": {
@@ -7564,7 +14461,54 @@
     }
    }
   },
+  "when_solstice.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_sun.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "when_vaisakhi.dialog": {
+   "about": [
+    "sikhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "sikhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "write_q_book.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "write_q_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_fast.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -7580,7 +14524,31 @@
    },
    "community": {}
   },
+  "write_q_founder.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_god.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "write_q_no_building.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "write_q_rite.dialog": {
    "about": [],
    "scholar": {
     "by": null,

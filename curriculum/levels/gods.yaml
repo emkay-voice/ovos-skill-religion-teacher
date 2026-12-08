@@ -1,0 +1,9 @@
+# gods: God, gods or none – only where the answer is clear. Hinduism,
+# Buddhism, the Chinese traditions and Indigenous religions are explained,
+# not asked: for them the answer is "it depends".
+- id: basic
+  grade: g4
+  params: {religions: [judaism, christianity, islam, humanism, shinto, norse]}
+- id: all
+  grade: g5
+  params: {religions: [judaism, christianity, islam, humanism, shinto, norse, sikhism, bahai, atheism, agnosticism]}
