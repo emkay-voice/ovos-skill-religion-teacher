@@ -3,10 +3,10 @@
 > **Alpha, not reviewed** – none of the texts have been read through by
 > scholars of religion or by people from the religions and worldviews
 > themselves yet. It is out as an alpha, marked as not reviewed here, in the
-> control panel and in the Emkay store: try it together with the child, and
+> control panel and in the Emkay store: children should try it together with a grown-up, and
 > read [the guide](docs/guide/README.md) first. See [Review](#review).
 
-Religions and worldviews, side by side, by voice – for children. No religion
+Religions and worldviews, side by side, by voice – for everyone, from level 1. No religion
 is put at the centre and none is ranked: it is a religion lesson where every
 religion and worldview is treated the same way, and one is always compared
 with the others – what is in common, and what is different? Made for
@@ -38,7 +38,7 @@ you practise.
 
 ## Examples
 
-- "Teach me about religions" – the first topic of the child's level not gone through yet
+- "Teach me about religions" – the first topic of your level not gone through yet
 - "Teach me about festivals", "teach me about symbols", "teach me about buildings", "teach me about stories"
 - "Teach me about in common or different"
 - "Lær mig om religioner", "lær mig om fester", "lær mig om fælles eller forskelligt"
@@ -134,7 +134,7 @@ From the plan, and held by the tests where a test can hold them:
 - **Holy texts are referred to, not quoted** (book, chapter, sura). If a
   quotation is ever added, it will be from a translation without copyright,
   and say which one.
-- **Never asks about the child's own faith, and keeps nothing about it.**
+- **Never asks about your own faith, and keeps nothing about it.**
   Only which topics have been gone through is kept – never an answer, a
   score or a mistake. A test checks both.
 - **"Which religion is the right one?"** – the teacher doesn't choose:
@@ -250,7 +250,7 @@ OVOS Localize like every other skill.
 **Education**
 
 ## Tags
-#education #teacher #kids #religion #worldviews #calendar #religious-studies
+#education #teacher #family #religion #worldviews #calendar #religious-studies
 
 ## License
 
