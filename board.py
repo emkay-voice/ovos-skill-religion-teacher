@@ -13,6 +13,10 @@ person, a prophet or a holy figure, and no photos:
   for "in common", the two outer parts for "different"
 * the year: twelve months side by side with each festival's symbol in its
   month, and the celebrations with no fixed date under them
+* the world: Pew Research Center's six regions (drawn from Natural Earth's
+  public-domain map, worldmap.json), shaded by where a group lives, or with
+  the symbols of the big groups in each region; people without a religion
+  have an empty dashed circle
 
 Every religion and worldview is drawn the same way: the same size, the same
 white line on the same tile. A small line at the bottom says that the texts
@@ -20,8 +24,10 @@ are not reviewed yet.
 
 The board knows no language: ``label(id)`` gives the words for a tile.
 """
+import json
 import math
 from html import escape
+from os.path import dirname, join
 
 from ovos_teacher_core import board as core
 
@@ -44,6 +50,10 @@ def _text(x, y, s, size=22, c=DIM, bold=True, font=FONT):
 def symbol(name: str, cx: float, cy: float, r: float = 40, width: float = None) -> str:
     w = width or max(3, r * 0.14)
     ink = f'{INK} stroke-width="{w:.1f}"'
+    if name == "unaffiliated":
+        # no religion: an empty circle, dashed – like the dashed outline where there is no building
+        return (f'<circle cx="{cx}" cy="{cy}" r="{r * 0.8:.1f}" {ink} '
+                f'stroke-dasharray="{r * 0.3:.1f} {r * 0.22:.1f}"/>')
     if name == "cross":
         return (f'<path d="M{cx} {cy - r} V{cy + r} M{cx - r * 0.62} {cy - r * 0.38} H{cx + r * 0.62}" '
                 f'{INK} stroke-width="{w * 1.6:.1f}"/>')
@@ -228,11 +238,20 @@ def _tiles(ids, x0, x1, y, label, lit=None, symbols=None, h=STRIP - 30):
             out.append(symbol(symbols[i], x + w / 2, y + h * 0.4, h * 0.24))
             out.append(_text(x + w / 2, y + h - 16, label(rid), 22, ACCENT if on else DIM))
         else:
-            out.append(_text(x + w / 2, y + h / 2 + 10, label(rid), 30, ACCENT if on else WHITE))
+            # a long name ("Africa south of the Sahara") in smaller letters, on more lines
+            from textwrap import wrap
+            words = label(rid)
+            size = 30 if len(words) * 16 < w else 21
+            longest = max((len(word) for word in words.split()), default=1)
+            size = min(size, int((w - 16) / (longest * 0.62)))      # every word fits whole
+            rows = wrap(words, max(longest, int(w / (size * 0.6)))) or [""]
+            for k, row in enumerate(rows):
+                out.append(_text(x + w / 2, y + h / 2 + 10 + (k - (len(rows) - 1) / 2) * size * 1.15, row, size,
+                                 ACCENT if on else WHITE))
     return "".join(out)
 
 
-def picture(b: dict, label, symbol_of) -> str:
+def picture(b: dict, label, symbol_of, pct=str) -> str:
     """The strip for the problem's drawing, or "" when it has none."""
     d = b.get("drawing") or {}
     scene = d.get("scene")
@@ -270,6 +289,12 @@ def picture(b: dict, label, symbol_of) -> str:
                 out.append(_text(x, y0 + 50, f"{abs(yr)} {label('bce')}" if yr < 0 else str(yr), 26,
                                  ACCENT if on else DIM))
         return "".join(out)
+    if scene == "world":
+        # a small map to the left – lit up once the answer is said – and the choices
+        w = 400
+        known = _revealed(b)
+        mapped = shaded(40, y + 2, w, d["shares"], pct, 0) if known else world_map(40, y + 2, w, {})
+        return mapped + _tiles(d["tiles"], 40 + w + 20, WIDTH - 40, y, label, lit)
     if scene == "venn":
         cy, r, cx = y + (STRIP - 30) / 2, 82, WIDTH / 2
         a, b2 = d["a"], d["b"]
@@ -289,6 +314,84 @@ def picture(b: dict, label, symbol_of) -> str:
         out.append(_text(cx + 260, cy + 10, label(b2), 28, WHITE))
         return "".join(out)
     return ""
+
+
+# ---- the world ---------------------------------------------------------------------
+
+with open(join(dirname(__file__), "worldmap.json"), encoding="utf-8") as _f:
+    WORLD = {k: v for k, v in json.load(_f).items() if not k.startswith("_")}
+#: where to write in each region, in the map's degrees (x = lon + 180, y = 84 - lat)
+ANCHOR = {"north_america": (80, 36), "latin_america": (122, 96), "europe": (205, 30),
+          "middle_east": (203, 58), "sub_saharan_africa": (203, 90), "asia_pacific": (283, 54)}
+MAP_W, MAP_H = 360, 140
+
+
+def world_map(x: float, y: float, w: float, fills: dict, stroke=LINE) -> str:
+    """The six regions at (x, y), ``w`` wide: ``fills`` {region: (colour, opacity)}."""
+    k = w / MAP_W
+    out = [f'<clipPath id="world"><rect width="{MAP_W}" height="{MAP_H}"/></clipPath>',
+           f'<g transform="translate({x:.0f},{y:.0f}) scale({k:.4f})" clip-path="url(#world)" '
+           f'stroke="{stroke}" stroke-width="{1.4 / k:.2f}" stroke-linejoin="round">']
+    for region, d in WORLD.items():
+        colour, opacity = fills.get(region, (CARD, 1))
+        out.append(f'<path d="{d}" fill="{colour}" fill-opacity="{opacity:.2f}"/>')
+    out.append("</g>")
+    return "".join(out)
+
+
+def _at(x, y, w, region):
+    ax, ay = ANCHOR[region]
+    return x + ax * w / MAP_W, y + ay * w / MAP_W
+
+
+def shaded(x, y, w, shares: dict, pct, size=20) -> str:
+    """Each region lit by its share of a group's people, the share written on it
+    (not on a small map, ``size`` 0, where the shares are said instead)."""
+    top = max(shares.values()) or 1
+    fills = {r: (ACCENT, 0.12 + 0.88 * v / top) for r, v in shares.items()}
+    out = [world_map(x, y, w, fills)]
+    for region, v in shares.items():
+        if size and v >= 0.5:
+            cx, cy = _at(x, y, w, region)
+            out.append(_text(cx, cy + size / 3, pct(v), size, BG if v / top > 0.55 else WHITE))
+    return "".join(out)
+
+
+def overview(x, y, w, regions: dict, symbol_of, label, at_least=20) -> str:
+    """Each region with the symbols of its big groups (at least ``at_least`` %),
+    biggest first – every symbol the same size – and what the symbols are."""
+    out = [world_map(x, y, w, {r: (DIM, 0.3) for r in regions})]
+    r = w / 46
+    shown = []
+    for region, comp in regions.items():
+        big = sorted((g for g, v in comp.items() if v >= at_least and g != "other"), key=lambda g: -comp[g])
+        cx, cy = _at(x, y, w, region)
+        x0 = cx - (len(big) - 1) * r * 1.25
+        for i, g in enumerate(big):
+            gx = x0 + i * r * 2.5
+            out.append(f'<circle cx="{gx:.0f}" cy="{cy:.0f}" r="{r * 1.15:.0f}" fill="{BG}" fill-opacity="0.85"/>')
+            out.append(symbol(symbol_of(g), gx, cy, r * 0.8))
+            shown += [g] if g not in shown else []
+    # the key, under the map
+    ky = y + w * MAP_H / MAP_W + 34
+    widths = [48 + len(label(g)) * 10.5 for g in shown]
+    kx = x + max(0, (w - sum(widths)) / 2)
+    for g, kw in zip(shown, widths):
+        out.append(symbol(symbol_of(g), kx + 16, ky, 13))
+        out.append(f'<text x="{kx + 38:.0f}" y="{ky + 7:.0f}" {FONT} font-size="19" fill="{WHITE}">'
+                   f'{escape(label(g))}</text>')
+        kx += kw
+    return "".join(out)
+
+
+def world_page(d: dict, symbol_of, pct, label) -> str:
+    """The world on a whole page: shaded for one group, or the big groups in each region."""
+    x, y, w = 40, 140, WIDTH - 80
+    body = (shaded(x, y, w, d["shares"], pct, 24) if d.get("shares")
+            else overview(x, y, w, d["regions"], symbol_of, label))
+    source = (f'<text x="{x}" y="{HEIGHT - 36}" {FONT} font-size="16" fill="{DIM}">'
+              f'{escape(d.get("source", ""))}</text>')
+    return body + source
 
 
 def year(d: dict, symbol_of) -> str:
@@ -325,15 +428,18 @@ def year(d: dict, symbol_of) -> str:
     return "".join(out)
 
 
-def svg(b: dict, label, symbol_of, unreviewed: str = "") -> str:
+def svg(b: dict, label, symbol_of, unreviewed: str = "", pct=str) -> str:
     """teacher-core's board, the picture in a strip under it when the problem
     has one, and a small "not reviewed yet" line at the bottom."""
-    extra = picture(b, label, symbol_of)
+    extra = picture(b, label, symbol_of, pct)
     note = (f'<text x="{WIDTH - 36}" y="{HEIGHT - 8}" {FONT} font-size="15" fill="{DIM}" '
             f'fill-opacity="0.8" text-anchor="end">{escape(unreviewed)}</text>') if unreviewed else ""
     if (b.get("drawing") or {}).get("scene") == "year":
         page = core.svg({"title": b.get("title"), "lines": []}, WIDTH, HEIGHT)
         return page.replace("</svg>", year(b["drawing"], symbol_of) + note + "</svg>")
+    if (b.get("drawing") or {}).get("scene") == "world_page":
+        page = core.svg({"title": b.get("title"), "lines": []}, WIDTH, HEIGHT)
+        return page.replace("</svg>", world_page(b["drawing"], symbol_of, pct, label) + note + "</svg>")
     if not extra:
         return core.svg(b, WIDTH, HEIGHT).replace("</svg>", note + "</svg>")
     top = core.svg(b, WIDTH, HEIGHT - STRIP)

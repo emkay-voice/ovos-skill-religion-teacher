@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Christianity (147)
+## The texts about Christianity (149)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -446,6 +446,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many traditions celebrate children: many Christians have baptism, and humanists have the naming ceremony.  
 
+**step_side_spread.dialog**
+
+> Of all the people in the world, about {pct_christianity} are Christians, {pct_islam} Muslims, {pct_unaffiliated} without a religion, {pct_hinduism} Hindus, {pct_buddhism} Buddhists and {pct_judaism} Jews. The rest belong to many other religions.  
+
 **step_side_states.dialog**
 
 > The relation between state and religion differs from country to country – and freedom of religion can be found both with and without a state church.  
@@ -675,12 +679,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > In {year}, Whit Sunday is on {date}, seven weeks after Easter – and that year many Orthodox Christians celebrate Pentecost on the same day.  
 
-## Sentences put together from templates (190)
+**world_regions.dialog**
+
+> In Europe, the Americas and Africa south of the Sahara most people are Christians – and in Africa south of the Sahara about a third are Muslims. In the Middle East and North Africa most are Muslims. In Asia and the Pacific no group is a majority: there are many people without a religion, Muslims, Hindus and Buddhists. In Europe and North America about a quarter or more have no religion.  
+
+## Sentences put together from templates (191)
 
 - Catholicism – which religion is it a branch of: Christianity, Buddhism or Judaism?
 - Catholicism – which religion is it a branch of: Christianity, Judaism or Buddhism?
 - Catholicism – which religion is it a branch of: Christianity, Judaism or Islam?
 - Catholicism – which religion is it a branch of: Judaism, Islam or Christianity?
+- Christians live all over the world. The most – about 30.7% of them – live in Africa south of the Sahara, and nearly as many – about 24.1% – in Latin America and the Caribbean.
 - Christmas – does it belong to Buddhism, Islam or Christianity?
 - Christmas – does it belong to Christianity, Buddhism or Judaism?
 - Christmas – does it belong to Christianity, Buddhism or humanism?

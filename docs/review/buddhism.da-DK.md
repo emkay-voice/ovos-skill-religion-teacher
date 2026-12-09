@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om buddhisme (60)
+## Teksterne om buddhisme (62)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -216,6 +216,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange i Japan besøger også et buddhistisk tempel ved nytår – shinto og buddhisme lever side om side dér.  
 
+**step_side_spread.dialog**
+
+> Af alle mennesker i verden er omkring {pct_christianity} kristne, {pct_islam} muslimer, {pct_unaffiliated} uden religion, {pct_hinduism} hinduer, {pct_buddhism} buddhister og {pct_judaism} jøder. Resten hører til mange andre religioner.  
+
 **step_side_vesak.dialog**
 
 > Ligesom mange kristne fejrer Jesu fødsel til jul, fejrer mange buddhister Buddhas fødsel.  
@@ -292,13 +296,18 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > det buddhistiske tempel  
 
-## Sætninger sat sammen af skabeloner (158)
+**world_regions.dialog**
+
+> I Europa, Amerika og Afrika syd for Sahara er de fleste kristne – og i Afrika syd for Sahara er omkring en tredjedel muslimer. I Mellemøsten og Nordafrika er de fleste muslimer. I Asien og Stillehavsområdet er ingen gruppe i flertal: Der er mange uden religion, muslimer, hinduer og buddhister. I Europa og Nordamerika har omkring en fjerdedel eller flere ingen religion.  
+
+## Sætninger sat sammen af skabeloner (159)
 
 - Asalha puja – hører den hjemme i buddhisme, islam eller kristendom?
 - Asalha puja – hører den hjemme i buddhisme, kristendom eller humanisme?
 - Asalha puja – hører den hjemme i buddhisme, kristendom eller jødedom?
 - Asalha puja – hører den hjemme i buddhisme, nordisk religion eller de kinesiske traditioner?
 - Asalha puja – hører den hjemme i humanisme, buddhisme eller hinduisme?
+- Buddhister bor over hele verden, men de fleste – omkring 97,5 % af dem – bor i Asien og Stillehavsområdet.
 - Den her bygning hedder buddhistisk tempel. Hvor hører den hjemme: bahá'í, islam eller buddhisme?
 - Den her bygning hedder buddhistisk tempel. Hvor hører den hjemme: buddhisme, hinduisme eller jødedom?
 - Den her bygning hedder buddhistisk tempel. Hvor hører den hjemme: buddhisme, hinduisme eller kristendom?

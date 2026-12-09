@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om hinduisme (64)
+## Teksterne om hinduisme (67)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -236,6 +236,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange sikher og jainer i Indien fejrer også raksha bandhan – og mange traditioner har dage for familien: Mange kinesiske familier samles til nytår.  
 
+**step_side_spread.dialog**
+
+> Af alle mennesker i verden er omkring {pct_christianity} kristne, {pct_islam} muslimer, {pct_unaffiliated} uden religion, {pct_hinduism} hinduer, {pct_buddhism} buddhister og {pct_judaism} jøder. Resten hører til mange andre religioner.  
+
 **step_side_vaisakhi.dialog**
 
 > Vaisakhi er også en høstfest i Punjab, som mange hinduer fejrer. Og forår fejres i mange traditioner: mange jøder fejrer pesach og mange kristne påske.  
@@ -308,7 +312,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > mandiren  
 
-## Sætninger sat sammen af skabeloner (129)
+**world_ask.dialog**
+
+> Spørg mig for eksempel, hvor de fleste hinduer bor, eller hvor mange muslimer der er i verden.  
+
+**world_regions.dialog**
+
+> I Europa, Amerika og Afrika syd for Sahara er de fleste kristne – og i Afrika syd for Sahara er omkring en tredjedel muslimer. I Mellemøsten og Nordafrika er de fleste muslimer. I Asien og Stillehavsområdet er ingen gruppe i flertal: Der er mange uden religion, muslimer, hinduer og buddhister. I Europa og Nordamerika har omkring en fjerdedel eller flere ingen religion.  
+
+## Sætninger sat sammen af skabeloner (130)
 
 - Den her bygning hedder mandir. Hvor hører den hjemme: bahá'í, hinduisme eller nordisk religion?
 - Den her bygning hedder mandir. Hvor hører den hjemme: buddhisme, bahá'í eller hinduisme?
@@ -374,6 +386,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Fælles: Mange kristne og mange hinduer mødes med andre for at fejre og tale sammen.
 - Fælles: Mange muslimer og mange hinduer mødes med andre for at fejre og tale sammen.
 - Fælles: Mange sikher og mange hinduer mødes med andre for at fejre og tale sammen.
+- Hinduer bor over hele verden, men de fleste – omkring 99,1 % af dem – bor i Asien og Stillehavsområdet.
 - Holi – hører den hjemme i buddhisme, bahá'í eller hinduisme?
 - Holi – hører den hjemme i hinduisme, buddhisme eller jødedom?
 - Holi – hører den hjemme i hinduisme, jødedom eller humanisme?

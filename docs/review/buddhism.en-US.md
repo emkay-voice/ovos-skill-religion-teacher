@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Buddhism (60)
+## The texts about Buddhism (62)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -213,6 +213,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many in Japan also visit a Buddhist temple at the new year – Shinto and Buddhism live side by side there.  
 
+**step_side_spread.dialog**
+
+> Of all the people in the world, about {pct_christianity} are Christians, {pct_islam} Muslims, {pct_unaffiliated} without a religion, {pct_hinduism} Hindus, {pct_buddhism} Buddhists and {pct_judaism} Jews. The rest belong to many other religions.  
+
 **step_side_vesak.dialog**
 
 > Just as many Christians celebrate the birth of Jesus at Christmas, many Buddhists celebrate the birth of the Buddha.  
@@ -289,13 +293,18 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > the Buddhist temple  
 
-## Sentences put together from templates (158)
+**world_regions.dialog**
+
+> In Europe, the Americas and Africa south of the Sahara most people are Christians – and in Africa south of the Sahara about a third are Muslims. In the Middle East and North Africa most are Muslims. In Asia and the Pacific no group is a majority: there are many people without a religion, Muslims, Hindus and Buddhists. In Europe and North America about a quarter or more have no religion.  
+
+## Sentences put together from templates (159)
 
 - Asalha Puja – does it belong to Buddhism, Christianity or Judaism?
 - Asalha Puja – does it belong to Buddhism, Christianity or humanism?
 - Asalha Puja – does it belong to Buddhism, Islam or Christianity?
 - Asalha Puja – does it belong to Buddhism, Norse religion or the Chinese traditions?
 - Asalha Puja – does it belong to humanism, Buddhism or Hinduism?
+- Buddhists live all over the world, but the most – about 97.5% of them – live in Asia and the Pacific.
 - Different: In Buddhism there is the uposatha days, and in Christianity Lent.
 - Different: In Buddhism there is the uposatha days, and in Islam Ramadan.
 - Different: In Buddhism there is the uposatha days. Many Sikhs don't fast as part of their faith or worldview.

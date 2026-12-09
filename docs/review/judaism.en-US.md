@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Judaism (100)
+## The texts about Judaism (101)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -354,6 +354,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > The Christian Pentecost also comes seven weeks after a spring festival, Easter – and the New Testament tells that the disciples were gathered in Jerusalem for Shavuot when Pentecost happened.  
 
+**step_side_spread.dialog**
+
+> Of all the people in the world, about {pct_christianity} are Christians, {pct_islam} Muslims, {pct_unaffiliated} without a religion, {pct_hinduism} Hindus, {pct_buddhism} Buddhists and {pct_judaism} Jews. The rest belong to many other religions.  
+
 **step_side_vaisakhi.dialog**
 
 > Vaisakhi is also a harvest festival in Punjab that many Hindus celebrate. And spring is celebrated in many traditions: many Jews celebrate Pesach and many Christians Easter.  
@@ -468,7 +472,7 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > In {year}, {festival} begins in the evening of {eve}, and the first day is {date}. The Jewish calendar can be worked out exactly.  
 
-## Sentences put together from templates (149)
+## Sentences put together from templates (150)
 
 - Conservative Judaism – which religion is it a branch of: Buddhism, Islam or Judaism?
 - Conservative Judaism – which religion is it a branch of: Christianity, Buddhism or Judaism?
@@ -512,6 +516,7 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - In common: many followers of Norse religion and many Jews meet others to celebrate and talk together.
 - In common: the story of Abraham is told both in Judaism and in Christianity.
 - In common: the story of Moses is told both in Judaism and in Christianity.
+- Jews live all over the world. The most – about 45.9% of them – live in the Middle East and North Africa, and nearly as many – about 41.2% – in North America.
 - Look at the sign: the Star of David. Where does it belong: Buddhism, Islam or Judaism?
 - Look at the sign: the Star of David. Where does it belong: Christianity, Judaism or humanism?
 - Look at the sign: the Star of David. Where does it belong: Hinduism, Christianity or Judaism?

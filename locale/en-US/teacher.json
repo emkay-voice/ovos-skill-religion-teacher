@@ -56,6 +56,9 @@
  "date": [
   "{month} {day}"
  ],
+ "decimal_mark": [
+  "."
+ ],
  "god_view_dont_know": [
   "think you can't know whether there is a god"
  ],
@@ -182,6 +185,9 @@
  "intro_scriptures": [
   "Many religions have holy scriptures. I'll name one, and you say where it belongs."
  ],
+ "intro_spread": [
+  "Religions and worldviews are found all over the world. I name a group, and you say where in the world most of them live. The figures are from Pew Research Center, for 2020."
+ ],
  "intro_states": [
   "Countries have different relations between state and religion. I'll name a country, and you say how it is there."
  ],
@@ -235,6 +241,9 @@
  ],
  "name_asatru_iceland": [
   "the founding of the Icelandic Ásatrú society"
+ ],
+ "name_asia_pacific": [
+  "Asia and the Pacific"
  ],
  "name_atheism": [
   "atheism"
@@ -371,6 +380,9 @@
  "name_eid_al_fitr": [
   "Eid al-Fitr"
  ],
+ "name_europe": [
+  "Europe"
+ ],
  "name_false": [
   "false"
  ],
@@ -476,6 +488,9 @@
  "name_laozi": [
   "Laozi"
  ],
+ "name_latin_america": [
+  "Latin America and the Caribbean"
+ ],
  "name_lent": [
   "Lent"
  ],
@@ -490,6 +505,9 @@
  ],
  "name_mecca": [
   "Mecca"
+ ],
+ "name_middle_east": [
+  "the Middle East and North Africa"
  ],
  "name_midsummer_blot": [
   "the midsummer blót"
@@ -544,6 +562,9 @@
  ],
  "name_norse": [
   "Norse religion"
+ ],
+ "name_north_america": [
+  "North America"
  ],
  "name_nuh": [
   "Nuh"
@@ -671,6 +692,9 @@
  "name_state_religion": [
   "an official state religion"
  ],
+ "name_sub_saharan_africa": [
+  "Africa south of the Sahara"
+ ],
  "name_sunni": [
   "Sunni Islam"
  ],
@@ -697,6 +721,9 @@
  ],
  "name_uluru": [
   "Uluru"
+ ],
+ "name_unaffiliated": [
+  "people without a religion"
  ],
  "name_upanayana": [
   "Upanayana"
@@ -791,6 +818,12 @@
  "people_sikhs": [
   "Sikhs"
  ],
+ "people_unaffiliated_people": [
+  "people without a religion"
+ ],
+ "percent": [
+  "{n}%"
+ ],
  "progress_covered": [
   "{name} and I have gone through {topics}."
  ],
@@ -830,6 +863,9 @@
  ],
  "q_same_or_different": [
   "{A} and {b} – and {theme}. In common or different?"
+ ],
+ "q_spread": [
+  "Where in the world do most {people} live: {choices}?"
  ],
  "q_state": [
   "How is it in {country}: {choices}?"
@@ -950,6 +986,12 @@
  ],
  "rule_sikhism": [
   "in Sikhism in the Guru Granth Sahib"
+ ],
+ "spread_how_many": [
+  "About {pct_world} of all the people in the world are {people}, according to Pew Research Center's figures for 2020."
+ ],
+ "spread_source": [
+  "Figures for 2020: Pew Research Center, 2025. Map: Natural Earth."
  ],
  "step_both_ask": [
   "In common: both give an answer to the big question about God."
@@ -1185,6 +1227,9 @@
  "step_side_shogatsu": [
   "Many in Japan also visit a Buddhist temple at the new year – Shinto and Buddhism live side by side there."
  ],
+ "step_side_spread": [
+  "Of all the people in the world, about {pct_christianity} are Christians, {pct_islam} Muslims, {pct_unaffiliated} without a religion, {pct_hinduism} Hindus, {pct_buddhism} Buddhists and {pct_judaism} Jews. The rest belong to many other religions."
+ ],
  "step_side_states": [
   "The relation between state and religion differs from country to country – and freedom of religion can be found both with and without a state church."
  ],
@@ -1205,6 +1250,12 @@
  ],
  "step_side_world_humanist_day": [
   "It comes around the summer solstice, which many others celebrate too: in Norse religion with the midsummer blót, and in Denmark with Midsummer Eve."
+ ],
+ "step_spread_where": [
+  "{People} live all over the world, but the most – about {pct} of them – live in {answer}."
+ ],
+ "step_spread_where_two": [
+  "{People} live all over the world. The most – about {pct} of them – live in {answer}, and nearly as many – about {pct_second} – in {second}."
  ],
  "step_story_abraham": [
   "Abraham lived a very long time ago. The stories say that he believed in one God and left his home for a new land."
@@ -1779,6 +1830,9 @@
  "topic_scriptures": [
   "holy scriptures"
  ],
+ "topic_spread": [
+  "where in the world"
+ ],
  "topic_states": [
   "state and religion"
  ],
@@ -1847,6 +1901,21 @@
  ],
  "when_winter_solstice": [
   "In {year}, {festival} falls around {date}, at the winter solstice – the shortest day of the year."
+ ],
+ "world_ask": [
+  "Ask me, for example, where most Hindus live, or how many Muslims there are in the world."
+ ],
+ "world_intro": [
+  "Here are the big groups in each part of the world, from figures for 2020."
+ ],
+ "world_regions": [
+  "In Europe, the Americas and Africa south of the Sahara most people are Christians – and in Africa south of the Sahara about a third are Muslims. In the Middle East and North Africa most are Muslims. In Asia and the Pacific no group is a majority: there are many people without a religion, Muslims, Hindus and Buddhists. In Europe and North America about a quarter or more have no religion."
+ ],
+ "world_title": [
+  "Religions and worldviews around the world"
+ ],
+ "world_title_group": [
+  "Where do {people} live?"
  ],
  "write_q_book": [
   "{Book} – whose scripture?"

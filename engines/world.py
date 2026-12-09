@@ -11,6 +11,8 @@ Made from world.yaml, as level 1 and 2 are made from table.yaml:
   whole religion is blamed.
 * **phenomena** – a myth, a ritual or a holy place? (A myth, in the study of
   religion, is a holy story – it doesn't mean untrue.)
+* **spread** – where in the world do most Hindus, Christians, Jews or people
+  without a religion live? Pew Research Center's figures for 2020, on a map.
 """
 from os.path import dirname, join
 
@@ -27,6 +29,12 @@ BRANCHES = dict(WORLD["branches"])
 STATES = dict(WORLD["states"])
 STATEMENTS = {t: dict(s) for t, s in WORLD["statements"].items()}
 PHENOMENA = dict(WORLD["phenomena"])
+SPREAD = dict(WORLD["spread"])
+REGIONS = list(SPREAD["regions"])
+#: the groups asked about – "other religions" is too many to ask about as one
+GROUPS = list(SPREAD["live_in"])
+#: who the people of a group are, for "where do most … live?"
+PEOPLE_OF = {**{g: PEOPLE[g] for g in GROUPS if g in PEOPLE}, "unaffiliated": "unaffiliated_people"}
 STATE_KINDS = ["state_church", "state_religion", "secular", "cooperation"]
 PHENOMENON_KINDS = ["myth", "ritual", "holy_place"]
 #: how far apart two events must be (years) to be asked which came first
@@ -161,8 +169,49 @@ class Phenomena(WorldEngine):
                        hints=[Step("hint_phenomena", data)])
 
 
+def pct_fields(world=SPREAD["world"]) -> dict:
+    """The world's shares as data fields: {"pct_christianity": 28.8, …}."""
+    return {f"pct_{g}": v for g, v in world.items()}
+
+
+def where(group: str) -> tuple:
+    """Where most of a group live: the step key and its data – with the second
+    region too when nearly as many live there (Jews: the Middle East and North
+    Africa, 45.9 %, and North America, 41.2 %)."""
+    live = SPREAD["live_in"][group]
+    first, second = sorted(live, key=live.get, reverse=True)[:2]
+    data = {"group": group, "people": PEOPLE_OF[group], "answer": first, "pct": live[first],
+            "second": second, "pct_second": live[second], "pct_world": SPREAD["world"][group], **pct_fields()}
+    return ("spread_where_two" if live[second] >= 0.75 * live[first] else "spread_where"), data
+
+
+class Spread(WorldEngine):
+    """Where in the world do most of a group live? A region with a share close
+    to the answer's is never offered as a wrong choice – it wouldn't be clearly
+    wrong (Jews: the Middle East and North Africa, and North America)."""
+    id = "spread"
+    grade_from, grade_to = "g8", "g10"
+    voice_fit = BOTH
+    params = [Param("groups", "list", choices=GROUPS)]
+
+    def make(self, params, rng):
+        return self.problem(rng.choice(sorted(params["groups"])), rng)
+
+    def problem(self, group, rng) -> Problem:
+        live = SPREAD["live_in"][group]
+        key, data = where(group)
+        answer = data["answer"]
+        others = [r for r in REGIONS if r != answer and live[r] < live[answer] / 2]
+        choices = _choices(answer, others, rng)
+        data["choices"] = choices
+        return Problem(question="spread", data=data, answer=answer, kind=CHOICE, choices=choices, display="?",
+                       drawing={"scene": "world", "group": group, "shares": live, "tiles": choices, "answer": answer},
+                       steps=[Step(key, data), Step("side_spread", data)],
+                       hints=[HINT])
+
+
 def world_engines():
     return [Timeline(), Branches(), States(),
             Statements("freedom", "g8", "g10"), Statements("critique", "g9", "g10"),
-            Statements("extremism", "g9", "g10"),
+            Statements("extremism", "g9", "g10"), Spread(),
             Phenomena(), Statements("methods", "a", "a"), Statements("dialogue", "a", "a")]

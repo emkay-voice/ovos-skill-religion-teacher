@@ -1,0 +1,4 @@
+# spread: where in the world do most of them live? (Pew Research Center, 2020)
+- id: all
+  grade: g8
+  params: {groups: [christianity, islam, unaffiliated, hinduism, buddhism, judaism]}

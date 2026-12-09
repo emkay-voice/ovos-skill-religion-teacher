@@ -62,6 +62,8 @@ g8:
     practise: [states/nordic]
   - goal: freedom
     practise: [freedom/all]
+  - goal: spread
+    practise: [spread/all]
 g9:
   - goal: timeline_more
     practise: [timeline/all]

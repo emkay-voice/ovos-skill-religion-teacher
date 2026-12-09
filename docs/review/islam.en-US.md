@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Islam (95)
+## The texts about Islam (98)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -318,6 +318,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Not every tradition has one ceremony: in Islam and the Bahá'í Faith there is no fixed celebration – many young people simply begin to pray and fast as they grow older.  
 
+**step_side_spread.dialog**
+
+> Of all the people in the world, about {pct_christianity} are Christians, {pct_islam} Muslims, {pct_unaffiliated} without a religion, {pct_hinduism} Hindus, {pct_buddhism} Buddhists and {pct_judaism} Jews. The rest belong to many other religions.  
+
 **step_story_abraham.dialog**
 
 > Abraham lived a very long time ago. The stories say that he believed in one God and left his home for a new land.  
@@ -456,11 +460,19 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > In {year}, Ramadan begins around {date} and lasts a month, until Eid al-Fitr. The exact day depends on when the new moon is seen.  
 
+**world_ask.dialog**
+
+> Ask me, for example, where most Hindus live, or how many Muslims there are in the world.  
+
+**world_regions.dialog**
+
+> In Europe, the Americas and Africa south of the Sahara most people are Christians – and in Africa south of the Sahara about a third are Muslims. In the Middle East and North Africa most are Muslims. In Asia and the Pacific no group is a majority: there are many people without a religion, Muslims, Hindus and Buddhists. In Europe and North America about a quarter or more have no religion.  
+
 **write_q_story_name.dialog**
 
 > {Story} in Islam?  
 
-## Sentences put together from templates (185)
+## Sentences put together from templates (186)
 
 - Different: In Buddhism there is the uposatha days, and in Islam Ramadan.
 - Different: In Christianity there is Lent, and in Islam Ramadan.
@@ -549,6 +561,7 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - Look at the sign: the crescent and star. Where does it belong: humanism, Islam or Hinduism?
 - Look at the sign: the crescent and star. Where does it belong: the Bahá'í Faith, Islam or Christianity?
 - Look at the sign: the crescent and star. Where does it belong: the Chinese traditions, Islam or Sikhism?
+- Muslims live all over the world, but the most – about 58.7% of them – live in Asia and the Pacific.
 - Shia Islam – which religion is it a branch of: Buddhism, Christianity or Islam?
 - Shia Islam – which religion is it a branch of: Hinduism, Buddhism or Islam?
 - Shia Islam – which religion is it a branch of: Judaism, Islam or Christianity?

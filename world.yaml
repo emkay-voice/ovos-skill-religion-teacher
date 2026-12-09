@@ -110,3 +110,44 @@ phenomena:
   uluru:            {kind: holy_place, religions: [indigenous]}
   western_wall:     {kind: holy_place, religions: [judaism]}
   bethlehem:        {kind: holy_place, religions: [christianity]}
+
+# ---- level 3: where in the world? ---------------------------------------------------
+# Pew Research Center, June 2025, "How the Global Religious Landscape Changed From
+# 2010 to 2020" – the figures for 2020, in per cent. "unaffiliated": people who
+# don't identify with a religion (atheists, agnostics and "nothing in particular");
+# "other": all other religions together (Sikhs, Bahá'ís, folk religions …).
+spread:
+  source: Pew Research Center, June 2025, "How the Global Religious Landscape Changed From 2010 to 2020" (figures for 2020)
+  url: https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/
+  checked: null
+  # share of the world's population
+  world: {christianity: 28.8, islam: 25.6, unaffiliated: 24.2, hinduism: 14.9, buddhism: 4.1, other: 2.2,
+          judaism: 0.2}
+  # share of each region's population
+  regions:
+    asia_pacific: {christianity: 5.9, islam: 26.1, unaffiliated: 32.8, hinduism: 25.7, buddhism: 7.0,
+                   judaism: 0.0, other: 2.5}
+    europe: {christianity: 67.1, islam: 6.0, unaffiliated: 25.3, hinduism: 0.3, buddhism: 0.3, judaism: 0.2,
+             other: 0.8}
+    latin_america: {christianity: 84.6, islam: 0.1, unaffiliated: 11.9, hinduism: 0.1, buddhism: 0.1,
+                    judaism: 0.1, other: 3.1}
+    middle_east: {christianity: 2.9, islam: 94.2, unaffiliated: 0.4, hinduism: 0.7, buddhism: 0.0, judaism: 1.5,
+                  other: 0.2}
+    north_america: {christianity: 62.9, islam: 1.6, unaffiliated: 30.2, hinduism: 1.0, buddhism: 1.3,
+                    judaism: 1.6, other: 1.4}
+    sub_saharan_africa: {christianity: 62.0, islam: 32.8, unaffiliated: 2.6, hinduism: 0.1, buddhism: 0.0,
+                         judaism: 0.0, other: 2.5}
+  # where each group lives: share of the group's people in each region
+  live_in:
+    christianity: {asia_pacific: 11.8, europe: 22.3, latin_america: 24.1, middle_east: 0.6, north_america: 10.5,
+                   sub_saharan_africa: 30.7}
+    islam: {asia_pacific: 58.7, europe: 2.2, latin_america: 0.0, middle_east: 20.5, north_america: 0.3,
+            sub_saharan_africa: 18.2}
+    unaffiliated: {asia_pacific: 78.3, europe: 10.0, latin_america: 4.0, middle_east: 0.1, north_america: 6.0,
+                   sub_saharan_africa: 1.5}
+    hinduism: {asia_pacific: 99.1, europe: 0.2, latin_america: 0.1, middle_east: 0.3, north_america: 0.3,
+               sub_saharan_africa: 0.1}
+    buddhism: {asia_pacific: 97.5, europe: 0.8, latin_america: 0.1, middle_east: 0.0, north_america: 1.6,
+               sub_saharan_africa: 0.0}
+    judaism: {asia_pacific: 1.3, europe: 8.6, latin_america: 2.6, middle_east: 45.9, north_america: 41.2,
+              sub_saharan_africa: 0.4}

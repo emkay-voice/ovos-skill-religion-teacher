@@ -56,6 +56,9 @@
  "date": [
   "{day}. {month}"
  ],
+ "decimal_mark": [
+  ","
+ ],
  "god_view_dont_know": [
   "mener, at man ikke kan vide, om der findes en gud"
  ],
@@ -182,6 +185,9 @@
  "intro_scriptures": [
   "Mange religioner har hellige skrifter. Jeg nævner en, og du siger, hvor den hører hjemme."
  ],
+ "intro_spread": [
+  "Religioner og livssyn findes over hele verden. Jeg nævner en gruppe, og du siger, hvor i verden de fleste af dem bor. Tallene er fra Pew Research Center og gælder 2020."
+ ],
  "intro_states": [
   "Lande har forskellige forhold mellem stat og religion. Jeg nævner et land, og du siger, hvordan det er dér."
  ],
@@ -235,6 +241,9 @@
  ],
  "name_asatru_iceland": [
   "grundlæggelsen af det islandske asatrosamfund"
+ ],
+ "name_asia_pacific": [
+  "Asien og Stillehavsområdet"
  ],
  "name_atheism": [
   "ateisme"
@@ -371,6 +380,9 @@
  "name_eid_al_fitr": [
   "eid al-fitr"
  ],
+ "name_europe": [
+  "Europa"
+ ],
  "name_false": [
   "falsk"
  ],
@@ -476,6 +488,9 @@
  "name_laozi": [
   "Laozi"
  ],
+ "name_latin_america": [
+  "Latinamerika og Caribien"
+ ],
  "name_lent": [
   "fasten før påske"
  ],
@@ -490,6 +505,9 @@
  ],
  "name_mecca": [
   "Mekka"
+ ],
+ "name_middle_east": [
+  "Mellemøsten og Nordafrika"
  ],
  "name_midsummer_blot": [
   "midsommerblot"
@@ -544,6 +562,9 @@
  ],
  "name_norse": [
   "nordisk religion"
+ ],
+ "name_north_america": [
+  "Nordamerika"
  ],
  "name_nuh": [
   "Nuh"
@@ -671,6 +692,9 @@
  "name_state_religion": [
   "en officiel statsreligion"
  ],
+ "name_sub_saharan_africa": [
+  "Afrika syd for Sahara"
+ ],
  "name_sunni": [
   "sunni"
  ],
@@ -697,6 +721,9 @@
  ],
  "name_uluru": [
   "Uluru"
+ ],
+ "name_unaffiliated": [
+  "mennesker uden religion"
  ],
  "name_upanayana": [
   "upanayana"
@@ -791,6 +818,12 @@
  "people_sikhs": [
   "sikher"
  ],
+ "people_unaffiliated_people": [
+  "mennesker uden religion"
+ ],
+ "percent": [
+  "{n} %"
+ ],
  "progress_covered": [
   "{name} og jeg har gennemgået {topics}."
  ],
@@ -830,6 +863,9 @@
  ],
  "q_same_or_different": [
   "{A} og {b} – og {theme}. Er det fælles eller forskelligt?"
+ ],
+ "q_spread": [
+  "Hvor i verden bor de fleste {people}: {choices}?"
  ],
  "q_state": [
   "Hvordan er det i {country}: {choices}?"
@@ -950,6 +986,12 @@
  ],
  "rule_sikhism": [
   "i sikhismen i Guru Granth Sahib"
+ ],
+ "spread_how_many": [
+  "Omkring {pct_world} af alle mennesker i verden er {people}, ifølge Pew Research Centers tal for 2020."
+ ],
+ "spread_source": [
+  "Tal for 2020: Pew Research Center, 2025. Kort: Natural Earth."
  ],
  "step_both_ask": [
   "Fælles: Begge giver et svar på det store spørgsmål om Gud."
@@ -1185,6 +1227,9 @@
  "step_side_shogatsu": [
   "Mange i Japan besøger også et buddhistisk tempel ved nytår – shinto og buddhisme lever side om side dér."
  ],
+ "step_side_spread": [
+  "Af alle mennesker i verden er omkring {pct_christianity} kristne, {pct_islam} muslimer, {pct_unaffiliated} uden religion, {pct_hinduism} hinduer, {pct_buddhism} buddhister og {pct_judaism} jøder. Resten hører til mange andre religioner."
+ ],
  "step_side_states": [
   "Forholdet mellem stat og religion er forskelligt fra land til land – og religionsfrihed kan findes både med og uden en statskirke."
  ],
@@ -1205,6 +1250,12 @@
  ],
  "step_side_world_humanist_day": [
   "Den ligger omkring sommersolhverv, som mange andre også fejrer: i nordisk religion med midsommerblot, og i Danmark med sankthans."
+ ],
+ "step_spread_where": [
+  "{People} bor over hele verden, men de fleste – omkring {pct} af dem – bor i {answer}."
+ ],
+ "step_spread_where_two": [
+  "{People} bor over hele verden. Flest – omkring {pct} af dem – bor i {answer}, og næsten lige så mange – omkring {pct_second} – i {second}."
  ],
  "step_story_abraham": [
   "Abraham levede for meget længe siden. Fortællingerne siger, at han troede på én Gud og forlod sit hjem for at drage til et nyt land."
@@ -1779,6 +1830,9 @@
  "topic_scriptures": [
   "hellige skrifter"
  ],
+ "topic_spread": [
+  "hvor i verden"
+ ],
  "topic_states": [
   "stat og religion"
  ],
@@ -1847,6 +1901,21 @@
  ],
  "when_winter_solstice": [
   "I {year} falder {festival} omkring den {date}, ved vintersolhverv – årets korteste dag."
+ ],
+ "world_ask": [
+  "Spørg mig for eksempel, hvor de fleste hinduer bor, eller hvor mange muslimer der er i verden."
+ ],
+ "world_intro": [
+  "Her er de store grupper i hver del af verden, ud fra tal for 2020."
+ ],
+ "world_regions": [
+  "I Europa, Amerika og Afrika syd for Sahara er de fleste kristne – og i Afrika syd for Sahara er omkring en tredjedel muslimer. I Mellemøsten og Nordafrika er de fleste muslimer. I Asien og Stillehavsområdet er ingen gruppe i flertal: Der er mange uden religion, muslimer, hinduer og buddhister. I Europa og Nordamerika har omkring en fjerdedel eller flere ingen religion."
+ ],
+ "world_title": [
+  "Religioner og livssyn i verden"
+ ],
+ "world_title_group": [
+  "Hvor bor {people}?"
  ],
  "write_q_book": [
   "{Book} – hvis skrift?"

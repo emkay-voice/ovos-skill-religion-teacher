@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om jødedom (100)
+## Teksterne om jødedom (101)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -358,6 +358,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Den kristne pinse kommer også syv uger efter en forårsfest, påsken – og Det Nye Testamente fortæller, at disciplene var samlet i Jerusalem til shavuot, da pinsen skete.  
 
+**step_side_spread.dialog**
+
+> Af alle mennesker i verden er omkring {pct_christianity} kristne, {pct_islam} muslimer, {pct_unaffiliated} uden religion, {pct_hinduism} hinduer, {pct_buddhism} buddhister og {pct_judaism} jøder. Resten hører til mange andre religioner.  
+
 **step_side_vaisakhi.dialog**
 
 > Vaisakhi er også en høstfest i Punjab, som mange hinduer fejrer. Og forår fejres i mange traditioner: mange jøder fejrer pesach og mange kristne påske.  
@@ -472,7 +476,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > I {year} begynder {festival} om aftenen den {eve}, og første dag er den {date}. Den jødiske kalender kan regnes præcist ud.  
 
-## Sætninger sat sammen af skabeloner (149)
+## Sætninger sat sammen af skabeloner (150)
 
 - Den her bygning hedder synagoge. Hvor hører den hjemme: bahá'í, islam eller jødedom?
 - Den her bygning hedder synagoge. Hvor hører den hjemme: buddhisme, humanisme eller jødedom?
@@ -592,6 +596,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Hvor hører pesach hjemme: islam, buddhisme eller jødedom?
 - Hvor hører pesach hjemme: islam, humanisme eller jødedom?
 - Hvor hører pesach hjemme: jødedom, humanisme eller hinduisme?
+- Jøder bor over hele verden. Flest – omkring 45,9 % af dem – bor i Mellemøsten og Nordafrika, og næsten lige så mange – omkring 41,2 % – i Nordamerika.
 - Konservativ jødedom – hvilken religion er det en retning i: buddhisme, islam eller jødedom?
 - Konservativ jødedom – hvilken religion er det en retning i: hinduisme, kristendom eller jødedom?
 - Konservativ jødedom – hvilken religion er det en retning i: jødedom, kristendom eller buddhisme?

@@ -46,12 +46,12 @@ from ovos_utils.process_utils import RuntimeRequirements
 
 from . import board, dates, table
 from .engines import all_engines
-from .engines.world import BRANCHES
+from .engines.world import BRANCHES, GROUPS, PEOPLE_OF, SPREAD, pct_fields, where
 
 #: the order the topics are gone through when nobody asks for one
 ORDER = ["festivals", "symbols", "buildings", "stories", "same_or_different",
          "gods", "scriptures", "founders", "fasting", "coming_of_age",
-         "timeline", "branches", "states", "freedom", "critique", "extremism",
+         "timeline", "branches", "states", "spread", "freedom", "critique", "extremism",
          "phenomena", "methods", "dialogue"]
 #: what a question to the assistant can be about, and the topic offered afterwards
 ABOUT = {**{f: "festivals" for f in table.FESTIVAL_OF},
@@ -107,6 +107,7 @@ class ReligionTeacherSkill(TeacherSkill):
     def initialize(self):
         super().initialize()
         self.register_intent_file("calendar.intent", self.handle_calendar)
+        self.register_intent_file("world.intent", self.handle_world)
 
     def make_progress(self, path, owner):
         # only "topic gone through" is kept – no answers, no score, no level
@@ -139,6 +140,10 @@ class ReligionTeacherSkill(TeacherSkill):
             year = int(value.lstrip("~"))
             key = ("year_about_" if value.startswith("~") else "year_") + ("bce" if year < 0 else "ce")
             return words.line(key, {"n": abs(year)})
+        if field.startswith("pct") and isinstance(value, (int, float)):
+            # "28,8 %" or "28.8%" – the language's own decimal mark and spacing
+            n = f"{value:.1f}".rstrip("0").rstrip(".") if value % 1 else str(int(value))
+            return words.line("percent", {"n": n.replace(".", words.line("decimal_mark"))})
         if not isinstance(value, str):
             return None
         if field in DATE_FIELDS and re.fullmatch(r"\d{4}-\d\d-\d\d", value):
@@ -154,8 +159,13 @@ class ReligionTeacherSkill(TeacherSkill):
 
     def draw_board(self, b):
         r = self._words(self.lang)
-        return board.svg(b, label=lambda i: r.line("name_" + i),
-                         symbol_of=lambda i: table.SYMBOL.get(i), unreviewed=r.line("not_reviewed_mark"))
+        return board.svg(b, label=lambda i: r.line("name_" + i), symbol_of=self.symbol_of,
+                         unreviewed=r.line("not_reviewed_mark"), pct=lambda v: self.say_value(v, "pct", self.lang))
+
+    @staticmethod
+    def symbol_of(i):
+        """A religion's symbol – and for people without a religion, an empty dashed circle."""
+        return "unaffiliated" if i == "unaffiliated" else table.SYMBOL.get(i)
 
     # ---- answers ---------------------------------------------------------------
     def _phrases(self, name, lang):
@@ -267,7 +277,7 @@ class ReligionTeacherSkill(TeacherSkill):
             # the assistant's own faith: it has none – it tells what people believe
             return {"answer": r.line("qa_you_believe"), "conf": CONF_NO_CHOICE,
                     "offer": "qa_offer_compare", "offer_data": {}, "kind": "own", "engine": "gods"}
-        found = self.when_question(said, lang, r)
+        found = self.when_question(said, lang, r) or self.spread_question(said, lang, r)
         if found:
             return found
         if self._found(said, "qa_believe", lang):
@@ -440,6 +450,50 @@ class ReligionTeacherSkill(TeacherSkill):
             key = "item_hebrew" if w.method == "hebrew" else "item_exact" if w.sure == dates.EXACT else "item_approx"
             items.append(r.line(key, d))
         return r.line("month_other" if but else "month_list", {**data, "items": r.join(items)})
+
+    # ---- the world: where do they live? -------------------------------------------------
+    def spread_question(self, said: str, lang, r) -> dict:
+        """ "Hvor bor der flest hinduer?", "how many Muslims are there in the world?"
+        – Pew Research Center's figures for 2020, and the map when it is said."""
+        many = self._found(said, "qa_how_many", lang) and self._found(said, "qa_world", lang)
+        if not many and not self._found(said, "qa_where_most", lang):
+            return None
+        named = [g for g in GROUPS if self._found(said, "name_" + g, lang)]
+        if len(named) != 1:
+            return None
+        group = named[0]
+        key, data = where(group)
+        lines = ([r.line("spread_how_many", data)] if many else []) + \
+            [r.line("step_" + key, data), r.line("step_side_spread", data)]
+        return {"answer": " ".join(lines), "conf": CONF_ABOUT, "offer": "qa_offer_learn",
+                "offer_data": {"topic": r.line("topic_spread")}, "kind": "own", "engine": "spread",
+                "map_group": group}
+
+    def handle_question_action(self, message):
+        # an answer about where a group lives: the map on the screen as it is said
+        data = message.data.get("callback_data") or {}
+        if message.data.get("skill_id") == self.skill_id and data.get("map_group") in GROUPS:
+            self.show_world(data["map_group"])
+        super().handle_question_action(message)
+
+    def show_world(self, group=None):
+        """The world on the screen: lit up by where ``group`` lives, or every
+        region with the symbols of its big groups."""
+        r = self._teacher().renderer
+        if group:
+            title = r.line("world_title_group", {"people": PEOPLE_OF[group]})
+            drawing = {"scene": "world_page", "shares": SPREAD["live_in"][group], "source": r.line("spread_source")}
+        else:
+            title = r.line("world_title")
+            drawing = {"scene": "world_page", "regions": SPREAD["regions"], "source": r.line("spread_source")}
+        self._show_svg(self.draw_board({"title": title, "lines": [], "drawing": drawing, "step": -1}))
+
+    def handle_world(self, message):
+        """ "Vis religionernes verdenskort": the big groups in each region, and the world's shares said."""
+        r = self._teacher().renderer
+        self.show_world()
+        for key in ("world_intro", "step_side_spread", "world_regions", "world_ask"):
+            self.say(r.line(key, pct_fields()))
 
     def handle_calendar(self, message):
         """ "Vis religionernes kalender": the year on the screen – every festival

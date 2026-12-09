@@ -496,3 +496,19 @@ def test_the_hindu_months_hold_in_a_year_with_an_extra_month():
     assert dates.asalha_puja(2029) == date(2029, 7, 25)
     assert dates.shavuot(2026) == date(2026, 5, 22)
     assert dates.pentecost(2026) == date(2026, 5, 24)
+
+
+def test_where_in_the_world_follows_pew_and_names_a_close_second(engines):
+    """The regions' shares add up, the answer is where most live, a region
+    nearly as big is never a wrong choice – and it is said too."""
+    from ovos_skill_religion_teacher.engines.world import REGIONS, SPREAD, where
+    for comp in list(SPREAD["regions"].values()) + list(SPREAD["live_in"].values()):
+        assert abs(sum(comp.values()) - 100) <= 0.2
+    assert set(board.WORLD) == set(REGIONS)
+    key, data = where("judaism")
+    assert (key, data["answer"], data["second"]) == ("spread_where_two", "middle_east", "north_america")
+    e = next(e for e in engines if e.id == "spread")
+    for seed in range(40):
+        p = e.generate("all", seed)
+        live = SPREAD["live_in"][p.data["group"]]
+        assert all(live[c] < live[p.answer] / 2 for c in p.choices if c != p.answer)

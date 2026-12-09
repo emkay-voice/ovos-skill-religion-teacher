@@ -299,6 +299,14 @@
    },
    "community": {}
   },
+  "decimal_mark.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "demo.intent": {
    "about": [],
    "scholar": {
@@ -757,6 +765,14 @@
    },
    "community": {}
   },
+  "intro_spread.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "intro_states.dialog": {
    "about": [],
    "scholar": {
@@ -1205,6 +1221,22 @@
      "date": null
     }
    }
+  },
+  "name_asia_pacific.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_asia_pacific.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_atheism.dialog": {
    "about": [
@@ -2435,6 +2467,22 @@
     }
    }
   },
+  "name_europe.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_europe.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_false.dialog": {
    "about": [],
    "scholar": {
@@ -3356,6 +3404,22 @@
     }
    }
   },
+  "name_latin_america.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_latin_america.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_lent.dialog": {
    "about": [
     "christianity"
@@ -3491,6 +3555,22 @@
      "date": null
     }
    }
+  },
+  "name_middle_east.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_middle_east.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_midsummer_blot.dialog": {
    "about": [
@@ -4041,6 +4121,22 @@
      "date": null
     }
    }
+  },
+  "name_north_america.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_north_america.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_nuh.dialog": {
    "about": [
@@ -5195,6 +5291,22 @@
    },
    "community": {}
   },
+  "name_sub_saharan_africa.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_sub_saharan_africa.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_sunni.dialog": {
    "about": [
     "islam"
@@ -5450,6 +5562,22 @@
      "date": null
     }
    }
+  },
+  "name_unaffiliated.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_unaffiliated.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_upanayana.dialog": {
    "about": [
@@ -6143,6 +6271,22 @@
     }
    }
   },
+  "people_unaffiliated_people.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "percent.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "progress.intent": {
    "about": [],
    "scholar": {
@@ -6248,6 +6392,14 @@
    "community": {}
   },
   "q_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_spread.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -6500,6 +6652,14 @@
     }
    }
   },
+  "qa_how_many.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "qa_month.voc": {
    "about": [],
    "scholar": {
@@ -6548,6 +6708,14 @@
    },
    "community": {}
   },
+  "qa_where_most.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "qa_which_right.dialog": {
    "about": [],
    "scholar": {
@@ -6557,6 +6725,14 @@
    "community": {}
   },
   "qa_which_right.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_world.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -6773,6 +6949,22 @@
      "date": null
     }
    }
+  },
+  "spread_how_many.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "spread_source.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "step_both_ask.dialog": {
    "about": [],
@@ -8135,6 +8327,41 @@
     }
    }
   },
+  "step_side_spread.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_states.dialog": {
    "about": [],
    "scholar": {
@@ -8253,6 +8480,22 @@
      "date": null
     }
    }
+  },
+  "step_spread_where.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_spread_where_two.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "step_story_abraham.dialog": {
    "about": [
@@ -11239,6 +11482,22 @@
    },
    "community": {}
   },
+  "topic_spread.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_spread.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "topic_states.dialog": {
    "about": [],
    "scholar": {
@@ -11574,6 +11833,88 @@
      "date": null
     }
    }
+  },
+  "world.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "world_ask.dialog": {
+   "about": [
+    "islam",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "world_intro.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "world_regions.dialog": {
+   "about": [
+    "christianity",
+    "islam",
+    "hinduism",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "world_title.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "world_title_group.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "write_q_book.dialog": {
    "about": [],
@@ -12049,6 +12390,14 @@
    },
    "community": {}
   },
+  "decimal_mark.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "demo.intent": {
    "about": [],
    "scholar": {
@@ -12507,6 +12856,14 @@
    },
    "community": {}
   },
+  "intro_spread.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "intro_states.dialog": {
    "about": [],
    "scholar": {
@@ -12955,6 +13312,22 @@
      "date": null
     }
    }
+  },
+  "name_asia_pacific.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_asia_pacific.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_atheism.dialog": {
    "about": [
@@ -14185,6 +14558,22 @@
     }
    }
   },
+  "name_europe.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_europe.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_false.dialog": {
    "about": [],
    "scholar": {
@@ -15106,6 +15495,22 @@
     }
    }
   },
+  "name_latin_america.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_latin_america.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_lent.dialog": {
    "about": [
     "christianity"
@@ -15241,6 +15646,22 @@
      "date": null
     }
    }
+  },
+  "name_middle_east.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_middle_east.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_midsummer_blot.dialog": {
    "about": [
@@ -15791,6 +16212,22 @@
      "date": null
     }
    }
+  },
+  "name_north_america.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_north_america.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_nuh.dialog": {
    "about": [
@@ -16933,6 +17370,22 @@
    },
    "community": {}
   },
+  "name_sub_saharan_africa.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_sub_saharan_africa.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "name_sunni.dialog": {
    "about": [
     "islam"
@@ -17188,6 +17641,22 @@
      "date": null
     }
    }
+  },
+  "name_unaffiliated.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "name_unaffiliated.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "name_upanayana.dialog": {
    "about": [
@@ -17881,6 +18350,22 @@
     }
    }
   },
+  "people_unaffiliated_people.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "percent.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "progress.intent": {
    "about": [],
    "scholar": {
@@ -17986,6 +18471,14 @@
    "community": {}
   },
   "q_same_or_different.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "q_spread.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -18245,6 +18738,14 @@
     }
    }
   },
+  "qa_how_many.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "qa_month.voc": {
    "about": [
     "hinduism"
@@ -18300,6 +18801,14 @@
    },
    "community": {}
   },
+  "qa_where_most.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "qa_which_right.dialog": {
    "about": [],
    "scholar": {
@@ -18309,6 +18818,14 @@
    "community": {}
   },
   "qa_which_right.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_world.voc": {
    "about": [],
    "scholar": {
     "by": null,
@@ -18525,6 +19042,22 @@
      "date": null
     }
    }
+  },
+  "spread_how_many.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "spread_source.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "step_both_ask.dialog": {
    "about": [],
@@ -19902,6 +20435,41 @@
     }
    }
   },
+  "step_side_spread.dialog": {
+   "about": [
+    "judaism",
+    "christianity",
+    "islam",
+    "hinduism",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "judaism": {
+     "by": null,
+     "date": null
+    },
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
   "step_side_states.dialog": {
    "about": [
     "christianity"
@@ -20027,6 +20595,22 @@
      "date": null
     }
    }
+  },
+  "step_spread_where.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "step_spread_where_two.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "step_story_abraham.dialog": {
    "about": [
@@ -23030,6 +23614,22 @@
    },
    "community": {}
   },
+  "topic_spread.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "topic_spread.voc": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "topic_states.dialog": {
    "about": [],
    "scholar": {
@@ -23372,6 +23972,88 @@
      "date": null
     }
    }
+  },
+  "world.intent": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "world_ask.dialog": {
+   "about": [
+    "islam",
+    "hinduism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "world_intro.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "world_regions.dialog": {
+   "about": [
+    "christianity",
+    "islam",
+    "hinduism",
+    "buddhism"
+   ],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {
+    "christianity": {
+     "by": null,
+     "date": null
+    },
+    "islam": {
+     "by": null,
+     "date": null
+    },
+    "hinduism": {
+     "by": null,
+     "date": null
+    },
+    "buddhism": {
+     "by": null,
+     "date": null
+    }
+   }
+  },
+  "world_title.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "world_title_group.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
   },
   "write_q_book.dialog": {
    "about": [],

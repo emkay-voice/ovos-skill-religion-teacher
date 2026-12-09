@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om islam (95)
+## Teksterne om islam (98)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -320,6 +320,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Ikke alle har én ceremoni: I islam og bahá'í er der ingen fast fejring – mange unge begynder selv at bede og faste, når de bliver ældre.  
 
+**step_side_spread.dialog**
+
+> Af alle mennesker i verden er omkring {pct_christianity} kristne, {pct_islam} muslimer, {pct_unaffiliated} uden religion, {pct_hinduism} hinduer, {pct_buddhism} buddhister og {pct_judaism} jøder. Resten hører til mange andre religioner.  
+
 **step_story_abraham.dialog**
 
 > Abraham levede for meget længe siden. Fortællingerne siger, at han troede på én Gud og forlod sit hjem for at drage til et nyt land.  
@@ -458,11 +462,19 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > I {year} begynder ramadan omkring den {date} og varer en måned, til eid al-fitr. Den præcise dag afhænger af, hvornår den nye måne ses.  
 
+**world_ask.dialog**
+
+> Spørg mig for eksempel, hvor de fleste hinduer bor, eller hvor mange muslimer der er i verden.  
+
+**world_regions.dialog**
+
+> I Europa, Amerika og Afrika syd for Sahara er de fleste kristne – og i Afrika syd for Sahara er omkring en tredjedel muslimer. I Mellemøsten og Nordafrika er de fleste muslimer. I Asien og Stillehavsområdet er ingen gruppe i flertal: Der er mange uden religion, muslimer, hinduer og buddhister. I Europa og Nordamerika har omkring en fjerdedel eller flere ingen religion.  
+
 **write_q_story_name.dialog**
 
 > {Story} i islam?  
 
-## Sætninger sat sammen af skabeloner (185)
+## Sætninger sat sammen af skabeloner (186)
 
 - Den her bygning hedder moské. Hvor hører den hjemme: buddhisme, hinduisme eller islam?
 - Den her bygning hedder moské. Hvor hører den hjemme: buddhisme, humanisme eller islam?
@@ -618,6 +630,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Hvor hører eid al-fitr hjemme: kristendom, hinduisme eller islam?
 - Hvor hører eid al-fitr hjemme: nordisk religion, islam eller buddhisme?
 - Hvor hører eid al-fitr hjemme: sikhisme, islam eller shinto?
+- Muslimer bor over hele verden, men de fleste – omkring 58,7 % af dem – bor i Asien og Stillehavsområdet.
 - Profeten Muhammed – hvilken religion hører han til: bahá'í, hinduisme eller islam?
 - Profeten Muhammed – hvilken religion hører han til: bahá'í, sikhisme eller islam?
 - Profeten Muhammed – hvilken religion hører han til: hinduisme, islam eller bahá'í?

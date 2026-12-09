@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Hinduism (70)
+## The texts about Hinduism (73)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -253,6 +253,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many Sikhs and Jains in India celebrate Raksha Bandhan too – and many traditions have days for the family: many Chinese families gather at the New Year.  
 
+**step_side_spread.dialog**
+
+> Of all the people in the world, about {pct_christianity} are Christians, {pct_islam} Muslims, {pct_unaffiliated} without a religion, {pct_hinduism} Hindus, {pct_buddhism} Buddhists and {pct_judaism} Jews. The rest belong to many other religions.  
+
 **step_side_vaisakhi.dialog**
 
 > Vaisakhi is also a harvest festival in Punjab that many Hindus celebrate. And spring is celebrated in many traditions: many Jews celebrate Pesach and many Christians Easter.  
@@ -346,7 +350,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > religious festivals  
 > festivals and holidays  
 
-## Sentences put together from templates (129)
+**world_ask.dialog**
+
+> Ask me, for example, where most Hindus live, or how many Muslims there are in the world.  
+
+**world_regions.dialog**
+
+> In Europe, the Americas and Africa south of the Sahara most people are Christians – and in Africa south of the Sahara about a third are Muslims. In the Middle East and North Africa most are Muslims. In Asia and the Pacific no group is a majority: there are many people without a religion, Muslims, Hindus and Buddhists. In Europe and North America about a quarter or more have no religion.  
+
+## Sentences put together from templates (130)
 
 - Different: In Buddhism, people celebrate Vesak and Asalha Puja; in Hinduism, Diwali and Holi.
 - Different: In Buddhism, people read the Tipitaka; in Hinduism, the Vedas.
@@ -390,6 +402,7 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 - Diwali – does it belong to Judaism, Hinduism or Christianity?
 - Diwali – does it belong to Norse religion, Hinduism or Shinto?
 - Diwali – does it belong to humanism, Buddhism or Hinduism?
+- Hindus live all over the world, but the most – about 99.1% of them – live in Asia and the Pacific.
 - Holi – does it belong to Buddhism, the Bahá'í Faith or Hinduism?
 - Holi – does it belong to Hinduism, Buddhism or Judaism?
 - Holi – does it belong to Hinduism, Judaism or Islam?

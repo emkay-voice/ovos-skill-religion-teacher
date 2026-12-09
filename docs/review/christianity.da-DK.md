@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om kristendom (147)
+## Teksterne om kristendom (149)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -461,6 +461,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange traditioner fejrer børn: mange kristne har dåben, og humanister har navnefesten.  
 
+**step_side_spread.dialog**
+
+> Af alle mennesker i verden er omkring {pct_christianity} kristne, {pct_islam} muslimer, {pct_unaffiliated} uden religion, {pct_hinduism} hinduer, {pct_buddhism} buddhister og {pct_judaism} jøder. Resten hører til mange andre religioner.  
+
 **step_side_vaisakhi.dialog**
 
 > Vaisakhi er også en høstfest i Punjab, som mange hinduer fejrer. Og forår fejres i mange traditioner: mange jøder fejrer pesach og mange kristne påske.  
@@ -687,7 +691,11 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > I {year} er pinsedag den {date}, syv uger efter påske – og det år fejrer mange ortodokse kristne pinse samme dag.  
 
-## Sætninger sat sammen af skabeloner (194)
+**world_regions.dialog**
+
+> I Europa, Amerika og Afrika syd for Sahara er de fleste kristne – og i Afrika syd for Sahara er omkring en tredjedel muslimer. I Mellemøsten og Nordafrika er de fleste muslimer. I Asien og Stillehavsområdet er ingen gruppe i flertal: Der er mange uden religion, muslimer, hinduer og buddhister. I Europa og Nordamerika har omkring en fjerdedel eller flere ingen religion.  
+
+## Sætninger sat sammen af skabeloner (195)
 
 - Den her bygning hedder kirke. Hvor hører den hjemme: hinduisme, buddhisme eller kristendom?
 - Den her bygning hedder kirke. Hvor hører den hjemme: hinduisme, kristendom eller jødedom?
@@ -854,6 +862,7 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 - Katolicisme – hvilken religion er det en retning i: kristendom, buddhisme eller jødedom?
 - Katolicisme – hvilken religion er det en retning i: kristendom, jødedom eller buddhisme?
 - Katolicisme – hvilken religion er det en retning i: kristendom, jødedom eller islam?
+- Kristne bor over hele verden. Flest – omkring 30,7 % af dem – bor i Afrika syd for Sahara, og næsten lige så mange – omkring 24,1 % – i Latinamerika og Caribien.
 - Protestantisme – hvilken religion er det en retning i: buddhisme, hinduisme eller kristendom?
 - Protestantisme – hvilken religion er det en retning i: jødedom, hinduisme eller kristendom?
 - Protestantisme – hvilken religion er det en retning i: jødedom, kristendom eller hinduisme?
