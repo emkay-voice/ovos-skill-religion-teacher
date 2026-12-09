@@ -86,8 +86,7 @@ def _load(name):
 
 
 def _lines(lang, name):
-    with open(join(ROOT, "locale", lang, name), encoding="utf-8") as f:
-        return [ln.rstrip("\n") for ln in f if ln.strip()]
+    return _load("texts").lines(lang, name)
 
 
 def built(lang, religion, review, renderer, engines):

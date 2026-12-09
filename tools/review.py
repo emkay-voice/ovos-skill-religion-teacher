@@ -22,15 +22,18 @@ The skill goes in the Emkay store only when every text is reviewed: the
 publish workflow refuses a release before (and so does Klondike, without a
 release).
 """
+import importlib.util
 import json
 import re
 import sys
-from os import listdir
-from os.path import dirname, isdir, join
+from os.path import dirname, join
 
 import yaml
 
 ROOT = dirname(dirname(__file__))
+_spec = importlib.util.spec_from_file_location("texts", join(ROOT, "tools", "texts.py"))
+texts = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(texts)
 LOCALE = join(ROOT, "locale")
 PATH = join(ROOT, "review.json")
 ABOUT_TEXT = ("Every text the Religion Teacher says or shows, and who has reviewed it: a scholar of religion "
@@ -61,12 +64,7 @@ for story, s in _T["stories"].items():
 
 
 def _words(lang: str, name: str) -> list:
-    path = join(LOCALE, lang, name)
-    try:
-        with open(path, encoding="utf-8") as f:
-            return [ln.strip().lower() for ln in f if ln.strip() and not ln.startswith("#")]
-    except FileNotFoundError:
-        return []
+    return [ln.lower() for ln in texts.lines(lang, name)]
 
 
 def about(lang: str, name: str) -> list:
@@ -98,9 +96,9 @@ def _empty():
 def build(old: dict) -> dict:
     """review.json as it should be, keeping every review already given."""
     out = {"_about": ABOUT_TEXT}
-    for lang in sorted(d for d in listdir(LOCALE) if isdir(join(LOCALE, d))):
+    for lang in texts.langs():
         files = {}
-        for name in sorted(listdir(join(LOCALE, lang))):
+        for name in texts.names(lang):
             was = (old.get(lang) or {}).get(name) or {}
             topics = about(lang, name)
             files[name] = {"about": topics,

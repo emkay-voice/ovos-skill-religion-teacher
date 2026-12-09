@@ -1,0 +1,1797 @@
+{
+ "about_freedom_of_religion": [
+  "Freedom of religion means that people may choose a religion or worldview themselves – or none – and practise it alone and with others, within the law. It is in the UN's human rights and in Denmark's constitution."
+ ],
+ "about_secular": [
+  "A secular state keeps state and religion apart: the state has no official religion and treats religions and worldviews alike. France, the USA and India are examples."
+ ],
+ "answer_god": [
+  "So the answer is: {answer}."
+ ],
+ "calendar_ask": [
+  "Ask me, for example, when Diwali is, or which festivals there are in December."
+ ],
+ "calendar_intro": [
+  "Here are the festivals of the religions and worldviews in {year}, side by side, month by month."
+ ],
+ "calendar_next": [
+  "The next ones are:"
+ ],
+ "calendar_title": [
+  "Festivals in {year}"
+ ],
+ "calendar_undated": [
+  "No fixed date: {items}"
+ ],
+ "cmp_building": [
+  "their holy building"
+ ],
+ "cmp_fasting": [
+  "fasting"
+ ],
+ "cmp_festivals": [
+  "having festivals"
+ ],
+ "cmp_god": [
+  "what they believe about God"
+ ],
+ "cmp_golden_rule": [
+  "the golden rule"
+ ],
+ "cmp_scripture": [
+  "having holy scriptures"
+ ],
+ "cmp_story_abraham": [
+  "the story of Abraham"
+ ],
+ "cmp_story_moses": [
+  "the story of Moses"
+ ],
+ "cmp_story_noah": [
+  "the story of Noah"
+ ],
+ "cmp_symbol": [
+  "their sign"
+ ],
+ "date": [
+  "{month} {day}"
+ ],
+ "god_view_dont_know": [
+  "think you can't know whether there is a god"
+ ],
+ "god_view_many": [
+  "believe in many gods"
+ ],
+ "god_view_none": [
+  "don't believe in any god"
+ ],
+ "god_view_one": [
+  "believe in one God"
+ ],
+ "hint_compare": [
+  "Think about whether the two have the same thing – or each their own."
+ ],
+ "hint_critique": [
+  "Think about the difference between criticising an idea and attacking a person."
+ ],
+ "hint_dialogue": [
+  "Think about what you can get out of a good conversation with someone who thinks differently."
+ ],
+ "hint_extremism": [
+  "Think about people in the same religion holding very different views."
+ ],
+ "hint_freedom": [
+  "Think about freedom also being for those who believe something else than you."
+ ],
+ "hint_methods": [
+  "Think about the difference between describing a religion and judging it."
+ ],
+ "hint_not_it": [
+  "A little hint: it isn't {not_it}."
+ ],
+ "hint_phenomena": [
+  "A myth is told, a ritual is done, and a holy place is somewhere you can travel to."
+ ],
+ "hint_timeline": [
+  "Think about how old each of them is."
+ ],
+ "in_agnosticism": [
+  "for agnostics"
+ ],
+ "in_atheism": [
+  "for atheists"
+ ],
+ "in_bahai": [
+  "in the Bahá'í Faith"
+ ],
+ "in_buddhism": [
+  "in Buddhism"
+ ],
+ "in_chinese": [
+  "in the Chinese traditions"
+ ],
+ "in_christianity": [
+  "in Christianity"
+ ],
+ "in_hinduism": [
+  "in Hinduism"
+ ],
+ "in_humanism": [
+  "in humanism"
+ ],
+ "in_indigenous": [
+  "in Indigenous religions"
+ ],
+ "in_islam": [
+  "in Islam"
+ ],
+ "in_judaism": [
+  "in Judaism"
+ ],
+ "in_norse": [
+  "in Norse religion"
+ ],
+ "in_shinto": [
+  "in Shinto"
+ ],
+ "in_sikhism": [
+  "in Sikhism"
+ ],
+ "intro_branches": [
+  "Within each religion there are branches where people live their faith differently. I'll name a branch, and you say which religion it belongs to."
+ ],
+ "intro_buildings": [
+  "Many religions have a building where people meet. I'll say its name and show the building."
+ ],
+ "intro_coming_of_age": [
+  "Many traditions celebrate when a child becomes a young adult. I'll name a celebration, and you say where it belongs."
+ ],
+ "intro_critique": [
+  "Now about criticism – of religion, and from religion. It's a topic with many views, so I'll explain both ways. Say whether it is true or false."
+ ],
+ "intro_dialogue": [
+  "Finally, about dialogue between religions and worldviews. Say whether it is true or false."
+ ],
+ "intro_extremism": [
+  "Now about conflicts and extremism. It's difficult, so I'll explain it calmly and without blaming a whole religion. Say whether it is true or false."
+ ],
+ "intro_fasting": [
+  "Many religions know fasting – but in different ways. I'll name a fast, and you say where it belongs."
+ ],
+ "intro_festivals": [
+  "Religions and worldviews each have their own festivals. Let's see where the festivals belong – and how others do it."
+ ],
+ "intro_founders": [
+  "Some religions are traced back to one person. I'll name one, and you say which religion he belongs to. There are no pictures of them here – only names."
+ ],
+ "intro_freedom": [
+  "Now about freedom of religion. I'll say something, and you say whether it is true or false."
+ ],
+ "intro_gods": [
+  "Religions and worldviews answer the big question about God differently. I'll ask, and then tell you what many believe – never what is right."
+ ],
+ "intro_methods": [
+  "Now about how scholars of religion work – and about source criticism. Say whether it is true or false."
+ ],
+ "intro_phenomena": [
+  "Scholars of religion compare across traditions: myths, rituals and holy places. A myth here is a holy story – the word doesn't say it is untrue. I'll name something, and you say what it is."
+ ],
+ "intro_same_or_different": [
+  "Now we take two religions or worldviews and one topic. You say whether it is in common or different – and then I'll tell you both."
+ ],
+ "intro_scriptures": [
+  "Many religions have holy scriptures. I'll name one, and you say where it belongs."
+ ],
+ "intro_states": [
+  "Countries have different relations between state and religion. I'll name a country, and you say how it is there."
+ ],
+ "intro_stories": [
+  "Some stories are told in three religions: Judaism, Christianity and Islam. Let's look at the same story side by side."
+ ],
+ "intro_symbols": [
+  "Many religions and worldviews have a sign many people know them by. I'll show the sign on the screen and say what it is called."
+ ],
+ "intro_timeline": [
+  "Religions and worldviews came about at very different times. I'll name two events, and you say which came first."
+ ],
+ "item_approx": [
+  "{festival} around {date}"
+ ],
+ "item_exact": [
+  "{festival} on {date}"
+ ],
+ "item_hebrew": [
+  "{festival} from the evening of {eve}"
+ ],
+ "month_list": [
+  "In {month} {year} there is {items}."
+ ],
+ "month_none": [
+  "In {month} {year} there are none of the festivals I know."
+ ],
+ "month_none_other": [
+  "There are no other festivals I know in {month} {year}."
+ ],
+ "month_other": [
+  "Other festivals in {month} {year}: {items}."
+ ],
+ "name_abraham": [
+  "Abraham"
+ ],
+ "name_agnosticism": [
+  "agnosticism"
+ ],
+ "name_alms_round": [
+  "the monks' morning alms round"
+ ],
+ "name_amaterasu": [
+  "the story of the sun goddess Amaterasu"
+ ],
+ "name_amrit_sanchar": [
+  "Amrit Sanchar"
+ ],
+ "name_asalha_puja": [
+  "Asalha Puja"
+ ],
+ "name_asatru_iceland": [
+  "the founding of the Icelandic Ásatrú society"
+ ],
+ "name_atheism": [
+  "atheism"
+ ],
+ "name_bahai": [
+  "the Bahá'í Faith"
+ ],
+ "name_bahai_writings": [
+  "the writings of Bahá'u'lláh"
+ ],
+ "name_bahaullah": [
+  "Bahá'u'lláh"
+ ],
+ "name_bahaullah_1863": [
+  "Bahá'u'lláh's declaration in Baghdad"
+ ],
+ "name_bandi_chhor_divas": [
+  "Bandi Chhor Divas"
+ ],
+ "name_baptism": [
+  "baptism"
+ ],
+ "name_bar_bat_mitzvah": [
+  "bar and bat mitzvah"
+ ],
+ "name_bce": [
+  "BCE"
+ ],
+ "name_bethlehem": [
+  "the Church of the Nativity in Bethlehem"
+ ],
+ "name_bible": [
+  "the Bible"
+ ],
+ "name_blot": [
+  "a blót"
+ ],
+ "name_bodh_gaya": [
+  "Bodh Gaya"
+ ],
+ "name_buddha_life": [
+  "the Buddha's life"
+ ],
+ "name_buddhism": [
+  "Buddhism"
+ ],
+ "name_catholic": [
+  "Catholicism"
+ ],
+ "name_chinese": [
+  "the Chinese traditions"
+ ],
+ "name_chinese_new_year": [
+  "Chinese New Year"
+ ],
+ "name_chinese_temple": [
+  "a Chinese temple"
+ ],
+ "name_christianity": [
+  "Christianity"
+ ],
+ "name_christmas": [
+  "Christmas"
+ ],
+ "name_church": [
+  "a church"
+ ],
+ "name_common": [
+  "in common"
+ ],
+ "name_confirmation": [
+  "confirmation in church"
+ ],
+ "name_confucius": [
+  "Confucius"
+ ],
+ "name_confucius_life": [
+  "the life of Confucius"
+ ],
+ "name_conservative_judaism": [
+  "Conservative Judaism"
+ ],
+ "name_cooperation": [
+  "cooperation between state and churches"
+ ],
+ "name_creation_genesis": [
+  "the creation story in Genesis"
+ ],
+ "name_crescent_star": [
+  "the crescent and star"
+ ],
+ "name_cross": [
+  "the cross"
+ ],
+ "name_danish_freedom": [
+  "freedom of religion in Denmark's constitution"
+ ],
+ "name_danish_reformation": [
+  "the Reformation in Denmark"
+ ],
+ "name_de": [
+  "Germany"
+ ],
+ "name_dharma_wheel": [
+  "the dharma wheel"
+ ],
+ "name_different": [
+  "different"
+ ],
+ "name_diwali": [
+  "Diwali"
+ ],
+ "name_dk": [
+  "Denmark"
+ ],
+ "name_dont_know": [
+  "that you can't know"
+ ],
+ "name_easter": [
+  "Easter"
+ ],
+ "name_eid_al_adha": [
+  "Eid al-Adha"
+ ],
+ "name_eid_al_fitr": [
+  "Eid al-Fitr"
+ ],
+ "name_false": [
+  "false"
+ ],
+ "name_fasting_days": [
+  "fasting on certain days"
+ ],
+ "name_first_revelation": [
+  "Muhammad's first revelation"
+ ],
+ "name_fr": [
+  "France"
+ ],
+ "name_freedom_of_religion": [
+  "freedom of religion"
+ ],
+ "name_gb": [
+  "England"
+ ],
+ "name_golden_temple": [
+  "the Golden Temple in Amritsar"
+ ],
+ "name_gurdwara": [
+  "a gurdwara"
+ ],
+ "name_guru_granth_sahib": [
+  "the Guru Granth Sahib"
+ ],
+ "name_guru_nanak": [
+  "Guru Nanak"
+ ],
+ "name_hanukkah": [
+  "Hanukkah"
+ ],
+ "name_happy_human": [
+  "the happy human"
+ ],
+ "name_hinduism": [
+  "Hinduism"
+ ],
+ "name_holi": [
+  "Holi"
+ ],
+ "name_holy_place": [
+  "a holy place"
+ ],
+ "name_house_of_worship": [
+  "a Bahá'í House of Worship"
+ ],
+ "name_humanism": [
+  "humanism"
+ ],
+ "name_humanist_confirmation": [
+  "humanist confirmation"
+ ],
+ "name_humanists_international": [
+  "the founding of Humanists International"
+ ],
+ "name_ibrahim": [
+  "Ibrahim"
+ ],
+ "name_iceland_1000": [
+  "Iceland becoming Christian"
+ ],
+ "name_in": [
+  "India"
+ ],
+ "name_indigenous": [
+  "Indigenous religions"
+ ],
+ "name_ir": [
+  "Iran"
+ ],
+ "name_ise": [
+  "the Ise Shrine"
+ ],
+ "name_islam": [
+  "Islam"
+ ],
+ "name_jesus": [
+  "Jesus"
+ ],
+ "name_jesus_death": [
+  "the death of Jesus"
+ ],
+ "name_judaism": [
+  "Judaism"
+ ],
+ "name_khanda": [
+  "the khanda"
+ ],
+ "name_kojiki": [
+  "the Kojiki, the old Japanese chronicle"
+ ],
+ "name_langar": [
+  "langar, the shared meal at the gurdwara"
+ ],
+ "name_laozi": [
+  "Laozi"
+ ],
+ "name_lent": [
+  "Lent"
+ ],
+ "name_mahayana": [
+  "Mahayana"
+ ],
+ "name_mandir": [
+  "a mandir"
+ ],
+ "name_many": [
+  "many gods"
+ ],
+ "name_mecca": [
+  "Mecca"
+ ],
+ "name_midsummer_blot": [
+  "the midsummer blót"
+ ],
+ "name_midwinter_blot": [
+  "the midwinter blót"
+ ],
+ "name_mjolnir": [
+  "Thor's hammer"
+ ],
+ "name_moses": [
+  "Moses"
+ ],
+ "name_mosque": [
+  "a mosque"
+ ],
+ "name_muhammad": [
+  "the Prophet Muhammad"
+ ],
+ "name_musa": [
+  "Musa"
+ ],
+ "name_myth": [
+  "a myth"
+ ],
+ "name_naming": [
+  "the humanist naming ceremony"
+ ],
+ "name_naming_ceremony": [
+  "the humanist naming ceremony"
+ ],
+ "name_nanak_born": [
+  "the birth of Guru Nanak"
+ ],
+ "name_naw_ruz": [
+  "Naw-Rúz"
+ ],
+ "name_nine_star": [
+  "the nine-pointed star"
+ ],
+ "name_nineteen_day_fast": [
+  "the Bahá'í Fast"
+ ],
+ "name_no": [
+  "Norway"
+ ],
+ "name_noah": [
+  "Noah"
+ ],
+ "name_none": [
+  "no god"
+ ],
+ "name_norse": [
+  "Norse religion"
+ ],
+ "name_nuh": [
+  "Nuh"
+ ],
+ "name_om": [
+  "Om"
+ ],
+ "name_one": [
+  "one God"
+ ],
+ "name_orthodox": [
+  "the Orthodox Church"
+ ],
+ "name_orthodox_judaism": [
+  "Orthodox Judaism"
+ ],
+ "name_pesach": [
+  "Pesach"
+ ],
+ "name_protestant": [
+  "Protestantism"
+ ],
+ "name_puja": [
+  "puja"
+ ],
+ "name_qingming": [
+  "Qingming"
+ ],
+ "name_quran": [
+  "the Quran"
+ ],
+ "name_ragnarok": [
+  "Ragnarök"
+ ],
+ "name_ramadan": [
+  "Ramadan"
+ ],
+ "name_ramayana": [
+  "the Ramayana"
+ ],
+ "name_reform_judaism": [
+  "Reform Judaism"
+ ],
+ "name_reformation": [
+  "Luther's theses"
+ ],
+ "name_ridvan": [
+  "Ridván"
+ ],
+ "name_ritual": [
+  "a ritual"
+ ],
+ "name_sa": [
+  "Saudi Arabia"
+ ],
+ "name_salat": [
+  "salat, the daily prayer"
+ ],
+ "name_schism": [
+  "the split between the Western and Eastern churches"
+ ],
+ "name_se": [
+  "Sweden"
+ ],
+ "name_second_temple": [
+  "the destruction of the Second Temple in Jerusalem"
+ ],
+ "name_secular": [
+  "a secular state"
+ ],
+ "name_secular_state": [
+  "secularism"
+ ],
+ "name_seder": [
+  "the Seder meal"
+ ],
+ "name_seijin_shiki": [
+  "Seijin Shiki"
+ ],
+ "name_shaivism": [
+  "Shaivism"
+ ],
+ "name_shia": [
+  "Shia Islam"
+ ],
+ "name_shichi_go_san": [
+  "Shichi-go-san"
+ ],
+ "name_shinbyu": [
+  "Shinbyu"
+ ],
+ "name_shinto": [
+  "Shinto"
+ ],
+ "name_shogatsu": [
+  "Shogatsu"
+ ],
+ "name_shrine": [
+  "a Shinto shrine"
+ ],
+ "name_siddhartha": [
+  "Siddhartha Gautama, the Buddha"
+ ],
+ "name_sikhism": [
+  "Sikhism"
+ ],
+ "name_star_of_david": [
+  "the Star of David"
+ ],
+ "name_state_church": [
+  "a church the state supports"
+ ],
+ "name_state_religion": [
+  "an official state religion"
+ ],
+ "name_sunni": [
+  "Sunni Islam"
+ ],
+ "name_synagogue": [
+  "a synagogue"
+ ],
+ "name_tanakh": [
+  "the Tanakh"
+ ],
+ "name_tao_te_ching": [
+  "the Tao Te Ching"
+ ],
+ "name_theravada": [
+  "Theravada"
+ ],
+ "name_tipitaka": [
+  "the Tipitaka"
+ ],
+ "name_torii": [
+  "the torii gate"
+ ],
+ "name_true": [
+  "true"
+ ],
+ "name_uluru": [
+  "Uluru"
+ ],
+ "name_upanayana": [
+  "Upanayana"
+ ],
+ "name_uposatha": [
+  "the uposatha days"
+ ],
+ "name_us": [
+  "the USA"
+ ],
+ "name_vaisakhi": [
+  "Vaisakhi"
+ ],
+ "name_vaishnavism": [
+  "Vaishnavism"
+ ],
+ "name_vajrayana": [
+  "Vajrayana"
+ ],
+ "name_varanasi": [
+  "Varanasi on the Ganges"
+ ],
+ "name_vedas": [
+  "the Vedas"
+ ],
+ "name_vedas_oldest": [
+  "the oldest Vedas"
+ ],
+ "name_vesak": [
+  "Vesak"
+ ],
+ "name_vihara": [
+  "a Buddhist temple"
+ ],
+ "name_western_wall": [
+  "the Western Wall in Jerusalem"
+ ],
+ "name_yin_yang": [
+  "yin and yang"
+ ],
+ "name_yom_kippur": [
+  "Yom Kippur"
+ ],
+ "not_reviewed_mark": [
+  "Draft – not yet reviewed by scholars of religion and representatives"
+ ],
+ "people_agnostics": [
+  "agnostics"
+ ],
+ "people_atheists": [
+  "atheists"
+ ],
+ "people_bahais": [
+  "Bahá'ís"
+ ],
+ "people_buddhists": [
+  "Buddhists"
+ ],
+ "people_chinese_people": [
+  "followers of the Chinese traditions"
+ ],
+ "people_christians": [
+  "Christians"
+ ],
+ "people_hindus": [
+  "Hindus"
+ ],
+ "people_humanists": [
+  "humanists"
+ ],
+ "people_indigenous_people": [
+  "people in Indigenous religions"
+ ],
+ "people_jews": [
+  "Jews"
+ ],
+ "people_muslims": [
+  "Muslims"
+ ],
+ "people_norse_people": [
+  "followers of Norse religion"
+ ],
+ "people_shinto_people": [
+  "followers of Shinto"
+ ],
+ "people_sikhs": [
+  "Sikhs"
+ ],
+ "progress_covered": [
+  "{name} and I have gone through {topics}."
+ ],
+ "progress_none": [
+  "{name} and I haven't gone through anything about religions and worldviews yet."
+ ],
+ "q_book": [
+  "Whose holy scripture is {book}: {choices}?"
+ ],
+ "q_branch": [
+  "{Branch} – which religion is it a branch of: {choices}?"
+ ],
+ "q_building": [
+  "This building is called {building}. Where does it belong: {choices}?"
+ ],
+ "q_fast": [
+  "Who keeps {fast}: {choices}?"
+ ],
+ "q_festival": [
+  "Where does {festival} belong: {choices}?",
+  "{Festival} – does it belong to {choices}?"
+ ],
+ "q_founder": [
+  "{Founder} – which religion does he belong to: {choices}?"
+ ],
+ "q_god": [
+  "Many {people} – do they believe in {choices}?"
+ ],
+ "q_no_building": [
+  "One of them has no holy building. Which one: {choices}?"
+ ],
+ "q_phenomenon": [
+  "{Item} – is it a myth, a ritual or a holy place?"
+ ],
+ "q_rite": [
+  "Where does {rite} belong: {choices}?"
+ ],
+ "q_same_or_different": [
+  "{A} and {b} – and {theme}. In common or different?"
+ ],
+ "q_state": [
+  "How is it in {country}: {choices}?"
+ ],
+ "q_statement_anything_goes": [
+  "Freedom of religion means people may do anything, as long as it is part of their religion. True or false?"
+ ],
+ "q_statement_blasphemy_2017": [
+  "Denmark abolished its blasphemy law in 2017. True or false?"
+ ],
+ "q_statement_both_sides": [
+  "Religions have both driven changes in society and opposed them. True or false?"
+ ],
+ "q_statement_critique_is_hate": [
+  "Criticism of religion is the same as hatred of religious people. True or false?"
+ ],
+ "q_statement_dk_freedom": [
+  "In Denmark there is freedom of religion, although the national church is supported by the state. True or false?"
+ ],
+ "q_statement_insider_outsider": [
+  "A believer and an outsider can see the same religion differently. True or false?"
+ ],
+ "q_statement_keep_own": [
+  "You can learn from each other in dialogue without letting go of your own faith or worldview. True or false?"
+ ],
+ "q_statement_many_kinds": [
+  "Extremism is found in many religions and ideologies – also in some without religion. True or false?"
+ ],
+ "q_statement_must_agree": [
+  "Interreligious dialogue means you have to agree on everything. True or false?"
+ ],
+ "q_statement_northern_ireland": [
+  "The conflict in Northern Ireland was only about faith. True or false?"
+ ],
+ "q_statement_not_decide_truth": [
+  "A scholar of religion shouldn't decide whether a religion is true. True or false?"
+ ],
+ "q_statement_not_only_faith": [
+  "Conflicts called religious are often also about land, power and history. True or false?"
+ ],
+ "q_statement_not_to_believe": [
+  "Freedom of religion also means the right to have no religion. True or false?"
+ ],
+ "q_statement_oldest_best": [
+  "The oldest source is always the most reliable. True or false?"
+ ],
+ "q_statement_secular_means": [
+  "In a secular country, state and religion are kept apart. True or false?"
+ ],
+ "q_statement_self_critique": [
+  "Many religious people themselves criticise parts of their own tradition. True or false?"
+ ],
+ "q_statement_speaks_for_all": [
+  "When an extremist says he acts in the name of a religion, he speaks for everyone in that religion. True or false?"
+ ],
+ "q_statement_talk_and_listen": [
+  "Dialogue is about both talking and listening. True or false?"
+ ],
+ "q_statement_text_and_practice": [
+  "What the holy scriptures say and what people do in practice can differ – and both are studied. True or false?"
+ ],
+ "q_story_name": [
+  "{Story} has another name in Islam. What is he called there: {choices}?"
+ ],
+ "q_story_third": [
+  "The story of {story} is told {in_a} and {in_b}. Where else is it told: {choices}?"
+ ],
+ "q_symbol": [
+  "Look at the sign: {symbol}. Where does it belong: {choices}?"
+ ],
+ "q_timeline": [
+  "Which came first: {a} or {b}?"
+ ],
+ "qa_diff_catholic_protestant": [
+  "Catholics and Protestants are both Christians. Protestantism began with the Reformation in the 1500s, when Martin Luther and others criticised the church. The Catholic Church has the Pope as its head; the Protestant churches have no single leader. The Danish national church is Protestant."
+ ],
+ "qa_diff_sunni_shia": [
+  "Sunni and Shia are the two largest branches of Islam. The split began after the Prophet Muhammad's death, over who should lead the believers: many Shia Muslims believe it should have been Ali, the Prophet's son-in-law. Most Muslims are Sunni, and many Shia Muslims live in Iran and Iraq. Both read the Quran and pray to God."
+ ],
+ "qa_offer_compare": [
+  "Would you like to hear what religions and worldviews have in common, and what is different?"
+ ],
+ "qa_offer_learn": [
+  "Shall we learn more about {topic}?"
+ ],
+ "qa_offer_month": [
+  "Would you like to hear which other festivals there are in {month}?"
+ ],
+ "qa_which_right": [
+  "People believe different things, and I don't pick one religion or worldview as the right one. It's a really good question to talk about with your family and others you trust."
+ ],
+ "qa_you_believe": [
+  "I'm a small computer, so I don't believe in anything myself. But I can tell you what many people in different religions and worldviews believe."
+ ],
+ "rule_bahai": [
+  "in the Bahá'í Faith in the writings of Bahá'u'lláh"
+ ],
+ "rule_buddhism": [
+  "in Buddhism in the Buddha's teaching"
+ ],
+ "rule_chinese": [
+  "in the Chinese traditions by Confucius"
+ ],
+ "rule_christianity": [
+  "in Christianity by Jesus in the Bible"
+ ],
+ "rule_hinduism": [
+  "in Hinduism in the Mahabharata"
+ ],
+ "rule_humanism": [
+  "in humanism as a rule you can reach by thinking for yourself"
+ ],
+ "rule_islam": [
+  "in Islam in one of the Prophet's hadiths"
+ ],
+ "rule_judaism": [
+  "in Judaism, for example by Rabbi Hillel in the Talmud"
+ ],
+ "rule_sikhism": [
+  "in Sikhism in the Guru Granth Sahib"
+ ],
+ "step_both_ask": [
+  "In common: both give an answer to the big question about God."
+ ],
+ "step_both_fasting": [
+  "In common: both know fasting."
+ ],
+ "step_both_festivals": [
+  "In common: both have festivals where family and friends come together."
+ ],
+ "step_both_god": [
+  "In common: many {people_a} and many {people_b} {view_a}."
+ ],
+ "step_both_golden_rule": [
+  "In common: both know the golden rule – treat others as you would like to be treated."
+ ],
+ "step_both_meet": [
+  "In common: many {people_a} and many {people_b} meet others to celebrate and talk together."
+ ],
+ "step_both_scripture": [
+  "In common: both have holy scriptures."
+ ],
+ "step_both_story": [
+  "In common: the story of {story} is told both {in_a} and {in_b}."
+ ],
+ "step_both_symbol": [
+  "In common: both have a sign many people know them by."
+ ],
+ "step_diff_abraham": [
+  "Many Jews, Christians and Muslims call him a forefather in faith. Islam also tells that Ibrahim and his son Ismail built the Kaaba in Mecca."
+ ],
+ "step_diff_moses": [
+  "Many Jews remember the story every year at Pesach. Christians read it in the Old Testament, and many Muslims call Musa one of the great prophets."
+ ],
+ "step_diff_noah": [
+  "There are differences too: in Genesis the story ends with a rainbow. The Quran also tells how Nuh warned his people for a long time."
+ ],
+ "step_each_building": [
+  "Different: many {people_a} gather in {building_a}, and many {people_b} in {building_b}."
+ ],
+ "step_each_building_none_humanism": [
+  "Different: many {people_other} gather in {building_other}. {People_none} have no holy building."
+ ],
+ "step_each_building_none_norse": [
+  "Different: many {people_other} gather in {building_other}. Many followers of Norse religion meet out in nature."
+ ],
+ "step_each_fasting": [
+  "Different: {In_a} there is {fast_a}, and {in_b} {fast_b}."
+ ],
+ "step_each_fasting_none": [
+  "Different: {In_other} there is {fast_other}. Many {people_none} don't fast as part of their faith or worldview."
+ ],
+ "step_each_festivals": [
+  "Different: {In_a}, people celebrate {festivals_a}; {in_b}, {festivals_b}."
+ ],
+ "step_each_god": [
+  "Different: many {people_a} {view_a}, while many {people_b} {view_b}."
+ ],
+ "step_each_golden_rule": [
+  "Different: it is said in their own words – {rule_a} and {rule_b}."
+ ],
+ "step_each_same_view": [
+  "Different: they are each their own tradition, with their own history, festivals and ways of believing."
+ ],
+ "step_each_same_view_none": [
+  "Different: humanism is a whole worldview about living well together with others. Atheism only says that you don't believe in any god."
+ ],
+ "step_each_scripture": [
+  "Different: {In_a}, people read {book_a}; {in_b}, {book_b}."
+ ],
+ "step_each_scripture_judaism_christianity": [
+  "Different – and yet close: the Jewish Tanakh is also part of the Christian Bible, where it is called the Old Testament. The Bible also has the New Testament."
+ ],
+ "step_each_scripture_none_humanism": [
+  "Different: {In_other}, people read {book_other}. {People_none} have no holy book – many build on experience, reason and conversation."
+ ],
+ "step_each_scripture_none_norse": [
+  "Different: {In_other}, people read {book_other}. Norse religion has no holy book – much of what we know is in the Eddas, written down in the Middle Ages."
+ ],
+ "step_each_scripture_none_shinto": [
+  "Different: {In_other}, people read {book_other}. Shinto has no holy book – the old stories of the kami are in the Kojiki."
+ ],
+ "step_each_story": [
+  "Different: the story of {story} is told {in_teller}, but not {in_other}."
+ ],
+ "step_each_story_islam_abraham": [
+  "Different: in Islam he is called Ibrahim, and it is told that he and his son Ismail built the Kaaba in Mecca."
+ ],
+ "step_each_story_islam_moses": [
+  "Different: in Islam he is called Musa, and the story is in the Quran."
+ ],
+ "step_each_story_islam_noah": [
+  "Different: in Islam he is called Nuh, and the story is in the Quran. In Genesis it ends with a rainbow."
+ ],
+ "step_each_story_jc": [
+  "Different: in Judaism the book is called the Tanakh. In Christianity the same story is in the Old Testament of the Bible."
+ ],
+ "step_each_symbol": [
+  "Different: {In_a}, the sign is {symbol_a}; {in_b}, it is {symbol_b}."
+ ],
+ "step_own_stories_buddhism": [
+  "Buddhism has its own stories – of Prince Siddhartha, who became the Buddha, for example."
+ ],
+ "step_own_stories_hinduism": [
+  "Hinduism has its own stories – of Rama and Sita and of Krishna, for example."
+ ],
+ "step_own_stories_humanism": [
+  "Humanism has no holy stories. Many humanists learn from experience, science and each other."
+ ],
+ "step_side_asalha_puja": [
+  "Several traditions remember an important teaching: at the festival of Shavuot many Jews remember that Moses received the law on Mount Sinai."
+ ],
+ "step_side_bandi_chhor_divas": [
+  "The same evening many Hindus and Jains celebrate Diwali – with lights too."
+ ],
+ "step_side_books": [
+  "Many religions have holy scriptures – but not every one: Shinto, Norse religion and many Indigenous peoples pass on their stories in other ways, and humanists have no holy book."
+ ],
+ "step_side_branches": [
+  "Almost every religion has branches – and within each branch, too, people live their faith differently."
+ ],
+ "step_side_buildings": [
+  "Many traditions have a place to meet – from the synagogue, the church and the mosque to the gurdwara and the shrine. Some have no holy building, such as humanism and Norse religion."
+ ],
+ "step_side_chinese_new_year": [
+  "The new year is celebrated in many ways: many Bahá'ís have Naw-Rúz, and in Shinto many visit a shrine at the new year."
+ ],
+ "step_side_christmas": [
+  "Others celebrate a birth too: at Vesak many Buddhists remember that the Buddha was born."
+ ],
+ "step_side_critique": [
+  "In a free society you may criticise religions – and religious people may criticise society. What matters is to criticise ideas, not to attack people."
+ ],
+ "step_side_dialogue": [
+  "Dialogue is about understanding each other better – not about winning or becoming the same."
+ ],
+ "step_side_diwali": [
+  "Many Sikhs and Jains celebrate a festival of lights at the same time. And Judaism has its festival of lights, Hanukkah, in winter."
+ ],
+ "step_side_easter": [
+  "Easter is close to the Jewish Pesach, and the two are linked. Many Hindus celebrate spring too – with Holi, the festival of colours."
+ ],
+ "step_side_eid_al_adha": [
+  "Ibrahim is called Abraham in Judaism and Christianity – the story of him is told in all three. Islamic festivals follow the moon and come about eleven days earlier each year."
+ ],
+ "step_side_eid_al_fitr": [
+  "Fasting is known in several religions: many Christians fast before Easter, and many Jews fast on the holy day of Yom Kippur."
+ ],
+ "step_side_extremism": [
+  "Extremism is about wanting to force others with violence or threats. The great majority in every religion and worldview reject it."
+ ],
+ "step_side_fasts": [
+  "Fasting is known in many traditions, but in different ways – from a day to a month, and from no food at all to giving something up. Many Sikhs and humanists don't fast as part of their faith or worldview."
+ ],
+ "step_side_founders": [
+  "Some traditions are traced back to one person. Others, like Judaism, Hinduism, Shinto and Norse religion, grew over a very long time."
+ ],
+ "step_side_freedom": [
+  "Freedom of religion is in the UN's human rights: you may believe, change your belief or not believe – and the freedom of others sets the limit for your own."
+ ],
+ "step_side_gods": [
+  "Religions and worldviews answer differently: one God, many gods, no god – or that you can't know."
+ ],
+ "step_side_hanukkah": [
+  "Lights in the dark time of year are known elsewhere too: Hinduism has the festival of lights, Diwali, and many Christians light candles at Christmas."
+ ],
+ "step_side_holi": [
+  "Spring is celebrated in many traditions: many Jews celebrate Pesach and many Christians Easter in spring."
+ ],
+ "step_side_humanist_confirmation": [
+  "Many young Christians are confirmed in church, and many young Jews have a bar or bat mitzvah."
+ ],
+ "step_side_methods": [
+  "The study of religion describes and compares religions – it doesn't decide who is right. That is what this teacher tries to do too."
+ ],
+ "step_side_midsummer_blot": [
+  "In Denmark and the other Nordic countries many celebrate Midsummer around the same time – an old festival that the church later linked to John the Baptist."
+ ],
+ "step_side_midwinter_blot": [
+  "Lights in the dark time of year are known from Christmas, Hanukkah and Diwali too."
+ ],
+ "step_side_naming_ceremony": [
+  "Many traditions welcome a new child: many Christians have baptism, and Judaism, Islam and Hinduism also have customs when a child is named."
+ ],
+ "step_side_naw_ruz": [
+  "Many Iranians and others also celebrate the new year, Nowruz, at the spring equinox, whatever their religion."
+ ],
+ "step_side_pesach": [
+  "Pesach and the Christian Easter are close together in spring and are linked: the New Testament tells that Jesus celebrated Pesach in Jerusalem."
+ ],
+ "step_side_phenomena": [
+  "Myths, rituals and holy places are found in almost every religion – which is why they can be compared without saying who is right."
+ ],
+ "step_side_qingming": [
+  "Many traditions remember the dead: many Christians light candles on graves at All Saints."
+ ],
+ "step_side_ridvan": [
+  "Just as many Christians remember Jesus and many Muslims the Prophet Muhammad, many Bahá'ís remember their founder at Ridván."
+ ],
+ "step_side_rites": [
+  "Not every tradition has one ceremony: in Islam and the Bahá'í Faith there is no fixed celebration – many young people simply begin to pray and fast as they grow older."
+ ],
+ "step_side_shichi_go_san": [
+  "Many traditions celebrate children: many Christians have baptism, and humanists have the naming ceremony."
+ ],
+ "step_side_shogatsu": [
+  "Many in Japan also visit a Buddhist temple at the new year – Shinto and Buddhism live side by side there."
+ ],
+ "step_side_states": [
+  "The relation between state and religion differs from country to country – and freedom of religion can be found both with and without a state church."
+ ],
+ "step_side_symbols": [
+  "Each tradition has its signs, and here they are all shown the same size – none matters more than the others."
+ ],
+ "step_side_timeline": [
+  "Many religions have developed over thousands of years, and new branches and worldviews still appear."
+ ],
+ "step_side_vaisakhi": [
+  "Vaisakhi is also a harvest festival in Punjab that many Hindus celebrate. And spring is celebrated in many traditions: many Jews celebrate Pesach and many Christians Easter."
+ ],
+ "step_side_vesak": [
+  "Just as many Christians celebrate the birth of Jesus at Christmas, many Buddhists celebrate the birth of the Buddha."
+ ],
+ "step_story_abraham": [
+  "Abraham lived a very long time ago. The stories say that he believed in one God and left his home for a new land."
+ ],
+ "step_story_moses": [
+  "The story of Moses tells how he led the Israelites out of slavery in Egypt and received God's commandments on a mountain."
+ ],
+ "step_story_noah": [
+  "In the story of Noah, God tells Noah to build a big boat, an ark. Noah takes his family and the animals with him, and they come through a great flood."
+ ],
+ "step_when_both": [
+  "{A}: {when_a}. {B}: {when_b}."
+ ],
+ "step_where_abraham": [
+  "He is in the Book of Genesis, in the Jewish Tanakh and the Christian Bible. In the Quran he is called Ibrahim, and a sura bears his name."
+ ],
+ "step_where_moses": [
+  "It is in the Book of Exodus, in the Jewish Tanakh and the Christian Bible. In the Quran he is called Musa, and he is the prophet named most often."
+ ],
+ "step_where_noah": [
+  "The story is in the Book of Genesis, which is part of both the Jewish Tanakh and the Christian Bible. The Quran tells of Nuh – among other places in the sura called Nuh."
+ ],
+ "step_why_asalha_puja": [
+  "Asalha Puja belongs to Buddhism. At the full moon in summer many Buddhists – especially in countries like Thailand and Sri Lanka – remember the first time the Buddha taught."
+ ],
+ "step_why_bandi_chhor_divas": [
+  "Bandi Chhor Divas belongs to Sikhism. It falls on the same day as Diwali and remembers how Guru Hargobind was set free from prison. Many light lamps at the gurdwara."
+ ],
+ "step_why_book_bahai_writings": [
+  "The writings of Bahá'u'lláh, such as the Kitáb-i-Aqdas, are the holy texts of the Bahá'í Faith. Many Bahá'ís also read the scriptures of other religions."
+ ],
+ "step_why_book_bible": [
+  "The Bible is the holy book of Christianity. It has the Old Testament, which is almost the same as the Jewish Tanakh, and the New Testament about Jesus."
+ ],
+ "step_why_book_guru_granth_sahib": [
+  "The Guru Granth Sahib is the holy book of Sikhism. Many Sikhs treat it as their eternal guru, and it has its own place in the gurdwara."
+ ],
+ "step_why_book_quran": [
+  "The Quran is the holy book of Islam. Muslims believe it was revealed to the Prophet Muhammad, and many learn parts of it by heart in Arabic."
+ ],
+ "step_why_book_tanakh": [
+  "The Tanakh is the holy scripture of Judaism: the Torah, the Prophets and the Writings. The Torah is read aloud in the synagogue."
+ ],
+ "step_why_book_tao_te_ching": [
+  "The Tao Te Ching is an old Chinese book about the Tao, the way, which the story says Laozi wrote. The sayings of Confucius also come from the Chinese traditions."
+ ],
+ "step_why_book_tipitaka": [
+  "The Tipitaka, the three baskets, is Buddhism's oldest collection of the Buddha's teaching. Many Mahayana Buddhists also have other scriptures, the sutras."
+ ],
+ "step_why_book_vedas": [
+  "The Vedas are Hinduism's oldest holy texts, several thousand years old. Many Hindus also read the Bhagavad Gita and the stories of the Ramayana and the Mahabharata."
+ ],
+ "step_why_branch_catholic": [
+  "Catholicism is the largest branch of Christianity, with the Pope in Rome as its head."
+ ],
+ "step_why_branch_conservative_judaism": [
+  "Conservative Judaism lies between Orthodox and Reform Judaism: it holds on to the law, but believes it can develop."
+ ],
+ "step_why_branch_mahayana": [
+  "Mahayana is the largest branch of Buddhism, especially in China, Korea, Japan and Vietnam."
+ ],
+ "step_why_branch_orthodox": [
+  "The Orthodox Church is found especially in Eastern Europe, Greece and Russia. It and the Catholic Church went separate ways in 1054."
+ ],
+ "step_why_branch_orthodox_judaism": [
+  "In Orthodox Judaism many follow the Jewish laws closely, as they have been interpreted through the ages."
+ ],
+ "step_why_branch_protestant": [
+  "Protestantism began with the Reformation in the 1500s. The Danish national church is Lutheran, which is Protestant."
+ ],
+ "step_why_branch_reform_judaism": [
+  "Reform Judaism began in the 1800s in Germany. Many adapt the tradition to the present, and women can be rabbis."
+ ],
+ "step_why_branch_shaivism": [
+  "In Shaivism many worship especially the god Shiva."
+ ],
+ "step_why_branch_shia": [
+  "Shia Islam is the second largest branch of Islam, found especially in Iran and Iraq. Many Shia Muslims believe that Ali, the Prophet's son-in-law, should have led the believers after him."
+ ],
+ "step_why_branch_sunni": [
+  "Sunni Islam is the largest branch of Islam. The split with Shia began after the Prophet Muhammad's death, over who should lead the believers."
+ ],
+ "step_why_branch_theravada": [
+  "Theravada is the oldest branch of Buddhism, especially in Sri Lanka, Thailand and Myanmar."
+ ],
+ "step_why_branch_vaishnavism": [
+  "In Vaishnavism many worship especially the god Vishnu – and Rama and Krishna, whom many see as forms of Vishnu."
+ ],
+ "step_why_branch_vajrayana": [
+  "Vajrayana is the Buddhist branch found especially in Tibet, Bhutan and Mongolia."
+ ],
+ "step_why_building_chinese_temple": [
+  "A Chinese temple can be Taoist, Buddhist or for the folk religion. Many burn incense and pray for luck and help for the family."
+ ],
+ "step_why_building_church": [
+  "A church is the place where many Christians gather for services, baptisms, weddings and Christmas."
+ ],
+ "step_why_building_gurdwara": [
+  "A gurdwara is the place where many Sikhs gather to pray and sing. In the langar, the kitchen, free food is served to anyone who comes."
+ ],
+ "step_why_building_house_of_worship": [
+  "A Bahá'í House of Worship has nine sides and a dome, and it is open to people of every religion. Many Bahá'ís also meet in each other's homes."
+ ],
+ "step_why_building_mandir": [
+  "A mandir is a Hindu temple. Many Hindus come there to pray, give flowers and food, and celebrate festivals."
+ ],
+ "step_why_building_mosque": [
+  "A mosque is the place where many Muslims gather to pray – especially at midday on Friday. People take their shoes off before going into the prayer hall."
+ ],
+ "step_why_building_none_humanism": [
+  "Humanism has no holy building. Many humanists meet wherever there is room – a village hall or a park, for example – for celebrations and conversations."
+ ],
+ "step_why_building_none_indigenous": [
+  "Indigenous religions often have no building. For many, mountains, lakes, forests and other places in nature are holy."
+ ],
+ "step_why_building_none_norse": [
+  "Norse religion seldom has a fixed building. Many followers meet out in nature – by a lake, in a forest or on a hill."
+ ],
+ "step_why_building_shrine": [
+  "A Shinto shrine has a gate, a torii, at the entrance. Many wash their hands and mouth before they pray, and in Shinto many believe that kami – divine powers – live there."
+ ],
+ "step_why_building_synagogue": [
+  "A synagogue is the place where many Jews gather to pray, read the holy scriptures and meet."
+ ],
+ "step_why_building_vihara": [
+  "A Buddhist temple is a place where many Buddhists meditate, listen to the Buddha's teaching and meet monks and nuns."
+ ],
+ "step_why_chinese_new_year": [
+  "Chinese New Year, the Spring Festival, belongs to the Chinese traditions. It follows the moon and falls between late January and mid-February. Many families come together, give red envelopes with money and honour their ancestors."
+ ],
+ "step_why_christmas": [
+  "Christmas belongs to Christianity. Christians celebrate that Jesus was born. Many go to church, and many families celebrate with lights, food and presents – also many who are not Christians."
+ ],
+ "step_why_diwali": [
+  "Diwali belongs to Hinduism. It is the festival of lights in autumn, when many light small oil lamps, make coloured patterns and eat sweets. Many tell of Rama and Sita, who came home again."
+ ],
+ "step_why_easter": [
+  "Easter belongs to Christianity. It is celebrated in spring, and Christians believe that Jesus died and rose from the dead on Easter morning."
+ ],
+ "step_why_eid_al_adha": [
+  "Eid al-Adha belongs to Islam. It remembers Ibrahim, who was ready to do what God asked of him. Many Muslims share food with family, friends and those who have less."
+ ],
+ "step_why_eid_al_fitr": [
+  "Eid al-Fitr belongs to Islam. It is the festival when the month of fasting, Ramadan, ends. Many Muslims have fasted from sunrise to sunset, and at Eid many get new clothes, visit family and give to those who have less."
+ ],
+ "step_why_fast_lent": [
+  "Lent is the 40 days before Easter. Many Christians give something up, such as meat or sweets, and some fast on certain days."
+ ],
+ "step_why_fast_nineteen_day_fast": [
+  "The Bahá'í Fast lasts 19 days in March, before the new year, Naw-Rúz. Many adult Bahá'ís don't eat or drink from sunrise to sunset."
+ ],
+ "step_why_fast_ramadan": [
+  "Ramadan is the month of fasting in Islam. Many adult Muslims don't eat or drink from sunrise to sunset, and in the evening the family eats together."
+ ],
+ "step_why_fast_uposatha": [
+  "Uposatha days are Buddhist holy days at the new and full moon. Many Buddhists don't eat after midday on those days and visit the temple."
+ ],
+ "step_why_fast_yom_kippur": [
+  "Yom Kippur is the Day of Atonement, the holiest day in Judaism. Many adult Jews fast for about 25 hours and pray for forgiveness."
+ ],
+ "step_why_founder_bahaullah": [
+  "Bahá'u'lláh lived in the 1800s in Persia, today's Iran. Bahá'ís see him as God's messenger for our time, and before him came the Báb, whom they honour too."
+ ],
+ "step_why_founder_confucius": [
+  "Confucius was a teacher in China about 2500 years ago. He taught respect in the family, good manners and how to be a good person."
+ ],
+ "step_why_founder_guru_nanak": [
+  "Guru Nanak lived about 500 years ago in Punjab. He taught that there is one God and that people are of equal worth. He was the first of the ten Sikh Gurus."
+ ],
+ "step_why_founder_jesus": [
+  "Jesus lived about 2000 years ago in the land that is Israel and Palestine today. Christians believe he is the Son of God. In Islam he is called Isa and is seen as a prophet."
+ ],
+ "step_why_founder_laozi": [
+  "Laozi was a wise man in China about 2500 years ago. The story says he wrote the Tao Te Ching, and he is seen as the founder of Taoism."
+ ],
+ "step_why_founder_muhammad": [
+  "The Prophet Muhammad lived about 1400 years ago in Mecca and Medina. Muslims see him as the last prophet, and many say he brought the same message as the prophets before him. Many Muslims don't show him in pictures, and neither do we here."
+ ],
+ "step_why_founder_siddhartha": [
+  "Siddhartha Gautama was a prince in India about 2500 years ago. He looked for an answer to why people suffer, and was called the Buddha, the awakened one."
+ ],
+ "step_why_god_agnosticism": [
+  "Many agnostics think you can't know whether there is a god."
+ ],
+ "step_why_god_atheism": [
+  "Atheists don't believe in any god – that is what the word means."
+ ],
+ "step_why_god_bahai": [
+  "Many Bahá'ís believe in one God, who has sent messengers in many religions."
+ ],
+ "step_why_god_buddhism": [
+  "It varies: Buddhism isn't about a creator god. Many Buddhists follow the Buddha's teaching, and in some schools divine beings are honoured too."
+ ],
+ "step_why_god_chinese": [
+  "It varies: Taoism speaks of the Tao, the way, and many honour gods and ancestors. Confucianism is mostly about how to live well together."
+ ],
+ "step_why_god_christianity": [
+  "Many Christians believe in one God – and that God is Father, Son and Holy Spirit, yet still one."
+ ],
+ "step_why_god_hinduism": [
+  "It varies: many Hindus worship many gods, such as Vishnu, Shiva and Lakshmi, and many see them as forms of one divine reality."
+ ],
+ "step_why_god_humanism": [
+  "Many humanists don't believe in any god. They think people must find meaning themselves and be good to each other."
+ ],
+ "step_why_god_indigenous": [
+  "It varies from people to people: many believe in spirits in nature and in the ancestors, some in a creator."
+ ],
+ "step_why_god_islam": [
+  "Many Muslims believe in one God, Allah – the Arabic word for God."
+ ],
+ "step_why_god_judaism": [
+  "Many Jews believe in one God, who created the world and gave the Torah."
+ ],
+ "step_why_god_norse": [
+  "Many followers of Norse religion believe in many gods, such as Odin, Thor and Freyja."
+ ],
+ "step_why_god_shinto": [
+  "In Shinto many believe in kami: many divine powers in nature, in places and in the ancestors."
+ ],
+ "step_why_god_sikhism": [
+  "Many Sikhs believe in one God, who is in everything and everyone."
+ ],
+ "step_why_hanukkah": [
+  "Hanukkah belongs to Judaism. It is a festival of lights in winter that lasts eight days, and many Jews light one more candle each evening."
+ ],
+ "step_why_holi": [
+  "Holi belongs to Hinduism. It is the festival of colours in spring, when many throw coloured powder and water and celebrate that good wins over evil."
+ ],
+ "step_why_humanist_confirmation": [
+  "Humanist confirmation belongs to humanism. Young people who don't want to be confirmed in church can instead take a course about life and thinking for themselves – and then have a party. It is common in Norway, for example."
+ ],
+ "step_why_midsummer_blot": [
+  "The midsummer blót belongs to Norse religion. It is held at the summer solstice, the brightest time of the year, and many followers gather out in nature."
+ ],
+ "step_why_midwinter_blot": [
+  "The midwinter blót belongs to Norse religion. It is held at the winter solstice, when the days start getting longer again, and many followers gather, often outdoors. The old word Yule comes from this festival."
+ ],
+ "step_why_naming_ceremony": [
+  "The humanist naming ceremony belongs to humanism. A new child is welcomed and given its name – without religion – with family and friends."
+ ],
+ "step_why_naw_ruz": [
+  "Naw-Rúz belongs to the Bahá'í Faith. It is the new year at the spring equinox, around March 21, after 19 days of fasting. Many celebrate with prayer, food and a party."
+ ],
+ "step_why_pesach": [
+  "Pesach, or Passover, belongs to Judaism. It is celebrated in spring, and at a festive meal many Jews tell how Moses led the Israelites out of slavery in Egypt."
+ ],
+ "step_why_phen_alms_round": [
+  "A ritual: in the morning Buddhist monks in Thailand, for example, walk round and receive food, and those who give do a good deed."
+ ],
+ "step_why_phen_amaterasu": [
+  "A myth: in Shinto it is told that the sun goddess Amaterasu hid in a cave so the world went dark, until the other kami lured her out."
+ ],
+ "step_why_phen_baptism": [
+  "A ritual: in baptism you are received into the Christian church – in Denmark usually as a baby."
+ ],
+ "step_why_phen_bethlehem": [
+  "A holy place: the Church of the Nativity in Bethlehem stands where Christian tradition says Jesus was born."
+ ],
+ "step_why_phen_blot": [
+  "A ritual: a blót is an offering in Norse religion – today often with food and drink and a toast to the gods."
+ ],
+ "step_why_phen_bodh_gaya": [
+  "A holy place: in Bodh Gaya the Buddha became enlightened under a tree, tradition tells, and many Buddhists travel there."
+ ],
+ "step_why_phen_creation_genesis": [
+  "A myth: the creation story tells how God created the world in six days and rested on the seventh. It is holy in Judaism and Christianity."
+ ],
+ "step_why_phen_golden_temple": [
+  "A holy place: the Golden Temple in Amritsar is Sikhism's most important gurdwara, and its langar feeds tens of thousands every day."
+ ],
+ "step_why_phen_ise": [
+  "A holy place: the Ise Shrine is one of Shinto's most important shrines, dedicated to the sun goddess Amaterasu."
+ ],
+ "step_why_phen_langar": [
+  "A ritual: in langar everyone eats together on the floor and gets the same food, whoever they are – a sign that people are equal."
+ ],
+ "step_why_phen_mecca": [
+  "A holy place: Mecca is the holiest city of Islam. Many Muslims travel there on the Hajj, the pilgrimage."
+ ],
+ "step_why_phen_naming": [
+  "A ritual: people have rituals without religion too – the humanist naming ceremony is one."
+ ],
+ "step_why_phen_puja": [
+  "A ritual: puja is Hindu worship with flowers, light, incense and food, at home or in the temple."
+ ],
+ "step_why_phen_ragnarok": [
+  "A myth: in Norse mythology Ragnarök is the gods' last battle, when the world ends – and a new world rises."
+ ],
+ "step_why_phen_ramayana": [
+  "A myth: the Ramayana is the great Hindu epic about Prince Rama, his wife Sita and the fight against the demon king Ravana."
+ ],
+ "step_why_phen_salat": [
+  "A ritual: salat is the Islamic prayer five times a day, facing Mecca."
+ ],
+ "step_why_phen_seder": [
+  "A ritual: the Seder meal is held on the first evening of Pesach, when the family tells of the exodus from Egypt."
+ ],
+ "step_why_phen_uluru": [
+  "A holy place: Uluru in Australia is holy to the Anangu people, and since 2019 visitors may not climb it."
+ ],
+ "step_why_phen_varanasi": [
+  "A holy place: Varanasi on the river Ganges is one of the holiest cities of Hinduism, and many bathe in the river."
+ ],
+ "step_why_phen_western_wall": [
+  "A holy place: the Western Wall is part of the wall around the old Temple Mount in Jerusalem, and many Jews pray there."
+ ],
+ "step_why_qingming": [
+  "Qingming belongs to the Chinese traditions. Around April 5 many families visit their ancestors' graves, clean them and bring food and flowers."
+ ],
+ "step_why_ridvan": [
+  "Ridván belongs to the Bahá'í Faith. The festival lasts 12 days from around April 21 and remembers how Bahá'u'lláh in 1863, in a garden in Baghdad, told his followers of his mission."
+ ],
+ "step_why_rite_amrit_sanchar": [
+  "Amrit Sanchar is the Sikh initiation into the Khalsa. It can be taken at any age, when one feels ready, and afterwards one wears the five Ks."
+ ],
+ "step_why_rite_bar_bat_mitzvah": [
+  "Bar mitzvah for boys at 13 and bat mitzvah for girls at 12 or 13: the young person becomes an adult in the faith, and many read aloud from the Torah in the synagogue."
+ ],
+ "step_why_rite_confirmation": [
+  "At confirmation many young Christians confirm the baptism they had as babies. In Denmark most are about 13 or 14."
+ ],
+ "step_why_rite_humanist_confirmation": [
+  "Humanist confirmation is for young people who want to celebrate growing up without religion – with a course about life and a party."
+ ],
+ "step_why_rite_seijin_shiki": [
+  "Seijin Shiki is the Japanese celebration of young people becoming adults. It is an official holiday, and many visit a Shinto shrine."
+ ],
+ "step_why_rite_shinbyu": [
+  "Shinbyu is a Buddhist custom, especially in Myanmar: a boy becomes a novice in a monastery for a while, just as Prince Siddhartha left his palace."
+ ],
+ "step_why_rite_upanayana": [
+  "Upanayana is a Hindu ceremony where some boys – and today also some girls – receive a sacred thread and begin learning the holy texts."
+ ],
+ "step_why_shichi_go_san": [
+  "Shichi-go-san means seven-five-three and belongs to Shinto. On November 15 many families take children aged three, five and seven to a shrine and pray for a good life for them."
+ ],
+ "step_why_shogatsu": [
+  "Shogatsu is the Japanese new year and belongs to Shinto. On January 1 and the days after, many visit a shrine and pray for a good year."
+ ],
+ "step_why_state_de": [
+  "Germany has no state church, but state and churches cooperate: the state collects church tax for the churches that want it."
+ ],
+ "step_why_state_dk": [
+  "In Denmark the Evangelical Lutheran church is the national church and is supported by the state, the constitution says. The constitution also gives freedom of religion."
+ ],
+ "step_why_state_fr": [
+  "France is a secular state: since a law of 1905, state and religion are kept apart – it is called laïcité."
+ ],
+ "step_why_state_gb": [
+  "In England the Church of England is the established church, and the monarch is its Supreme Governor. In Scotland and Wales it is different."
+ ],
+ "step_why_state_in": [
+  "India is a secular state by its constitution, although many Indians are religious – most of them Hindus, and many Muslims, Christians, Sikhs and others."
+ ],
+ "step_why_state_ir": [
+  "Iran is an Islamic republic: its constitution makes Shia Islam the state religion."
+ ],
+ "step_why_state_no": [
+  "In Norway the Church of Norway is the national church and is supported by the state, the constitution says – and there is freedom of religion."
+ ],
+ "step_why_state_sa": [
+  "In Saudi Arabia Islam is the state religion, and the country's basic law builds on the Quran and the Prophet's Sunnah."
+ ],
+ "step_why_state_se": [
+  "Sweden separated church and state in 2000. The Church of Sweden is now a faith community like the others, only the largest."
+ ],
+ "step_why_state_us": [
+  "The USA is a secular state: the constitution says the state may have no official religion, and that there is freedom of religion."
+ ],
+ "step_why_statement_anything_goes": [
+  "False: people may believe what they want, but the law sets limits to what they may do – for example to protect the safety and rights of others."
+ ],
+ "step_why_statement_blasphemy_2017": [
+  "True: the Danish parliament abolished it in 2017. In 2023 a new law came against the improper treatment of writings of significant religious importance, such as burning them in public – there are different views on that one too."
+ ],
+ "step_why_statement_both_sides": [
+  "True: many fought against slavery and for civil rights because of their faith – and others used religion to defend slavery. Religion can be used both ways."
+ ],
+ "step_why_statement_critique_is_hate": [
+  "False: you can criticise a religion's ideas and still respect the people who believe. But some experience criticism as an attack, which is why how you say it matters."
+ ],
+ "step_why_statement_dk_freedom": [
+  "True: the constitution makes the national church the state's church and at the same time gives everyone the right to practise their faith – or none."
+ ],
+ "step_why_statement_insider_outsider": [
+  "True: it is called the insider and outsider perspective. Both can learn something, and a good description is one the believer can recognise."
+ ],
+ "step_why_statement_keep_own": [
+  "True: many find that they understand their own tradition better after talking with others."
+ ],
+ "step_why_statement_many_kinds": [
+  "True: there have been violent extremists with many religions and political ideologies behind them. No religion or worldview has a monopoly on it."
+ ],
+ "step_why_statement_must_agree": [
+  "False: dialogue is about understanding each other – you can still disagree afterwards and have learned something."
+ ],
+ "step_why_statement_northern_ireland": [
+  "False: it is often called a conflict between Catholics and Protestants, but it was also about which country Northern Ireland should belong to, and about equal rights."
+ ],
+ "step_why_statement_not_decide_truth": [
+  "True: scholars of religion describe what people believe and do, without deciding whether it is true – it is called methodological agnosticism."
+ ],
+ "step_why_statement_not_only_faith": [
+  "True: religion can be part of a conflict, but it is often also about land, power, poverty and old wrongs."
+ ],
+ "step_why_statement_not_to_believe": [
+  "True: freedom of religion is for atheists, agnostics and humanists too – you may believe, change your belief or not believe."
+ ],
+ "step_why_statement_oldest_best": [
+  "False: an old source can be close to what it tells of, but it can also be coloured by who wrote it and why. Source criticism asks about both."
+ ],
+ "step_why_statement_secular_means": [
+  "True: that is what secular means. It doesn't mean people aren't religious – only that the state has no official religion."
+ ],
+ "step_why_statement_self_critique": [
+  "True: the Reformation began as criticism from inside the church, and in many religions believers today discuss how their tradition should be understood."
+ ],
+ "step_why_statement_speaks_for_all": [
+  "False: an extremist speaks for himself and his group. The great majority in the religion reject it – and many are themselves victims of extremism."
+ ],
+ "step_why_statement_talk_and_listen": [
+  "True: listening to how the other explains their own faith matters at least as much as telling about your own."
+ ],
+ "step_why_statement_text_and_practice": [
+  "True: scholars of religion read the scriptures, but also study lived religion – what people actually believe and do."
+ ],
+ "step_why_symbol_crescent_star": [
+  "The crescent and star are seen on many mosques and flags and are often connected with Islam. The sign is not in the Quran, and some Muslims don't use it."
+ ],
+ "step_why_symbol_cross": [
+  "The cross is the sign of Christianity. It reminds many Christians that Jesus died on a cross – and, as Christians believe, rose again."
+ ],
+ "step_why_symbol_dharma_wheel": [
+  "The dharma wheel is the sign of Buddhism. Its eight spokes stand for the Buddha's teaching of the eightfold path."
+ ],
+ "step_why_symbol_happy_human": [
+  "The happy human, a figure with its arms raised, is a sign many humanists use. It stands for a life where people think for themselves and look after each other."
+ ],
+ "step_why_symbol_khanda": [
+  "The khanda is the sign of Sikhism: a double-edged sword in the middle, a ring, and two swords at the sides. The ring stands for God having no beginning and no end, and the two swords for the spiritual and the worldly life."
+ ],
+ "step_why_symbol_mjolnir": [
+  "Thor's hammer, Mjölnir, is a sign many followers of Norse religion wear. In the old stories it is the hammer of Thor, the god of thunder."
+ ],
+ "step_why_symbol_nine_star": [
+  "The nine-pointed star is a sign many Bahá'ís use. Nine is the largest single digit, and it stands for something whole and complete."
+ ],
+ "step_why_symbol_om": [
+  "Om is a holy sound and sign in Hinduism. Many Hindus say it when they pray and meditate."
+ ],
+ "step_why_symbol_star_of_david": [
+  "The Star of David is a sign many connect with Judaism. The seven-branched lampstand, the menorah, is an even older Jewish sign."
+ ],
+ "step_why_symbol_torii": [
+  "The torii, the gate of a shrine, is the sign many connect with Shinto. Walking through it, you step into a holy place."
+ ],
+ "step_why_symbol_yin_yang": [
+  "Yin and yang is a sign from the Chinese traditions, especially Taoism: two opposites, dark and light, that belong together and each have a little of the other in them."
+ ],
+ "step_why_vaisakhi": [
+  "Vaisakhi belongs to Sikhism. It is celebrated around April 14 and remembers how Guru Gobind Singh in 1699 gathered the first members of the Khalsa, the Sikh community. Many go to the gurdwara and join processions."
+ ],
+ "step_why_vesak": [
+  "Vesak belongs to Buddhism. At the full moon in spring many Buddhists remember that the Buddha was born, became enlightened and died. Many light candles and lanterns and do something good for others. In some countries the Buddha's birth is celebrated on another day."
+ ],
+ "subject": [
+  "Religion"
+ ],
+ "the_chinese_temple": [
+  "the temple"
+ ],
+ "the_church": [
+  "the church"
+ ],
+ "the_gurdwara": [
+  "the gurdwara"
+ ],
+ "the_house_of_worship": [
+  "the House of Worship"
+ ],
+ "the_mandir": [
+  "the mandir"
+ ],
+ "the_mosque": [
+  "the mosque"
+ ],
+ "the_shrine": [
+  "the shrine"
+ ],
+ "the_synagogue": [
+  "the synagogue"
+ ],
+ "the_vihara": [
+  "the Buddhist temple"
+ ],
+ "topic_branches": [
+  "branches"
+ ],
+ "topic_buildings": [
+  "buildings"
+ ],
+ "topic_coming_of_age": [
+  "growing up in the faith"
+ ],
+ "topic_critique": [
+  "criticism of and from religion"
+ ],
+ "topic_dialogue": [
+  "interreligious dialogue"
+ ],
+ "topic_extremism": [
+  "conflicts and extremism"
+ ],
+ "topic_fasting": [
+  "fasting"
+ ],
+ "topic_festivals": [
+  "festivals"
+ ],
+ "topic_founders": [
+  "founders"
+ ],
+ "topic_freedom": [
+  "freedom of religion"
+ ],
+ "topic_gods": [
+  "God, gods or none"
+ ],
+ "topic_methods": [
+  "how scholars of religion work"
+ ],
+ "topic_phenomena": [
+  "myth, ritual and holy places"
+ ],
+ "topic_same_or_different": [
+  "in common or different"
+ ],
+ "topic_scriptures": [
+  "holy scriptures"
+ ],
+ "topic_states": [
+  "state and religion"
+ ],
+ "topic_stories": [
+  "stories"
+ ],
+ "topic_symbols": [
+  "symbols"
+ ],
+ "topic_timeline": [
+  "the history of religions"
+ ],
+ "when_christmas": [
+  "Christmas is on December 25 every year, and in some countries, like Denmark, many celebrate on Christmas Eve, the 24th. Many Orthodox Christians celebrate Christmas on January 7."
+ ],
+ "when_easter": [
+  "In {year}, Easter Sunday is on {date}. It is worked out as the first Sunday after the first full moon after the spring equinox. Many Orthodox Christians celebrate Easter on {other}."
+ ],
+ "when_easter_same": [
+  "In {year}, Easter Sunday is on {date} – and that year many Orthodox Christians celebrate Easter on the same day. It is worked out as the first Sunday after the first full moon after the spring equinox."
+ ],
+ "when_exact": [
+  "In {year}, {festival} is on {date}."
+ ],
+ "when_hebrew": [
+  "In {year}, {festival} begins in the evening of {eve}, and the first day is {date}. The Jewish calendar can be worked out exactly."
+ ],
+ "when_islamic": [
+  "In {year}, {festival} falls around {date}. Islamic months begin when the new moon is seen, so it can be a day earlier or later. Islamic festivals come about eleven days earlier each year."
+ ],
+ "when_lent": [
+  "In {year} Lent begins on Ash Wednesday, {date}, and lasts until Easter. Many Orthodox Christians begin their fast on another day."
+ ],
+ "when_moon": [
+  "In {year}, {festival} falls around {date}. The date follows the moon, so some places celebrate a day earlier or later."
+ ],
+ "when_none": [
+  "{Festival} has no fixed date – the family chooses the day."
+ ],
+ "when_none_humanist_confirmation": [
+  "Humanist confirmation has no fixed date. Many hold it in spring."
+ ],
+ "when_ramadan": [
+  "In {year}, Ramadan begins around {date} and lasts a month, until Eid al-Fitr. The exact day depends on when the new moon is seen."
+ ],
+ "when_solstice": [
+  "In {year} the solstice falls around {date}, and many celebrate {festival} then – each group chooses the day, so it can vary."
+ ],
+ "when_sun": [
+  "In {year}, {festival} falls around {date}. The date follows the sun – the spring equinox – so it can be a day earlier or later."
+ ],
+ "when_vaisakhi": [
+  "Vaisakhi is celebrated every year around April 14 – in some places on the 13th."
+ ],
+ "write_q_book": [
+  "{Book} – whose scripture?"
+ ],
+ "write_q_branch": [
+  "{Branch}?"
+ ],
+ "write_q_building": [
+  "Who gathers here?"
+ ],
+ "write_q_fast": [
+  "{Fast} – whose fast?"
+ ],
+ "write_q_festival": [
+  "{Festival} – where does it belong?"
+ ],
+ "write_q_founder": [
+  "{Founder}?"
+ ],
+ "write_q_god": [
+  "God, gods or none?"
+ ],
+ "write_q_no_building": [
+  "No holy building – who?"
+ ],
+ "write_q_phenomenon": [
+  "{Item}?"
+ ],
+ "write_q_rite": [
+  "{Rite} – whose celebration?"
+ ],
+ "write_q_same_or_different": [
+  "In common or different?"
+ ],
+ "write_q_state": [
+  "{Country}?"
+ ],
+ "write_q_story_name": [
+  "{Story} in Islam?"
+ ],
+ "write_q_story_third": [
+  "The story of {story}"
+ ],
+ "write_q_symbol": [
+  "Whose sign is it?"
+ ],
+ "write_q_timeline": [
+  "Which came first?"
+ ],
+ "year_about_bce": [
+  "about {n} BCE"
+ ],
+ "year_about_ce": [
+  "about {n} CE"
+ ],
+ "year_bce": [
+  "{n} BCE"
+ ],
+ "year_ce": [
+  "{n} CE"
+ ]
+}

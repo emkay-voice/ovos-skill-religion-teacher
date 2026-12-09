@@ -32,13 +32,13 @@ OWN_FAITH = {"da-DK": r"\b(tror du|hvad tror du på|din tro|din religion|dit liv
 
 
 def _texts(lang, ext=(".dialog",)):
-    d = join(LOCALE, lang)
-    for name in sorted(os.listdir(d)):
+    spec = importlib.util.spec_from_file_location("texts", join(ROOT, "tools", "texts.py"))
+    texts = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(texts)
+    for name in texts.names(lang):
         if name.endswith(ext):
-            with open(join(d, name), encoding="utf-8") as f:
-                for line in f:
-                    if line.strip():
-                        yield name, line.strip()
+            for line in texts.lines(lang, name):
+                yield name, line
 
 
 # ---- the table: the same room for everyone ------------------------------------------
@@ -154,7 +154,7 @@ def test_every_text_is_marked_in_review_json():
     saved = review.load()
     assert review.build(saved) == saved, "review.json is out of date: run python tools/review.py"
     for lang in LANGS:
-        assert set(saved[lang]) == set(os.listdir(join(LOCALE, lang)))
+        assert set(saved[lang]) == set(review.texts.names(lang))
     # a text about pesach needs someone Jewish to read it – and one comparing
     # festivals of light needs the others it names too
     assert "judaism" in saved["da-DK"]["step_why_pesach.dialog"]["about"]
