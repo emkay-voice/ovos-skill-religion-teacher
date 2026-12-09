@@ -1,12 +1,10 @@
 # <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Religion Teacher
 
-> **Concept** – an idea being tried out: built, but not yet used day to day.
-> It may change a lot, or be dropped. Not in the Emkay store yet.
-
-> **Not reviewed** – none of the texts have been read through by scholars of
-> religion or by people from the religions and worldviews themselves yet.
-> Until they have, this teacher is for trying out only, and it doesn't go in
-> the Emkay store. See [Review](#review).
+> **Alpha, not reviewed** – none of the texts have been read through by
+> scholars of religion or by people from the religions and worldviews
+> themselves yet. It is out as an alpha, marked as not reviewed here, in the
+> control panel and in the Emkay store: try it together with the child, and
+> read [the guide](docs/guide/README.md) first. See [Review](#review).
 
 Religions and worldviews, side by side, by voice – for children. No religion
 is put at the centre and none is ranked: it is a religion lesson where every
@@ -220,9 +218,9 @@ worldview counts as reviewed when a scholar of religion *and* someone from
 each religion it is about have read it – a text comparing Hanukkah with
 Diwali needs someone Jewish and someone Hindu. [tools/review.py](tools/review.py)
 works out what each text is about and keeps the reviews already given.
-Releases are blocked until every text in every language is reviewed – the
-workflow's `reviewed` job – so the skill reaches neither PyPI nor the Emkay
-store before that. I'd like to ask a university's study of religion and the
+A final release is blocked until every text in every language is reviewed –
+the workflow's `reviewed` job. Until then it goes out only as alphas, marked
+as not reviewed in the README, the control panel and the Emkay store. I'd like to ask a university's study of religion and the
 religious communities and humanist organisations themselves to read them
 through, so each can recognise itself.
 

@@ -41,10 +41,11 @@ jobs:
           name: dist
           path: dist
 
-  # The texts describe religions and worldviews to children. Nothing is
-  # published before a scholar of religion and someone from each religion a
-  # text is about have reviewed every one of them (review.json): no PyPI, no
-  # release – so no store.
+  # The texts describe religions and worldviews to children. No final
+  # release before a scholar of religion and someone from each religion a
+  # text is about have reviewed every one of them (review.json). Alpha, beta
+  # and rc tags (v0.1.0a2) may go out so it can be tried – the README, the
+  # control panel and the Emkay store say it is not reviewed.
   reviewed:
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
@@ -54,7 +55,12 @@ jobs:
         with:
           python-version: "3.12"
       - name: Every text reviewed
+        env:
+          TAG: ${{ github.ref_name }}
         run: |
+          if [[ "$TAG" =~ (a|b|rc)[0-9]+$ ]]; then
+            echo "$TAG is a pre-release: not reviewed yet is allowed"; exit 0
+          fi
           pip install -q pyyaml
           python3 - <<'PY'
           import importlib.util, sys
