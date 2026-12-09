@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about the Bahá'í Faith (34)
+## The texts about the Bahá'í Faith (39)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -72,6 +72,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > bahaullah's declaration  
 > bahaullah  
 > baghdad  
+
+**name_day_of_the_covenant.dialog**
+
+> the Day of the Covenant  
+
+**name_day_of_the_covenant.voc**
+
+> the day of the covenant  
+> day of the covenant  
 
 **name_house_of_worship.dialog**
 
@@ -135,6 +144,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > The new year is celebrated in many ways: many Bahá'ís have Naw-Rúz, and in Shinto many visit a shrine at the new year.  
 
+**step_side_day_of_the_covenant.dialog**
+
+> Other traditions remember how the leadership was passed on too: in Sikhism the tenth Guru said that the holy scripture, the Guru Granth Sahib, would be the Guru after him.  
+
 **step_side_naw_ruz.dialog**
 
 > Many Iranians and others also celebrate the new year, Nowruz, at the spring equinox, whatever their religion.  
@@ -147,6 +160,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Not every tradition has one ceremony: in Islam and the Bahá'í Faith there is no fixed celebration – many young people simply begin to pray and fast as they grow older.  
 
+**step_side_setsubun.dialog**
+
+> Many traditions celebrate a new beginning: many Chinese families celebrate the New Year around the same time, and many Bahá'ís celebrate Naw-Rúz at the spring equinox.  
+
 **step_why_book_bahai_writings.dialog**
 
 > The writings of Bahá'u'lláh, such as the Kitáb-i-Aqdas, are the holy texts of the Bahá'í Faith. Many Bahá'ís also read the scriptures of other religions.  
@@ -154,6 +171,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_building_house_of_worship.dialog**
 
 > A Bahá'í House of Worship has nine sides and a dome, and it is open to people of every religion. Many Bahá'ís also meet in each other's homes.  
+
+**step_why_day_of_the_covenant.dialog**
+
+> The Day of the Covenant belongs to the Bahá'í Faith. On November 26 many Bahá'ís remember that Bahá'u'lláh named his son 'Abdu'l-Bahá to lead the community after him, so that it would stay united.  
 
 **step_why_fast_nineteen_day_fast.dialog**
 

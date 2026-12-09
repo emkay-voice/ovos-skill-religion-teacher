@@ -223,11 +223,13 @@ def calendar_page():
     how = {"fixed": "fixed date", "computus": "the Easter rule", "hebrew": "the Hebrew calendar (begins the "
            "evening before)", "islamic": "the tabular Islamic calendar", "moon": "the new or full moon",
            "sun": "the spring equinox", "solstice": "the solstice", "vaisakhi": "14 April (or the 13th)",
-           "lent": "46 days before Easter", "none": "–"}
+           "lent": "46 days before Easter", "pentecost": "49 days after Easter",
+           "winter_solstice": "the winter solstice", "setsubun": "usually 3 February",
+           "winter_nights": "the Saturday from 21 to 27 October", "none": "–"}
     for y in (this, this + 1):
         out += [f"## {y}", "", "| Date | Festival or fast | Tradition | | How |", "|---|---|---|---|---|"]
         for w in dates.in_year(y):
-            of = {**table.FESTIVAL_OF, **table.FAST_OF}.get(w.festival)
+            of = {**table.FESTIVAL_OF, **table.MORE_OF, **table.FAST_OF}.get(w.festival)
             day = w.day.strftime("%d %B").lstrip("0") if w.day else "–"
             out.append(f"| {day} | {cap(name(w.festival))} | {name(of)} | {sure[w.sure]} | {how[w.method]} |")
         out.append("")

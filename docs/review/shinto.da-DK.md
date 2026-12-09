@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om shinto (34)
+## Teksterne om shinto (39)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -54,6 +54,15 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > seijin shiki  
 > seijin no hi  
 > de unges dag  
+
+**name_setsubun.dialog**
+
+> setsubun  
+
+**name_setsubun.voc**
+
+> setsubun  
+> bønnekastning  
 
 **name_shichi_go_san.dialog**
 
@@ -129,6 +138,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Nogle traditioner føres tilbage til én person. Andre, som jødedom, hinduisme, shinto og nordisk religion, er vokset frem over meget lang tid.  
 
+**step_side_setsubun.dialog**
+
+> Mange traditioner fejrer en ny begyndelse: Mange kinesiske familier fejrer nytår omkring samme tid, og mange bahá'íer fejrer naw-rúz ved forårsjævndøgn.  
+
 **step_side_shichi_go_san.dialog**
 
 > Mange traditioner fejrer børn: mange kristne har dåben, og humanister har navnefesten.  
@@ -157,6 +170,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Seijin shiki er den japanske fejring af unge, der bliver voksne. Den er en officiel mærkedag, og mange besøger en shinto-helligdom.  
 
+**step_why_setsubun.dialog**
+
+> Setsubun hører til shinto og holdes også ved mange buddhistiske templer i Japan. Den markerer forårets begyndelse efter den gamle kalender: Mange kaster ristede bønner og råber, at uheld skal ud og held komme ind.  
+
 **step_why_shichi_go_san.dialog**
 
 > Shichi-go-san betyder syv-fem-tre og hører til shinto. Den 15. november tager mange familier børn på tre, fem og syv år med til en helligdom og beder om et godt liv for dem.  
@@ -172,6 +189,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **the_shrine.dialog**
 
 > helligdommen  
+
+**when_setsubun.dialog**
+
+> I {year} er setsubun den {date} – som regel den 3. februar, dagen før foråret begynder efter den gamle japanske kalender.  
 
 ## Sætninger sat sammen af skabeloner (48)
 

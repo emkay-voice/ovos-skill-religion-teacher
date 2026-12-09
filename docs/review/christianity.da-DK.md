@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om kristendom (136)
+## Teksterne om kristendom (147)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -287,6 +287,17 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > ortodoks jødedom  
 > ortodokse jøder  
 
+**name_pentecost.dialog**
+
+> pinsen  
+
+**name_pentecost.voc**
+
+> pinse  
+> pinsen  
+> pinsedag  
+> pinsesøndag  
+
 **name_pesach.voc**
 
 > pesach  
@@ -382,6 +393,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Andre fejrer også en fødsel: Ved vesak husker mange buddhister, at Buddha blev født.  
 
+**step_side_dongzhi.dialog**
+
+> Mange fejrer årets mørkeste tid: i nordisk religion med midvinterblot, og mange kristne med julen et par dage senere.  
+
 **step_side_easter.dialog**
 
 > Påsken ligger tæt på den jødiske pesach, og de to hænger sammen. Mange hinduer fejrer også foråret – med farvefesten holi.  
@@ -393,6 +408,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_side_eid_al_fitr.dialog**
 
 > Faste kendes fra flere religioner: Mange kristne faster før påske, og mange jøder faster på helligdagen yom kippur.  
+
+**step_side_gurpurab.dialog**
+
+> Mange traditioner fejrer en grundlæggers fødsel: Mange kristne fejrer Jesus til jul, og mange buddhister Buddha ved vesak.  
 
 **step_side_hanukkah.dialog**
 
@@ -418,6 +437,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange traditioner byder et nyt barn velkommen: Mange kristne har dåben, og i jødedommen, islam og hinduismen er der også skikke, når et barn får sit navn.  
 
+**step_side_pentecost.dialog**
+
+> Pinsen og den jødiske shavuot hænger sammen: Begge kommer syv uger efter en forårsfest, og Det Nye Testamente fortæller, at disciplene var i Jerusalem til shavuot.  
+
 **step_side_pesach.dialog**
 
 > Pesach og den kristne påske ligger tæt på hinanden om foråret og hænger sammen: I Det Nye Testamente fortælles det, at Jesus fejrede pesach i Jerusalem.  
@@ -430,6 +453,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Ligesom mange kristne husker Jesus og mange muslimer profeten Muhammed, husker mange bahá'íer deres grundlægger ved Ridván.  
 
+**step_side_shavuot.dialog**
+
+> Den kristne pinse kommer også syv uger efter en forårsfest, påsken – og Det Nye Testamente fortæller, at disciplene var samlet i Jerusalem til shavuot, da pinsen skete.  
+
 **step_side_shichi_go_san.dialog**
 
 > Mange traditioner fejrer børn: mange kristne har dåben, og humanister har navnefesten.  
@@ -441,6 +468,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_side_vesak.dialog**
 
 > Ligesom mange kristne fejrer Jesu fødsel til jul, fejrer mange buddhister Buddhas fødsel.  
+
+**step_side_winter_nights.dialog**
+
+> Mange traditioner mindes de døde om efteråret: Mange kristne har allehelgen i begyndelsen af november – og i Kina passer mange familier gravene ved qingming om foråret.  
 
 **step_story_abraham.dialog**
 
@@ -522,6 +553,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Midvinterblot hører til nordisk religion. Den fejres ved vintersolhverv, når dagene igen bliver længere, og mange asetroende samles, ofte udendørs. Det gamle ord jul kommer fra den fest.  
 
+**step_why_pentecost.dialog**
+
+> Pinsen hører til kristendommen. Den kommer syv uger efter påske, og mange kristne fejrer, at Helligånden kom til Jesu disciple. Mange kalder den kirkens fødselsdag. Navnet kommer af det græske ord for den halvtredsindstyvende.  
+
 **step_why_pesach.dialog**
 
 > Pesach hører til jødedommen. Den fejres om foråret, og ved et festmåltid fortæller mange jøder om, hvordan Moses førte israelitterne ud af slaveriet i Egypten.  
@@ -545,6 +580,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_rite_humanist_confirmation.dialog**
 
 > Humanistisk konfirmation er for unge, der vil fejre at blive voksne uden religion – med et forløb om livet og en fest.  
+
+**step_why_shavuot.dialog**
+
+> Shavuot hører til jødedommen. Den kommer syv uger efter pesach, og mange jøder husker, at Gud gav Moses Toraen på Sinajbjerget. Mange spiser mælkemad og pynter med blomster og grønt.  
 
 **step_why_state_de.dialog**
 
@@ -639,6 +678,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **when_none_humanist_confirmation.dialog**
 
 > Humanistisk konfirmation har ingen fast dato. Mange holder den om foråret.  
+
+**when_pentecost.dialog**
+
+> I {year} er pinsedag den {date}, syv uger efter påske. Mange ortodokse kristne fejrer pinse den {other}.  
+
+**when_pentecost_same.dialog**
+
+> I {year} er pinsedag den {date}, syv uger efter påske – og det år fejrer mange ortodokse kristne pinse samme dag.  
 
 ## Sætninger sat sammen af skabeloner (194)
 

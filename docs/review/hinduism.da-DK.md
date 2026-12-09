@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om hinduisme (60)
+## Teksterne om hinduisme (64)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -108,6 +108,16 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **name_puja.voc**
 
 > puja  
+
+**name_raksha_bandhan.dialog**
+
+> raksha bandhan  
+
+**name_raksha_bandhan.voc**
+
+> raksha bandhan  
+> rakshabandhan  
+> rakhi  
 
 **name_ramayana.dialog**
 
@@ -222,6 +232,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange traditioner byder et nyt barn velkommen: Mange kristne har dåben, og i jødedommen, islam og hinduismen er der også skikke, når et barn får sit navn.  
 
+**step_side_raksha_bandhan.dialog**
+
+> Mange sikher og jainer i Indien fejrer også raksha bandhan – og mange traditioner har dage for familien: Mange kinesiske familier samles til nytår.  
+
 **step_side_vaisakhi.dialog**
 
 > Vaisakhi er også en høstfest i Punjab, som mange hinduer fejrer. Og forår fejres i mange traditioner: mange jøder fejrer pesach og mange kristne påske.  
@@ -273,6 +287,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_phen_varanasi.dialog**
 
 > Et helligt sted: Varanasi ved floden Ganges er en af hinduismens helligste byer, og mange bader i floden.  
+
+**step_why_raksha_bandhan.dialog**
+
+> Raksha bandhan hører til hinduismen. Ved fuldmåne sidst på sommeren binder mange søstre en tråd, en rakhi, om deres brors håndled, og broderen lover at passe på sin søster. Mange fætre, kusiner og venner binder også rakhi.  
 
 **step_why_rite_upanayana.dialog**
 

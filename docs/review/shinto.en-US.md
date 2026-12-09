@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Shinto (34)
+## The texts about Shinto (39)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -54,6 +54,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > seijin shiki  
 > coming of age day  
+
+**name_setsubun.dialog**
+
+> Setsubun  
+
+**name_setsubun.voc**
+
+> setsubun  
+> bean throwing  
 
 **name_shichi_go_san.dialog**
 
@@ -127,6 +136,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Some traditions are traced back to one person. Others, like Judaism, Hinduism, Shinto and Norse religion, grew over a very long time.  
 
+**step_side_setsubun.dialog**
+
+> Many traditions celebrate a new beginning: many Chinese families celebrate the New Year around the same time, and many Bahá'ís celebrate Naw-Rúz at the spring equinox.  
+
 **step_side_shichi_go_san.dialog**
 
 > Many traditions celebrate children: many Christians have baptism, and humanists have the naming ceremony.  
@@ -155,6 +168,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Seijin Shiki is the Japanese celebration of young people becoming adults. It is an official holiday, and many visit a Shinto shrine.  
 
+**step_why_setsubun.dialog**
+
+> Setsubun belongs to Shinto and is held at many Buddhist temples in Japan too. It marks the start of spring in the old calendar: many throw roasted beans and call out that bad luck should go out and good luck come in.  
+
 **step_why_shichi_go_san.dialog**
 
 > Shichi-go-san means seven-five-three and belongs to Shinto. On November 15 many families take children aged three, five and seven to a shrine and pray for a good life for them.  
@@ -170,6 +187,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **the_shrine.dialog**
 
 > the shrine  
+
+**when_setsubun.dialog**
+
+> In {year}, Setsubun is on {date} – usually February 3, the day before spring begins in the old Japanese calendar.  
 
 ## Sentences put together from templates (48)
 

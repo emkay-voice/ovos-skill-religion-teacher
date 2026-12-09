@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om de kinesiske traditioner (32)
+## Teksterne om de kinesiske traditioner (37)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -81,6 +81,16 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > konfucius liv  
 > konfucius  
 
+**name_dongzhi.dialog**
+
+> dongzhi  
+
+**name_dongzhi.voc**
+
+> dongzhi  
+> dong zhi  
+> vintersolhvervsfesten  
+
 **name_laozi.dialog**
 
 > Laozi  
@@ -132,9 +142,17 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Nytår fejres på mange måder: mange bahá'íer har Naw-Rúz, og i shinto besøger mange en helligdom ved nytår.  
 
+**step_side_dongzhi.dialog**
+
+> Mange fejrer årets mørkeste tid: i nordisk religion med midvinterblot, og mange kristne med julen et par dage senere.  
+
 **step_side_qingming.dialog**
 
 > Mange traditioner husker de døde: mange kristne tænder lys på gravene til allehelgen.  
+
+**step_side_winter_nights.dialog**
+
+> Mange traditioner mindes de døde om efteråret: Mange kristne har allehelgen i begyndelsen af november – og i Kina passer mange familier gravene ved qingming om foråret.  
 
 **step_why_book_tao_te_ching.dialog**
 
@@ -147,6 +165,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_chinese_new_year.dialog**
 
 > Kinesisk nytår, forårsfesten, hører til de kinesiske traditioner. Den følger månen og falder mellem slutningen af januar og midten af februar. Mange familier samles, giver røde konvolutter med penge og ærer forfædrene.  
+
+**step_why_dongzhi.dialog**
+
+> Dongzhi er vintersolhvervsfesten og hører til de kinesiske traditioner. På årets korteste dag samles mange familier og spiser sammen – i syd ofte søde risboller, tangyuan, og i nord dumplings.  
 
 **step_why_founder_confucius.dialog**
 

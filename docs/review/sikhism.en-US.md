@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Sikhism (43)
+## The texts about Sikhism (49)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -66,6 +66,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > the gurdwara  
 > gurdwaras  
 > sikh temple  
+
+**name_gurpurab.dialog**
+
+> Guru Nanak Gurpurab  
+
+**name_gurpurab.voc**
+
+> guru nanak gurpurab  
+> gurpurab  
+> guru nanak jayanti  
+> guru nanak's birthday  
 
 **name_guru_granth_sahib.dialog**
 
@@ -150,6 +161,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many traditions have a place to meet – from the synagogue, the church and the mosque to the gurdwara and the shrine. Some have no holy building, such as humanism and Norse religion.  
 
+**step_side_day_of_the_covenant.dialog**
+
+> Other traditions remember how the leadership was passed on too: in Sikhism the tenth Guru said that the holy scripture, the Guru Granth Sahib, would be the Guru after him.  
+
 **step_side_diwali.dialog**
 
 > Many Sikhs and Jains celebrate a festival of lights at the same time. And Judaism has its festival of lights, Hanukkah, in winter.  
@@ -157,6 +172,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_side_fasts.dialog**
 
 > Fasting is known in many traditions, but in different ways – from a day to a month, and from no food at all to giving something up. Many Sikhs and humanists don't fast as part of their faith or worldview.  
+
+**step_side_gurpurab.dialog**
+
+> Many traditions celebrate the birth of a founder: many Christians celebrate Jesus at Christmas, and many Buddhists the Buddha at Vesak.  
+
+**step_side_raksha_bandhan.dialog**
+
+> Many Sikhs and Jains in India celebrate Raksha Bandhan too – and many traditions have days for the family: many Chinese families gather at the New Year.  
 
 **step_side_vaisakhi.dialog**
 
@@ -181,6 +204,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_god_sikhism.dialog**
 
 > Many Sikhs believe in one God, who is in everything and everyone.  
+
+**step_why_gurpurab.dialog**
+
+> Guru Nanak Gurpurab belongs to Sikhism. At the full moon in November many Sikhs celebrate the birth of Guru Nanak, the first Guru. Many read the whole Guru Granth Sahib aloud in the gurdwara, walk in processions and share food in the langar.  
 
 **step_why_phen_golden_temple.dialog**
 

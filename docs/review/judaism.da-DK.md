@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om jødedom (94)
+## Teksterne om jødedom (100)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -194,6 +194,16 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > seder  
 > seder måltidet  
 
+**name_shavuot.dialog**
+
+> shavuot  
+
+**name_shavuot.voc**
+
+> shavuot  
+> shavuos  
+> ugefesten  
+
 **name_star_of_david.dialog**
 
 > Davidsstjernen  
@@ -324,6 +334,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange kristne unge bliver konfirmeret i kirken, og mange jødiske unge har bar eller bat mitzvah.  
 
+**step_side_islamic_new_year.dialog**
+
+> Mange traditioner har deres eget nytår: Det jødiske nytår, rosh hashana, kommer om efteråret, og det kinesiske nytår om vinteren.  
+
 **step_side_midwinter_blot.dialog**
 
 > Lys i den mørke tid kendes også fra julen, hanukkah og diwali.  
@@ -332,9 +346,17 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange traditioner byder et nyt barn velkommen: Mange kristne har dåben, og i jødedommen, islam og hinduismen er der også skikke, når et barn får sit navn.  
 
+**step_side_pentecost.dialog**
+
+> Pinsen og den jødiske shavuot hænger sammen: Begge kommer syv uger efter en forårsfest, og Det Nye Testamente fortæller, at disciplene var i Jerusalem til shavuot.  
+
 **step_side_pesach.dialog**
 
 > Pesach og den kristne påske ligger tæt på hinanden om foråret og hænger sammen: I Det Nye Testamente fortælles det, at Jesus fejrede pesach i Jerusalem.  
+
+**step_side_shavuot.dialog**
+
+> Den kristne pinse kommer også syv uger efter en forårsfest, påsken – og Det Nye Testamente fortæller, at disciplene var samlet i Jerusalem til shavuot, da pinsen skete.  
 
 **step_side_vaisakhi.dialog**
 
@@ -423,6 +445,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_rite_bar_bat_mitzvah.dialog**
 
 > Bar mitzvah for drenge ved 13 år og bat mitzvah for piger ved 12 eller 13: Den unge bliver voksen i troen, og mange læser højt af Toraen i synagogen.  
+
+**step_why_shavuot.dialog**
+
+> Shavuot hører til jødedommen. Den kommer syv uger efter pesach, og mange jøder husker, at Gud gav Moses Toraen på Sinajbjerget. Mange spiser mælkemad og pynter med blomster og grønt.  
 
 **step_why_symbol_star_of_david.dialog**
 

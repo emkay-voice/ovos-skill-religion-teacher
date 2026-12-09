@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Buddhism (54)
+## The texts about Buddhism (60)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -54,6 +54,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **name_bodh_gaya.voc**
 
 > bodh gaya  
+
+**name_bodhi_day.dialog**
+
+> Bodhi Day  
+
+**name_bodhi_day.voc**
+
+> bodhi day  
+> rohatsu  
 
 **name_buddha_life.dialog**
 
@@ -188,9 +197,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Several traditions remember an important teaching: at the festival of Shavuot many Jews remember that Moses received the law on Mount Sinai.  
 
+**step_side_bodhi_day.dialog**
+
+> Many Buddhists in other countries celebrate the enlightenment at Vesak instead, together with the birth of the Buddha – and several religions remember an important moment in the life of their founder.  
+
 **step_side_christmas.dialog**
 
 > Others celebrate a birth too: at Vesak many Buddhists remember that the Buddha was born.  
+
+**step_side_gurpurab.dialog**
+
+> Many traditions celebrate the birth of a founder: many Christians celebrate Jesus at Christmas, and many Buddhists the Buddha at Vesak.  
 
 **step_side_shogatsu.dialog**
 
@@ -203,6 +220,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_asalha_puja.dialog**
 
 > Asalha Puja belongs to Buddhism. At the full moon in summer many Buddhists – especially in countries like Thailand and Sri Lanka – remember the first time the Buddha taught.  
+
+**step_why_bodhi_day.dialog**
+
+> Bodhi Day belongs to Buddhism. On December 8 many Buddhists, especially in Japan, remember that the Buddha became enlightened while he sat under a bodhi tree. Many meditate, and some decorate a little tree.  
 
 **step_why_book_tipitaka.dialog**
 
@@ -251,6 +272,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_rite_shinbyu.dialog**
 
 > Shinbyu is a Buddhist custom, especially in Myanmar: a boy becomes a novice in a monastery for a while, just as Prince Siddhartha left his palace.  
+
+**step_why_setsubun.dialog**
+
+> Setsubun belongs to Shinto and is held at many Buddhist temples in Japan too. It marks the start of spring in the old calendar: many throw roasted beans and call out that bad luck should go out and good luck come in.  
 
 **step_why_symbol_dharma_wheel.dialog**
 

@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Norse religion (30)
+## The texts about Norse religion (40)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -46,6 +46,12 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > blot  
 > blót  
+
+**name_dongzhi.voc**
+
+> dongzhi  
+> dong zhi  
+> the winter solstice festival  
 
 **name_midsummer_blot.dialog**
 
@@ -102,6 +108,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > ragnarok  
 > ragnarök  
 
+**name_winter_nights.dialog**
+
+> the Winter Nights  
+
+**name_winter_nights.voc**
+
+> the winter nights  
+> winter nights  
+> vetrnaetur  
+> veturnaetur  
+
 **people_norse_people.dialog**
 
 > followers of Norse religion  
@@ -122,6 +139,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many traditions have a place to meet – from the synagogue, the church and the mosque to the gurdwara and the shrine. Some have no holy building, such as humanism and Norse religion.  
 
+**step_side_dongzhi.dialog**
+
+> Many celebrate the darkest time of the year: in Norse religion with the midwinter blót, and many Christians with Christmas a few days later.  
+
 **step_side_founders.dialog**
 
 > Some traditions are traced back to one person. Others, like Judaism, Hinduism, Shinto and Norse religion, grew over a very long time.  
@@ -134,9 +155,21 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Lights in the dark time of year are known from Christmas, Hanukkah and Diwali too.  
 
+**step_side_winter_nights.dialog**
+
+> Many traditions remember the dead in autumn: many Christians have All Saints' Day at the start of November – and in China many families tend the graves at Qingming in spring.  
+
+**step_side_world_humanist_day.dialog**
+
+> It comes around the summer solstice, which many others celebrate too: in Norse religion with the midsummer blót, and in Denmark with Midsummer Eve.  
+
 **step_why_building_none_norse.dialog**
 
 > Norse religion seldom has a fixed building. Many followers meet out in nature – by a lake, in a forest or on a hill.  
+
+**step_why_dongzhi.dialog**
+
+> Dongzhi is the winter solstice festival and belongs to the Chinese traditions. On the shortest day of the year many families gather and eat together – in the south often sweet rice balls, tangyuan, and in the north dumplings.  
 
 **step_why_god_norse.dialog**
 
@@ -161,6 +194,18 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_symbol_mjolnir.dialog**
 
 > Thor's hammer, Mjölnir, is a sign many followers of Norse religion wear. In the old stories it is the hammer of Thor, the god of thunder.  
+
+**step_why_winter_nights.dialog**
+
+> The Winter Nights belong to Norse religion. At the end of October, when winter begins in the old Icelandic calendar, many who follow Ásatrú hold a blót and remember their ancestors and the year that has passed.  
+
+**when_winter_nights.dialog**
+
+> In {year}, the first day of winter in the old Icelandic calendar is {date}, and many hold the Winter Nights blót around then – each group chooses the day.  
+
+**when_winter_solstice.dialog**
+
+> In {year}, {festival} falls around {date}, at the winter solstice – the shortest day of the year.  
 
 ## Sentences put together from templates (31)
 

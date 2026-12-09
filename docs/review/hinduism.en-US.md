@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Hinduism (66)
+## The texts about Hinduism (70)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -114,6 +114,16 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **name_puja.voc**
 
 > puja  
+
+**name_raksha_bandhan.dialog**
+
+> Raksha Bandhan  
+
+**name_raksha_bandhan.voc**
+
+> raksha bandhan  
+> rakshabandhan  
+> rakhi  
 
 **name_ramayana.dialog**
 
@@ -239,6 +249,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many traditions welcome a new child: many Christians have baptism, and Judaism, Islam and Hinduism also have customs when a child is named.  
 
+**step_side_raksha_bandhan.dialog**
+
+> Many Sikhs and Jains in India celebrate Raksha Bandhan too – and many traditions have days for the family: many Chinese families gather at the New Year.  
+
 **step_side_vaisakhi.dialog**
 
 > Vaisakhi is also a harvest festival in Punjab that many Hindus celebrate. And spring is celebrated in many traditions: many Jews celebrate Pesach and many Christians Easter.  
@@ -298,6 +312,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_phen_varanasi.dialog**
 
 > A holy place: Varanasi on the river Ganges is one of the holiest cities of Hinduism, and many bathe in the river.  
+
+**step_why_raksha_bandhan.dialog**
+
+> Raksha Bandhan belongs to Hinduism. At the full moon in late summer many sisters tie a thread, a rakhi, around their brother's wrist, and the brother promises to look after his sister. Many cousins and friends tie rakhis too.  
 
 **step_why_rite_seijin_shiki.dialog**
 

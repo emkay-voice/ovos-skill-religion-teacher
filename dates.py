@@ -24,6 +24,16 @@ Every calendar is computed, never looked up, so nothing needs the internet:
   different days by different groups, so approximate.
 * **Humanist** celebrations have no fixed date.
 
+One more festival each (table.yaml's ``more_festivals``), for the calendar
+and the answers: Shavuot (6 Sivan, 50 days after the first day of Pesach),
+Pentecost (49 days after Easter, the Orthodox one after theirs), the Islamic
+New Year (1 Muharram, approximate), Raksha Bandhan (the full moon after
+Asalha's – Shravana's), Bodhi Day (8 December), World Humanist Day (21 June),
+Guru Nanak's gurpurab (the full moon after Diwali – Kartik's), the Day of the
+Covenant (26 November), Dongzhi (the winter solstice in Beijing), Setsubun
+(usually 3 February) and the Winter Nights (around the first day of winter in
+the old Icelandic calendar: the Saturday from 21 to 27 October).
+
 Dates are ``datetime.date``; ``in_year(year)`` gives every festival in a
 Gregorian year, ``in_month(year, month)`` those in a month.
 """
@@ -169,39 +179,100 @@ def moon_phase(k: float) -> datetime:
 SOUTH_ASIA = timezone(timedelta(hours=5, minutes=30))
 
 
-def moons(year: int, full: bool) -> List[date]:
-    """The local (South Asian) dates of the new or full moons in a year, and a little around it."""
-    k0 = math.floor((year - 2000) * 12.3685) - 2
-    out = []
-    for i in range(18):
-        when = moon_phase(k0 + i + (0.5 if full else 0)).astimezone(SOUTH_ASIA).date()
-        if year - 1 <= when.year <= year + 1:
-            out.append(when)
-    return out
+# ---- the Hindu (and South Asian Buddhist) months ------------------------------------
+#
+# A lunar month runs from new moon to new moon and is named by the sign of the
+# (sidereal) zodiac the sun enters during it: the month in which the sun enters
+# Mesha is Chaitra, Vrishabha Vaishakha, and so on. A month in which the sun
+# enters no sign is an extra (adhika) month, and the festivals are kept in the
+# regular one after it – so "the month the sun enters Simha in" is always the
+# right Shravana, also in a year with an extra month (2026, 2029 …).
+
+#: the signs, from Mesha (0) – the month the sun enters each sign in
+MESHA, VRISHABHA, KARKA, SIMHA, TULA, VRISCHIKA, MEENA = 0, 1, 3, 4, 6, 7, 11
+
+
+def _jd(when: datetime) -> float:
+    return 2451545.0 + (when - datetime(2000, 1, 1, 12, tzinfo=timezone.utc)).total_seconds() / 86400
+
+
+def _sidereal_sun(when: datetime) -> float:
+    """The sun's longitude in the sidereal zodiac (Lahiri ayanamsa), in degrees –
+    Meeus chapter 25, low accuracy: good to a few minutes of time."""
+    t = (_jd(when) - 2451545.0) / 36525
+    rad = math.radians
+    l0 = 280.46646 + 36000.76983 * t + 0.0003032 * t * t
+    m = rad(357.52911 + 35999.05029 * t - 0.0001537 * t * t)
+    c = ((1.914602 - 0.004817 * t - 0.000014 * t * t) * math.sin(m)
+         + (0.019993 - 0.000101 * t) * math.sin(2 * m) + 0.000289 * math.sin(3 * m))
+    apparent = l0 + c - 0.00569 - 0.00478 * math.sin(rad(125.04 - 1934.136 * t))
+    ayanamsa = 23.85306 + 1.39694 * t
+    return (apparent - ayanamsa) % 360
+
+
+def sankranti(year: int, sign: int) -> datetime:
+    """When the sun enters ``sign`` in ``year`` (Mesha around 14 April, then a month each)."""
+    lo = datetime(year, 4, 14, tzinfo=timezone.utc) + timedelta(days=30.44 * sign - 6)
+    if sign >= 9:                                   # Makara, Kumbha, Meena: early in the year
+        lo -= timedelta(days=365.25)
+    target = 30.0 * sign
+
+    def past(when):
+        return (_sidereal_sun(when) - target) % 360 < 180
+
+    hi = lo + timedelta(days=12)
+    while not past(hi):
+        hi += timedelta(days=5)
+    lo = hi - timedelta(days=5)
+    while past(lo):
+        lo -= timedelta(days=5)
+    for _ in range(40):
+        mid = lo + (hi - lo) / 2
+        lo, hi = (lo, mid) if past(mid) else (mid, hi)
+    return hi
+
+
+def _new_moons_around(when: datetime):
+    """The new moons just before and just after ``when``."""
+    k = math.floor((_jd(when) - 2451550.09766) / 29.530588861)
+    for i in (k - 1, k, k + 1):
+        start, end = moon_phase(i), moon_phase(i + 1)
+        if start <= when < end:
+            return i, start, end
+    raise ValueError(when)
+
+
+def purnima(year: int, sign: int) -> date:
+    """The full moon of the month the sun enters ``sign`` in – in South Asian time."""
+    k, _, _ = _new_moons_around(sankranti(year, sign))
+    return moon_phase(k + 0.5).astimezone(SOUTH_ASIA).date()
+
+
+def amavasya_after(year: int, sign: int) -> date:
+    """The new moon that ends the month the sun enters ``sign`` in – in South Asian time."""
+    _, _, end = _new_moons_around(sankranti(year, sign))
+    return end.astimezone(SOUTH_ASIA).date()
 
 
 def holi(year: int) -> date:
-    """The full moon of Phalguna: the last full moon before the new moon that
-    begins Chaitra (the first new moon from the middle of March)."""
-    chaitra = next(n for n in moons(year, False) if n >= date(year, 3, 15))
-    return max(f for f in moons(year, True) if f < chaitra)
+    """The full moon of Phalguna – the month the sun enters Meena in."""
+    return purnima(year, MEENA)
 
 
 def vesak(year: int) -> date:
-    """The full moon of Vesakha: two full moons after Holi's."""
-    fulls = moons(year, True)
-    return fulls[fulls.index(holi(year)) + 2]
+    """The full moon of Vaishakha – the month the sun enters Vrishabha in. Some
+    countries (Thailand in 2026) keep it a month later after an extra month."""
+    return purnima(year, VRISHABHA)
 
 
 def asalha_puja(year: int) -> date:
-    """The full moon of Asalha: two full moons after Vesak."""
-    fulls = moons(year, True)
-    return fulls[fulls.index(vesak(year)) + 2]
+    """The full moon of Ashadha – the month the sun enters Karka in."""
+    return purnima(year, KARKA)
 
 
 def diwali(year: int) -> date:
-    """The new moon of Ashvin/Kartika: the new moon from 17 October to 15 November."""
-    return next(n for n in moons(year, False) if date(year, 10, 17) <= n <= date(year, 11, 15))
+    """The new moon at the end of Ashvin – the month the sun enters Tula in."""
+    return amavasya_after(year, TULA)
 
 
 # ---- the sun: equinoxes and solstices (Meeus, chapter 27 – the mean values) --------
@@ -245,6 +316,37 @@ def yom_kippur(year: int) -> date:
     return rosh_hashanah(year + 3761) + timedelta(days=9)
 
 
+def shavuot(year: int) -> date:
+    """6 Sivan: the 50th day from the first day of Pesach (15 Nisan)."""
+    return pesach(year) + timedelta(days=50)
+
+
+def pentecost(year: int) -> date:
+    """Whit Sunday: seven weeks after Easter Sunday."""
+    return easter(year) + timedelta(days=49)
+
+
+def raksha_bandhan(year: int) -> date:
+    """The full moon of Shravana – the month the sun enters Simha in."""
+    return purnima(year, SIMHA)
+
+
+def gurpurab(year: int) -> date:
+    """Guru Nanak's birthday, at the full moon of Kartik – the month the sun enters Vrischika in."""
+    return purnima(year, VRISCHIKA)
+
+
+def dongzhi(year: int) -> date:
+    """The day of the winter solstice in Beijing."""
+    return _season(year, "december").astimezone(BEIJING).date()
+
+
+def winter_nights(year: int) -> date:
+    """The first day of winter in the old Icelandic calendar: the Saturday from 21 to 27 October."""
+    d = date(year, 10, 21)
+    return d + timedelta(days=(5 - d.weekday()) % 7)
+
+
 # ---- every festival in a year --------------------------------------------------------
 
 def in_year(year: int) -> List[When]:
@@ -270,8 +372,19 @@ def in_year(year: int) -> List[When]:
            When("midwinter_blot", _season(year, "december").date(), APPROX, "solstice"),
            When("midsummer_blot", _season(year, "june").date(), APPROX, "solstice"),
            When("yom_kippur", yom_kippur(year), EXACT, "hebrew", eve=True),
-           When("lent", easter(year) - timedelta(days=46), EXACT, "lent")]
-    for festival, month, day in (("ramadan", 9, 1), ("eid_al_fitr", 10, 1), ("eid_al_adha", 12, 10)):
+           When("lent", easter(year) - timedelta(days=46), EXACT, "lent"),
+           When("shavuot", shavuot(year), EXACT, "hebrew", eve=True),
+           When("pentecost", pentecost(year), EXACT, "pentecost", other=orthodox_easter(year) + timedelta(days=49)),
+           When("raksha_bandhan", raksha_bandhan(year), APPROX, "moon"),
+           When("bodhi_day", date(year, 12, 8), EXACT, "fixed"),
+           When("world_humanist_day", date(year, 6, 21), EXACT, "fixed"),
+           When("gurpurab", gurpurab(year), APPROX, "moon"),
+           When("day_of_the_covenant", date(year, 11, 26), EXACT, "fixed"),
+           When("dongzhi", dongzhi(year), APPROX, "winter_solstice"),
+           When("setsubun", date(year, 2, 3), APPROX, "setsubun"),
+           When("winter_nights", winter_nights(year), APPROX, "winter_nights")]
+    for festival, month, day in (("ramadan", 9, 1), ("eid_al_fitr", 10, 1), ("eid_al_adha", 12, 10),
+                                 ("islamic_new_year", 1, 1)):
         for d in islamic(year, month, day):
             out.append(When(festival, d, APPROX, "islamic"))
     return sorted(out, key=lambda w: (w.day is None, w.day or date.max))

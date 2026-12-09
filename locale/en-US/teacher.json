@@ -275,6 +275,9 @@
  "name_bodh_gaya": [
   "Bodh Gaya"
  ],
+ "name_bodhi_day": [
+  "Bodhi Day"
+ ],
  "name_buddha_life": [
   "the Buddha's life"
  ],
@@ -335,6 +338,9 @@
  "name_danish_reformation": [
   "the Reformation in Denmark"
  ],
+ "name_day_of_the_covenant": [
+  "the Day of the Covenant"
+ ],
  "name_de": [
   "Germany"
  ],
@@ -349,6 +355,9 @@
  ],
  "name_dk": [
   "Denmark"
+ ],
+ "name_dongzhi": [
+  "Dongzhi"
  ],
  "name_dont_know": [
   "that you can't know"
@@ -385,6 +394,9 @@
  ],
  "name_gurdwara": [
   "a gurdwara"
+ ],
+ "name_gurpurab": [
+  "Guru Nanak Gurpurab"
  ],
  "name_guru_granth_sahib": [
   "the Guru Granth Sahib"
@@ -439,6 +451,9 @@
  ],
  "name_islam": [
   "Islam"
+ ],
+ "name_islamic_new_year": [
+  "the Islamic New Year"
  ],
  "name_jesus": [
   "Jesus"
@@ -545,6 +560,9 @@
  "name_orthodox_judaism": [
   "Orthodox Judaism"
  ],
+ "name_pentecost": [
+  "Pentecost"
+ ],
  "name_pesach": [
   "Pesach"
  ],
@@ -562,6 +580,9 @@
  ],
  "name_ragnarok": [
   "Ragnarök"
+ ],
+ "name_raksha_bandhan": [
+  "Raksha Bandhan"
  ],
  "name_ramadan": [
   "Ramadan"
@@ -608,8 +629,14 @@
  "name_seijin_shiki": [
   "Seijin Shiki"
  ],
+ "name_setsubun": [
+  "Setsubun"
+ ],
  "name_shaivism": [
   "Shaivism"
+ ],
+ "name_shavuot": [
+  "Shavuot"
  ],
  "name_shia": [
   "Shia Islam"
@@ -706,6 +733,12 @@
  ],
  "name_western_wall": [
   "the Western Wall in Jerusalem"
+ ],
+ "name_winter_nights": [
+  "the Winter Nights"
+ ],
+ "name_world_humanist_day": [
+  "World Humanist Day"
  ],
  "name_yin_yang": [
   "yin and yang"
@@ -1032,6 +1065,9 @@
  "step_side_bandi_chhor_divas": [
   "The same evening many Hindus and Jains celebrate Diwali – with lights too."
  ],
+ "step_side_bodhi_day": [
+  "Many Buddhists in other countries celebrate the enlightenment at Vesak instead, together with the birth of the Buddha – and several religions remember an important moment in the life of their founder."
+ ],
  "step_side_books": [
   "Many religions have holy scriptures – but not every one: Shinto, Norse religion and many Indigenous peoples pass on their stories in other ways, and humanists have no holy book."
  ],
@@ -1050,11 +1086,17 @@
  "step_side_critique": [
   "In a free society you may criticise religions – and religious people may criticise society. What matters is to criticise ideas, not to attack people."
  ],
+ "step_side_day_of_the_covenant": [
+  "Other traditions remember how the leadership was passed on too: in Sikhism the tenth Guru said that the holy scripture, the Guru Granth Sahib, would be the Guru after him."
+ ],
  "step_side_dialogue": [
   "Dialogue is about understanding each other better – not about winning or becoming the same."
  ],
  "step_side_diwali": [
   "Many Sikhs and Jains celebrate a festival of lights at the same time. And Judaism has its festival of lights, Hanukkah, in winter."
+ ],
+ "step_side_dongzhi": [
+  "Many celebrate the darkest time of the year: in Norse religion with the midwinter blót, and many Christians with Christmas a few days later."
  ],
  "step_side_easter": [
   "Easter is close to the Jewish Pesach, and the two are linked. Many Hindus celebrate spring too – with Holi, the festival of colours."
@@ -1080,6 +1122,9 @@
  "step_side_gods": [
   "Religions and worldviews answer differently: one God, many gods, no god – or that you can't know."
  ],
+ "step_side_gurpurab": [
+  "Many traditions celebrate the birth of a founder: many Christians celebrate Jesus at Christmas, and many Buddhists the Buddha at Vesak."
+ ],
  "step_side_hanukkah": [
   "Lights in the dark time of year are known elsewhere too: Hinduism has the festival of lights, Diwali, and many Christians light candles at Christmas."
  ],
@@ -1088,6 +1133,9 @@
  ],
  "step_side_humanist_confirmation": [
   "Many young Christians are confirmed in church, and many young Jews have a bar or bat mitzvah."
+ ],
+ "step_side_islamic_new_year": [
+  "Many traditions have a new year of their own: the Jewish New Year, Rosh Hashanah, comes in autumn, and the Chinese New Year in winter."
  ],
  "step_side_methods": [
   "The study of religion describes and compares religions – it doesn't decide who is right. That is what this teacher tries to do too."
@@ -1104,6 +1152,9 @@
  "step_side_naw_ruz": [
   "Many Iranians and others also celebrate the new year, Nowruz, at the spring equinox, whatever their religion."
  ],
+ "step_side_pentecost": [
+  "Pentecost and the Jewish Shavuot belong together: both come seven weeks after a spring festival, and the New Testament tells that the disciples were in Jerusalem for Shavuot."
+ ],
  "step_side_pesach": [
   "Pesach and the Christian Easter are close together in spring and are linked: the New Testament tells that Jesus celebrated Pesach in Jerusalem."
  ],
@@ -1113,11 +1164,20 @@
  "step_side_qingming": [
   "Many traditions remember the dead: many Christians light candles on graves at All Saints."
  ],
+ "step_side_raksha_bandhan": [
+  "Many Sikhs and Jains in India celebrate Raksha Bandhan too – and many traditions have days for the family: many Chinese families gather at the New Year."
+ ],
  "step_side_ridvan": [
   "Just as many Christians remember Jesus and many Muslims the Prophet Muhammad, many Bahá'ís remember their founder at Ridván."
  ],
  "step_side_rites": [
   "Not every tradition has one ceremony: in Islam and the Bahá'í Faith there is no fixed celebration – many young people simply begin to pray and fast as they grow older."
+ ],
+ "step_side_setsubun": [
+  "Many traditions celebrate a new beginning: many Chinese families celebrate the New Year around the same time, and many Bahá'ís celebrate Naw-Rúz at the spring equinox."
+ ],
+ "step_side_shavuot": [
+  "The Christian Pentecost also comes seven weeks after a spring festival, Easter – and the New Testament tells that the disciples were gathered in Jerusalem for Shavuot when Pentecost happened."
  ],
  "step_side_shichi_go_san": [
   "Many traditions celebrate children: many Christians have baptism, and humanists have the naming ceremony."
@@ -1139,6 +1199,12 @@
  ],
  "step_side_vesak": [
   "Just as many Christians celebrate the birth of Jesus at Christmas, many Buddhists celebrate the birth of the Buddha."
+ ],
+ "step_side_winter_nights": [
+  "Many traditions remember the dead in autumn: many Christians have All Saints' Day at the start of November – and in China many families tend the graves at Qingming in spring."
+ ],
+ "step_side_world_humanist_day": [
+  "It comes around the summer solstice, which many others celebrate too: in Norse religion with the midsummer blót, and in Denmark with Midsummer Eve."
  ],
  "step_story_abraham": [
   "Abraham lived a very long time ago. The stories say that he believed in one God and left his home for a new land."
@@ -1166,6 +1232,9 @@
  ],
  "step_why_bandi_chhor_divas": [
   "Bandi Chhor Divas belongs to Sikhism. It falls on the same day as Diwali and remembers how Guru Hargobind was set free from prison. Many light lamps at the gurdwara."
+ ],
+ "step_why_bodhi_day": [
+  "Bodhi Day belongs to Buddhism. On December 8 many Buddhists, especially in Japan, remember that the Buddha became enlightened while he sat under a bodhi tree. Many meditate, and some decorate a little tree."
  ],
  "step_why_book_bahai_writings": [
   "The writings of Bahá'u'lláh, such as the Kitáb-i-Aqdas, are the holy texts of the Bahá'í Faith. Many Bahá'ís also read the scriptures of other religions."
@@ -1272,8 +1341,14 @@
  "step_why_christmas": [
   "Christmas belongs to Christianity. Christians celebrate that Jesus was born. Many go to church, and many families celebrate with lights, food and presents – also many who are not Christians."
  ],
+ "step_why_day_of_the_covenant": [
+  "The Day of the Covenant belongs to the Bahá'í Faith. On November 26 many Bahá'ís remember that Bahá'u'lláh named his son 'Abdu'l-Bahá to lead the community after him, so that it would stay united."
+ ],
  "step_why_diwali": [
   "Diwali belongs to Hinduism. It is the festival of lights in autumn, when many light small oil lamps, make coloured patterns and eat sweets. Many tell of Rama and Sita, who came home again."
+ ],
+ "step_why_dongzhi": [
+  "Dongzhi is the winter solstice festival and belongs to the Chinese traditions. On the shortest day of the year many families gather and eat together – in the south often sweet rice balls, tangyuan, and in the north dumplings."
  ],
  "step_why_easter": [
   "Easter belongs to Christianity. It is celebrated in spring, and Christians believe that Jesus died and rose from the dead on Easter morning."
@@ -1362,6 +1437,9 @@
  "step_why_god_sikhism": [
   "Many Sikhs believe in one God, who is in everything and everyone."
  ],
+ "step_why_gurpurab": [
+  "Guru Nanak Gurpurab belongs to Sikhism. At the full moon in November many Sikhs celebrate the birth of Guru Nanak, the first Guru. Many read the whole Guru Granth Sahib aloud in the gurdwara, walk in processions and share food in the langar."
+ ],
  "step_why_hanukkah": [
   "Hanukkah belongs to Judaism. It is a festival of lights in winter that lasts eight days, and many Jews light one more candle each evening."
  ],
@@ -1370,6 +1448,9 @@
  ],
  "step_why_humanist_confirmation": [
   "Humanist confirmation belongs to humanism. Young people who don't want to be confirmed in church can instead take a course about life and thinking for themselves – and then have a party. It is common in Norway, for example."
+ ],
+ "step_why_islamic_new_year": [
+  "The Islamic New Year belongs to Islam. It is the first day of the month of Muharram, and the years are counted from when the Prophet Muhammad moved from Mecca to Medina. Many Muslims mark it quietly, and for many Shia Muslims the first days of Muharram are a time of mourning."
  ],
  "step_why_midsummer_blot": [
   "The midsummer blót belongs to Norse religion. It is held at the summer solstice, the brightest time of the year, and many followers gather out in nature."
@@ -1382,6 +1463,9 @@
  ],
  "step_why_naw_ruz": [
   "Naw-Rúz belongs to the Bahá'í Faith. It is the new year at the spring equinox, around March 21, after 19 days of fasting. Many celebrate with prayer, food and a party."
+ ],
+ "step_why_pentecost": [
+  "Pentecost belongs to Christianity. It comes seven weeks after Easter, and many Christians celebrate that the Holy Spirit came to the disciples of Jesus. Many call it the birthday of the church. The name comes from the Greek word for fiftieth."
  ],
  "step_why_pesach": [
   "Pesach, or Passover, belongs to Judaism. It is celebrated in spring, and at a festive meal many Jews tell how Moses led the Israelites out of slavery in Egypt."
@@ -1449,6 +1533,9 @@
  "step_why_qingming": [
   "Qingming belongs to the Chinese traditions. Around April 5 many families visit their ancestors' graves, clean them and bring food and flowers."
  ],
+ "step_why_raksha_bandhan": [
+  "Raksha Bandhan belongs to Hinduism. At the full moon in late summer many sisters tie a thread, a rakhi, around their brother's wrist, and the brother promises to look after his sister. Many cousins and friends tie rakhis too."
+ ],
  "step_why_ridvan": [
   "Ridván belongs to the Bahá'í Faith. The festival lasts 12 days from around April 21 and remembers how Bahá'u'lláh in 1863, in a garden in Baghdad, told his followers of his mission."
  ],
@@ -1472,6 +1559,12 @@
  ],
  "step_why_rite_upanayana": [
   "Upanayana is a Hindu ceremony where some boys – and today also some girls – receive a sacred thread and begin learning the holy texts."
+ ],
+ "step_why_setsubun": [
+  "Setsubun belongs to Shinto and is held at many Buddhist temples in Japan too. It marks the start of spring in the old calendar: many throw roasted beans and call out that bad luck should go out and good luck come in."
+ ],
+ "step_why_shavuot": [
+  "Shavuot belongs to Judaism. It comes seven weeks after Pesach, and many Jews remember that God gave the Torah to Moses on Mount Sinai. Many eat dairy food and decorate with flowers and greenery."
  ],
  "step_why_shichi_go_san": [
   "Shichi-go-san means seven-five-three and belongs to Shinto. On November 15 many families take children aged three, five and seven to a shrine and pray for a good life for them."
@@ -1605,6 +1698,12 @@
  "step_why_vesak": [
   "Vesak belongs to Buddhism. At the full moon in spring many Buddhists remember that the Buddha was born, became enlightened and died. Many light candles and lanterns and do something good for others. In some countries the Buddha's birth is celebrated on another day."
  ],
+ "step_why_winter_nights": [
+  "The Winter Nights belong to Norse religion. At the end of October, when winter begins in the old Icelandic calendar, many who follow Ásatrú hold a blót and remember their ancestors and the year that has passed."
+ ],
+ "step_why_world_humanist_day": [
+  "World Humanist Day belongs to humanism. On June 21 many humanists celebrate human values – thinking for yourself, kindness and science – and humanist groups around the world hold meetings and parties."
+ ],
  "subject": [
   "Religion"
  ],
@@ -1722,8 +1821,17 @@
  "when_none_humanist_confirmation": [
   "Humanist confirmation has no fixed date. Many hold it in spring."
  ],
+ "when_pentecost": [
+  "In {year}, Whit Sunday is on {date}, seven weeks after Easter. Many Orthodox Christians celebrate Pentecost on {other}."
+ ],
+ "when_pentecost_same": [
+  "In {year}, Whit Sunday is on {date}, seven weeks after Easter – and that year many Orthodox Christians celebrate Pentecost on the same day."
+ ],
  "when_ramadan": [
   "In {year}, Ramadan begins around {date} and lasts a month, until Eid al-Fitr. The exact day depends on when the new moon is seen."
+ ],
+ "when_setsubun": [
+  "In {year}, Setsubun is on {date} – usually February 3, the day before spring begins in the old Japanese calendar."
  ],
  "when_solstice": [
   "In {year} the solstice falls around {date}, and many celebrate {festival} then – each group chooses the day, so it can vary."
@@ -1733,6 +1841,12 @@
  ],
  "when_vaisakhi": [
   "Vaisakhi is celebrated every year around April 14 – in some places on the 13th."
+ ],
+ "when_winter_nights": [
+  "In {year}, the first day of winter in the old Icelandic calendar is {date}, and many hold the Winter Nights blót around then – each group chooses the day."
+ ],
+ "when_winter_solstice": [
+  "In {year}, {festival} falls around {date}, at the winter solstice – the shortest day of the year."
  ],
  "write_q_book": [
   "{Book} – whose scripture?"

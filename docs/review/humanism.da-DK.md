@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om humanisme (34)
+## Teksterne om humanisme (38)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -89,6 +89,16 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > humanistiske navnefest  
 > humanistisk navngivning  
 
+**name_world_humanist_day.dialog**
+
+> humanismens verdensdag  
+
+**name_world_humanist_day.voc**
+
+> humanismens verdensdag  
+> humanistisk verdensdag  
+> world humanist day  
+
 **people_humanists.dialog**
 
 > humanister  
@@ -137,6 +147,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange traditioner fejrer børn: mange kristne har dåben, og humanister har navnefesten.  
 
+**step_side_world_humanist_day.dialog**
+
+> Den ligger omkring sommersolhverv, som mange andre også fejrer: i nordisk religion med midsommerblot, og i Danmark med sankthans.  
+
 **step_why_building_none_humanism.dialog**
 
 > Humanismen har ingen hellig bygning. Mange humanister mødes, hvor der er plads – fx i et forsamlingshus eller i en park – til fester og samtaler.  
@@ -168,6 +182,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_symbol_happy_human.dialog**
 
 > Den glade menneskefigur med armene i vejret er et tegn, som mange humanister bruger. Den står for et liv, hvor mennesker tænker selv og tager sig af hinanden.  
+
+**step_why_world_humanist_day.dialog**
+
+> Humanismens verdensdag hører til humanismen. Den 21. juni fejrer mange humanister menneskelige værdier – at tænke selv, venlighed og videnskab – og humanistiske foreninger rundt om i verden holder møder og fester.  
 
 **when_none_humanist_confirmation.dialog**
 

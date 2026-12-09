@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om buddhisme (54)
+## Teksterne om buddhisme (60)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -53,6 +53,18 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **name_bodh_gaya.voc**
 
 > bodh gaya  
+
+**name_bodhi_day.dialog**
+
+> bodhi-dagen  
+
+**name_bodhi_day.voc**
+
+> bodhi-dagen  
+> bodhi dagen  
+> bodhi-dag  
+> bodhi dag  
+> rohatsu  
 
 **name_buddha_life.dialog**
 
@@ -188,9 +200,17 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Flere traditioner husker en vigtig lære: Ved festen shavuot husker mange jøder, at Moses fik loven på bjerget Sinaj.  
 
+**step_side_bodhi_day.dialog**
+
+> Mange buddhister i andre lande fejrer i stedet oplysningen ved vesak, sammen med Buddhas fødsel – og flere religioner husker et vigtigt øjeblik i deres grundlæggers liv.  
+
 **step_side_christmas.dialog**
 
 > Andre fejrer også en fødsel: Ved vesak husker mange buddhister, at Buddha blev født.  
+
+**step_side_gurpurab.dialog**
+
+> Mange traditioner fejrer en grundlæggers fødsel: Mange kristne fejrer Jesus til jul, og mange buddhister Buddha ved vesak.  
 
 **step_side_shogatsu.dialog**
 
@@ -203,6 +223,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_asalha_puja.dialog**
 
 > Asalha puja hører til buddhismen. Ved fuldmåne om sommeren husker mange buddhister – især i lande som Thailand og Sri Lanka – første gang, Buddha underviste.  
+
+**step_why_bodhi_day.dialog**
+
+> Bodhi-dagen hører til buddhismen. Den 8. december husker mange buddhister, især i Japan, at Buddha blev oplyst, mens han sad under et bodhi-træ. Mange mediterer, og nogle pynter et lille træ.  
 
 **step_why_book_tipitaka.dialog**
 
@@ -251,6 +275,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_rite_shinbyu.dialog**
 
 > Shinbyu er en buddhistisk skik, især i Myanmar: En dreng bliver for en tid novice i et kloster, ligesom prins Siddhartha forlod sit palads.  
+
+**step_why_setsubun.dialog**
+
+> Setsubun hører til shinto og holdes også ved mange buddhistiske templer i Japan. Den markerer forårets begyndelse efter den gamle kalender: Mange kaster ristede bønner og råber, at uheld skal ud og held komme ind.  
 
 **step_why_symbol_dharma_wheel.dialog**
 

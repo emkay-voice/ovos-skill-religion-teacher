@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om islam (90)
+## Teksterne om islam (95)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -115,6 +115,17 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > muslimerne  
 > muslimsk  
 > muslimske  
+
+**name_islamic_new_year.dialog**
+
+> det islamiske nytår  
+
+**name_islamic_new_year.voc**
+
+> det islamiske nytår  
+> islamisk nytår  
+> hijri-nytår  
+> muharram  
 
 **name_mecca.dialog**
 
@@ -293,6 +304,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Faste kendes fra flere religioner: Mange kristne faster før påske, og mange jøder faster på helligdagen yom kippur.  
 
+**step_side_islamic_new_year.dialog**
+
+> Mange traditioner har deres eget nytår: Det jødiske nytår, rosh hashana, kommer om efteråret, og det kinesiske nytår om vinteren.  
+
 **step_side_naming_ceremony.dialog**
 
 > Mange traditioner byder et nyt barn velkommen: Mange kristne har dåben, og i jødedommen, islam og hinduismen er der også skikke, når et barn får sit navn.  
@@ -369,6 +384,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange muslimer tror på én Gud, Allah – det arabiske ord for Gud.  
 
+**step_why_islamic_new_year.dialog**
+
+> Det islamiske nytår hører til islam. Det er den første dag i måneden muharram, og årene tælles fra, da profeten Muhammed flyttede fra Mekka til Medina. Mange muslimer markerer det stille, og for mange shiamuslimer er de første dage i muharram en tid med sorg.  
+
 **step_why_pesach.dialog**
 
 > Pesach hører til jødedommen. Den fejres om foråret, og ved et festmåltid fortæller mange jøder om, hvordan Moses førte israelitterne ud af slaveriet i Egypten.  
@@ -380,6 +399,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_phen_salat.dialog**
 
 > Et ritual: Salat er islams bøn fem gange om dagen, med ansigtet vendt mod Mekka.  
+
+**step_why_shavuot.dialog**
+
+> Shavuot hører til jødedommen. Den kommer syv uger efter pesach, og mange jøder husker, at Gud gav Moses Toraen på Sinajbjerget. Mange spiser mælkemad og pynter med blomster og grønt.  
 
 **step_why_state_in.dialog**
 

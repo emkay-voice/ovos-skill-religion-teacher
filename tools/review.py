@@ -50,6 +50,7 @@ OWNER.update({p: {r} for r, p in _T["people"].items()})
 for table in ("building", "symbol", "scripture"):
     OWNER.update({v: {r} for r, v in _T[table].items() if v})
 OWNER.update({f: {r} for r, fs in _T["festivals"].items() for f in fs})
+OWNER.update({f: {r} for r, fs in _T["more_festivals"].items() for f in fs})
 OWNER.update({p: {r} for r, p in _T["people"].items()})
 for table in ("fast", "coming_of_age"):
     OWNER.update({v: {r} for r, v in _T[table].items() if v not in ("none", "varies")})

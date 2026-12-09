@@ -275,6 +275,9 @@
  "name_bodh_gaya": [
   "Bodh Gaya"
  ],
+ "name_bodhi_day": [
+  "bodhi-dagen"
+ ],
  "name_buddha_life": [
   "Buddhas liv"
  ],
@@ -335,6 +338,9 @@
  "name_danish_reformation": [
   "reformationen i Danmark"
  ],
+ "name_day_of_the_covenant": [
+  "pagtens dag"
+ ],
  "name_de": [
   "Tyskland"
  ],
@@ -349,6 +355,9 @@
  ],
  "name_dk": [
   "Danmark"
+ ],
+ "name_dongzhi": [
+  "dongzhi"
  ],
  "name_dont_know": [
   "at man ikke kan vide det"
@@ -385,6 +394,9 @@
  ],
  "name_gurdwara": [
   "gurdwara"
+ ],
+ "name_gurpurab": [
+  "Guru Nanaks gurpurab"
  ],
  "name_guru_granth_sahib": [
   "Guru Granth Sahib"
@@ -439,6 +451,9 @@
  ],
  "name_islam": [
   "islam"
+ ],
+ "name_islamic_new_year": [
+  "det islamiske nytår"
  ],
  "name_jesus": [
   "Jesus"
@@ -545,6 +560,9 @@
  "name_orthodox_judaism": [
   "ortodoks jødedom"
  ],
+ "name_pentecost": [
+  "pinsen"
+ ],
  "name_pesach": [
   "pesach"
  ],
@@ -562,6 +580,9 @@
  ],
  "name_ragnarok": [
   "Ragnarok"
+ ],
+ "name_raksha_bandhan": [
+  "raksha bandhan"
  ],
  "name_ramadan": [
   "ramadan"
@@ -608,8 +629,14 @@
  "name_seijin_shiki": [
   "seijin shiki"
  ],
+ "name_setsubun": [
+  "setsubun"
+ ],
  "name_shaivism": [
   "shaivisme"
+ ],
+ "name_shavuot": [
+  "shavuot"
  ],
  "name_shia": [
   "shia"
@@ -706,6 +733,12 @@
  ],
  "name_western_wall": [
   "Grædemuren i Jerusalem"
+ ],
+ "name_winter_nights": [
+  "vinternætterne"
+ ],
+ "name_world_humanist_day": [
+  "humanismens verdensdag"
  ],
  "name_yin_yang": [
   "yin og yang"
@@ -1032,6 +1065,9 @@
  "step_side_bandi_chhor_divas": [
   "Samme aften fejrer mange hinduer og jainer diwali – også med lys."
  ],
+ "step_side_bodhi_day": [
+  "Mange buddhister i andre lande fejrer i stedet oplysningen ved vesak, sammen med Buddhas fødsel – og flere religioner husker et vigtigt øjeblik i deres grundlæggers liv."
+ ],
  "step_side_books": [
   "Mange religioner har hellige skrifter – men ikke alle: shinto, nordisk religion og mange oprindelige folk fører deres fortællinger videre på andre måder, og humanister har ingen hellig bog."
  ],
@@ -1050,11 +1086,17 @@
  "step_side_critique": [
   "I et frit samfund må man kritisere religioner – og religiøse må kritisere samfundet. Det vigtige er at kritisere ideer, ikke at angribe mennesker."
  ],
+ "step_side_day_of_the_covenant": [
+  "Andre traditioner husker også, hvordan ledelsen gik videre: I sikhismen sagde den tiende guru, at den hellige skrift, Guru Granth Sahib, skulle være guru efter ham."
+ ],
  "step_side_dialogue": [
   "Dialog handler om at forstå hinanden bedre – ikke om at vinde eller at blive ens."
  ],
  "step_side_diwali": [
   "Mange sikher og jainer fejrer også en lysfest på samme tid. Og i jødedommen er der lysfesten hanukkah om vinteren."
+ ],
+ "step_side_dongzhi": [
+  "Mange fejrer årets mørkeste tid: i nordisk religion med midvinterblot, og mange kristne med julen et par dage senere."
  ],
  "step_side_easter": [
   "Påsken ligger tæt på den jødiske pesach, og de to hænger sammen. Mange hinduer fejrer også foråret – med farvefesten holi."
@@ -1080,6 +1122,9 @@
  "step_side_gods": [
   "Religioner og livssyn svarer forskelligt: én gud, mange guder, ingen gud – eller at man ikke kan vide det."
  ],
+ "step_side_gurpurab": [
+  "Mange traditioner fejrer en grundlæggers fødsel: Mange kristne fejrer Jesus til jul, og mange buddhister Buddha ved vesak."
+ ],
  "step_side_hanukkah": [
   "Lys i den mørke tid kendes også andre steder: i hinduismen er der lysfesten diwali, og mange kristne tænder lys til jul."
  ],
@@ -1088,6 +1133,9 @@
  ],
  "step_side_humanist_confirmation": [
   "Mange kristne unge bliver konfirmeret i kirken, og mange jødiske unge har bar eller bat mitzvah."
+ ],
+ "step_side_islamic_new_year": [
+  "Mange traditioner har deres eget nytår: Det jødiske nytår, rosh hashana, kommer om efteråret, og det kinesiske nytår om vinteren."
  ],
  "step_side_methods": [
   "Religionsvidenskaben beskriver og sammenligner religioner – den afgør ikke, hvem der har ret. Det er også det, denne lærer prøver at gøre."
@@ -1104,6 +1152,9 @@
  "step_side_naw_ruz": [
   "Mange iranere og andre fejrer også nytår, nowruz, ved forårsjævndøgn, uanset religion."
  ],
+ "step_side_pentecost": [
+  "Pinsen og den jødiske shavuot hænger sammen: Begge kommer syv uger efter en forårsfest, og Det Nye Testamente fortæller, at disciplene var i Jerusalem til shavuot."
+ ],
  "step_side_pesach": [
   "Pesach og den kristne påske ligger tæt på hinanden om foråret og hænger sammen: I Det Nye Testamente fortælles det, at Jesus fejrede pesach i Jerusalem."
  ],
@@ -1113,11 +1164,20 @@
  "step_side_qingming": [
   "Mange traditioner husker de døde: mange kristne tænder lys på gravene til allehelgen."
  ],
+ "step_side_raksha_bandhan": [
+  "Mange sikher og jainer i Indien fejrer også raksha bandhan – og mange traditioner har dage for familien: Mange kinesiske familier samles til nytår."
+ ],
  "step_side_ridvan": [
   "Ligesom mange kristne husker Jesus og mange muslimer profeten Muhammed, husker mange bahá'íer deres grundlægger ved Ridván."
  ],
  "step_side_rites": [
   "Ikke alle har én ceremoni: I islam og bahá'í er der ingen fast fejring – mange unge begynder selv at bede og faste, når de bliver ældre."
+ ],
+ "step_side_setsubun": [
+  "Mange traditioner fejrer en ny begyndelse: Mange kinesiske familier fejrer nytår omkring samme tid, og mange bahá'íer fejrer naw-rúz ved forårsjævndøgn."
+ ],
+ "step_side_shavuot": [
+  "Den kristne pinse kommer også syv uger efter en forårsfest, påsken – og Det Nye Testamente fortæller, at disciplene var samlet i Jerusalem til shavuot, da pinsen skete."
  ],
  "step_side_shichi_go_san": [
   "Mange traditioner fejrer børn: mange kristne har dåben, og humanister har navnefesten."
@@ -1139,6 +1199,12 @@
  ],
  "step_side_vesak": [
   "Ligesom mange kristne fejrer Jesu fødsel til jul, fejrer mange buddhister Buddhas fødsel."
+ ],
+ "step_side_winter_nights": [
+  "Mange traditioner mindes de døde om efteråret: Mange kristne har allehelgen i begyndelsen af november – og i Kina passer mange familier gravene ved qingming om foråret."
+ ],
+ "step_side_world_humanist_day": [
+  "Den ligger omkring sommersolhverv, som mange andre også fejrer: i nordisk religion med midsommerblot, og i Danmark med sankthans."
  ],
  "step_story_abraham": [
   "Abraham levede for meget længe siden. Fortællingerne siger, at han troede på én Gud og forlod sit hjem for at drage til et nyt land."
@@ -1166,6 +1232,9 @@
  ],
  "step_why_bandi_chhor_divas": [
   "Bandi Chhor Divas hører til sikhismen. Den falder samme dag som diwali og minder om, at Guru Hargobind blev sat fri fra fængsel. Mange tænder lys ved gurdwaraen."
+ ],
+ "step_why_bodhi_day": [
+  "Bodhi-dagen hører til buddhismen. Den 8. december husker mange buddhister, især i Japan, at Buddha blev oplyst, mens han sad under et bodhi-træ. Mange mediterer, og nogle pynter et lille træ."
  ],
  "step_why_book_bahai_writings": [
   "Bahá'u'lláhs skrifter, fx Kitáb-i-Aqdas, er de hellige tekster i bahá'í. Mange bahá'íer læser også skrifter fra andre religioner."
@@ -1272,8 +1341,14 @@
  "step_why_christmas": [
   "Julen hører til kristendommen. Kristne fejrer, at Jesus blev født. Mange går i kirke, og mange familier holder jul med lys, mad og gaver – også mange, der ikke er kristne."
  ],
+ "step_why_day_of_the_covenant": [
+  "Pagtens dag hører til bahá'í. Den 26. november husker mange bahá'íer, at Bahá'u'lláh udpegede sin søn 'Abdu'l-Bahá til at lede fællesskabet efter ham, så det kunne holde sammen."
+ ],
  "step_why_diwali": [
   "Diwali hører til hinduismen. Det er lysfesten om efteråret, hvor mange tænder små olielamper, laver farvede mønstre og spiser søde sager. Mange fortæller om Rama og Sita, der kom hjem igen."
+ ],
+ "step_why_dongzhi": [
+  "Dongzhi er vintersolhvervsfesten og hører til de kinesiske traditioner. På årets korteste dag samles mange familier og spiser sammen – i syd ofte søde risboller, tangyuan, og i nord dumplings."
  ],
  "step_why_easter": [
   "Påsken hører til kristendommen. Den fejres om foråret, og kristne tror, at Jesus døde og opstod fra de døde påskemorgen."
@@ -1362,6 +1437,9 @@
  "step_why_god_sikhism": [
   "Mange sikher tror på én Gud, som er i alt og alle."
  ],
+ "step_why_gurpurab": [
+  "Guru Nanaks gurpurab hører til sikhismen. Ved fuldmåne i november fejrer mange sikher, at Guru Nanak, den første guru, blev født. Mange læser hele Guru Granth Sahib højt i gurdwaraen, går i optog og deler mad i langaren."
+ ],
  "step_why_hanukkah": [
   "Hanukkah hører til jødedommen. Det er en lysfest om vinteren i otte dage, hvor mange jøder tænder et lys mere hver aften."
  ],
@@ -1370,6 +1448,9 @@
  ],
  "step_why_humanist_confirmation": [
   "Humanistisk konfirmation hører til humanismen. Unge, der ikke vil konfirmeres i kirken, kan i stedet gå på et forløb om livet og om at tænke selv – og så holde fest. Den er fx almindelig i Norge."
+ ],
+ "step_why_islamic_new_year": [
+  "Det islamiske nytår hører til islam. Det er den første dag i måneden muharram, og årene tælles fra, da profeten Muhammed flyttede fra Mekka til Medina. Mange muslimer markerer det stille, og for mange shiamuslimer er de første dage i muharram en tid med sorg."
  ],
  "step_why_midsummer_blot": [
   "Midsommerblot hører til nordisk religion. Den fejres ved sommersolhverv, årets lyseste tid, og mange asetroende samles ude i naturen."
@@ -1382,6 +1463,9 @@
  ],
  "step_why_naw_ruz": [
   "Naw-Rúz hører til bahá'í. Det er nytår ved forårsjævndøgn, omkring den 21. marts, efter 19 dages faste. Mange fejrer det med bøn, mad og fest."
+ ],
+ "step_why_pentecost": [
+  "Pinsen hører til kristendommen. Den kommer syv uger efter påske, og mange kristne fejrer, at Helligånden kom til Jesu disciple. Mange kalder den kirkens fødselsdag. Navnet kommer af det græske ord for den halvtredsindstyvende."
  ],
  "step_why_pesach": [
   "Pesach hører til jødedommen. Den fejres om foråret, og ved et festmåltid fortæller mange jøder om, hvordan Moses førte israelitterne ud af slaveriet i Egypten."
@@ -1449,6 +1533,9 @@
  "step_why_qingming": [
   "Qingming hører til de kinesiske traditioner. Omkring den 5. april besøger mange familier deres forfædres grave, gør dem rene og bringer mad og blomster."
  ],
+ "step_why_raksha_bandhan": [
+  "Raksha bandhan hører til hinduismen. Ved fuldmåne sidst på sommeren binder mange søstre en tråd, en rakhi, om deres brors håndled, og broderen lover at passe på sin søster. Mange fætre, kusiner og venner binder også rakhi."
+ ],
  "step_why_ridvan": [
   "Ridván hører til bahá'í. Festen varer 12 dage fra omkring den 21. april og minder om, da Bahá'u'lláh i 1863 i en have i Bagdad fortalte sine følgere om sin mission."
  ],
@@ -1472,6 +1559,12 @@
  ],
  "step_why_rite_upanayana": [
   "Upanayana er en hinduistisk ceremoni, hvor nogle drenge – og i dag også nogle piger – får en hellig snor og begynder at lære de hellige tekster."
+ ],
+ "step_why_setsubun": [
+  "Setsubun hører til shinto og holdes også ved mange buddhistiske templer i Japan. Den markerer forårets begyndelse efter den gamle kalender: Mange kaster ristede bønner og råber, at uheld skal ud og held komme ind."
+ ],
+ "step_why_shavuot": [
+  "Shavuot hører til jødedommen. Den kommer syv uger efter pesach, og mange jøder husker, at Gud gav Moses Toraen på Sinajbjerget. Mange spiser mælkemad og pynter med blomster og grønt."
  ],
  "step_why_shichi_go_san": [
   "Shichi-go-san betyder syv-fem-tre og hører til shinto. Den 15. november tager mange familier børn på tre, fem og syv år med til en helligdom og beder om et godt liv for dem."
@@ -1605,6 +1698,12 @@
  "step_why_vesak": [
   "Vesak hører til buddhismen. Ved fuldmåne i foråret husker mange buddhister, at Buddha blev født, blev oplyst og døde. Mange tænder lys og lanterner og gør noget godt for andre. I nogle lande fejres Buddhas fødsel på en anden dag."
  ],
+ "step_why_winter_nights": [
+  "Vinternætterne hører til nordisk religion. Sidst i oktober, når vinteren begynder efter den gamle islandske kalender, holder mange asetroende blot og mindes deres forfædre og året, der er gået."
+ ],
+ "step_why_world_humanist_day": [
+  "Humanismens verdensdag hører til humanismen. Den 21. juni fejrer mange humanister menneskelige værdier – at tænke selv, venlighed og videnskab – og humanistiske foreninger rundt om i verden holder møder og fester."
+ ],
  "subject": [
   "Religion"
  ],
@@ -1722,8 +1821,17 @@
  "when_none_humanist_confirmation": [
   "Humanistisk konfirmation har ingen fast dato. Mange holder den om foråret."
  ],
+ "when_pentecost": [
+  "I {year} er pinsedag den {date}, syv uger efter påske. Mange ortodokse kristne fejrer pinse den {other}."
+ ],
+ "when_pentecost_same": [
+  "I {year} er pinsedag den {date}, syv uger efter påske – og det år fejrer mange ortodokse kristne pinse samme dag."
+ ],
  "when_ramadan": [
   "I {year} begynder ramadan omkring den {date} og varer en måned, til eid al-fitr. Den præcise dag afhænger af, hvornår den nye måne ses."
+ ],
+ "when_setsubun": [
+  "I {year} er setsubun den {date} – som regel den 3. februar, dagen før foråret begynder efter den gamle japanske kalender."
  ],
  "when_solstice": [
   "I {year} falder solhverv omkring den {date}, og mange fejrer {festival} da – grupperne vælger selv dagen, så den kan variere."
@@ -1733,6 +1841,12 @@
  ],
  "when_vaisakhi": [
   "Vaisakhi fejres hvert år omkring den 14. april – nogle steder den 13."
+ ],
+ "when_winter_nights": [
+  "I {year} er første vinterdag efter den gamle islandske kalender den {date}, og mange holder vinternætternes blot omkring da – hver gruppe vælger selv dagen."
+ ],
+ "when_winter_solstice": [
+  "I {year} falder {festival} omkring den {date}, ved vintersolhverv – årets korteste dag."
  ],
  "write_q_book": [
   "{Book} – hvis skrift?"

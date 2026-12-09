@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Islam (90)
+## The texts about Islam (95)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -115,6 +115,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > muslims  
 > the muslims  
 > islamic  
+
+**name_islamic_new_year.dialog**
+
+> the Islamic New Year  
+
+**name_islamic_new_year.voc**
+
+> the islamic new year  
+> islamic new year  
+> hijri new year  
+> muharram  
 
 **name_mecca.dialog**
 
@@ -291,6 +302,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Fasting is known in several religions: many Christians fast before Easter, and many Jews fast on the holy day of Yom Kippur.  
 
+**step_side_islamic_new_year.dialog**
+
+> Many traditions have a new year of their own: the Jewish New Year, Rosh Hashanah, comes in autumn, and the Chinese New Year in winter.  
+
 **step_side_naming_ceremony.dialog**
 
 > Many traditions welcome a new child: many Christians have baptism, and Judaism, Islam and Hinduism also have customs when a child is named.  
@@ -367,6 +382,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many Muslims believe in one God, Allah – the Arabic word for God.  
 
+**step_why_islamic_new_year.dialog**
+
+> The Islamic New Year belongs to Islam. It is the first day of the month of Muharram, and the years are counted from when the Prophet Muhammad moved from Mecca to Medina. Many Muslims mark it quietly, and for many Shia Muslims the first days of Muharram are a time of mourning.  
+
 **step_why_pesach.dialog**
 
 > Pesach, or Passover, belongs to Judaism. It is celebrated in spring, and at a festive meal many Jews tell how Moses led the Israelites out of slavery in Egypt.  
@@ -378,6 +397,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_phen_salat.dialog**
 
 > A ritual: salat is the Islamic prayer five times a day, facing Mecca.  
+
+**step_why_shavuot.dialog**
+
+> Shavuot belongs to Judaism. It comes seven weeks after Pesach, and many Jews remember that God gave the Torah to Moses on Mount Sinai. Many eat dairy food and decorate with flowers and greenery.  
 
 **step_why_state_in.dialog**
 

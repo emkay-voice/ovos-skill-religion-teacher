@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om nordisk religion (30)
+## Teksterne om nordisk religion (40)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -45,6 +45,12 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > blot  
 > blót  
+
+**name_dongzhi.voc**
+
+> dongzhi  
+> dong zhi  
+> vintersolhvervsfesten  
 
 **name_midsummer_blot.dialog**
 
@@ -101,6 +107,17 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > ragnarok  
 
+**name_winter_nights.dialog**
+
+> vinternætterne  
+
+**name_winter_nights.voc**
+
+> vinternætterne  
+> vinternætter  
+> vinterblot  
+> veturnætur  
+
 **people_norse_people.dialog**
 
 > asetroende  
@@ -121,6 +138,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange traditioner har et sted at mødes – fra synagogen, kirken og moskéen til gurdwaraen og helligdommen. Nogle har ingen hellig bygning, fx humanismen og nordisk religion.  
 
+**step_side_dongzhi.dialog**
+
+> Mange fejrer årets mørkeste tid: i nordisk religion med midvinterblot, og mange kristne med julen et par dage senere.  
+
 **step_side_founders.dialog**
 
 > Nogle traditioner føres tilbage til én person. Andre, som jødedom, hinduisme, shinto og nordisk religion, er vokset frem over meget lang tid.  
@@ -133,9 +154,21 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Lys i den mørke tid kendes også fra julen, hanukkah og diwali.  
 
+**step_side_winter_nights.dialog**
+
+> Mange traditioner mindes de døde om efteråret: Mange kristne har allehelgen i begyndelsen af november – og i Kina passer mange familier gravene ved qingming om foråret.  
+
+**step_side_world_humanist_day.dialog**
+
+> Den ligger omkring sommersolhverv, som mange andre også fejrer: i nordisk religion med midsommerblot, og i Danmark med sankthans.  
+
 **step_why_building_none_norse.dialog**
 
 > Nordisk religion har sjældent en fast bygning. Mange asetroende mødes ude i naturen – ved en sø, i en skov eller på en høj.  
+
+**step_why_dongzhi.dialog**
+
+> Dongzhi er vintersolhvervsfesten og hører til de kinesiske traditioner. På årets korteste dag samles mange familier og spiser sammen – i syd ofte søde risboller, tangyuan, og i nord dumplings.  
 
 **step_why_god_norse.dialog**
 
@@ -160,6 +193,18 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_symbol_mjolnir.dialog**
 
 > Torshammeren, Mjølner, er et tegn, mange asetroende bærer. I de gamle fortællinger er det tordenguden Tors hammer.  
+
+**step_why_winter_nights.dialog**
+
+> Vinternætterne hører til nordisk religion. Sidst i oktober, når vinteren begynder efter den gamle islandske kalender, holder mange asetroende blot og mindes deres forfædre og året, der er gået.  
+
+**when_winter_nights.dialog**
+
+> I {year} er første vinterdag efter den gamle islandske kalender den {date}, og mange holder vinternætternes blot omkring da – hver gruppe vælger selv dagen.  
+
+**when_winter_solstice.dialog**
+
+> I {year} falder {festival} omkring den {date}, ved vintersolhverv – årets korteste dag.  
 
 ## Sætninger sat sammen af skabeloner (31)
 

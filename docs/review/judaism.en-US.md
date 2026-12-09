@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Judaism (94)
+## The texts about Judaism (100)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -190,6 +190,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > seder  
 > the seder meal  
 
+**name_shavuot.dialog**
+
+> Shavuot  
+
+**name_shavuot.voc**
+
+> shavuot  
+> shavuos  
+> the feast of weeks  
+> the festival of weeks  
+
 **name_star_of_david.dialog**
 
 > the Star of David  
@@ -319,6 +330,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many young Christians are confirmed in church, and many young Jews have a bar or bat mitzvah.  
 
+**step_side_islamic_new_year.dialog**
+
+> Many traditions have a new year of their own: the Jewish New Year, Rosh Hashanah, comes in autumn, and the Chinese New Year in winter.  
+
 **step_side_midwinter_blot.dialog**
 
 > Lights in the dark time of year are known from Christmas, Hanukkah and Diwali too.  
@@ -327,9 +342,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many traditions welcome a new child: many Christians have baptism, and Judaism, Islam and Hinduism also have customs when a child is named.  
 
+**step_side_pentecost.dialog**
+
+> Pentecost and the Jewish Shavuot belong together: both come seven weeks after a spring festival, and the New Testament tells that the disciples were in Jerusalem for Shavuot.  
+
 **step_side_pesach.dialog**
 
 > Pesach and the Christian Easter are close together in spring and are linked: the New Testament tells that Jesus celebrated Pesach in Jerusalem.  
+
+**step_side_shavuot.dialog**
+
+> The Christian Pentecost also comes seven weeks after a spring festival, Easter – and the New Testament tells that the disciples were gathered in Jerusalem for Shavuot when Pentecost happened.  
 
 **step_side_vaisakhi.dialog**
 
@@ -418,6 +441,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_rite_bar_bat_mitzvah.dialog**
 
 > Bar mitzvah for boys at 13 and bat mitzvah for girls at 12 or 13: the young person becomes an adult in the faith, and many read aloud from the Torah in the synagogue.  
+
+**step_why_shavuot.dialog**
+
+> Shavuot belongs to Judaism. It comes seven weeks after Pesach, and many Jews remember that God gave the Torah to Moses on Mount Sinai. Many eat dairy food and decorate with flowers and greenery.  
 
 **step_why_symbol_star_of_david.dialog**
 

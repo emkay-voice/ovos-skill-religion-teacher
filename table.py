@@ -20,6 +20,8 @@ BUILDING = dict(TABLE["building"])
 SYMBOL = dict(TABLE["symbol"])
 SCRIPTURE = dict(TABLE["scripture"])
 FESTIVALS = {r: list(f) for r, f in TABLE["festivals"].items()}
+#: one more each: in the calendar and the answers, not in the lessons
+MORE_FESTIVALS = {r: list(f) for r, f in TABLE["more_festivals"].items()}
 STORIES = dict(TABLE["stories"])
 GOD = dict(TABLE["god"])
 FOUNDERS = dict(TABLE["founders"])
@@ -31,6 +33,8 @@ NOT_OFFERED = {k: list(v) for k, v in TABLE["not_offered"].items()}
 
 #: festival -> the religion or worldview it belongs to
 FESTIVAL_OF = {f: r for r, fs in FESTIVALS.items() for f in fs}
+#: a festival only in the calendar and the answers -> its religion
+MORE_OF = {f: r for r, fs in MORE_FESTIVALS.items() for f in fs}
 #: building -> religion
 BUILDING_OF = {b: r for r, b in BUILDING.items() if b}
 #: symbol -> religion

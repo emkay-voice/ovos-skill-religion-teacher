@@ -463,3 +463,36 @@ def test_no_god_is_a_choice_not_the_command_no(skill, monkeypatch):
     reader = skill._teacher("en-US").reader
     assert reader.read("no god", p) == ("answer", "none")
     assert reader.read("no", p)[0] == "command"
+
+
+def test_more_festivals_have_a_date_and_their_texts():
+    """One more festival each, for the calendar and the answers – with the
+    texts every festival has, in every language."""
+    from ovos_skill_religion_teacher import dates
+    have = {w.festival for w in dates.in_year(2027)}
+    spec = importlib.util.spec_from_file_location("texts", join(ROOT, "tools", "texts.py"))
+    texts = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(texts)
+    for festival in table.MORE_OF:
+        assert festival in have, festival
+        for lang in LANGS:
+            for key in ("name_", "step_why_", "step_side_"):
+                assert texts.lines(lang, f"{key}{festival}.dialog"), f"{lang}: {key}{festival}"
+            assert texts.lines(lang, f"name_{festival}.voc"), f"{lang}: name_{festival}.voc"
+    # the lessons keep two each, the same room for everyone
+    assert not set(table.MORE_OF) & set(table.FESTIVAL_OF)
+
+
+def test_the_hindu_months_hold_in_a_year_with_an_extra_month():
+    """2026 has an extra month (adhika masa): the festivals are kept in the
+    regular one. Checked against published dates."""
+    from datetime import date
+    from ovos_skill_religion_teacher import dates
+    assert dates.holi(2026) == date(2026, 3, 3)
+    assert dates.vesak(2026) == date(2026, 5, 1)
+    assert dates.asalha_puja(2026) == date(2026, 7, 29)
+    assert dates.raksha_bandhan(2026) == date(2026, 8, 28)
+    assert dates.gurpurab(2026) == date(2026, 11, 24)
+    assert dates.asalha_puja(2029) == date(2029, 7, 25)
+    assert dates.shavuot(2026) == date(2026, 5, 22)
+    assert dates.pentecost(2026) == date(2026, 5, 24)

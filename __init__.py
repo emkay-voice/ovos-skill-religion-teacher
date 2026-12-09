@@ -55,6 +55,7 @@ ORDER = ["festivals", "symbols", "buildings", "stories", "same_or_different",
          "phenomena", "methods", "dialogue"]
 #: what a question to the assistant can be about, and the topic offered afterwards
 ABOUT = {**{f: "festivals" for f in table.FESTIVAL_OF},
+         **{f: "festivals" for f in table.MORE_OF},
          **{b: "buildings" for b in table.BUILDING_OF},
          **{s: "symbols" for s in table.SYMBOL_OF},
          **{s: "stories" for s in table.STORIES},
@@ -72,9 +73,9 @@ CONF_ABOUT, CONF_NO_CHOICE = 0.85, 0.95
 #: data fields that hold a date ("2026-12-05"), said "5. december"
 DATE_FIELDS = ("date", "eve", "other")
 #: what "when is …?" can be asked about: the festivals with a date, and Ramadan
-WHEN = list(table.FESTIVAL_OF) + ["ramadan", "yom_kippur", "lent", "nineteen_day_fast"]
+WHEN = list(table.FESTIVAL_OF) + list(table.MORE_OF) + ["ramadan", "yom_kippur", "lent", "nineteen_day_fast"]
 #: which religion a festival or fast in the calendar belongs to
-CALENDAR_OF = {**table.FESTIVAL_OF, **table.FAST_OF}
+CALENDAR_OF = {**table.FESTIVAL_OF, **table.MORE_OF, **table.FAST_OF}
 #: ordinal words for "the first one", "the second", "the third"
 ORDINALS = ("first", "second", "third")
 
@@ -303,8 +304,8 @@ class ReligionTeacherSkill(TeacherSkill):
     def about(self, item: str, r) -> list:
         """What is said about a festival, building, symbol or story – the same
         lines the lessons say, so they are reviewed once."""
-        if item in table.FESTIVAL_OF:
-            data = {"festival": item, "answer": table.FESTIVAL_OF[item]}
+        if item in table.FESTIVAL_OF or item in table.MORE_OF:
+            data = {"festival": item, "answer": CALENDAR_OF[item]}
             return [r.line("step_why_" + item, data), r.line("step_side_" + item, data)]
         if item in table.BUILDING_OF:
             religion = table.BUILDING_OF[item]
@@ -414,14 +415,16 @@ class ReligionTeacherSkill(TeacherSkill):
         if w.sure == dates.NONE:
             key = "when_none_" + w.festival
             return r.line(key if r.has(key) else "when_none", data)
-        if w.festival in ("christmas", "easter", "ramadan"):
+        if w.festival in ("christmas", "easter", "ramadan", "pentecost"):
             key = "when_" + w.festival
-            if w.festival == "easter" and w.other == w.day:
-                key = "when_easter_same"
+            if w.festival in ("easter", "pentecost") and w.other == w.day:
+                key += "_same"
             return r.line(key, data)
         return r.line({"hebrew": "when_hebrew", "islamic": "when_islamic", "moon": "when_moon",
                        "sun": "when_sun", "solstice": "when_solstice", "vaisakhi": "when_vaisakhi",
-                       "lent": "when_lent"}.get(w.method, "when_exact"), data)
+                       "lent": "when_lent", "winter_solstice": "when_winter_solstice",
+                       "setsubun": "when_setsubun", "winter_nights": "when_winter_nights"}
+                      .get(w.method, "when_exact"), data)
 
     def month_line(self, year: int, month: int, r, but=None) -> str:
         """The festivals in a month, side by side: "I december 2026: hanukkah fra
@@ -445,7 +448,8 @@ class ReligionTeacherSkill(TeacherSkill):
         today = datetime.date.today()
         year = self._year_in(_norm(message.data.get("utterance", "")), self.lang) or today.year
         # the festivals – the fasts are asked about, but would crowd the year
-        found = [w for w in dates.in_year(year) if w.day and w.festival in table.FESTIVAL_OF]
+        found = [w for w in dates.in_year(year)
+                 if w.day and (w.festival in table.FESTIVAL_OF or w.festival in table.MORE_OF)]
         months = [r.line(f"month_{n}") for n in range(1, 13)]
         marks = [{"month": w.day.month, "religion": CALENDAR_OF.get(w.festival, "islam"),
                   "label": r.line("name_" + w.festival)} for w in found]

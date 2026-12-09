@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about Christianity (136)
+## The texts about Christianity (147)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -281,6 +281,17 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > orthodox judaism  
 > orthodox jews  
 
+**name_pentecost.dialog**
+
+> Pentecost  
+
+**name_pentecost.voc**
+
+> pentecost  
+> whitsun  
+> whit sunday  
+> whitsunday  
+
 **name_protestant.dialog**
 
 > Protestantism  
@@ -367,6 +378,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Others celebrate a birth too: at Vesak many Buddhists remember that the Buddha was born.  
 
+**step_side_dongzhi.dialog**
+
+> Many celebrate the darkest time of the year: in Norse religion with the midwinter blót, and many Christians with Christmas a few days later.  
+
 **step_side_easter.dialog**
 
 > Easter is close to the Jewish Pesach, and the two are linked. Many Hindus celebrate spring too – with Holi, the festival of colours.  
@@ -378,6 +393,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_side_eid_al_fitr.dialog**
 
 > Fasting is known in several religions: many Christians fast before Easter, and many Jews fast on the holy day of Yom Kippur.  
+
+**step_side_gurpurab.dialog**
+
+> Many traditions celebrate the birth of a founder: many Christians celebrate Jesus at Christmas, and many Buddhists the Buddha at Vesak.  
 
 **step_side_hanukkah.dialog**
 
@@ -403,6 +422,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many traditions welcome a new child: many Christians have baptism, and Judaism, Islam and Hinduism also have customs when a child is named.  
 
+**step_side_pentecost.dialog**
+
+> Pentecost and the Jewish Shavuot belong together: both come seven weeks after a spring festival, and the New Testament tells that the disciples were in Jerusalem for Shavuot.  
+
 **step_side_pesach.dialog**
 
 > Pesach and the Christian Easter are close together in spring and are linked: the New Testament tells that Jesus celebrated Pesach in Jerusalem.  
@@ -414,6 +437,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_side_ridvan.dialog**
 
 > Just as many Christians remember Jesus and many Muslims the Prophet Muhammad, many Bahá'ís remember their founder at Ridván.  
+
+**step_side_shavuot.dialog**
+
+> The Christian Pentecost also comes seven weeks after a spring festival, Easter – and the New Testament tells that the disciples were gathered in Jerusalem for Shavuot when Pentecost happened.  
 
 **step_side_shichi_go_san.dialog**
 
@@ -430,6 +457,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_side_vesak.dialog**
 
 > Just as many Christians celebrate the birth of Jesus at Christmas, many Buddhists celebrate the birth of the Buddha.  
+
+**step_side_winter_nights.dialog**
+
+> Many traditions remember the dead in autumn: many Christians have All Saints' Day at the start of November – and in China many families tend the graves at Qingming in spring.  
 
 **step_story_abraham.dialog**
 
@@ -507,6 +538,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Humanist confirmation belongs to humanism. Young people who don't want to be confirmed in church can instead take a course about life and thinking for themselves – and then have a party. It is common in Norway, for example.  
 
+**step_why_pentecost.dialog**
+
+> Pentecost belongs to Christianity. It comes seven weeks after Easter, and many Christians celebrate that the Holy Spirit came to the disciples of Jesus. Many call it the birthday of the church. The name comes from the Greek word for fiftieth.  
+
 **step_why_pesach.dialog**
 
 > Pesach, or Passover, belongs to Judaism. It is celebrated in spring, and at a festive meal many Jews tell how Moses led the Israelites out of slavery in Egypt.  
@@ -530,6 +565,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_rite_humanist_confirmation.dialog**
 
 > Humanist confirmation is for young people who want to celebrate growing up without religion – with a course about life and a party.  
+
+**step_why_shavuot.dialog**
+
+> Shavuot belongs to Judaism. It comes seven weeks after Pesach, and many Jews remember that God gave the Torah to Moses on Mount Sinai. Many eat dairy food and decorate with flowers and greenery.  
 
 **step_why_state_de.dialog**
 
@@ -627,6 +666,14 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **when_none_humanist_confirmation.dialog**
 
 > Humanist confirmation has no fixed date. Many hold it in spring.  
+
+**when_pentecost.dialog**
+
+> In {year}, Whit Sunday is on {date}, seven weeks after Easter. Many Orthodox Christians celebrate Pentecost on {other}.  
+
+**when_pentecost_same.dialog**
+
+> In {year}, Whit Sunday is on {date}, seven weeks after Easter – and that year many Orthodox Christians celebrate Pentecost on the same day.  
 
 ## Sentences put together from templates (190)
 

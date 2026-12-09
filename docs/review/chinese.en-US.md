@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about the Chinese traditions (32)
+## The texts about the Chinese traditions (40)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -79,6 +79,16 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > the life of confucius  
 > confucius  
 
+**name_dongzhi.dialog**
+
+> Dongzhi  
+
+**name_dongzhi.voc**
+
+> dongzhi  
+> dong zhi  
+> the winter solstice festival  
+
 **name_laozi.dialog**
 
 > Laozi  
@@ -130,9 +140,29 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > The new year is celebrated in many ways: many Bahá'ís have Naw-Rúz, and in Shinto many visit a shrine at the new year.  
 
+**step_side_dongzhi.dialog**
+
+> Many celebrate the darkest time of the year: in Norse religion with the midwinter blót, and many Christians with Christmas a few days later.  
+
+**step_side_islamic_new_year.dialog**
+
+> Many traditions have a new year of their own: the Jewish New Year, Rosh Hashanah, comes in autumn, and the Chinese New Year in winter.  
+
+**step_side_pentecost.dialog**
+
+> Pentecost and the Jewish Shavuot belong together: both come seven weeks after a spring festival, and the New Testament tells that the disciples were in Jerusalem for Shavuot.  
+
 **step_side_qingming.dialog**
 
 > Many traditions remember the dead: many Christians light candles on graves at All Saints.  
+
+**step_side_shavuot.dialog**
+
+> The Christian Pentecost also comes seven weeks after a spring festival, Easter – and the New Testament tells that the disciples were gathered in Jerusalem for Shavuot when Pentecost happened.  
+
+**step_side_winter_nights.dialog**
+
+> Many traditions remember the dead in autumn: many Christians have All Saints' Day at the start of November – and in China many families tend the graves at Qingming in spring.  
 
 **step_why_book_tao_te_ching.dialog**
 
@@ -145,6 +175,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_chinese_new_year.dialog**
 
 > Chinese New Year, the Spring Festival, belongs to the Chinese traditions. It follows the moon and falls between late January and mid-February. Many families come together, give red envelopes with money and honour their ancestors.  
+
+**step_why_dongzhi.dialog**
+
+> Dongzhi is the winter solstice festival and belongs to the Chinese traditions. On the shortest day of the year many families gather and eat together – in the south often sweet rice balls, tangyuan, and in the north dumplings.  
 
 **step_why_founder_confucius.dialog**
 

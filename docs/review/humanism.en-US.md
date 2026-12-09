@@ -20,7 +20,7 @@ issue on GitHub, or send me an email – and say whether your name may stand in
 review.json as the one who has read it.
 
 
-## The texts about humanism (34)
+## The texts about humanism (38)
 
 A text can have several versions – the teacher picks one each time. `{…}` is filled in as it speaks.
 
@@ -85,6 +85,15 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 > humanist naming  
 > naming ceremony  
 
+**name_world_humanist_day.dialog**
+
+> World Humanist Day  
+
+**name_world_humanist_day.voc**
+
+> world humanist day  
+> humanist day  
+
 **people_humanists.dialog**
 
 > humanists  
@@ -133,6 +142,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 
 > Many traditions celebrate children: many Christians have baptism, and humanists have the naming ceremony.  
 
+**step_side_world_humanist_day.dialog**
+
+> It comes around the summer solstice, which many others celebrate too: in Norse religion with the midsummer blót, and in Denmark with Midsummer Eve.  
+
 **step_why_building_none_humanism.dialog**
 
 > Humanism has no holy building. Many humanists meet wherever there is room – a village hall or a park, for example – for celebrations and conversations.  
@@ -164,6 +177,10 @@ A text can have several versions – the teacher picks one each time. `{…}` is
 **step_why_symbol_happy_human.dialog**
 
 > The happy human, a figure with its arms raised, is a sign many humanists use. It stands for a life where people think for themselves and look after each other.  
+
+**step_why_world_humanist_day.dialog**
+
+> World Humanist Day belongs to humanism. On June 21 many humanists celebrate human values – thinking for yourself, kindness and science – and humanist groups around the world hold meetings and parties.  
 
 **when_none_humanist_confirmation.dialog**
 

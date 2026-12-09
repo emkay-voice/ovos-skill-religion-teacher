@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om bahá'í (34)
+## Teksterne om bahá'í (39)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -71,6 +71,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > bahaullahs erklæring  
 > bahaullah  
 > bagdad  
+
+**name_day_of_the_covenant.dialog**
+
+> pagtens dag  
+
+**name_day_of_the_covenant.voc**
+
+> pagtens dag  
 
 **name_house_of_worship.dialog**
 
@@ -138,6 +146,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Nytår fejres på mange måder: mange bahá'íer har Naw-Rúz, og i shinto besøger mange en helligdom ved nytår.  
 
+**step_side_day_of_the_covenant.dialog**
+
+> Andre traditioner husker også, hvordan ledelsen gik videre: I sikhismen sagde den tiende guru, at den hellige skrift, Guru Granth Sahib, skulle være guru efter ham.  
+
 **step_side_naw_ruz.dialog**
 
 > Mange iranere og andre fejrer også nytår, nowruz, ved forårsjævndøgn, uanset religion.  
@@ -150,6 +162,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Ikke alle har én ceremoni: I islam og bahá'í er der ingen fast fejring – mange unge begynder selv at bede og faste, når de bliver ældre.  
 
+**step_side_setsubun.dialog**
+
+> Mange traditioner fejrer en ny begyndelse: Mange kinesiske familier fejrer nytår omkring samme tid, og mange bahá'íer fejrer naw-rúz ved forårsjævndøgn.  
+
 **step_why_book_bahai_writings.dialog**
 
 > Bahá'u'lláhs skrifter, fx Kitáb-i-Aqdas, er de hellige tekster i bahá'í. Mange bahá'íer læser også skrifter fra andre religioner.  
@@ -157,6 +173,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_building_house_of_worship.dialog**
 
 > Et bahá'í-tilbedelseshus har ni sider og en kuppel, og det er åbent for mennesker fra enhver religion. Mange bahá'íer mødes også hjemme hos hinanden.  
+
+**step_why_day_of_the_covenant.dialog**
+
+> Pagtens dag hører til bahá'í. Den 26. november husker mange bahá'íer, at Bahá'u'lláh udpegede sin søn 'Abdu'l-Bahá til at lede fællesskabet efter ham, så det kunne holde sammen.  
 
 **step_why_fast_nineteen_day_fast.dialog**
 

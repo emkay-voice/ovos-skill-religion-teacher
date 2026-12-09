@@ -19,7 +19,7 @@ et issue på GitHub, eller send mig en mail – og sig, om dit navn må stå i
 review.json som den, der har læst det.
 
 
-## Teksterne om sikhisme (43)
+## Teksterne om sikhisme (49)
 
 Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fyldes ud, mens den taler.
 
@@ -65,6 +65,16 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 > gurdwaraen  
 > gurdwaraer  
 > sikh tempel  
+
+**name_gurpurab.dialog**
+
+> Guru Nanaks gurpurab  
+
+**name_gurpurab.voc**
+
+> guru nanaks gurpurab  
+> gurpurab  
+> guru nanaks fødselsdag  
 
 **name_guru_granth_sahib.dialog**
 
@@ -153,6 +163,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 
 > Mange traditioner har et sted at mødes – fra synagogen, kirken og moskéen til gurdwaraen og helligdommen. Nogle har ingen hellig bygning, fx humanismen og nordisk religion.  
 
+**step_side_day_of_the_covenant.dialog**
+
+> Andre traditioner husker også, hvordan ledelsen gik videre: I sikhismen sagde den tiende guru, at den hellige skrift, Guru Granth Sahib, skulle være guru efter ham.  
+
 **step_side_diwali.dialog**
 
 > Mange sikher og jainer fejrer også en lysfest på samme tid. Og i jødedommen er der lysfesten hanukkah om vinteren.  
@@ -160,6 +174,14 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_side_fasts.dialog**
 
 > Faste kendes fra mange traditioner, men på forskellige måder – fra et døgn til en måned, og fra ingen mad til at give afkald på noget. Mange sikher og humanister faster ikke som en del af deres tro.  
+
+**step_side_gurpurab.dialog**
+
+> Mange traditioner fejrer en grundlæggers fødsel: Mange kristne fejrer Jesus til jul, og mange buddhister Buddha ved vesak.  
+
+**step_side_raksha_bandhan.dialog**
+
+> Mange sikher og jainer i Indien fejrer også raksha bandhan – og mange traditioner har dage for familien: Mange kinesiske familier samles til nytår.  
 
 **step_side_vaisakhi.dialog**
 
@@ -184,6 +206,10 @@ Hver tekst kan have flere udgaver – læreren vælger én hver gang. `{…}` fy
 **step_why_god_sikhism.dialog**
 
 > Mange sikher tror på én Gud, som er i alt og alle.  
+
+**step_why_gurpurab.dialog**
+
+> Guru Nanaks gurpurab hører til sikhismen. Ved fuldmåne i november fejrer mange sikher, at Guru Nanak, den første guru, blev født. Mange læser hele Guru Granth Sahib højt i gurdwaraen, går i optog og deler mad i langaren.  
 
 **step_why_phen_golden_temple.dialog**
 

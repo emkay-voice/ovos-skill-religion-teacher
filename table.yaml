@@ -63,6 +63,15 @@ festivals:
   norse: [midwinter_blot, midsummer_blot]
   indigenous: []
 
+# one more festival each, in the calendar and in the everyday answers ("what is
+# Pentecost?", "when is Shavuot?") – not in the lessons, where everyone has the
+# same two. Pentecost and Shavuot belong together: seven weeks after Easter and
+# after Pesach. Sources: dates.py
+more_festivals: {judaism: [shavuot], christianity: [pentecost], islam: [islamic_new_year],
+                 hinduism: [raksha_bandhan], buddhism: [bodhi_day], humanism: [world_humanist_day],
+                 sikhism: [gurpurab], bahai: [day_of_the_covenant], chinese: [dongzhi],
+                 shinto: [setsubun], norse: [winter_nights], indigenous: []}
+
 # ---- level 2: what do people believe? ----
 
 # God, gods, or none. Only clear answers are asked about; for Hinduism,
