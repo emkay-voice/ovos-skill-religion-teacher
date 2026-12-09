@@ -13,7 +13,7 @@ with the others – what is in common, and what is different? Made for
 [Emkay](https://github.com/emkay-voice/emkay), works on any
 [OpenVoiceOS](https://openvoiceos.org).
 
-So far, in Danish and English:
+So far, in 14 languages – written in Danish and English, and machine-translated into the other twelve (see [Languages](#languages)):
 
 - the comparison table, with **Judaism, Christianity, Islam, Hinduism,
   Buddhism and humanism**, and since level 2 also **Sikhism, the Bahá'í
@@ -29,6 +29,8 @@ So far, in Danish and English:
 - **level 4, for grown-ups** – myth, ritual and holy places compared, how
   scholars of religion work, and interreligious dialogue – also a draft
 - **the calendar** – "when is Ramadan this year?"
+- **where in the world** – a world map of where each group lives, from the
+  Pew Research Center's figures for 2020 – "where do most Hindus live?"
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
 the shared library behind Emkay's teachers: I show you, we do one together,
@@ -179,21 +181,36 @@ on the internet ([dates.py](dates.py)):
 | Easter | the first Sunday after the first full moon after the spring equinox, and the Orthodox Easter by the Julian rule | exact |
 | Hanukkah, Pesach | the Hebrew calendar, which is fixed arithmetic | exact – beginning the evening before |
 | Ramadan, Eid al-Fitr, Eid al-Adha | the tabular Islamic calendar | approximate: the months begin when the new moon is seen, so a day either way |
-| Diwali, Holi, Vesak, Asalha Puja | the new and full moons (Meeus' algorithm), in South Asian time | approximate: places can celebrate a day apart |
+| Diwali, Holi, Vesak, Asalha Puja, Raksha Bandhan, Guru Nanak Gurpurab | the Hindu lunar month: new moon to new moon, named by the sidereal sign the sun enters in it (Lahiri), so a year with an extra month comes out right; the festival is that month's full moon, or for Diwali the new moon ending it (Meeus' algorithms, South Asian time) | approximate: places can celebrate a day apart |
 | Yom Kippur | the Hebrew calendar | exact – beginning the evening before |
 | Lent | Ash Wednesday, 46 days before Easter | exact |
+| Pentecost, Shavuot | seven weeks after Easter (and the Orthodox Easter); seven weeks after Pesach | exact |
+| The Islamic New Year | 1 Muharram, tabular | approximate |
 | Vaisakhi | 14 April (some keep the 13th) | approximate |
 | Bandi Chhor Divas | with Diwali | approximate |
 | Naw-Rúz, Ridván, the Bahá'í Fast | the spring equinox as in Tehran; Ridván 31 days after, the Fast the 19 days before | approximate |
-| Chinese New Year, Qingming | the new moon from 21 January to 20 February; the sun 15° past the equinox | approximate |
-| Shogatsu, Shichi-go-san | 1 January, 15 November | exact |
-| The Norse blóts | the winter and summer solstice – each group chooses its day | approximate |
+| Chinese New Year, Qingming, Dongzhi | the new moon from 21 January to 20 February; the sun 15° past the equinox; the December solstice in Beijing | approximate |
+| Shogatsu, Shichi-go-san, Setsubun | 1 January, 15 November, usually 3 February | exact |
+| The Norse blóts, the Winter Nights | the winter and summer solstice; the Saturday 21–27 October – each group chooses its day | approximate |
+| Bodhi Day, the Day of the Covenant, World Humanist Day | 8 December, 26 November, 21 June | exact |
 | Humanist naming ceremony and confirmation | – | no fixed date |
 
 Every answer says how sure it is and how it is worked out, and approximate
 dates are always said as approximate. The tests check the dates against the
 published ones for recent years. After "when is …?" the teacher offers the
 other festivals that month, side by side.
+
+## Where in the world
+
+"Where do most Hindus live?", "how many Muslims are there in the world?" or
+"show me the world map of religions": the map shows the share of each group
+in each of the six regions, and a level-3 topic asks the same. The figures are
+the Pew Research Center's for 2020 ([world.yaml](world.yaml)), and the teacher
+says so. The map is drawn from [Natural Earth](https://www.naturalearthdata.com)'s
+countries (public domain), merged into Pew's regions by
+[tools/worldmap.js](tools/worldmap.js). It shades one group at a time, the same
+way for everyone, and in the overview names every group with 20 % or more in a
+region.
 
 ## Questions to the assistant
 
@@ -243,8 +260,15 @@ as in every teacher.
 
 ## Languages
 
-Danish and English first; the rest come once the texts are reviewed, through
-OVOS Localize like every other skill.
+Danish and English are written first. Swedish, Norwegian, German, French,
+Dutch, Spanish, Italian, Portuguese (Portugal and Brazil), Catalan, Galician
+and Basque are **machine-translated and not reviewed** – by a scholar of
+religion nor by a native speaker – and are marked so in
+[review.json](review.json), the control panel and the store. Corrections are
+very welcome, also through OVOS Localize like every other skill. A few known
+rough edges: Catalan doesn't contract "a el"/"de el" before a date; examples
+that are only true in Denmark (the Danish constitution, the 2017 blasphemy law)
+say Denmark in every language.
 
 ## Category
 **Education**

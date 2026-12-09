@@ -1,0 +1,1980 @@
+{
+ "about_freedom_of_religion": [
+  "Religionsfrihet betyr at man selv kan velge religion eller livssyn – eller ingen – og utøve den alene og sammen med andre, innenfor loven. Den står i FNs menneskerettigheter og i Norges grunnlov."
+ ],
+ "about_secular": [
+  "En sekulær stat holder stat og religion atskilt: staten har ingen offisiell religion og behandler religioner og livssyn likt. Frankrike, USA og India er eksempler."
+ ],
+ "answer_god": [
+  "Svaret er altså: {answer}."
+ ],
+ "calendar_ask": [
+  "Spør meg for eksempel når diwali er, eller hvilke høytider det er i desember."
+ ],
+ "calendar_intro": [
+  "Her er høytidene i religionene og livssynene i {year}, side om side, måned for måned."
+ ],
+ "calendar_next": [
+  "De neste er:"
+ ],
+ "calendar_title": [
+  "Høytider i {year}"
+ ],
+ "calendar_undated": [
+  "Ingen fast dato: {items}"
+ ],
+ "cmp_building": [
+  "den hellige bygningen deres"
+ ],
+ "cmp_fasting": [
+  "faste"
+ ],
+ "cmp_festivals": [
+  "å ha høytider"
+ ],
+ "cmp_god": [
+  "hva de tror om Gud"
+ ],
+ "cmp_golden_rule": [
+  "den gylne regel"
+ ],
+ "cmp_scripture": [
+  "å ha hellige skrifter"
+ ],
+ "cmp_story_abraham": [
+  "fortellingen om Abraham"
+ ],
+ "cmp_story_moses": [
+  "fortellingen om Moses"
+ ],
+ "cmp_story_noah": [
+  "fortellingen om Noah"
+ ],
+ "cmp_symbol": [
+  "tegnet deres"
+ ],
+ "date": [
+  "den {day}. {month}"
+ ],
+ "decimal_mark": [
+  ","
+ ],
+ "god_view_dont_know": [
+  "mener at man ikke kan vite om det finnes en gud"
+ ],
+ "god_view_many": [
+  "tror på mange guder"
+ ],
+ "god_view_none": [
+  "tror ikke på noen gud"
+ ],
+ "god_view_one": [
+  "tror på én Gud"
+ ],
+ "hint_compare": [
+  "Tenk på om de to har det samme – eller hver sitt."
+ ],
+ "hint_critique": [
+  "Tenk på forskjellen mellom å kritisere en idé og å angripe et menneske."
+ ],
+ "hint_dialogue": [
+  "Tenk på hva man kan få ut av en god samtale med noen som tenker annerledes."
+ ],
+ "hint_extremism": [
+  "Tenk på at mennesker i samme religion kan ha svært forskjellige meninger."
+ ],
+ "hint_freedom": [
+  "Tenk på at friheten også gjelder dem som tror noe annet enn deg."
+ ],
+ "hint_methods": [
+  "Tenk på forskjellen mellom å beskrive en religion og å dømme den."
+ ],
+ "hint_not_it": [
+  "Et lite hint: det er ikke {not_it}."
+ ],
+ "hint_phenomena": [
+  "En myte blir fortalt, et ritual blir utført, og et hellig sted kan man reise til."
+ ],
+ "hint_timeline": [
+  "Tenk på hvor gamle de er."
+ ],
+ "in_agnosticism": [
+  "for agnostikere"
+ ],
+ "in_atheism": [
+  "for ateister"
+ ],
+ "in_bahai": [
+  "i bahá'í"
+ ],
+ "in_buddhism": [
+  "i buddhismen"
+ ],
+ "in_chinese": [
+  "i de kinesiske tradisjonene"
+ ],
+ "in_christianity": [
+  "i kristendommen"
+ ],
+ "in_hinduism": [
+  "i hinduismen"
+ ],
+ "in_humanism": [
+  "i humanismen"
+ ],
+ "in_indigenous": [
+  "i urfolks religioner"
+ ],
+ "in_islam": [
+  "i islam"
+ ],
+ "in_judaism": [
+  "i jødedommen"
+ ],
+ "in_norse": [
+  "i norrøn religion"
+ ],
+ "in_shinto": [
+  "i shinto"
+ ],
+ "in_sikhism": [
+  "i sikhismen"
+ ],
+ "intro_branches": [
+  "Innenfor hver religion finnes det retninger der mennesker lever troen sin forskjellig. Jeg nevner en retning, og du sier hvilken religion den hører til."
+ ],
+ "intro_buildings": [
+  "Mange religioner har en bygning der man møtes. Jeg sier navnet og viser bygningen."
+ ],
+ "intro_coming_of_age": [
+  "Mange tradisjoner feirer når et barn blir ungdom og voksen. Jeg nevner en feiring, og du sier hvor den hører hjemme."
+ ],
+ "intro_critique": [
+  "Nå om kritikk – av religion, og fra religion. Det er et tema med mange synspunkter, så jeg forklarer begge veier. Si om det er sant eller usant."
+ ],
+ "intro_dialogue": [
+  "Til slutt om dialog mellom religioner og livssyn. Si om det er sant eller usant."
+ ],
+ "intro_extremism": [
+  "Nå om konflikter og ekstremisme. Det er vanskelig, så jeg forklarer det rolig og uten å gi en hel religion skylden. Si om det er sant eller usant."
+ ],
+ "intro_fasting": [
+  "Mange religioner kjenner til faste – men på forskjellige måter. Jeg nevner en faste, og du sier hvor den hører hjemme."
+ ],
+ "intro_festivals": [
+  "Religioner og livssyn har hver sine høytider. Vi ser på hvor høytidene hører hjemme – og hvordan andre gjør det."
+ ],
+ "intro_founders": [
+  "Noen religioner føres tilbake til én person. Jeg nevner en, og du sier hvilken religion han hører til. Det er ingen bilder av dem her – bare navn."
+ ],
+ "intro_freedom": [
+  "Nå om religionsfrihet. Jeg sier noe, og du sier om det er sant eller usant."
+ ],
+ "intro_gods": [
+  "Religioner og livssyn svarer forskjellig på det store spørsmålet om Gud. Jeg spør, og så forteller jeg hva mange tror – aldri hva som er riktig."
+ ],
+ "intro_methods": [
+  "Nå om hvordan religionsforskere arbeider – og om kildekritikk. Si om det er sant eller usant."
+ ],
+ "intro_phenomena": [
+  "Religionsforskere sammenligner på tvers: myter, ritualer og hellige steder. En myte er her en hellig fortelling – ordet sier ikke at den er usann. Jeg nevner noe, og du sier hva det er."
+ ],
+ "intro_same_or_different": [
+  "Nå tar vi to religioner eller livssyn og ett tema. Du sier om det er felles eller forskjellig – og så forteller jeg begge deler."
+ ],
+ "intro_scriptures": [
+  "Mange religioner har hellige skrifter. Jeg nevner én, og du sier hvor den hører hjemme."
+ ],
+ "intro_spread": [
+  "Religioner og livssyn finnes over hele verden. Jeg nevner en gruppe, og du sier hvor i verden de fleste av dem bor. Tallene er fra Pew Research Center og gjelder 2020."
+ ],
+ "intro_states": [
+  "Land har ulike forhold mellom stat og religion. Jeg nevner et land, og du sier hvordan det er der."
+ ],
+ "intro_stories": [
+  "Noen fortellinger finnes i tre religioner: jødedom, kristendom og islam. Vi ser på den samme fortellingen side om side."
+ ],
+ "intro_symbols": [
+  "Mange religioner og livssyn har et tegn som mange kjenner dem på. Jeg viser tegnet på skjermen og sier hva det heter."
+ ],
+ "intro_timeline": [
+  "Religioner og livssyn har oppstått til svært ulike tider. Jeg nevner to hendelser, og du sier hva som kom først."
+ ],
+ "item_approx": [
+  "{festival} rundt {date}"
+ ],
+ "item_exact": [
+  "{festival} {date}"
+ ],
+ "item_hebrew": [
+  "{festival} fra kvelden {eve}"
+ ],
+ "month_list": [
+  "I {month} {year} er det {items}."
+ ],
+ "month_none": [
+  "I {month} {year} er det ingen av høytidene jeg kjenner."
+ ],
+ "month_none_other": [
+  "Det er ingen andre høytider jeg kjenner i {month} {year}."
+ ],
+ "month_other": [
+  "Andre høytider i {month} {year}: {items}."
+ ],
+ "name_abraham": [
+  "Abraham"
+ ],
+ "name_agnosticism": [
+  "agnostisisme"
+ ],
+ "name_alms_round": [
+  "munkenes morgenrunde etter almisser"
+ ],
+ "name_amaterasu": [
+  "fortellingen om solgudinnen Amaterasu"
+ ],
+ "name_amrit_sanchar": [
+  "amrit sanchar"
+ ],
+ "name_asalha_puja": [
+  "asalha puja"
+ ],
+ "name_asatru_iceland": [
+  "grunnleggelsen av det islandske Ásatrú-samfunnet"
+ ],
+ "name_asia_pacific": [
+  "Asia og Stillehavsområdet"
+ ],
+ "name_atheism": [
+  "ateisme"
+ ],
+ "name_bahai": [
+  "bahá'í"
+ ],
+ "name_bahai_writings": [
+  "Bahá'u'lláhs skrifter"
+ ],
+ "name_bahaullah": [
+  "Bahá'u'lláh"
+ ],
+ "name_bahaullah_1863": [
+  "Bahá'u'lláhs kunngjøring i Bagdad"
+ ],
+ "name_bandi_chhor_divas": [
+  "Bandi Chhor Divas"
+ ],
+ "name_baptism": [
+  "dåpen"
+ ],
+ "name_bar_bat_mitzvah": [
+  "bar og bat mitsva"
+ ],
+ "name_bce": [
+  "f.Kr."
+ ],
+ "name_bethlehem": [
+  "Fødselskirken i Betlehem"
+ ],
+ "name_bible": [
+  "Bibelen"
+ ],
+ "name_blot": [
+  "et blot"
+ ],
+ "name_bodh_gaya": [
+  "Bodh Gaya"
+ ],
+ "name_bodhi_day": [
+  "bodhidagen"
+ ],
+ "name_buddha_life": [
+  "Buddhas liv"
+ ],
+ "name_buddhism": [
+  "buddhisme"
+ ],
+ "name_catholic": [
+  "katolisisme"
+ ],
+ "name_chinese": [
+  "de kinesiske tradisjonene"
+ ],
+ "name_chinese_new_year": [
+  "kinesisk nyttår"
+ ],
+ "name_chinese_temple": [
+  "et kinesisk tempel"
+ ],
+ "name_christianity": [
+  "kristendom"
+ ],
+ "name_christmas": [
+  "julen"
+ ],
+ "name_church": [
+  "en kirke"
+ ],
+ "name_common": [
+  "felles"
+ ],
+ "name_confirmation": [
+  "konfirmasjonen i kirken"
+ ],
+ "name_confucius": [
+  "Konfucius"
+ ],
+ "name_confucius_life": [
+  "Konfucius' liv"
+ ],
+ "name_conservative_judaism": [
+  "konservativ jødedom"
+ ],
+ "name_cooperation": [
+  "samarbeid mellom stat og kirker"
+ ],
+ "name_creation_genesis": [
+  "skapelsesfortellingen i Første Mosebok"
+ ],
+ "name_crescent_star": [
+  "halvmånen og stjernen"
+ ],
+ "name_cross": [
+  "korset"
+ ],
+ "name_danish_freedom": [
+  "religionsfriheten i Danmarks grunnlov"
+ ],
+ "name_danish_reformation": [
+  "reformasjonen i Danmark"
+ ],
+ "name_day_of_the_covenant": [
+  "paktens dag"
+ ],
+ "name_de": [
+  "Tyskland"
+ ],
+ "name_dharma_wheel": [
+  "dharmahjulet"
+ ],
+ "name_different": [
+  "forskjellig"
+ ],
+ "name_diwali": [
+  "diwali"
+ ],
+ "name_dk": [
+  "Danmark"
+ ],
+ "name_dongzhi": [
+  "dongzhi"
+ ],
+ "name_dont_know": [
+  "at man ikke kan vite"
+ ],
+ "name_easter": [
+  "påsken"
+ ],
+ "name_eid_al_adha": [
+  "eid al-adha"
+ ],
+ "name_eid_al_fitr": [
+  "eid al-fitr"
+ ],
+ "name_europe": [
+  "Europa"
+ ],
+ "name_false": [
+  "usant"
+ ],
+ "name_fasting_days": [
+  "faste på bestemte dager"
+ ],
+ "name_first_revelation": [
+  "Muhammeds første åpenbaring"
+ ],
+ "name_fr": [
+  "Frankrike"
+ ],
+ "name_freedom_of_religion": [
+  "religionsfrihet"
+ ],
+ "name_gb": [
+  "England"
+ ],
+ "name_golden_temple": [
+  "Det gylne tempel i Amritsar"
+ ],
+ "name_gurdwara": [
+  "en gurdwara"
+ ],
+ "name_gurpurab": [
+  "Guru Nanaks gurpurab"
+ ],
+ "name_guru_granth_sahib": [
+  "Guru Granth Sahib"
+ ],
+ "name_guru_nanak": [
+  "Guru Nanak"
+ ],
+ "name_hanukkah": [
+  "hanukka"
+ ],
+ "name_happy_human": [
+  "det glade mennesket"
+ ],
+ "name_hinduism": [
+  "hinduisme"
+ ],
+ "name_holi": [
+  "holi"
+ ],
+ "name_holy_place": [
+  "et hellig sted"
+ ],
+ "name_house_of_worship": [
+  "et bahá'í-andaktshus"
+ ],
+ "name_humanism": [
+  "humanisme"
+ ],
+ "name_humanist_confirmation": [
+  "humanistisk konfirmasjon"
+ ],
+ "name_humanists_international": [
+  "grunnleggelsen av Humanists International"
+ ],
+ "name_ibrahim": [
+  "Ibrahim"
+ ],
+ "name_iceland_1000": [
+  "at Island ble kristent"
+ ],
+ "name_in": [
+  "India"
+ ],
+ "name_indigenous": [
+  "urfolks religioner"
+ ],
+ "name_ir": [
+  "Iran"
+ ],
+ "name_ise": [
+  "Ise-helligdommen"
+ ],
+ "name_islam": [
+  "islam"
+ ],
+ "name_islamic_new_year": [
+  "det islamske nyttåret"
+ ],
+ "name_jesus": [
+  "Jesus"
+ ],
+ "name_jesus_death": [
+  "Jesu død"
+ ],
+ "name_judaism": [
+  "jødedom"
+ ],
+ "name_khanda": [
+  "khandaen"
+ ],
+ "name_kojiki": [
+  "Kojiki, den gamle japanske krøniken"
+ ],
+ "name_langar": [
+  "langar, det felles måltidet i gurdwaraen"
+ ],
+ "name_laozi": [
+  "Laozi"
+ ],
+ "name_latin_america": [
+  "Latin-Amerika og Karibia"
+ ],
+ "name_lent": [
+  "fasten før påske"
+ ],
+ "name_mahayana": [
+  "mahayana"
+ ],
+ "name_mandir": [
+  "en mandir"
+ ],
+ "name_many": [
+  "mange guder"
+ ],
+ "name_mecca": [
+  "Mekka"
+ ],
+ "name_middle_east": [
+  "Midtøsten og Nord-Afrika"
+ ],
+ "name_midsummer_blot": [
+  "midtsommerblotet"
+ ],
+ "name_midwinter_blot": [
+  "midtvinterblotet"
+ ],
+ "name_mjolnir": [
+  "Tors hammer"
+ ],
+ "name_moses": [
+  "Moses"
+ ],
+ "name_mosque": [
+  "en moské"
+ ],
+ "name_muhammad": [
+  "profeten Muhammed"
+ ],
+ "name_musa": [
+  "Musa"
+ ],
+ "name_myth": [
+  "en myte"
+ ],
+ "name_naming": [
+  "den humanistiske navnefesten"
+ ],
+ "name_naming_ceremony": [
+  "den humanistiske navnefesten"
+ ],
+ "name_nanak_born": [
+  "Guru Nanaks fødsel"
+ ],
+ "name_naw_ruz": [
+  "naw-rúz"
+ ],
+ "name_nine_star": [
+  "den nitakkede stjernen"
+ ],
+ "name_nineteen_day_fast": [
+  "bahá'í-fasten"
+ ],
+ "name_no": [
+  "Norge"
+ ],
+ "name_noah": [
+  "Noah"
+ ],
+ "name_none": [
+  "ingen gud"
+ ],
+ "name_norse": [
+  "norrøn religion"
+ ],
+ "name_north_america": [
+  "Nord-Amerika"
+ ],
+ "name_nuh": [
+  "Nuh"
+ ],
+ "name_om": [
+  "om"
+ ],
+ "name_one": [
+  "én Gud"
+ ],
+ "name_orthodox": [
+  "den ortodokse kirken"
+ ],
+ "name_orthodox_judaism": [
+  "ortodoks jødedom"
+ ],
+ "name_pentecost": [
+  "pinsen"
+ ],
+ "name_pesach": [
+  "pesach"
+ ],
+ "name_protestant": [
+  "protestantisme"
+ ],
+ "name_puja": [
+  "puja"
+ ],
+ "name_qingming": [
+  "qingming"
+ ],
+ "name_quran": [
+  "Koranen"
+ ],
+ "name_ragnarok": [
+  "Ragnarok"
+ ],
+ "name_raksha_bandhan": [
+  "raksha bandhan"
+ ],
+ "name_ramadan": [
+  "ramadan"
+ ],
+ "name_ramayana": [
+  "Ramayana"
+ ],
+ "name_reform_judaism": [
+  "reformjødedom"
+ ],
+ "name_reformation": [
+  "Luthers teser"
+ ],
+ "name_ridvan": [
+  "ridván"
+ ],
+ "name_ritual": [
+  "et ritual"
+ ],
+ "name_sa": [
+  "Saudi-Arabia"
+ ],
+ "name_salat": [
+  "salat, den daglige bønnen"
+ ],
+ "name_schism": [
+  "splittelsen mellom den vestlige og den østlige kirken"
+ ],
+ "name_se": [
+  "Sverige"
+ ],
+ "name_second_temple": [
+  "ødeleggelsen av det andre tempelet i Jerusalem"
+ ],
+ "name_secular": [
+  "en sekulær stat"
+ ],
+ "name_secular_state": [
+  "sekularisme"
+ ],
+ "name_seder": [
+  "sedermåltidet"
+ ],
+ "name_seijin_shiki": [
+  "seijin shiki"
+ ],
+ "name_setsubun": [
+  "setsubun"
+ ],
+ "name_shaivism": [
+  "shivaisme"
+ ],
+ "name_shavuot": [
+  "shavuot"
+ ],
+ "name_shia": [
+  "sjiaislam"
+ ],
+ "name_shichi_go_san": [
+  "shichi-go-san"
+ ],
+ "name_shinbyu": [
+  "shinbyu"
+ ],
+ "name_shinto": [
+  "shinto"
+ ],
+ "name_shogatsu": [
+  "shogatsu"
+ ],
+ "name_shrine": [
+  "en shintohelligdom"
+ ],
+ "name_siddhartha": [
+  "Siddhartha Gautama, Buddha"
+ ],
+ "name_sikhism": [
+  "sikhisme"
+ ],
+ "name_star_of_david": [
+  "Davidsstjernen"
+ ],
+ "name_state_church": [
+  "en kirke som staten støtter"
+ ],
+ "name_state_religion": [
+  "en offisiell statsreligion"
+ ],
+ "name_sub_saharan_africa": [
+  "Afrika sør for Sahara"
+ ],
+ "name_sunni": [
+  "sunniislam"
+ ],
+ "name_synagogue": [
+  "en synagoge"
+ ],
+ "name_tanakh": [
+  "Tanakh"
+ ],
+ "name_tao_te_ching": [
+  "Tao te ching"
+ ],
+ "name_theravada": [
+  "theravada"
+ ],
+ "name_tipitaka": [
+  "Tipitaka"
+ ],
+ "name_torii": [
+  "toriiporten"
+ ],
+ "name_true": [
+  "sant"
+ ],
+ "name_uluru": [
+  "Uluru"
+ ],
+ "name_unaffiliated": [
+  "mennesker uten religion"
+ ],
+ "name_upanayana": [
+  "upanayana"
+ ],
+ "name_uposatha": [
+  "uposatha-dagene"
+ ],
+ "name_us": [
+  "USA"
+ ],
+ "name_vaisakhi": [
+  "vaisakhi"
+ ],
+ "name_vaishnavism": [
+  "vishnuisme"
+ ],
+ "name_vajrayana": [
+  "vajrayana"
+ ],
+ "name_varanasi": [
+  "Varanasi ved Ganges"
+ ],
+ "name_vedas": [
+  "vedaene"
+ ],
+ "name_vedas_oldest": [
+  "de eldste vedaene"
+ ],
+ "name_vesak": [
+  "vesak"
+ ],
+ "name_vihara": [
+  "et buddhistisk tempel"
+ ],
+ "name_western_wall": [
+  "Klagemuren i Jerusalem"
+ ],
+ "name_winter_nights": [
+  "vinternettene"
+ ],
+ "name_world_humanist_day": [
+  "humanismens verdensdag"
+ ],
+ "name_yin_yang": [
+  "yin og yang"
+ ],
+ "name_yom_kippur": [
+  "jom kippur"
+ ],
+ "not_reviewed_mark": [
+  "Utkast – ennå ikke gjennomgått av religionsforskere og representanter"
+ ],
+ "people_agnostics": [
+  "agnostikere"
+ ],
+ "people_atheists": [
+  "ateister"
+ ],
+ "people_bahais": [
+  "bahá'ier"
+ ],
+ "people_buddhists": [
+  "buddhister"
+ ],
+ "people_chinese_people": [
+  "tilhengere av de kinesiske tradisjonene"
+ ],
+ "people_christians": [
+  "kristne"
+ ],
+ "people_hindus": [
+  "hinduer"
+ ],
+ "people_humanists": [
+  "humanister"
+ ],
+ "people_indigenous_people": [
+  "mennesker i urfolks religioner"
+ ],
+ "people_jews": [
+  "jøder"
+ ],
+ "people_muslims": [
+  "muslimer"
+ ],
+ "people_norse_people": [
+  "åsatroende"
+ ],
+ "people_shinto_people": [
+  "tilhengere av shinto"
+ ],
+ "people_sikhs": [
+  "sikher"
+ ],
+ "people_unaffiliated_people": [
+  "mennesker uten religion"
+ ],
+ "percent": [
+  "{n} %"
+ ],
+ "progress_covered": [
+  "{name} og jeg har gått gjennom {topics}."
+ ],
+ "progress_none": [
+  "{name} og jeg har ikke gått gjennom noe om religioner og livssyn ennå."
+ ],
+ "q_book": [
+  "Hvem sin hellige skrift er {book}: {choices}?"
+ ],
+ "q_branch": [
+  "{Branch} – hvilken religion er det en retning i: {choices}?"
+ ],
+ "q_building": [
+  "Denne bygningen kalles {building}. Hvor hører den hjemme: {choices}?"
+ ],
+ "q_fast": [
+  "Hvem holder {fast}: {choices}?"
+ ],
+ "q_festival": [
+  "Hvor hører {festival} hjemme: {choices}?",
+  "{Festival} – hører den til {choices}?"
+ ],
+ "q_founder": [
+  "{Founder} – hvilken religion hører han til: {choices}?"
+ ],
+ "q_god": [
+  "Mange {people} – hva tror de: {choices}?"
+ ],
+ "q_no_building": [
+  "En av dem har ingen hellig bygning. Hvilken: {choices}?"
+ ],
+ "q_phenomenon": [
+  "{Item} – er det en myte, et ritual eller et hellig sted?"
+ ],
+ "q_rite": [
+  "Hvor hører {rite} hjemme: {choices}?"
+ ],
+ "q_same_or_different": [
+  "{A} og {b} – og {theme}. Felles eller forskjellig?"
+ ],
+ "q_spread": [
+  "Hvor i verden bor de fleste {people}: {choices}?"
+ ],
+ "q_state": [
+  "Hvordan er det i {country}: {choices}?"
+ ],
+ "q_statement_anything_goes": [
+  "Religionsfrihet betyr at man kan gjøre hva som helst, bare det er en del av religionen. Sant eller usant?"
+ ],
+ "q_statement_blasphemy_2017": [
+  "Danmark opphevet blasfemiloven sin i 2017. Sant eller usant?"
+ ],
+ "q_statement_both_sides": [
+  "Religioner har både drevet fram endringer i samfunnet og motarbeidet dem. Sant eller usant?"
+ ],
+ "q_statement_critique_is_hate": [
+  "Kritikk av religion er det samme som hat mot religiøse mennesker. Sant eller usant?"
+ ],
+ "q_statement_dk_freedom": [
+  "I Danmark er det religionsfrihet, selv om folkekirken støttes av staten. Sant eller usant?"
+ ],
+ "q_statement_insider_outsider": [
+  "En troende og en utenforstående kan se den samme religionen forskjellig. Sant eller usant?"
+ ],
+ "q_statement_keep_own": [
+  "Man kan lære av hverandre i dialog uten å gi slipp på sin egen tro eller sitt livssyn. Sant eller usant?"
+ ],
+ "q_statement_many_kinds": [
+  "Ekstremisme finnes i mange religioner og ideologier – også i noen uten religion. Sant eller usant?"
+ ],
+ "q_statement_must_agree": [
+  "Interreligiøs dialog betyr at man må være enige om alt. Sant eller usant?"
+ ],
+ "q_statement_northern_ireland": [
+  "Konflikten i Nord-Irland handlet bare om tro. Sant eller usant?"
+ ],
+ "q_statement_not_decide_truth": [
+  "En religionsforsker skal ikke avgjøre om en religion er sann. Sant eller usant?"
+ ],
+ "q_statement_not_only_faith": [
+  "Konflikter som kalles religiøse, handler ofte også om land, makt og historie. Sant eller usant?"
+ ],
+ "q_statement_not_to_believe": [
+  "Religionsfrihet betyr også retten til ikke å ha noen religion. Sant eller usant?"
+ ],
+ "q_statement_oldest_best": [
+  "Den eldste kilden er alltid den mest pålitelige. Sant eller usant?"
+ ],
+ "q_statement_secular_means": [
+  "I et sekulært land holdes stat og religion atskilt. Sant eller usant?"
+ ],
+ "q_statement_self_critique": [
+  "Mange religiøse kritiserer selv deler av sin egen tradisjon. Sant eller usant?"
+ ],
+ "q_statement_speaks_for_all": [
+  "Når en ekstremist sier at han handler i en religions navn, taler han for alle i den religionen. Sant eller usant?"
+ ],
+ "q_statement_talk_and_listen": [
+  "Dialog handler både om å snakke og å lytte. Sant eller usant?"
+ ],
+ "q_statement_text_and_practice": [
+  "Det som står i de hellige skriftene, og det mennesker gjør i praksis, kan være forskjellig – og begge deler studeres. Sant eller usant?"
+ ],
+ "q_story_name": [
+  "{Story} har et annet navn i islam. Hva heter han der: {choices}?"
+ ],
+ "q_story_third": [
+  "Fortellingen om {story} fortelles {in_a} og {in_b}. Hvor fortelles den ellers: {choices}?"
+ ],
+ "q_symbol": [
+  "Se på tegnet: {symbol}. Hvor hører det hjemme: {choices}?"
+ ],
+ "q_timeline": [
+  "Hva kom først: {a} eller {b}?"
+ ],
+ "qa_diff_catholic_protestant": [
+  "Katolikker og protestanter er begge kristne. Protestantismen oppsto ved reformasjonen på 1500-tallet, da blant andre Martin Luther kritiserte kirken. Den katolske kirken har paven som overhode; de protestantiske kirkene har ingen felles leder. Den norske kirke er protestantisk."
+ ],
+ "qa_diff_sunni_shia": [
+  "Sunni og sjia er de to største retningene i islam. Splittelsen begynte etter profeten Muhammeds død, i spørsmålet om hvem som skulle lede de troende: mange sjiamuslimer mener at det burde ha vært Ali, profetens svigersønn. De fleste muslimer er sunnimuslimer, og mange sjiamuslimer bor i Iran og Irak. Begge leser Koranen og ber til Gud."
+ ],
+ "qa_offer_compare": [
+  "Vil du høre hva religioner og livssyn har felles, og hva som er forskjellig?"
+ ],
+ "qa_offer_learn": [
+  "Skal vi lære mer om {topic}?"
+ ],
+ "qa_offer_month": [
+  "Vil du høre hvilke andre høytider det er i {month}?"
+ ],
+ "qa_which_right": [
+  "Mennesker tror forskjellig, og jeg velger ikke én religion eller ett livssyn som det riktige. Det er et veldig godt spørsmål å snakke om med familien din og andre du stoler på."
+ ],
+ "qa_you_believe": [
+  "Jeg er en liten datamaskin, så jeg tror ikke selv på noe. Men jeg kan fortelle hva mange mennesker i ulike religioner og livssyn tror."
+ ],
+ "rule_bahai": [
+  "i bahá'í i Bahá'u'lláhs skrifter"
+ ],
+ "rule_buddhism": [
+  "i buddhismen i Buddhas lære"
+ ],
+ "rule_chinese": [
+  "i de kinesiske tradisjonene av Konfucius"
+ ],
+ "rule_christianity": [
+  "i kristendommen av Jesus i Bibelen"
+ ],
+ "rule_hinduism": [
+  "i hinduismen i Mahabharata"
+ ],
+ "rule_humanism": [
+  "i humanismen som en regel man kan komme fram til ved å tenke selv"
+ ],
+ "rule_islam": [
+  "i islam i en av profetens hadither"
+ ],
+ "rule_judaism": [
+  "i jødedommen, for eksempel av rabbi Hillel i Talmud"
+ ],
+ "rule_sikhism": [
+  "i sikhismen i Guru Granth Sahib"
+ ],
+ "spread_how_many": [
+  "Omkring {pct_world} av alle mennesker i verden er {people}, ifølge Pew Research Centers tall for 2020."
+ ],
+ "spread_source": [
+  "Tall for 2020: Pew Research Center, 2025. Kart: Natural Earth."
+ ],
+ "step_both_ask": [
+  "Felles: begge gir et svar på det store spørsmålet om Gud."
+ ],
+ "step_both_fasting": [
+  "Felles: begge kjenner til faste."
+ ],
+ "step_both_festivals": [
+  "Felles: begge har høytider der familie og venner samles."
+ ],
+ "step_both_god": [
+  "Felles: mange {people_a} og mange {people_b} {view_a}."
+ ],
+ "step_both_golden_rule": [
+  "Felles: begge kjenner den gylne regel – behandle andre slik du selv vil bli behandlet."
+ ],
+ "step_both_meet": [
+  "Felles: mange {people_a} og mange {people_b} møter andre for å feire og snakke sammen."
+ ],
+ "step_both_scripture": [
+  "Felles: begge har hellige skrifter."
+ ],
+ "step_both_story": [
+  "Felles: fortellingen om {story} fortelles både {in_a} og {in_b}."
+ ],
+ "step_both_symbol": [
+  "Felles: begge har et tegn som mange kjenner dem på."
+ ],
+ "step_diff_abraham": [
+  "Mange jøder, kristne og muslimer kaller ham en stamfar i troen. Islam forteller også at Ibrahim og sønnen Ismail bygde Kabaen i Mekka."
+ ],
+ "step_diff_moses": [
+  "Mange jøder minnes fortellingen hvert år ved pesach. Kristne leser den i Det gamle testamente, og mange muslimer kaller Musa en av de store profetene."
+ ],
+ "step_diff_noah": [
+  "Det finnes også forskjeller: i Første Mosebok slutter fortellingen med en regnbue. Koranen forteller også hvordan Nuh lenge advarte folket sitt."
+ ],
+ "step_each_building": [
+  "Forskjellig: mange {people_a} samles i {building_a}, og mange {people_b} i {building_b}."
+ ],
+ "step_each_building_none_humanism": [
+  "Forskjellig: mange {people_other} samles i {building_other}. {People_none} har ingen hellig bygning."
+ ],
+ "step_each_building_none_norse": [
+  "Forskjellig: mange {people_other} samles i {building_other}. Mange åsatroende møtes ute i naturen."
+ ],
+ "step_each_fasting": [
+  "Forskjellig: {In_a} er det {fast_a}, og {in_b} {fast_b}."
+ ],
+ "step_each_fasting_none": [
+  "Forskjellig: {In_other} er det {fast_other}. Mange {people_none} faster ikke som en del av sin tro eller sitt livssyn."
+ ],
+ "step_each_festivals": [
+  "Forskjellig: {In_a} feirer man {festivals_a}; {in_b} {festivals_b}."
+ ],
+ "step_each_god": [
+  "Forskjellig: mange {people_a} {view_a}, mens mange {people_b} {view_b}."
+ ],
+ "step_each_golden_rule": [
+  "Forskjellig: den sies med egne ord – {rule_a} og {rule_b}."
+ ],
+ "step_each_same_view": [
+  "Forskjellig: de er hver sin tradisjon, med egen historie, egne høytider og egne måter å tro på."
+ ],
+ "step_each_same_view_none": [
+  "Forskjellig: humanismen er et helt livssyn om å leve godt sammen med andre. Ateisme sier bare at man ikke tror på noen gud."
+ ],
+ "step_each_scripture": [
+  "Forskjellig: {In_a} leser man {book_a}; {in_b} {book_b}."
+ ],
+ "step_each_scripture_judaism_christianity": [
+  "Forskjellig – og likevel nær: jødedommens Tanakh er også en del av den kristne Bibelen, der den kalles Det gamle testamente. Bibelen har også Det nye testamente."
+ ],
+ "step_each_scripture_none_humanism": [
+  "Forskjellig: {In_other} leser man {book_other}. {People_none} har ingen hellig bok – mange bygger på erfaring, fornuft og samtale."
+ ],
+ "step_each_scripture_none_norse": [
+  "Forskjellig: {In_other} leser man {book_other}. Norrøn religion har ingen hellig bok – mye av det vi vet, står i Eddaen, som ble skrevet ned i middelalderen."
+ ],
+ "step_each_scripture_none_shinto": [
+  "Forskjellig: {In_other} leser man {book_other}. Shinto har ingen hellig bok – de gamle fortellingene om kami står i Kojiki."
+ ],
+ "step_each_story": [
+  "Forskjellig: fortellingen om {story} fortelles {in_teller}, men ikke {in_other}."
+ ],
+ "step_each_story_islam_abraham": [
+  "Forskjellig: i islam heter han Ibrahim, og det fortelles at han og sønnen Ismail bygde Kabaen i Mekka."
+ ],
+ "step_each_story_islam_moses": [
+  "Forskjellig: i islam heter han Musa, og fortellingen står i Koranen."
+ ],
+ "step_each_story_islam_noah": [
+  "Forskjellig: i islam heter han Nuh, og fortellingen står i Koranen. I Første Mosebok slutter den med en regnbue."
+ ],
+ "step_each_story_jc": [
+  "Forskjellig: i jødedommen heter boken Tanakh. I kristendommen står den samme fortellingen i Bibelens Gamle testamente."
+ ],
+ "step_each_symbol": [
+  "Forskjellig: {In_a} er tegnet {symbol_a}; {in_b} er det {symbol_b}."
+ ],
+ "step_own_stories_buddhism": [
+  "Buddhismen har sine egne fortellinger – for eksempel om prins Siddhartha, som ble Buddha."
+ ],
+ "step_own_stories_hinduism": [
+  "Hinduismen har sine egne fortellinger – for eksempel om Rama og Sita og om Krishna."
+ ],
+ "step_own_stories_humanism": [
+  "Humanismen har ingen hellige fortellinger. Mange humanister lærer av erfaring, vitenskap og av hverandre."
+ ],
+ "step_side_asalha_puja": [
+  "Flere tradisjoner minnes en viktig undervisning: ved høytiden shavuot minnes mange jøder at Moses mottok loven på Sinaifjellet."
+ ],
+ "step_side_bandi_chhor_divas": [
+  "Samme kveld feirer mange hinduer og jainer diwali – også med lys."
+ ],
+ "step_side_bodhi_day": [
+  "Mange buddhister i andre land feirer i stedet opplysningen ved vesak, sammen med Buddhas fødsel – og flere religioner minnes et viktig øyeblikk i grunnleggerens liv."
+ ],
+ "step_side_books": [
+  "Mange religioner har hellige skrifter – men ikke alle: shinto, norrøn religion og mange urfolk fører fortellingene sine videre på andre måter, og humanister har ingen hellig bok."
+ ],
+ "step_side_branches": [
+  "Nesten alle religioner har retninger – og innenfor hver retning lever mennesker også troen sin forskjellig."
+ ],
+ "step_side_buildings": [
+  "Mange tradisjoner har et sted å møtes – fra synagogen, kirken og moskeen til gurdwaraen og helligdommen. Noen har ingen hellig bygning, som humanismen og norrøn religion."
+ ],
+ "step_side_chinese_new_year": [
+  "Nyttår feires på mange måter: mange bahá'ier har naw-rúz, og i shinto besøker mange en helligdom ved nyttår."
+ ],
+ "step_side_christmas": [
+  "Andre feirer også en fødsel: ved vesak minnes mange buddhister at Buddha ble født."
+ ],
+ "step_side_critique": [
+  "I et fritt samfunn kan man kritisere religioner – og religiøse kan kritisere samfunnet. Det viktige er å kritisere ideer, ikke å angripe mennesker."
+ ],
+ "step_side_day_of_the_covenant": [
+  "Andre tradisjoner minnes også hvordan lederskapet ble ført videre: i sikhismen sa den tiende guruen at den hellige skriften, Guru Granth Sahib, skulle være guru etter ham."
+ ],
+ "step_side_dialogue": [
+  "Dialog handler om å forstå hverandre bedre – ikke om å vinne eller bli like."
+ ],
+ "step_side_diwali": [
+  "Mange sikher og jainer feirer en lysfest på samme tid. Og jødedommen har sin lysfest, hanukka, om vinteren."
+ ],
+ "step_side_dongzhi": [
+  "Mange feirer årets mørkeste tid: i norrøn religion med midtvinterblotet, og mange kristne med julen noen dager senere."
+ ],
+ "step_side_easter": [
+  "Påsken ligger nær den jødiske pesach, og de henger sammen. Mange hinduer feirer også våren – med holi, fargenes fest."
+ ],
+ "step_side_eid_al_adha": [
+  "Ibrahim kalles Abraham i jødedommen og kristendommen – fortellingen om ham finnes i alle tre. Islamske høytider følger månen og kommer omtrent elleve dager tidligere hvert år."
+ ],
+ "step_side_eid_al_fitr": [
+  "Faste finnes i flere religioner: mange kristne faster før påske, og mange jøder faster på den hellige dagen jom kippur."
+ ],
+ "step_side_extremism": [
+  "Ekstremisme handler om å ville tvinge andre med vold eller trusler. Det store flertallet i alle religioner og livssyn tar avstand fra det."
+ ],
+ "step_side_fasts": [
+  "Faste finnes i mange tradisjoner, men på ulike måter – fra en dag til en måned, og fra ingen mat i det hele tatt til å avstå fra noe. Mange sikher og humanister faster ikke som en del av sin tro eller sitt livssyn."
+ ],
+ "step_side_founders": [
+  "Noen tradisjoner føres tilbake til én person. Andre, som jødedom, hinduisme, shinto og norrøn religion, vokste fram over svært lang tid."
+ ],
+ "step_side_freedom": [
+  "Religionsfrihet står i FNs menneskerettigheter: man kan tro, skifte tro eller ikke tro – og andres frihet setter grensen for ens egen."
+ ],
+ "step_side_gods": [
+  "Religioner og livssyn svarer forskjellig: én Gud, mange guder, ingen gud – eller at man ikke kan vite."
+ ],
+ "step_side_gurpurab": [
+  "Mange tradisjoner feirer en grunnleggers fødsel: mange kristne feirer Jesus til jul, og mange buddhister Buddha ved vesak."
+ ],
+ "step_side_hanukkah": [
+  "Lys i den mørke tiden kjennes også andre steder: hinduismen har lysfesten diwali, og mange kristne tenner lys til jul."
+ ],
+ "step_side_holi": [
+  "Våren feires i mange tradisjoner: mange jøder feirer pesach og mange kristne påske om våren."
+ ],
+ "step_side_humanist_confirmation": [
+  "Mange unge kristne konfirmeres i kirken, og mange unge jøder har bar eller bat mitsva."
+ ],
+ "step_side_islamic_new_year": [
+  "Mange tradisjoner har sitt eget nyttår: det jødiske nyttåret, rosh hashana, kommer om høsten, og det kinesiske nyttåret om vinteren."
+ ],
+ "step_side_methods": [
+  "Religionsvitenskapen beskriver og sammenligner religioner – den avgjør ikke hvem som har rett. Det er det denne læreren også prøver å gjøre."
+ ],
+ "step_side_midsummer_blot": [
+  "I Norge og de andre nordiske landene feirer mange sankthans rundt samme tid – en gammel midtsommerfest som kirken senere knyttet til døperen Johannes."
+ ],
+ "step_side_midwinter_blot": [
+  "Lys i den mørke tiden kjennes også fra julen, hanukka og diwali."
+ ],
+ "step_side_naming_ceremony": [
+  "Mange tradisjoner ønsker et nytt barn velkommen: mange kristne har dåp, og i jødedommen, islam og hinduismen er det også skikker når et barn får navnet sitt."
+ ],
+ "step_side_naw_ruz": [
+  "Mange iranere og andre feirer også nyttår, nowruz, ved vårjevndøgn, uansett religion."
+ ],
+ "step_side_pentecost": [
+  "Pinsen og den jødiske shavuot henger sammen: begge kommer sju uker etter en vårfest, og Det nye testamente forteller at disiplene var i Jerusalem til shavuot."
+ ],
+ "step_side_pesach": [
+  "Pesach og den kristne påsken ligger nær hverandre om våren og henger sammen: Det nye testamente forteller at Jesus feiret pesach i Jerusalem."
+ ],
+ "step_side_phenomena": [
+  "Myter, ritualer og hellige steder finnes i nesten alle religioner – derfor kan de sammenlignes uten at man sier hvem som har rett."
+ ],
+ "step_side_qingming": [
+  "Mange tradisjoner minnes de døde: mange kristne tenner lys på graver ved allehelgen."
+ ],
+ "step_side_raksha_bandhan": [
+  "Mange sikher og jainer i India feirer også raksha bandhan – og mange tradisjoner har dager for familien: mange kinesiske familier samles ved nyttår."
+ ],
+ "step_side_ridvan": [
+  "Akkurat som mange kristne minnes Jesus og mange muslimer profeten Muhammed, minnes mange bahá'ier grunnleggeren sin ved ridván."
+ ],
+ "step_side_rites": [
+  "Ikke alle tradisjoner har én seremoni: i islam og bahá'í er det ingen fast feiring – mange unge begynner rett og slett å be og faste når de blir eldre."
+ ],
+ "step_side_setsubun": [
+  "Mange tradisjoner feirer en ny begynnelse: mange kinesiske familier feirer nyttår rundt samme tid, og mange bahá'ier feirer naw-rúz ved vårjevndøgn."
+ ],
+ "step_side_shavuot": [
+  "Den kristne pinsen kommer også sju uker etter en vårfest, påsken – og Det nye testamente forteller at disiplene var samlet i Jerusalem til shavuot da pinsen skjedde."
+ ],
+ "step_side_shichi_go_san": [
+  "Mange tradisjoner feirer barn: mange kristne har dåp, og humanister har navnefesten."
+ ],
+ "step_side_shogatsu": [
+  "Mange i Japan besøker også et buddhistisk tempel ved nyttår – shinto og buddhisme lever side om side der."
+ ],
+ "step_side_spread": [
+  "Av alle mennesker i verden er omkring {pct_christianity} kristne, {pct_islam} muslimer, {pct_unaffiliated} uten religion, {pct_hinduism} hinduer, {pct_buddhism} buddhister og {pct_judaism} jøder. Resten hører til mange andre religioner."
+ ],
+ "step_side_states": [
+  "Forholdet mellom stat og religion er forskjellig fra land til land – og religionsfrihet finnes både med og uten statskirke."
+ ],
+ "step_side_symbols": [
+  "Hver tradisjon har sine tegn, og her vises de alle like store – ingen betyr mer enn de andre."
+ ],
+ "step_side_timeline": [
+  "Mange religioner har utviklet seg over tusenvis av år, og nye retninger og livssyn oppstår fortsatt."
+ ],
+ "step_side_vaisakhi": [
+  "Vaisakhi er også en høstfest i Punjab som mange hinduer feirer. Og våren feires i mange tradisjoner: mange jøder feirer pesach og mange kristne påske."
+ ],
+ "step_side_vesak": [
+  "Akkurat som mange kristne feirer Jesu fødsel til jul, feirer mange buddhister Buddhas fødsel."
+ ],
+ "step_side_winter_nights": [
+  "Mange tradisjoner minnes de døde om høsten: mange kristne har allehelgensdag i begynnelsen av november – og i Kina steller mange familier gravene ved qingming om våren."
+ ],
+ "step_side_world_humanist_day": [
+  "Den ligger rundt sommersolverv, som mange andre også feirer: i norrøn religion med midtsommerblotet, og i Norge med sankthans."
+ ],
+ "step_spread_where": [
+  "{People} bor over hele verden, men de fleste – omkring {pct} av dem – bor i {answer}."
+ ],
+ "step_spread_where_two": [
+  "{People} bor over hele verden. Flest – omkring {pct} av dem – bor i {answer}, og nesten like mange – omkring {pct_second} – i {second}."
+ ],
+ "step_story_abraham": [
+  "Abraham levde for svært lenge siden. Fortellingene sier at han trodde på én Gud og forlot hjemmet sitt for et nytt land."
+ ],
+ "step_story_moses": [
+  "Fortellingen om Moses forteller hvordan han ledet israelittene ut av slaveriet i Egypt og mottok Guds bud på et fjell."
+ ],
+ "step_story_noah": [
+  "I fortellingen om Noah ber Gud Noah om å bygge en stor båt, en ark. Noah tar med seg familien og dyrene, og de kommer gjennom en stor flom."
+ ],
+ "step_when_both": [
+  "{A}: {when_a}. {B}: {when_b}."
+ ],
+ "step_where_abraham": [
+  "Han står i Første Mosebok, i jødedommens Tanakh og i den kristne Bibelen. I Koranen heter han Ibrahim, og en sure bærer navnet hans."
+ ],
+ "step_where_moses": [
+  "Den står i Andre Mosebok, i jødedommens Tanakh og i den kristne Bibelen. I Koranen heter han Musa, og han er den profeten som nevnes oftest."
+ ],
+ "step_where_noah": [
+  "Fortellingen står i Første Mosebok, som er en del av både jødedommens Tanakh og den kristne Bibelen. Koranen forteller om Nuh – blant annet i suren som heter Nuh."
+ ],
+ "step_why_asalha_puja": [
+  "Asalha puja hører til buddhismen. Ved fullmånen om sommeren minnes mange buddhister – særlig i land som Thailand og Sri Lanka – den første gangen Buddha underviste."
+ ],
+ "step_why_bandi_chhor_divas": [
+  "Bandi Chhor Divas hører til sikhismen. Den faller på samme dag som diwali og minnes hvordan Guru Hargobind ble satt fri fra fengselet. Mange tenner lamper ved gurdwaraen."
+ ],
+ "step_why_bodhi_day": [
+  "Bodhidagen hører til buddhismen. Den 8. desember minnes mange buddhister, særlig i Japan, at Buddha ble opplyst mens han satt under et bodhitre. Mange mediterer, og noen pynter et lite tre."
+ ],
+ "step_why_book_bahai_writings": [
+  "Bahá'u'lláhs skrifter, som Kitáb-i-Aqdas, er bahá'í-troens hellige tekster. Mange bahá'ier leser også andre religioners skrifter."
+ ],
+ "step_why_book_bible": [
+  "Bibelen er kristendommens hellige bok. Den har Det gamle testamente, som nesten er det samme som jødedommens Tanakh, og Det nye testamente om Jesus."
+ ],
+ "step_why_book_guru_granth_sahib": [
+  "Guru Granth Sahib er sikhismens hellige bok. Mange sikher ser den som sin evige guru, og den har sin egen plass i gurdwaraen."
+ ],
+ "step_why_book_quran": [
+  "Koranen er islams hellige bok. Muslimer tror at den ble åpenbart for profeten Muhammed, og mange lærer deler av den utenat på arabisk."
+ ],
+ "step_why_book_tanakh": [
+  "Tanakh er jødedommens hellige skrift: Toraen, Profetene og Skriftene. Toraen leses høyt i synagogen."
+ ],
+ "step_why_book_tao_te_ching": [
+  "Tao te ching er en gammel kinesisk bok om tao, veien, som Laozi ifølge fortellingen skrev. Konfucius' ord kommer også fra de kinesiske tradisjonene."
+ ],
+ "step_why_book_tipitaka": [
+  "Tipitaka, de tre kurvene, er buddhismens eldste samling av Buddhas lære. Mange mahayanabuddhister har også andre skrifter, sutraene."
+ ],
+ "step_why_book_vedas": [
+  "Vedaene er hinduismens eldste hellige tekster, flere tusen år gamle. Mange hinduer leser også Bhagavad Gita og fortellingene i Ramayana og Mahabharata."
+ ],
+ "step_why_branch_catholic": [
+  "Katolisismen er den største retningen i kristendommen, med paven i Roma som overhode."
+ ],
+ "step_why_branch_conservative_judaism": [
+  "Konservativ jødedom ligger mellom ortodoks jødedom og reformjødedom: den holder fast ved loven, men mener at den kan utvikle seg."
+ ],
+ "step_why_branch_mahayana": [
+  "Mahayana er den største retningen i buddhismen, særlig i Kina, Korea, Japan og Vietnam."
+ ],
+ "step_why_branch_orthodox": [
+  "Den ortodokse kirken finnes særlig i Øst-Europa, Hellas og Russland. Den og den katolske kirken gikk hver sin vei i 1054."
+ ],
+ "step_why_branch_orthodox_judaism": [
+  "I ortodoks jødedom følger mange de jødiske lovene nøye, slik de er blitt tolket gjennom tidene."
+ ],
+ "step_why_branch_protestant": [
+  "Protestantismen oppsto ved reformasjonen på 1500-tallet. Den norske kirke er luthersk, altså protestantisk."
+ ],
+ "step_why_branch_reform_judaism": [
+  "Reformjødedommen oppsto på 1800-tallet i Tyskland. Mange tilpasser tradisjonen til nåtiden, og kvinner kan være rabbinere."
+ ],
+ "step_why_branch_shaivism": [
+  "I shivaismen tilber mange særlig guden Shiva."
+ ],
+ "step_why_branch_shia": [
+  "Sjiaislam er den nest største retningen i islam, særlig i Iran og Irak. Mange sjiamuslimer mener at Ali, profetens svigersønn, burde ha ledet de troende etter ham."
+ ],
+ "step_why_branch_sunni": [
+  "Sunniislam er den største retningen i islam. Splittelsen med sjia begynte etter profeten Muhammeds død, i spørsmålet om hvem som skulle lede de troende."
+ ],
+ "step_why_branch_theravada": [
+  "Theravada er den eldste retningen i buddhismen, særlig i Sri Lanka, Thailand og Myanmar."
+ ],
+ "step_why_branch_vaishnavism": [
+  "I vishnuismen tilber mange særlig guden Vishnu – og Rama og Krishna, som mange ser som former av Vishnu."
+ ],
+ "step_why_branch_vajrayana": [
+  "Vajrayana er den buddhistiske retningen som finnes særlig i Tibet, Bhutan og Mongolia."
+ ],
+ "step_why_building_chinese_temple": [
+  "Et kinesisk tempel kan være taoistisk, buddhistisk eller for folkereligionen. Mange brenner røkelse og ber om lykke og hjelp for familien."
+ ],
+ "step_why_building_church": [
+  "En kirke er stedet der mange kristne samles til gudstjeneste, dåp, bryllup og jul."
+ ],
+ "step_why_building_gurdwara": [
+  "En gurdwara er stedet der mange sikher samles for å be og synge. I langar, kjøkkenet, serveres gratis mat til alle som kommer."
+ ],
+ "step_why_building_house_of_worship": [
+  "Et bahá'í-andaktshus har ni sider og en kuppel, og det er åpent for mennesker av alle religioner. Mange bahá'ier møtes også hjemme hos hverandre."
+ ],
+ "step_why_building_mandir": [
+  "En mandir er et hinduistisk tempel. Mange hinduer kommer dit for å be, gi blomster og mat og feire høytider."
+ ],
+ "step_why_building_mosque": [
+  "En moské er stedet der mange muslimer samles for å be – særlig midt på dagen på fredager. Man tar av seg skoene før man går inn i bønnesalen."
+ ],
+ "step_why_building_none_humanism": [
+  "Humanismen har ingen hellig bygning. Mange humanister møtes der det er plass – i et forsamlingslokale eller en park, for eksempel – til fester og samtaler."
+ ],
+ "step_why_building_none_indigenous": [
+  "Urfolks religioner har ofte ingen bygning. For mange er fjell, innsjøer, skoger og andre steder i naturen hellige."
+ ],
+ "step_why_building_none_norse": [
+  "Norrøn religion har sjelden en fast bygning. Mange åsatroende møtes ute i naturen – ved et vann, i en skog eller på en haug."
+ ],
+ "step_why_building_shrine": [
+  "En shintohelligdom har en port, en torii, ved inngangen. Mange vasker hender og munn før de ber, og i shinto tror mange at kami – guddommelige krefter – bor der."
+ ],
+ "step_why_building_synagogue": [
+  "En synagoge er stedet der mange jøder samles for å be, lese de hellige skriftene og møtes."
+ ],
+ "step_why_building_vihara": [
+  "Et buddhistisk tempel er et sted der mange buddhister mediterer, lytter til Buddhas lære og møter munker og nonner."
+ ],
+ "step_why_chinese_new_year": [
+  "Kinesisk nyttår, vårfesten, hører til de kinesiske tradisjonene. Det følger månen og faller mellom slutten av januar og midten av februar. Mange familier samles, gir røde konvolutter med penger og hedrer forfedrene sine."
+ ],
+ "step_why_christmas": [
+  "Julen hører til kristendommen. Kristne feirer at Jesus ble født. Mange går i kirken, og mange familier feirer med lys, mat og gaver – også mange som ikke er kristne."
+ ],
+ "step_why_day_of_the_covenant": [
+  "Paktens dag hører til bahá'í. Den 26. november minnes mange bahá'ier at Bahá'u'lláh utpekte sønnen 'Abdu'l-Bahá til å lede fellesskapet etter ham, så det kunne holde sammen."
+ ],
+ "step_why_diwali": [
+  "Diwali hører til hinduismen. Det er lysfesten om høsten, da mange tenner små oljelamper, lager fargerike mønstre og spiser søtsaker. Mange forteller om Rama og Sita, som kom hjem igjen."
+ ],
+ "step_why_dongzhi": [
+  "Dongzhi er vintersolvervsfesten og hører til de kinesiske tradisjonene. På årets korteste dag samles mange familier og spiser sammen – i sør ofte søte risboller, tangyuan, og i nord dumplings."
+ ],
+ "step_why_easter": [
+  "Påsken hører til kristendommen. Den feires om våren, og kristne tror at Jesus døde og sto opp fra de døde påskemorgen."
+ ],
+ "step_why_eid_al_adha": [
+  "Eid al-adha hører til islam. Den minnes Ibrahim, som var villig til å gjøre det Gud ba ham om. Mange muslimer deler mat med familie, venner og dem som har mindre."
+ ],
+ "step_why_eid_al_fitr": [
+  "Eid al-fitr hører til islam. Det er festen når fastemåneden ramadan er slutt. Mange muslimer har fastet fra soloppgang til solnedgang, og ved eid får mange nye klær, besøker familien og gir til dem som har mindre."
+ ],
+ "step_why_fast_lent": [
+  "Fasten er de 40 dagene før påske. Mange kristne avstår fra noe, som kjøtt eller godteri, og noen faster på bestemte dager."
+ ],
+ "step_why_fast_nineteen_day_fast": [
+  "Bahá'í-fasten varer i 19 dager i mars, før nyttåret naw-rúz. Mange voksne bahá'ier spiser og drikker ikke fra soloppgang til solnedgang."
+ ],
+ "step_why_fast_ramadan": [
+  "Ramadan er fastemåneden i islam. Mange voksne muslimer spiser og drikker ikke fra soloppgang til solnedgang, og om kvelden spiser familien sammen."
+ ],
+ "step_why_fast_uposatha": [
+  "Uposatha-dagene er buddhistiske helligdager ved nymåne og fullmåne. Mange buddhister spiser ikke etter midt på dagen de dagene og besøker tempelet."
+ ],
+ "step_why_fast_yom_kippur": [
+  "Jom kippur er forsoningsdagen, den helligste dagen i jødedommen. Mange voksne jøder faster i omtrent 25 timer og ber om tilgivelse."
+ ],
+ "step_why_founder_bahaullah": [
+  "Bahá'u'lláh levde på 1800-tallet i Persia, dagens Iran. Bahá'ier ser ham som Guds sendebud for vår tid, og før ham kom Báb, som de også hedrer."
+ ],
+ "step_why_founder_confucius": [
+  "Konfucius var en lærer i Kina for omtrent 2500 år siden. Han lærte om respekt i familien, god oppførsel og hvordan man er et godt menneske."
+ ],
+ "step_why_founder_guru_nanak": [
+  "Guru Nanak levde for omtrent 500 år siden i Punjab. Han lærte at det finnes én Gud, og at mennesker er like mye verdt. Han var den første av sikhenes ti guruer."
+ ],
+ "step_why_founder_jesus": [
+  "Jesus levde for omtrent 2000 år siden i det landet som i dag er Israel og Palestina. Kristne tror at han er Guds sønn. I islam heter han Isa og regnes som en profet."
+ ],
+ "step_why_founder_laozi": [
+  "Laozi var en vis mann i Kina for omtrent 2500 år siden. Fortellingen sier at han skrev Tao te ching, og han regnes som taoismens grunnlegger."
+ ],
+ "step_why_founder_muhammad": [
+  "Profeten Muhammed levde for omtrent 1400 år siden i Mekka og Medina. Muslimer ser ham som den siste profeten, og mange sier at han kom med det samme budskapet som profetene før ham. Mange muslimer viser ham ikke på bilder, og det gjør heller ikke vi her."
+ ],
+ "step_why_founder_siddhartha": [
+  "Siddhartha Gautama var en prins i India for omtrent 2500 år siden. Han lette etter svar på hvorfor mennesker lider, og han ble kalt Buddha, den oppvåknede."
+ ],
+ "step_why_god_agnosticism": [
+  "Mange agnostikere mener at man ikke kan vite om det finnes en gud."
+ ],
+ "step_why_god_atheism": [
+  "Ateister tror ikke på noen gud – det er det ordet betyr."
+ ],
+ "step_why_god_bahai": [
+  "Mange bahá'ier tror på én Gud, som har sendt sendebud i mange religioner."
+ ],
+ "step_why_god_buddhism": [
+  "Det varierer: buddhismen handler ikke om en skapergud. Mange buddhister følger Buddhas lære, og i noen skoler hedres også guddommelige vesener."
+ ],
+ "step_why_god_chinese": [
+  "Det varierer: taoismen snakker om tao, veien, og mange hedrer guder og forfedre. Konfucianismen handler mest om hvordan man lever godt sammen."
+ ],
+ "step_why_god_christianity": [
+  "Mange kristne tror på én Gud – og på at Gud er Faderen, Sønnen og Den hellige ånd, og likevel én."
+ ],
+ "step_why_god_hinduism": [
+  "Det varierer: mange hinduer tilber mange guder, som Vishnu, Shiva og Lakshmi, og mange ser dem som former av én guddommelig virkelighet."
+ ],
+ "step_why_god_humanism": [
+  "Mange humanister tror ikke på noen gud. De mener at mennesker selv må finne mening og være gode mot hverandre."
+ ],
+ "step_why_god_indigenous": [
+  "Det varierer fra folk til folk: mange tror på ånder i naturen og på forfedrene, noen på en skaper."
+ ],
+ "step_why_god_islam": [
+  "Mange muslimer tror på én Gud, Allah – det arabiske ordet for Gud."
+ ],
+ "step_why_god_judaism": [
+  "Mange jøder tror på én Gud, som skapte verden og ga Toraen."
+ ],
+ "step_why_god_norse": [
+  "Mange åsatroende tror på mange guder, som Odin, Tor og Frøya."
+ ],
+ "step_why_god_shinto": [
+  "I shinto tror mange på kami: mange guddommelige krefter i naturen, på steder og i forfedrene."
+ ],
+ "step_why_god_sikhism": [
+  "Mange sikher tror på én Gud, som er i alt og alle."
+ ],
+ "step_why_gurpurab": [
+  "Guru Nanaks gurpurab hører til sikhismen. Ved fullmånen i november feirer mange sikher at Guru Nanak, den første guruen, ble født. Mange leser hele Guru Granth Sahib høyt i gurdwaraen, går i prosesjon og deler mat i langaren."
+ ],
+ "step_why_hanukkah": [
+  "Hanukka hører til jødedommen. Det er en lysfest om vinteren som varer i åtte dager, og mange jøder tenner ett lys til hver kveld."
+ ],
+ "step_why_holi": [
+  "Holi hører til hinduismen. Det er fargenes fest om våren, da mange kaster farget pulver og vann og feirer at det gode vinner over det onde."
+ ],
+ "step_why_humanist_confirmation": [
+  "Humanistisk konfirmasjon hører til humanismen. Unge som ikke vil konfirmeres i kirken, kan i stedet ta et kurs om livet og om å tenke selv – og så ha fest. Det er vanlig for eksempel i Norge."
+ ],
+ "step_why_islamic_new_year": [
+  "Det islamske nyttåret hører til islam. Det er den første dagen i måneden muharram, og årene telles fra da profeten Muhammed flyttet fra Mekka til Medina. Mange muslimer markerer det stille, og for mange sjiamuslimer er de første dagene i muharram en tid med sorg."
+ ],
+ "step_why_midsummer_blot": [
+  "Midtsommerblotet hører til norrøn religion. Det holdes ved sommersolverv, årets lyseste tid, og mange åsatroende samles ute i naturen."
+ ],
+ "step_why_midwinter_blot": [
+  "Midtvinterblotet hører til norrøn religion. Det holdes ved vintersolverv, når dagene begynner å bli lengre igjen, og mange åsatroende samles, ofte utendørs. Det gamle ordet jul kommer fra den festen."
+ ],
+ "step_why_naming_ceremony": [
+  "Den humanistiske navnefesten hører til humanismen. Et nytt barn blir ønsket velkommen og får navnet sitt – uten religion – sammen med familie og venner."
+ ],
+ "step_why_naw_ruz": [
+  "Naw-rúz hører til bahá'í. Det er nyttår ved vårjevndøgn, rundt 21. mars, etter 19 dagers faste. Mange feirer med bønn, mat og fest."
+ ],
+ "step_why_pentecost": [
+  "Pinsen hører til kristendommen. Den kommer sju uker etter påske, og mange kristne feirer at Den hellige ånd kom til Jesu disipler. Mange kaller den kirkens fødselsdag. Navnet kommer av det greske ordet for den femtiende."
+ ],
+ "step_why_pesach": [
+  "Pesach, den jødiske påsken, hører til jødedommen. Den feires om våren, og ved et festmåltid forteller mange jøder hvordan Moses ledet israelittene ut av slaveriet i Egypt."
+ ],
+ "step_why_phen_alms_round": [
+  "Et ritual: om morgenen går buddhistiske munker, for eksempel i Thailand, rundt og tar imot mat, og den som gir, gjør en god gjerning."
+ ],
+ "step_why_phen_amaterasu": [
+  "En myte: i shinto fortelles det at solgudinnen Amaterasu gjemte seg i en hule så verden ble mørk, til de andre kami lokket henne ut."
+ ],
+ "step_why_phen_baptism": [
+  "Et ritual: i dåpen blir man tatt opp i den kristne kirken – i Norge oftest som baby."
+ ],
+ "step_why_phen_bethlehem": [
+  "Et hellig sted: Fødselskirken i Betlehem står der kristen tradisjon sier at Jesus ble født."
+ ],
+ "step_why_phen_blot": [
+  "Et ritual: et blot er et offer i norrøn religion – i dag ofte med mat og drikke og en skål for gudene."
+ ],
+ "step_why_phen_bodh_gaya": [
+  "Et hellig sted: i Bodh Gaya ble Buddha opplyst under et tre, forteller tradisjonen, og mange buddhister reiser dit."
+ ],
+ "step_why_phen_creation_genesis": [
+  "En myte: skapelsesfortellingen forteller hvordan Gud skapte verden på seks dager og hvilte på den sjuende. Den er hellig i jødedom og kristendom."
+ ],
+ "step_why_phen_golden_temple": [
+  "Et hellig sted: Det gylne tempel i Amritsar er sikhismens viktigste gurdwara, og langaren der gir mat til titusener hver dag."
+ ],
+ "step_why_phen_ise": [
+  "Et hellig sted: Ise-helligdommen er en av shintos viktigste helligdommer, viet til solgudinnen Amaterasu."
+ ],
+ "step_why_phen_langar": [
+  "Et ritual: i langar spiser alle sammen på gulvet og får den samme maten, uansett hvem de er – et tegn på at mennesker er likeverdige."
+ ],
+ "step_why_phen_mecca": [
+  "Et hellig sted: Mekka er islams helligste by. Mange muslimer reiser dit på hajj, pilegrimsreisen."
+ ],
+ "step_why_phen_naming": [
+  "Et ritual: man har ritualer uten religion også – den humanistiske navnefesten er ett."
+ ],
+ "step_why_phen_puja": [
+  "Et ritual: puja er hinduistisk tilbedelse med blomster, lys, røkelse og mat, hjemme eller i tempelet."
+ ],
+ "step_why_phen_ragnarok": [
+  "En myte: i norrøn mytologi er Ragnarok gudenes siste kamp, når verden går under – og en ny verden stiger fram."
+ ],
+ "step_why_phen_ramayana": [
+  "En myte: Ramayana er det store hinduistiske eposet om prins Rama, kona hans Sita og kampen mot demonkongen Ravana."
+ ],
+ "step_why_phen_salat": [
+  "Et ritual: salat er den islamske bønnen fem ganger om dagen, vendt mot Mekka."
+ ],
+ "step_why_phen_seder": [
+  "Et ritual: sedermåltidet holdes den første kvelden i pesach, når familien forteller om utvandringen fra Egypt."
+ ],
+ "step_why_phen_uluru": [
+  "Et hellig sted: Uluru i Australia er hellig for anangu-folket, og siden 2019 har besøkende ikke fått lov til å klatre opp."
+ ],
+ "step_why_phen_varanasi": [
+  "Et hellig sted: Varanasi ved elva Ganges er en av hinduismens helligste byer, og mange bader i elva."
+ ],
+ "step_why_phen_western_wall": [
+  "Et hellig sted: Klagemuren er en del av muren rundt det gamle tempelberget i Jerusalem, og mange jøder ber der."
+ ],
+ "step_why_qingming": [
+  "Qingming hører til de kinesiske tradisjonene. Rundt 5. april besøker mange familier forfedrenes graver, gjør dem rene og tar med mat og blomster."
+ ],
+ "step_why_raksha_bandhan": [
+  "Raksha bandhan hører til hinduismen. Ved fullmånen sent på sommeren knytter mange søstre en tråd, en rakhi, rundt brorens håndledd, og broren lover å passe på søsteren sin. Mange søskenbarn og venner knytter også rakhi."
+ ],
+ "step_why_ridvan": [
+  "Ridván hører til bahá'í. Høytiden varer i 12 dager fra rundt 21. april og minnes hvordan Bahá'u'lláh i 1863, i en hage i Bagdad, fortalte tilhengerne om sitt kall."
+ ],
+ "step_why_rite_amrit_sanchar": [
+  "Amrit sanchar er sikhenes innvielse i khalsa. Den kan tas i hvilken som helst alder, når man føler seg klar, og etterpå bærer man de fem K-ene."
+ ],
+ "step_why_rite_bar_bat_mitzvah": [
+  "Bar mitsva for gutter når de er 13, og bat mitsva for jenter når de er 12 eller 13: den unge blir voksen i troen, og mange leser høyt fra Toraen i synagogen."
+ ],
+ "step_why_rite_confirmation": [
+  "Ved konfirmasjonen bekrefter mange unge kristne dåpen de fikk som små. I Norge er de fleste rundt 14 eller 15 år."
+ ],
+ "step_why_rite_humanist_confirmation": [
+  "Humanistisk konfirmasjon er for unge som vil feire at de blir voksne uten religion – med et kurs om livet og en fest."
+ ],
+ "step_why_rite_seijin_shiki": [
+  "Seijin shiki er den japanske feiringen av at unge blir voksne. Det er en offisiell helligdag, og mange besøker en shintohelligdom."
+ ],
+ "step_why_rite_shinbyu": [
+  "Shinbyu er en buddhistisk skikk, særlig i Myanmar: en gutt blir novise i et kloster en tid, akkurat som prins Siddhartha forlot palasset sitt."
+ ],
+ "step_why_rite_upanayana": [
+  "Upanayana er en hinduistisk seremoni der noen gutter – og i dag også noen jenter – får en hellig tråd og begynner å lære de hellige tekstene."
+ ],
+ "step_why_setsubun": [
+  "Setsubun hører til shinto og holdes også ved mange buddhistiske templer i Japan. Den markerer vårens begynnelse etter den gamle kalenderen: mange kaster ristede bønner og roper at uhell skal ut og hell komme inn."
+ ],
+ "step_why_shavuot": [
+  "Shavuot hører til jødedommen. Den kommer sju uker etter pesach, og mange jøder minnes at Gud ga Moses Toraen på Sinaifjellet. Mange spiser melkemat og pynter med blomster og grønt."
+ ],
+ "step_why_shichi_go_san": [
+  "Shichi-go-san betyr sju-fem-tre og hører til shinto. Den 15. november tar mange familier med barn på tre, fem og sju år til en helligdom og ber om et godt liv for dem."
+ ],
+ "step_why_shogatsu": [
+  "Shogatsu er det japanske nyttåret og hører til shinto. Den 1. januar og dagene etter besøker mange en helligdom og ber om et godt år."
+ ],
+ "step_why_state_de": [
+  "Tyskland har ingen statskirke, men staten og kirkene samarbeider: staten krever inn kirkeskatt for de kirkene som vil det."
+ ],
+ "step_why_state_dk": [
+  "I Danmark er den evangelisk-lutherske kirken folkekirke og støttes av staten, står det i grunnloven. Grunnloven gir også religionsfrihet."
+ ],
+ "step_why_state_fr": [
+  "Frankrike er en sekulær stat: siden en lov fra 1905 holdes stat og religion atskilt – det kalles laïcité."
+ ],
+ "step_why_state_gb": [
+  "I England er Church of England statskirke, og monarken er dens øverste leder. I Skottland og Wales er det annerledes."
+ ],
+ "step_why_state_in": [
+  "India er etter grunnloven en sekulær stat, selv om mange indere er religiøse – de fleste hinduer, og mange muslimer, kristne, sikher og andre."
+ ],
+ "step_why_state_ir": [
+  "Iran er en islamsk republikk: grunnloven gjør sjiaislam til statsreligion."
+ ],
+ "step_why_state_no": [
+  "I Norge er Den norske kirke folkekirke og støttes av staten, står det i grunnloven – og det er religionsfrihet."
+ ],
+ "step_why_state_sa": [
+  "I Saudi-Arabia er islam statsreligion, og landets grunnlov bygger på Koranen og profetens sunna."
+ ],
+ "step_why_state_se": [
+  "Sverige skilte kirke og stat i 2000. Svenska kyrkan er nå et trossamfunn som de andre, bare det største."
+ ],
+ "step_why_state_us": [
+  "USA er en sekulær stat: grunnloven sier at staten ikke kan ha noen offisiell religion, og at det er religionsfrihet."
+ ],
+ "step_why_statement_anything_goes": [
+  "Usant: man kan tro hva man vil, men loven setter grenser for hva man kan gjøre – for eksempel for å beskytte andres sikkerhet og rettigheter."
+ ],
+ "step_why_statement_blasphemy_2017": [
+  "Sant: Folketinget i Danmark avskaffet den i 2017. I 2023 kom en ny lov mot utilbørlig behandling av skrifter med vesentlig religiøs betydning, for eksempel å brenne dem offentlig – den er det også ulike meninger om."
+ ],
+ "step_why_statement_both_sides": [
+  "Sant: mange kjempet mot slaveriet og for borgerrettigheter på grunn av troen sin – og andre brukte religion til å forsvare slaveriet. Religion kan brukes begge veier."
+ ],
+ "step_why_statement_critique_is_hate": [
+  "Usant: man kan kritisere en religions ideer og likevel respektere menneskene som tror. Men noen opplever kritikk som et angrep, og derfor betyr det noe hvordan man sier det."
+ ],
+ "step_why_statement_dk_freedom": [
+  "Sant: den danske grunnloven gjør folkekirken til statens kirke og gir samtidig alle rett til å utøve sin tro – eller ingen."
+ ],
+ "step_why_statement_insider_outsider": [
+  "Sant: det kalles innenfra- og utenfraperspektiv. Begge kan lære noe, og en god beskrivelse er en som den troende kan kjenne seg igjen i."
+ ],
+ "step_why_statement_keep_own": [
+  "Sant: mange opplever at de forstår sin egen tradisjon bedre etter å ha snakket med andre."
+ ],
+ "step_why_statement_many_kinds": [
+  "Sant: det har vært voldelige ekstremister med mange religioner og politiske ideologier i ryggen. Ingen religion eller livssyn har monopol på det."
+ ],
+ "step_why_statement_must_agree": [
+  "Usant: dialog handler om å forstå hverandre – man kan fortsatt være uenige etterpå og likevel ha lært noe."
+ ],
+ "step_why_statement_northern_ireland": [
+  "Usant: det kalles ofte en konflikt mellom katolikker og protestanter, men den handlet også om hvilket land Nord-Irland skulle høre til, og om like rettigheter."
+ ],
+ "step_why_statement_not_decide_truth": [
+  "Sant: religionsforskere beskriver hva mennesker tror og gjør, uten å avgjøre om det er sant – det kalles metodisk agnostisisme."
+ ],
+ "step_why_statement_not_only_faith": [
+  "Sant: religion kan være en del av en konflikt, men det handler ofte også om land, makt, fattigdom og gammel urett."
+ ],
+ "step_why_statement_not_to_believe": [
+  "Sant: religionsfriheten gjelder også ateister, agnostikere og humanister – man kan tro, skifte tro eller ikke tro."
+ ],
+ "step_why_statement_oldest_best": [
+  "Usant: en gammel kilde kan være nær det den forteller om, men den kan også være farget av hvem som skrev den og hvorfor. Kildekritikk spør om begge deler."
+ ],
+ "step_why_statement_secular_means": [
+  "Sant: det er det sekulær betyr. Det betyr ikke at folk ikke er religiøse – bare at staten ikke har noen offisiell religion."
+ ],
+ "step_why_statement_self_critique": [
+  "Sant: reformasjonen begynte som kritikk innenfra kirken, og i mange religioner diskuterer troende i dag hvordan tradisjonen deres skal forstås."
+ ],
+ "step_why_statement_speaks_for_all": [
+  "Usant: en ekstremist snakker for seg selv og sin gruppe. De aller fleste i religionen tar avstand fra det – og mange er selv ofre for ekstremisme."
+ ],
+ "step_why_statement_talk_and_listen": [
+  "Sant: å lytte til hvordan den andre forklarer sin egen tro, er minst like viktig som å fortelle om sin egen."
+ ],
+ "step_why_statement_text_and_practice": [
+  "Sant: religionsforskere leser de hellige skriftene, men studerer også levd religion – hva folk faktisk tror og gjør."
+ ],
+ "step_why_symbol_crescent_star": [
+  "Halvmånen og stjernen ses på mange moskeer og flagg og forbindes ofte med islam. Tegnet står ikke i Koranen, og noen muslimer bruker det ikke."
+ ],
+ "step_why_symbol_cross": [
+  "Korset er kristendommens tegn. Det minner mange kristne om at Jesus døde på et kors – og, som kristne tror, sto opp igjen."
+ ],
+ "step_why_symbol_dharma_wheel": [
+  "Dharmahjulet er buddhismens tegn. De åtte eikene står for Buddhas lære om den åttedelte veien."
+ ],
+ "step_why_symbol_happy_human": [
+  "Det glade mennesket, en figur med armene i været, er et tegn mange humanister bruker. Det står for et liv der mennesker tenker selv og tar vare på hverandre."
+ ],
+ "step_why_symbol_khanda": [
+  "Khanda er sikhismens tegn: et tveegget sverd i midten, en ring og to sverd på sidene. Ringen står for at Gud ikke har noen begynnelse og ingen slutt, og de to sverdene for det åndelige og det verdslige livet."
+ ],
+ "step_why_symbol_mjolnir": [
+  "Tors hammer, Mjølner, er et tegn mange åsatroende bærer. I de gamle fortellingene er det hammeren til tordenguden Tor."
+ ],
+ "step_why_symbol_nine_star": [
+  "Den nitakkede stjernen er et tegn mange bahá'ier bruker. Ni er det største ensifrede tallet, og det står for noe helt og fullstendig."
+ ],
+ "step_why_symbol_om": [
+  "Om er en hellig lyd og et hellig tegn i hinduismen. Mange hinduer sier det når de ber og mediterer."
+ ],
+ "step_why_symbol_star_of_david": [
+  "Davidsstjernen er et tegn mange forbinder med jødedommen. Den sjuarmede lysestaken, menoraen, er et enda eldre jødisk tegn."
+ ],
+ "step_why_symbol_torii": [
+  "Torii, porten til helligdommen, er tegnet mange forbinder med shinto. Når man går gjennom den, trer man inn på et hellig sted."
+ ],
+ "step_why_symbol_yin_yang": [
+  "Yin og yang er et tegn fra de kinesiske tradisjonene, særlig taoismen: to motsetninger, mørkt og lyst, som hører sammen og har litt av hverandre i seg."
+ ],
+ "step_why_vaisakhi": [
+  "Vaisakhi hører til sikhismen. Den feires rundt 14. april og minnes hvordan Guru Gobind Singh i 1699 samlet de første medlemmene av khalsa, sikhenes fellesskap. Mange går til gurdwaraen og er med i prosesjoner."
+ ],
+ "step_why_vesak": [
+  "Vesak hører til buddhismen. Ved fullmånen om våren minnes mange buddhister at Buddha ble født, ble opplyst og døde. Mange tenner lys og lykter og gjør noe godt for andre. I noen land feires Buddhas fødsel en annen dag."
+ ],
+ "step_why_winter_nights": [
+  "Vinternettene hører til norrøn religion. I slutten av oktober, når vinteren begynner etter den gamle islandske kalenderen, holder mange åsatroende et blot og minnes forfedrene og året som har gått."
+ ],
+ "step_why_world_humanist_day": [
+  "Verdens humanistdag hører til humanismen. Den 21. juni feirer mange humanister menneskelige verdier – å tenke selv, vennlighet og vitenskap – og humanistiske grupper rundt om i verden holder møter og fester."
+ ],
+ "subject": [
+  "Religion"
+ ],
+ "the_chinese_temple": [
+  "tempelet"
+ ],
+ "the_church": [
+  "kirken"
+ ],
+ "the_gurdwara": [
+  "gurdwaraen"
+ ],
+ "the_house_of_worship": [
+  "andaktshuset"
+ ],
+ "the_mandir": [
+  "mandiren"
+ ],
+ "the_mosque": [
+  "moskeen"
+ ],
+ "the_shrine": [
+  "helligdommen"
+ ],
+ "the_synagogue": [
+  "synagogen"
+ ],
+ "the_vihara": [
+  "det buddhistiske tempelet"
+ ],
+ "topic_branches": [
+  "retninger"
+ ],
+ "topic_buildings": [
+  "bygninger"
+ ],
+ "topic_coming_of_age": [
+  "å bli voksen i troen"
+ ],
+ "topic_critique": [
+  "kritikk av og fra religion"
+ ],
+ "topic_dialogue": [
+  "interreligiøs dialog"
+ ],
+ "topic_extremism": [
+  "konflikter og ekstremisme"
+ ],
+ "topic_fasting": [
+  "faste"
+ ],
+ "topic_festivals": [
+  "høytider"
+ ],
+ "topic_founders": [
+  "grunnleggere"
+ ],
+ "topic_freedom": [
+  "religionsfrihet"
+ ],
+ "topic_gods": [
+  "Gud, guder eller ingen"
+ ],
+ "topic_methods": [
+  "hvordan religionsforskere arbeider"
+ ],
+ "topic_phenomena": [
+  "myte, ritual og hellige steder"
+ ],
+ "topic_same_or_different": [
+  "felles eller forskjellig"
+ ],
+ "topic_scriptures": [
+  "hellige skrifter"
+ ],
+ "topic_spread": [
+  "hvor i verden"
+ ],
+ "topic_states": [
+  "stat og religion"
+ ],
+ "topic_stories": [
+  "fortellinger"
+ ],
+ "topic_symbols": [
+  "symboler"
+ ],
+ "topic_timeline": [
+  "religionenes historie"
+ ],
+ "when_christmas": [
+  "Første juledag er 25. desember hvert år, og i noen land, som Norge, feirer mange julaften den 24. Mange ortodokse kristne feirer jul 7. januar."
+ ],
+ "when_easter": [
+  "I {year} er første påskedag {date}. Den regnes ut som første søndag etter første fullmåne etter vårjevndøgn. Mange ortodokse kristne feirer påske {other}."
+ ],
+ "when_easter_same": [
+  "I {year} er første påskedag {date} – og det året feirer mange ortodokse kristne påske samme dag. Den regnes ut som første søndag etter første fullmåne etter vårjevndøgn."
+ ],
+ "when_exact": [
+  "I {year} er {festival} {date}."
+ ],
+ "when_hebrew": [
+  "I {year} begynner {festival} om kvelden {eve}, og første dag er {date}. Den jødiske kalenderen kan regnes ut nøyaktig."
+ ],
+ "when_islamic": [
+  "I {year} faller {festival} rundt {date}. Islamske måneder begynner når nymånen blir sett, så det kan bli en dag tidligere eller senere. Islamske høytider kommer omtrent elleve dager tidligere hvert år."
+ ],
+ "when_lent": [
+  "I {year} begynner fasten askeonsdag, {date}, og varer fram til påske. Mange ortodokse kristne begynner fasten en annen dag."
+ ],
+ "when_moon": [
+  "I {year} faller {festival} rundt {date}. Datoen følger månen, så noen steder feirer en dag tidligere eller senere."
+ ],
+ "when_none": [
+  "{Festival} har ingen fast dato – familien velger dagen."
+ ],
+ "when_none_humanist_confirmation": [
+  "Humanistisk konfirmasjon har ingen fast dato. Mange holder den om våren."
+ ],
+ "when_pentecost": [
+  "I {year} er første pinsedag {date}, sju uker etter påske. Mange ortodokse kristne feirer pinse {other}."
+ ],
+ "when_pentecost_same": [
+  "I {year} er første pinsedag {date}, sju uker etter påske – og det året feirer mange ortodokse kristne pinse samme dag."
+ ],
+ "when_ramadan": [
+  "I {year} begynner ramadan rundt {date} og varer en måned, fram til eid al-fitr. Den nøyaktige dagen avhenger av når nymånen blir sett."
+ ],
+ "when_setsubun": [
+  "I {year} er setsubun {date} – som regel 3. februar, dagen før våren begynner i den gamle japanske kalenderen."
+ ],
+ "when_solstice": [
+  "I {year} faller solverv rundt {date}, og mange feirer {festival} da – hver gruppe velger dagen, så det kan variere."
+ ],
+ "when_sun": [
+  "I {year} faller {festival} rundt {date}. Datoen følger sola – vårjevndøgn – så det kan bli en dag tidligere eller senere."
+ ],
+ "when_vaisakhi": [
+  "Vaisakhi feires hvert år rundt 14. april – noen steder den 13."
+ ],
+ "when_winter_nights": [
+  "I {year} er første vinterdag i den gamle islandske kalenderen {date}, og mange holder vinternattsblot rundt da – hver gruppe velger dagen."
+ ],
+ "when_winter_solstice": [
+  "I {year} faller {festival} rundt {date}, ved vintersolverv – årets korteste dag."
+ ],
+ "world_ask": [
+  "Spør meg for eksempel hvor de fleste hinduer bor, eller hvor mange muslimer det er i verden."
+ ],
+ "world_intro": [
+  "Her er de store gruppene i hver del av verden, etter tall for 2020."
+ ],
+ "world_regions": [
+  "I Europa, Amerika og Afrika sør for Sahara er de fleste kristne – og i Afrika sør for Sahara er omtrent en tredjedel muslimer. I Midtøsten og Nord-Afrika er de fleste muslimer. I Asia og stillehavsområdet er ingen gruppe i flertall: der er det mange uten religion, muslimer, hinduer og buddhister. I Europa og Nord-Amerika har omtrent en fjerdedel eller flere ingen religion."
+ ],
+ "world_title": [
+  "Religioner og livssyn i verden"
+ ],
+ "world_title_group": [
+  "Hvor bor {people}?"
+ ],
+ "write_q_book": [
+  "{Book} – hvem sin skrift?"
+ ],
+ "write_q_branch": [
+  "{Branch}?"
+ ],
+ "write_q_building": [
+  "Hvem samles her?"
+ ],
+ "write_q_fast": [
+  "{Fast} – hvem sin faste?"
+ ],
+ "write_q_festival": [
+  "{Festival} – hvor hører den hjemme?"
+ ],
+ "write_q_founder": [
+  "{Founder}?"
+ ],
+ "write_q_god": [
+  "Gud, guder eller ingen?"
+ ],
+ "write_q_no_building": [
+  "Ingen hellig bygning – hvem?"
+ ],
+ "write_q_phenomenon": [
+  "{Item}?"
+ ],
+ "write_q_rite": [
+  "{Rite} – hvem sin feiring?"
+ ],
+ "write_q_same_or_different": [
+  "Felles eller forskjellig?"
+ ],
+ "write_q_state": [
+  "{Country}?"
+ ],
+ "write_q_story_name": [
+  "{Story} i islam?"
+ ],
+ "write_q_story_third": [
+  "Fortellingen om {story}"
+ ],
+ "write_q_symbol": [
+  "Hvem sitt tegn er det?"
+ ],
+ "write_q_timeline": [
+  "Hva kom først?"
+ ],
+ "year_about_bce": [
+  "omkring {n} før vår tidsregning"
+ ],
+ "year_about_ce": [
+  "omkring år {n}"
+ ],
+ "year_bce": [
+  "{n} før vår tidsregning"
+ ],
+ "year_ce": [
+  "år {n}"
+ ]
+}

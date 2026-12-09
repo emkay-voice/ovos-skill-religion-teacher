@@ -1,0 +1,30 @@
+{
+ "skill_id": "ovos-skill-religion-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-religion-teacher",
+ "package_name": "ovos-skill-religion-teacher",
+ "pip_spec": "ovos-skill-religion-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Godsdienstleraar",
+ "description": "Religies en levensbeschouwingen naast elkaar, voor iedereen – feesten, verhalen, symbolen en gebouwen, wat mensen geloven, heilige teksten, vasten en de kalender. Beschrijft, preekt nooit. De teksten zijn machinaal vertaald en nog niet nagekeken door godsdienstwetenschappers en vertegenwoordigers.",
+ "examples": [
+  "Leer me godsdienst.",
+  "Kun je me feesten leren?",
+  "Leg symbolen nog een keer uit.",
+  "Het is schooltijd!",
+  "Wat gaan we vandaag leren?",
+  "Wanneer is Pesach dit jaar?",
+  "Wat is Divali?",
+  "Wie was Noach?",
+  "Wat geloven boeddhisten?",
+  "Wat is het verschil tussen soennieten en sjiieten?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "religion",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png"
+}

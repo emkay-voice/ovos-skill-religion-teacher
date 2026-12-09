@@ -1,0 +1,1980 @@
+{
+ "about_freedom_of_religion": [
+  "Godsdienstvrijheid betekent dat je zelf een religie of levensbeschouwing mag kiezen – of geen – en die alleen en met anderen mag beoefenen, binnen de wet. Ze staat in de mensenrechten van de VN en in de Nederlandse Grondwet."
+ ],
+ "about_secular": [
+  "Een seculiere staat houdt staat en religie gescheiden: de staat heeft geen officiële religie en behandelt religies en levensbeschouwingen gelijk. Frankrijk, de VS en India zijn voorbeelden."
+ ],
+ "answer_god": [
+  "Het antwoord is dus: {answer}."
+ ],
+ "calendar_ask": [
+  "Vraag me bijvoorbeeld wanneer Divali is, of welke feesten er in december zijn."
+ ],
+ "calendar_intro": [
+  "Hier zijn de feesten van de religies en levensbeschouwingen in {year}, naast elkaar, maand voor maand."
+ ],
+ "calendar_next": [
+  "De volgende zijn:"
+ ],
+ "calendar_title": [
+  "Feesten in {year}"
+ ],
+ "calendar_undated": [
+  "Geen vaste datum: {items}"
+ ],
+ "cmp_building": [
+  "hun heilige gebouw"
+ ],
+ "cmp_fasting": [
+  "vasten"
+ ],
+ "cmp_festivals": [
+  "feesten hebben"
+ ],
+ "cmp_god": [
+  "wat ze over God geloven"
+ ],
+ "cmp_golden_rule": [
+  "de gulden regel"
+ ],
+ "cmp_scripture": [
+  "heilige geschriften hebben"
+ ],
+ "cmp_story_abraham": [
+  "het verhaal van Abraham"
+ ],
+ "cmp_story_moses": [
+  "het verhaal van Mozes"
+ ],
+ "cmp_story_noah": [
+  "het verhaal van Noach"
+ ],
+ "cmp_symbol": [
+  "hun teken"
+ ],
+ "date": [
+  "{day} {month}"
+ ],
+ "decimal_mark": [
+  ","
+ ],
+ "god_view_dont_know": [
+  "vinden dat je niet kunt weten of er een god is"
+ ],
+ "god_view_many": [
+  "geloven in veel goden"
+ ],
+ "god_view_none": [
+  "geloven in geen enkele god"
+ ],
+ "god_view_one": [
+  "geloven in één God"
+ ],
+ "hint_compare": [
+  "Denk erover na of de twee hetzelfde hebben – of elk iets eigens."
+ ],
+ "hint_critique": [
+  "Denk aan het verschil tussen kritiek op een idee en een aanval op een mens."
+ ],
+ "hint_dialogue": [
+  "Denk aan wat je kunt hebben aan een goed gesprek met iemand die anders denkt."
+ ],
+ "hint_extremism": [
+  "Denk eraan dat mensen in dezelfde religie heel verschillende meningen kunnen hebben."
+ ],
+ "hint_freedom": [
+  "Denk eraan dat vrijheid ook geldt voor wie iets anders gelooft dan jij."
+ ],
+ "hint_methods": [
+  "Denk aan het verschil tussen een religie beschrijven en erover oordelen."
+ ],
+ "hint_not_it": [
+  "Een kleine hint: het is niet {not_it}."
+ ],
+ "hint_phenomena": [
+  "Een mythe wordt verteld, een ritueel wordt uitgevoerd, en naar een heilige plaats kun je reizen."
+ ],
+ "hint_timeline": [
+  "Denk erover na hoe oud ze allebei zijn."
+ ],
+ "in_agnosticism": [
+  "voor agnosten"
+ ],
+ "in_atheism": [
+  "voor atheïsten"
+ ],
+ "in_bahai": [
+  "in het bahá'í-geloof"
+ ],
+ "in_buddhism": [
+  "in het boeddhisme"
+ ],
+ "in_chinese": [
+  "in de Chinese tradities"
+ ],
+ "in_christianity": [
+  "in het christendom"
+ ],
+ "in_hinduism": [
+  "in het hindoeïsme"
+ ],
+ "in_humanism": [
+  "in het humanisme"
+ ],
+ "in_indigenous": [
+  "in de religies van inheemse volken"
+ ],
+ "in_islam": [
+  "in de islam"
+ ],
+ "in_judaism": [
+  "in het jodendom"
+ ],
+ "in_norse": [
+  "in de Noordse religie"
+ ],
+ "in_shinto": [
+  "in het shintoïsme"
+ ],
+ "in_sikhism": [
+  "in het sikhisme"
+ ],
+ "intro_branches": [
+  "Binnen elke religie zijn er stromingen waarin mensen hun geloof verschillend beleven. Ik noem een stroming, en jij zegt bij welke religie die hoort."
+ ],
+ "intro_buildings": [
+  "Veel religies hebben een gebouw waar mensen samenkomen. Ik zeg de naam en laat het gebouw zien."
+ ],
+ "intro_coming_of_age": [
+  "Veel tradities vieren het wanneer een kind jongvolwassen wordt. Ik noem een viering, en jij zegt waar die bij hoort."
+ ],
+ "intro_critique": [
+  "Nu over kritiek – op religie, en vanuit religie. Het is een onderwerp met veel standpunten, dus ik leg het van twee kanten uit. Zeg of het waar of niet waar is."
+ ],
+ "intro_dialogue": [
+  "Tot slot over dialoog tussen religies en levensbeschouwingen. Zeg of het waar of niet waar is."
+ ],
+ "intro_extremism": [
+  "Nu over conflicten en extremisme. Dat is moeilijk, dus ik leg het rustig uit en zonder een hele religie de schuld te geven. Zeg of het waar of niet waar is."
+ ],
+ "intro_fasting": [
+  "Veel religies kennen vasten – maar op verschillende manieren. Ik noem een vasten, en jij zegt waar die bij hoort."
+ ],
+ "intro_festivals": [
+  "Religies en levensbeschouwingen hebben elk hun eigen feesten. We kijken waar de feesten bij horen – en hoe anderen het doen."
+ ],
+ "intro_founders": [
+  "Sommige religies gaan terug op één persoon. Ik noem er een, en jij zegt bij welke religie die hoort. Er zijn hier geen afbeeldingen van hen – alleen namen."
+ ],
+ "intro_freedom": [
+  "Nu over godsdienstvrijheid. Ik zeg iets, en jij zegt of het waar of niet waar is."
+ ],
+ "intro_gods": [
+  "Religies en levensbeschouwingen geven verschillende antwoorden op de grote vraag over God. Ik vraag het, en dan vertel ik wat veel mensen geloven – nooit wat juist is."
+ ],
+ "intro_methods": [
+  "Nu over hoe religiewetenschappers werken – en over bronnenkritiek. Zeg of het waar of niet waar is."
+ ],
+ "intro_phenomena": [
+  "Religiewetenschappers vergelijken tussen tradities: mythen, rituelen en heilige plaatsen. Een mythe is hier een heilig verhaal – het woord zegt niet dat het onwaar is. Ik noem iets, en jij zegt wat het is."
+ ],
+ "intro_same_or_different": [
+  "Nu nemen we twee religies of levensbeschouwingen en één onderwerp. Jij zegt of het gemeenschappelijk of verschillend is – en dan vertel ik allebei."
+ ],
+ "intro_scriptures": [
+  "Veel religies hebben heilige geschriften. Ik noem er een, en jij zegt waar die bij hoort."
+ ],
+ "intro_spread": [
+  "Religies en levensbeschouwingen zijn over de hele wereld te vinden. Ik noem een groep, en jij zegt waar in de wereld de meesten van hen wonen. De cijfers komen van het Pew Research Center en gelden voor 2020."
+ ],
+ "intro_states": [
+  "Landen hebben een verschillende verhouding tussen staat en religie. Ik noem een land, en jij zegt hoe het daar is."
+ ],
+ "intro_stories": [
+  "Sommige verhalen worden in drie religies verteld: jodendom, christendom en islam. We bekijken hetzelfde verhaal naast elkaar."
+ ],
+ "intro_symbols": [
+  "Veel religies en levensbeschouwingen hebben een teken waaraan veel mensen ze herkennen. Ik laat het teken op het scherm zien en zeg hoe het heet."
+ ],
+ "intro_timeline": [
+  "Religies en levensbeschouwingen zijn op heel verschillende tijden ontstaan. Ik noem twee gebeurtenissen, en jij zegt wat er eerst kwam."
+ ],
+ "item_approx": [
+  "{festival} rond {date}"
+ ],
+ "item_exact": [
+  "{festival} op {date}"
+ ],
+ "item_hebrew": [
+  "{festival} vanaf de avond van {eve}"
+ ],
+ "month_list": [
+  "In {month} {year} is er {items}."
+ ],
+ "month_none": [
+  "In {month} {year} is er geen van de feesten die ik ken."
+ ],
+ "month_none_other": [
+  "Er zijn geen andere feesten die ik ken in {month} {year}."
+ ],
+ "month_other": [
+  "Andere feesten in {month} {year}: {items}."
+ ],
+ "name_abraham": [
+  "Abraham"
+ ],
+ "name_agnosticism": [
+  "agnosticisme"
+ ],
+ "name_alms_round": [
+  "de ochtendronde van de monniken langs de aalmoezen"
+ ],
+ "name_amaterasu": [
+  "het verhaal van de zonnegodin Amaterasu"
+ ],
+ "name_amrit_sanchar": [
+  "Amrit Sanchar"
+ ],
+ "name_asalha_puja": [
+  "Asalha Puja"
+ ],
+ "name_asatru_iceland": [
+  "de oprichting van het IJslandse Ásatrú-genootschap"
+ ],
+ "name_asia_pacific": [
+  "Azië en het Pacifisch gebied"
+ ],
+ "name_atheism": [
+  "atheïsme"
+ ],
+ "name_bahai": [
+  "het bahá'í-geloof"
+ ],
+ "name_bahai_writings": [
+  "de geschriften van Bahá'u'lláh"
+ ],
+ "name_bahaullah": [
+  "Bahá'u'lláh"
+ ],
+ "name_bahaullah_1863": [
+  "de verklaring van Bahá'u'lláh in Bagdad"
+ ],
+ "name_bandi_chhor_divas": [
+  "Bandi Chhor Divas"
+ ],
+ "name_baptism": [
+  "de doop"
+ ],
+ "name_bar_bat_mitzvah": [
+  "bar en bat mitswa"
+ ],
+ "name_bce": [
+  "v.Chr."
+ ],
+ "name_bethlehem": [
+  "de Geboortekerk in Bethlehem"
+ ],
+ "name_bible": [
+  "de Bijbel"
+ ],
+ "name_blot": [
+  "een blót"
+ ],
+ "name_bodh_gaya": [
+  "Bodh Gaya"
+ ],
+ "name_bodhi_day": [
+  "Bodhi-dag"
+ ],
+ "name_buddha_life": [
+  "het leven van de Boeddha"
+ ],
+ "name_buddhism": [
+  "boeddhisme"
+ ],
+ "name_catholic": [
+  "katholicisme"
+ ],
+ "name_chinese": [
+  "de Chinese tradities"
+ ],
+ "name_chinese_new_year": [
+  "Chinees Nieuwjaar"
+ ],
+ "name_chinese_temple": [
+  "een Chinese tempel"
+ ],
+ "name_christianity": [
+  "christendom"
+ ],
+ "name_christmas": [
+  "Kerstmis"
+ ],
+ "name_church": [
+  "een kerk"
+ ],
+ "name_common": [
+  "gemeenschappelijk"
+ ],
+ "name_confirmation": [
+  "het vormsel of de belijdenis in de kerk"
+ ],
+ "name_confucius": [
+  "Confucius"
+ ],
+ "name_confucius_life": [
+  "het leven van Confucius"
+ ],
+ "name_conservative_judaism": [
+  "conservatief jodendom"
+ ],
+ "name_cooperation": [
+  "samenwerking tussen staat en kerken"
+ ],
+ "name_creation_genesis": [
+  "het scheppingsverhaal in Genesis"
+ ],
+ "name_crescent_star": [
+  "de halve maan en ster"
+ ],
+ "name_cross": [
+  "het kruis"
+ ],
+ "name_danish_freedom": [
+  "de godsdienstvrijheid in de Deense grondwet"
+ ],
+ "name_danish_reformation": [
+  "de Reformatie in Denemarken"
+ ],
+ "name_day_of_the_covenant": [
+  "de Dag van het Verbond"
+ ],
+ "name_de": [
+  "Duitsland"
+ ],
+ "name_dharma_wheel": [
+  "het dharmawiel"
+ ],
+ "name_different": [
+  "verschillend"
+ ],
+ "name_diwali": [
+  "Divali"
+ ],
+ "name_dk": [
+  "Denemarken"
+ ],
+ "name_dongzhi": [
+  "Dongzhi"
+ ],
+ "name_dont_know": [
+  "dat je het niet kunt weten"
+ ],
+ "name_easter": [
+  "Pasen"
+ ],
+ "name_eid_al_adha": [
+  "Eid al-Adha"
+ ],
+ "name_eid_al_fitr": [
+  "Eid al-Fitr"
+ ],
+ "name_europe": [
+  "Europa"
+ ],
+ "name_false": [
+  "niet waar"
+ ],
+ "name_fasting_days": [
+  "vasten op bepaalde dagen"
+ ],
+ "name_first_revelation": [
+  "de eerste openbaring aan Mohammed"
+ ],
+ "name_fr": [
+  "Frankrijk"
+ ],
+ "name_freedom_of_religion": [
+  "godsdienstvrijheid"
+ ],
+ "name_gb": [
+  "Engeland"
+ ],
+ "name_golden_temple": [
+  "de Gouden Tempel in Amritsar"
+ ],
+ "name_gurdwara": [
+  "een gurdwara"
+ ],
+ "name_gurpurab": [
+  "Guru Nanak Gurpurab"
+ ],
+ "name_guru_granth_sahib": [
+  "de Guru Granth Sahib"
+ ],
+ "name_guru_nanak": [
+  "Guru Nanak"
+ ],
+ "name_hanukkah": [
+  "Chanoeka"
+ ],
+ "name_happy_human": [
+  "de vrolijke mens"
+ ],
+ "name_hinduism": [
+  "hindoeïsme"
+ ],
+ "name_holi": [
+  "Holi"
+ ],
+ "name_holy_place": [
+  "een heilige plaats"
+ ],
+ "name_house_of_worship": [
+  "een bahá'í-huis van aanbidding"
+ ],
+ "name_humanism": [
+  "humanisme"
+ ],
+ "name_humanist_confirmation": [
+  "de humanistische jeugdviering"
+ ],
+ "name_humanists_international": [
+  "de oprichting van Humanists International"
+ ],
+ "name_ibrahim": [
+  "Ibrahim"
+ ],
+ "name_iceland_1000": [
+  "de kerstening van IJsland"
+ ],
+ "name_in": [
+  "India"
+ ],
+ "name_indigenous": [
+  "religies van inheemse volken"
+ ],
+ "name_ir": [
+  "Iran"
+ ],
+ "name_ise": [
+  "het Ise-heiligdom"
+ ],
+ "name_islam": [
+  "islam"
+ ],
+ "name_islamic_new_year": [
+  "het islamitisch nieuwjaar"
+ ],
+ "name_jesus": [
+  "Jezus"
+ ],
+ "name_jesus_death": [
+  "de dood van Jezus"
+ ],
+ "name_judaism": [
+  "jodendom"
+ ],
+ "name_khanda": [
+  "de khanda"
+ ],
+ "name_kojiki": [
+  "de Kojiki, de oude Japanse kroniek"
+ ],
+ "name_langar": [
+  "langar, de gezamenlijke maaltijd in de gurdwara"
+ ],
+ "name_laozi": [
+  "Laozi"
+ ],
+ "name_latin_america": [
+  "Latijns-Amerika en het Caribisch gebied"
+ ],
+ "name_lent": [
+  "de veertigdagentijd"
+ ],
+ "name_mahayana": [
+  "mahayana"
+ ],
+ "name_mandir": [
+  "een mandir"
+ ],
+ "name_many": [
+  "veel goden"
+ ],
+ "name_mecca": [
+  "Mekka"
+ ],
+ "name_middle_east": [
+  "het Midden-Oosten en Noord-Afrika"
+ ],
+ "name_midsummer_blot": [
+  "het midzomerblót"
+ ],
+ "name_midwinter_blot": [
+  "het midwinterblót"
+ ],
+ "name_mjolnir": [
+  "de hamer van Thor"
+ ],
+ "name_moses": [
+  "Mozes"
+ ],
+ "name_mosque": [
+  "een moskee"
+ ],
+ "name_muhammad": [
+  "de profeet Mohammed"
+ ],
+ "name_musa": [
+  "Musa"
+ ],
+ "name_myth": [
+  "een mythe"
+ ],
+ "name_naming": [
+  "de humanistische naamgevingsceremonie"
+ ],
+ "name_naming_ceremony": [
+  "de humanistische naamgevingsceremonie"
+ ],
+ "name_nanak_born": [
+  "de geboorte van Guru Nanak"
+ ],
+ "name_naw_ruz": [
+  "Naw-Rúz"
+ ],
+ "name_nine_star": [
+  "de negenpuntige ster"
+ ],
+ "name_nineteen_day_fast": [
+  "het bahá'í-vasten"
+ ],
+ "name_no": [
+  "Noorwegen"
+ ],
+ "name_noah": [
+  "Noach"
+ ],
+ "name_none": [
+  "geen god"
+ ],
+ "name_norse": [
+  "Noordse religie"
+ ],
+ "name_north_america": [
+  "Noord-Amerika"
+ ],
+ "name_nuh": [
+  "Nuh"
+ ],
+ "name_om": [
+  "om"
+ ],
+ "name_one": [
+  "één God"
+ ],
+ "name_orthodox": [
+  "de orthodoxe kerk"
+ ],
+ "name_orthodox_judaism": [
+  "orthodox jodendom"
+ ],
+ "name_pentecost": [
+  "Pinksteren"
+ ],
+ "name_pesach": [
+  "Pesach"
+ ],
+ "name_protestant": [
+  "protestantisme"
+ ],
+ "name_puja": [
+  "puja"
+ ],
+ "name_qingming": [
+  "Qingming"
+ ],
+ "name_quran": [
+  "de Koran"
+ ],
+ "name_ragnarok": [
+  "Ragnarök"
+ ],
+ "name_raksha_bandhan": [
+  "Raksha Bandhan"
+ ],
+ "name_ramadan": [
+  "de ramadan"
+ ],
+ "name_ramayana": [
+  "de Ramayana"
+ ],
+ "name_reform_judaism": [
+  "liberaal jodendom"
+ ],
+ "name_reformation": [
+  "de stellingen van Luther"
+ ],
+ "name_ridvan": [
+  "Ridván"
+ ],
+ "name_ritual": [
+  "een ritueel"
+ ],
+ "name_sa": [
+  "Saudi-Arabië"
+ ],
+ "name_salat": [
+  "salat, het dagelijkse gebed"
+ ],
+ "name_schism": [
+  "de scheiding tussen de westerse en de oosterse kerk"
+ ],
+ "name_se": [
+  "Zweden"
+ ],
+ "name_second_temple": [
+  "de verwoesting van de Tweede Tempel in Jeruzalem"
+ ],
+ "name_secular": [
+  "een seculiere staat"
+ ],
+ "name_secular_state": [
+  "secularisme"
+ ],
+ "name_seder": [
+  "de sedermaaltijd"
+ ],
+ "name_seijin_shiki": [
+  "Seijin Shiki"
+ ],
+ "name_setsubun": [
+  "Setsubun"
+ ],
+ "name_shaivism": [
+  "shaivisme"
+ ],
+ "name_shavuot": [
+  "Sjavoeot"
+ ],
+ "name_shia": [
+  "sjiitische islam"
+ ],
+ "name_shichi_go_san": [
+  "Shichi-go-san"
+ ],
+ "name_shinbyu": [
+  "Shinbyu"
+ ],
+ "name_shinto": [
+  "shintoïsme"
+ ],
+ "name_shogatsu": [
+  "Shogatsu"
+ ],
+ "name_shrine": [
+  "een shinto-heiligdom"
+ ],
+ "name_siddhartha": [
+  "Siddhartha Gautama, de Boeddha"
+ ],
+ "name_sikhism": [
+  "sikhisme"
+ ],
+ "name_star_of_david": [
+  "de davidster"
+ ],
+ "name_state_church": [
+  "een kerk die de staat steunt"
+ ],
+ "name_state_religion": [
+  "een officiële staatsgodsdienst"
+ ],
+ "name_sub_saharan_africa": [
+  "Afrika ten zuiden van de Sahara"
+ ],
+ "name_sunni": [
+  "soennitische islam"
+ ],
+ "name_synagogue": [
+  "een synagoge"
+ ],
+ "name_tanakh": [
+  "de Tenach"
+ ],
+ "name_tao_te_ching": [
+  "de Tao Te Ching"
+ ],
+ "name_theravada": [
+  "theravada"
+ ],
+ "name_tipitaka": [
+  "de Tipitaka"
+ ],
+ "name_torii": [
+  "de toriipoort"
+ ],
+ "name_true": [
+  "waar"
+ ],
+ "name_uluru": [
+  "Uluru"
+ ],
+ "name_unaffiliated": [
+  "mensen zonder religie"
+ ],
+ "name_upanayana": [
+  "upanayana"
+ ],
+ "name_uposatha": [
+  "de uposatha-dagen"
+ ],
+ "name_us": [
+  "de VS"
+ ],
+ "name_vaisakhi": [
+  "Vaisakhi"
+ ],
+ "name_vaishnavism": [
+  "vishnuïsme"
+ ],
+ "name_vajrayana": [
+  "vajrayana"
+ ],
+ "name_varanasi": [
+  "Varanasi aan de Ganges"
+ ],
+ "name_vedas": [
+  "de Veda's"
+ ],
+ "name_vedas_oldest": [
+  "de oudste Veda's"
+ ],
+ "name_vesak": [
+  "Vesak"
+ ],
+ "name_vihara": [
+  "een boeddhistische tempel"
+ ],
+ "name_western_wall": [
+  "de Westelijke Muur in Jeruzalem"
+ ],
+ "name_winter_nights": [
+  "de Winternachten"
+ ],
+ "name_world_humanist_day": [
+  "Wereldhumanismedag"
+ ],
+ "name_yin_yang": [
+  "yin en yang"
+ ],
+ "name_yom_kippur": [
+  "Jom Kipoer"
+ ],
+ "not_reviewed_mark": [
+  "Concept – nog niet nagekeken door religiewetenschappers en vertegenwoordigers"
+ ],
+ "people_agnostics": [
+  "agnosten"
+ ],
+ "people_atheists": [
+  "atheïsten"
+ ],
+ "people_bahais": [
+  "bahá'ís"
+ ],
+ "people_buddhists": [
+  "boeddhisten"
+ ],
+ "people_chinese_people": [
+  "volgers van de Chinese tradities"
+ ],
+ "people_christians": [
+  "christenen"
+ ],
+ "people_hindus": [
+  "hindoes"
+ ],
+ "people_humanists": [
+  "humanisten"
+ ],
+ "people_indigenous_people": [
+  "mensen in religies van inheemse volken"
+ ],
+ "people_jews": [
+  "joden"
+ ],
+ "people_muslims": [
+  "moslims"
+ ],
+ "people_norse_people": [
+  "volgers van de Noordse religie"
+ ],
+ "people_shinto_people": [
+  "volgers van het shintoïsme"
+ ],
+ "people_sikhs": [
+  "sikhs"
+ ],
+ "people_unaffiliated_people": [
+  "mensen zonder religie"
+ ],
+ "percent": [
+  "{n}%"
+ ],
+ "progress_covered": [
+  "{name} en ik hebben {topics} doorgenomen."
+ ],
+ "progress_none": [
+  "{name} en ik hebben nog niets over religies en levensbeschouwingen doorgenomen."
+ ],
+ "q_book": [
+  "Van wie is {book} het heilige geschrift: {choices}?"
+ ],
+ "q_branch": [
+  "{Branch} – van welke religie is dat een stroming: {choices}?"
+ ],
+ "q_building": [
+  "Dit gebouw is {building}. Waar hoort het bij: {choices}?"
+ ],
+ "q_fast": [
+  "{Fast} – wie houdt dit vasten: {choices}?"
+ ],
+ "q_festival": [
+  "Waar hoort {festival} bij: {choices}?",
+  "{Festival} – waar hoort dit feest bij: {choices}?"
+ ],
+ "q_founder": [
+  "{Founder} – bij welke religie hoort hij: {choices}?"
+ ],
+ "q_god": [
+  "Veel {people} – waarin geloven ze: {choices}?"
+ ],
+ "q_no_building": [
+  "Een van hen heeft geen heilig gebouw. Welke: {choices}?"
+ ],
+ "q_phenomenon": [
+  "{Item} – is dat een mythe, een ritueel of een heilige plaats?"
+ ],
+ "q_rite": [
+  "Waar hoort {rite} bij: {choices}?"
+ ],
+ "q_same_or_different": [
+  "{A} en {b} – en {theme}. Gemeenschappelijk of verschillend?"
+ ],
+ "q_spread": [
+  "Waar in de wereld wonen de meeste {people}: {choices}?"
+ ],
+ "q_state": [
+  "{Country} – hoe is het daar: {choices}?"
+ ],
+ "q_statement_anything_goes": [
+  "Godsdienstvrijheid betekent dat je alles mag doen, als het maar bij je religie hoort. Waar of niet waar?"
+ ],
+ "q_statement_blasphemy_2017": [
+  "Denemarken heeft in 2017 zijn wet op godslastering afgeschaft. Waar of niet waar?"
+ ],
+ "q_statement_both_sides": [
+  "Religies hebben veranderingen in de samenleving zowel aangedreven als tegengehouden. Waar of niet waar?"
+ ],
+ "q_statement_critique_is_hate": [
+  "Kritiek op religie is hetzelfde als haat tegen gelovigen. Waar of niet waar?"
+ ],
+ "q_statement_dk_freedom": [
+  "In Denemarken is er godsdienstvrijheid, hoewel de volkskerk door de staat wordt gesteund. Waar of niet waar?"
+ ],
+ "q_statement_insider_outsider": [
+  "Een gelovige en een buitenstaander kunnen dezelfde religie verschillend zien. Waar of niet waar?"
+ ],
+ "q_statement_keep_own": [
+  "In een dialoog kun je van elkaar leren zonder je eigen geloof of levensbeschouwing los te laten. Waar of niet waar?"
+ ],
+ "q_statement_many_kinds": [
+  "Extremisme komt voor in veel religies en ideologieën – ook in sommige zonder religie. Waar of niet waar?"
+ ],
+ "q_statement_must_agree": [
+  "Interreligieuze dialoog betekent dat je het over alles eens moet zijn. Waar of niet waar?"
+ ],
+ "q_statement_northern_ireland": [
+  "Het conflict in Noord-Ierland ging alleen over geloof. Waar of niet waar?"
+ ],
+ "q_statement_not_decide_truth": [
+  "Een religiewetenschapper moet niet beslissen of een religie waar is. Waar of niet waar?"
+ ],
+ "q_statement_not_only_faith": [
+  "Conflicten die religieus worden genoemd, gaan vaak ook over land, macht en geschiedenis. Waar of niet waar?"
+ ],
+ "q_statement_not_to_believe": [
+  "Godsdienstvrijheid betekent ook het recht om geen religie te hebben. Waar of niet waar?"
+ ],
+ "q_statement_oldest_best": [
+  "De oudste bron is altijd de betrouwbaarste. Waar of niet waar?"
+ ],
+ "q_statement_secular_means": [
+  "In een seculier land worden staat en religie gescheiden gehouden. Waar of niet waar?"
+ ],
+ "q_statement_self_critique": [
+  "Veel gelovigen hebben zelf kritiek op delen van hun eigen traditie. Waar of niet waar?"
+ ],
+ "q_statement_speaks_for_all": [
+  "Als een extremist zegt dat hij handelt in naam van een religie, spreekt hij voor iedereen in die religie. Waar of niet waar?"
+ ],
+ "q_statement_talk_and_listen": [
+  "Bij dialoog gaat het om praten én luisteren. Waar of niet waar?"
+ ],
+ "q_statement_text_and_practice": [
+  "Wat er in de heilige geschriften staat en wat mensen in de praktijk doen, kan verschillen – en beide worden bestudeerd. Waar of niet waar?"
+ ],
+ "q_story_name": [
+  "{Story} heeft een andere naam in de islam. Hoe heet hij daar: {choices}?"
+ ],
+ "q_story_third": [
+  "Het verhaal van {story} wordt verteld {in_a} en {in_b}. Waar wordt het nog meer verteld: {choices}?"
+ ],
+ "q_symbol": [
+  "Kijk naar het teken: {symbol}. Waar hoort het bij: {choices}?"
+ ],
+ "q_timeline": [
+  "Wat kwam eerst: {a} of {b}?"
+ ],
+ "qa_diff_catholic_protestant": [
+  "Katholieken en protestanten zijn allebei christenen. Het protestantisme ontstond met de Reformatie in de 16e eeuw, toen onder anderen Maarten Luther kritiek had op de kerk. De katholieke kerk heeft de paus als hoofd; de protestantse kerken hebben geen gezamenlijke leider."
+ ],
+ "qa_diff_sunni_shia": [
+  "Soennieten en sjiieten zijn de twee grootste stromingen in de islam. De splitsing begon na de dood van de profeet Mohammed, over de vraag wie de gelovigen moest leiden: veel sjiieten vinden dat het Ali had moeten zijn, de schoonzoon van de profeet. De meeste moslims zijn soenniet, en veel sjiieten wonen in Iran en Irak. Beide lezen de Koran en bidden tot God."
+ ],
+ "qa_offer_compare": [
+  "Wil je horen wat religies en levensbeschouwingen gemeen hebben, en wat verschilt?"
+ ],
+ "qa_offer_learn": [
+  "Zullen we meer leren over {topic}?"
+ ],
+ "qa_offer_month": [
+  "Wil je horen welke andere feesten er in {month} zijn?"
+ ],
+ "qa_which_right": [
+  "Mensen geloven verschillende dingen, en ik kies niet één religie of levensbeschouwing als de juiste. Het is een heel goede vraag om over te praten met je familie en anderen die je vertrouwt."
+ ],
+ "qa_you_believe": [
+  "Ik ben een kleine computer, dus ik geloof zelf nergens in. Maar ik kan vertellen wat veel mensen in verschillende religies en levensbeschouwingen geloven."
+ ],
+ "rule_bahai": [
+  "in het bahá'í-geloof in de geschriften van Bahá'u'lláh"
+ ],
+ "rule_buddhism": [
+  "in het boeddhisme in de leer van de Boeddha"
+ ],
+ "rule_chinese": [
+  "in de Chinese tradities door Confucius"
+ ],
+ "rule_christianity": [
+  "in het christendom door Jezus in de Bijbel"
+ ],
+ "rule_hinduism": [
+  "in het hindoeïsme in de Mahabharata"
+ ],
+ "rule_humanism": [
+  "in het humanisme als een regel die je kunt bedenken door zelf na te denken"
+ ],
+ "rule_islam": [
+  "in de islam in een van de hadiths van de profeet"
+ ],
+ "rule_judaism": [
+  "in het jodendom, bijvoorbeeld door rabbi Hillel in de Talmoed"
+ ],
+ "rule_sikhism": [
+  "in het sikhisme in de Guru Granth Sahib"
+ ],
+ "spread_how_many": [
+  "Ongeveer {pct_world} van alle mensen in de wereld zijn {people}, volgens de cijfers van het Pew Research Center voor 2020."
+ ],
+ "spread_source": [
+  "Cijfers voor 2020: Pew Research Center, 2025. Kaart: Natural Earth."
+ ],
+ "step_both_ask": [
+  "Gemeenschappelijk: allebei geven ze een antwoord op de grote vraag over God."
+ ],
+ "step_both_fasting": [
+  "Gemeenschappelijk: allebei kennen ze vasten."
+ ],
+ "step_both_festivals": [
+  "Gemeenschappelijk: allebei hebben ze feesten waarbij familie en vrienden samenkomen."
+ ],
+ "step_both_god": [
+  "Gemeenschappelijk: veel {people_a} en veel {people_b} {view_a}."
+ ],
+ "step_both_golden_rule": [
+  "Gemeenschappelijk: allebei kennen ze de gulden regel – behandel anderen zoals je zelf behandeld wilt worden."
+ ],
+ "step_both_meet": [
+  "Gemeenschappelijk: veel {people_a} en veel {people_b} komen samen met anderen om te vieren en te praten."
+ ],
+ "step_both_scripture": [
+  "Gemeenschappelijk: allebei hebben ze heilige geschriften."
+ ],
+ "step_both_story": [
+  "Gemeenschappelijk: het verhaal van {story} wordt zowel {in_a} als {in_b} verteld."
+ ],
+ "step_both_symbol": [
+  "Gemeenschappelijk: allebei hebben ze een teken waaraan veel mensen ze herkennen."
+ ],
+ "step_diff_abraham": [
+  "Veel joden, christenen en moslims noemen hem een stamvader in het geloof. De islam vertelt ook dat Ibrahim en zijn zoon Ismaël de Kaäba in Mekka bouwden."
+ ],
+ "step_diff_moses": [
+  "Veel joden herdenken het verhaal elk jaar met Pesach. Christenen lezen het in het Oude Testament, en veel moslims noemen Musa een van de grote profeten."
+ ],
+ "step_diff_noah": [
+  "Er zijn ook verschillen: in Genesis eindigt het verhaal met een regenboog. De Koran vertelt ook hoe Nuh zijn volk lang waarschuwde."
+ ],
+ "step_each_building": [
+  "Verschillend: veel {people_a} komen samen in {building_a}, en veel {people_b} in {building_b}."
+ ],
+ "step_each_building_none_humanism": [
+  "Verschillend: veel {people_other} komen samen in {building_other}. {People_none} hebben geen heilig gebouw."
+ ],
+ "step_each_building_none_norse": [
+  "Verschillend: veel {people_other} komen samen in {building_other}. Veel volgers van de Noordse religie komen buiten in de natuur bijeen."
+ ],
+ "step_each_fasting": [
+  "Verschillend: {in_a} is er {fast_a}, en {in_b} {fast_b}."
+ ],
+ "step_each_fasting_none": [
+  "Verschillend: {in_other} is er {fast_other}. Veel {people_none} vasten niet als deel van hun geloof of levensbeschouwing."
+ ],
+ "step_each_festivals": [
+  "Verschillend: {in_a} viert men {festivals_a}; {in_b} {festivals_b}."
+ ],
+ "step_each_god": [
+  "Verschillend: veel {people_a} {view_a}, terwijl veel {people_b} {view_b}."
+ ],
+ "step_each_golden_rule": [
+  "Verschillend: hij wordt in eigen woorden gezegd – {rule_a} en {rule_b}."
+ ],
+ "step_each_same_view": [
+  "Verschillend: ze zijn elk hun eigen traditie, met hun eigen geschiedenis, feesten en manieren van geloven."
+ ],
+ "step_each_same_view_none": [
+  "Verschillend: het humanisme is een hele levensbeschouwing over goed samenleven met anderen. Atheïsme zegt alleen dat je niet in een god gelooft."
+ ],
+ "step_each_scripture": [
+  "Verschillend: {in_a} leest men {book_a}; {in_b} {book_b}."
+ ],
+ "step_each_scripture_judaism_christianity": [
+  "Verschillend – en toch dichtbij: de joodse Tenach is ook een deel van de christelijke Bijbel, waar hij het Oude Testament heet. De Bijbel heeft ook het Nieuwe Testament."
+ ],
+ "step_each_scripture_none_humanism": [
+  "Verschillend: {in_other} leest men {book_other}. {People_none} hebben geen heilig boek – velen bouwen op ervaring, verstand en gesprek."
+ ],
+ "step_each_scripture_none_norse": [
+  "Verschillend: {in_other} leest men {book_other}. De Noordse religie heeft geen heilig boek – veel van wat we weten staat in de Edda's, die in de middeleeuwen zijn opgeschreven."
+ ],
+ "step_each_scripture_none_shinto": [
+  "Verschillend: {in_other} leest men {book_other}. Het shintoïsme heeft geen heilig boek – de oude verhalen over de kami staan in de Kojiki."
+ ],
+ "step_each_story": [
+  "Verschillend: het verhaal van {story} wordt {in_teller} verteld, maar niet {in_other}."
+ ],
+ "step_each_story_islam_abraham": [
+  "Verschillend: in de islam heet hij Ibrahim, en er wordt verteld dat hij en zijn zoon Ismaël de Kaäba in Mekka bouwden."
+ ],
+ "step_each_story_islam_moses": [
+  "Verschillend: in de islam heet hij Musa, en het verhaal staat in de Koran."
+ ],
+ "step_each_story_islam_noah": [
+  "Verschillend: in de islam heet hij Nuh, en het verhaal staat in de Koran. In Genesis eindigt het met een regenboog."
+ ],
+ "step_each_story_jc": [
+  "Verschillend: in het jodendom heet het boek Tenach. In het christendom staat hetzelfde verhaal in het Oude Testament van de Bijbel."
+ ],
+ "step_each_symbol": [
+  "Verschillend: {in_a} is het teken {symbol_a}; {in_b} is het {symbol_b}."
+ ],
+ "step_own_stories_buddhism": [
+  "Het boeddhisme heeft zijn eigen verhalen – bijvoorbeeld over prins Siddhartha, die de Boeddha werd."
+ ],
+ "step_own_stories_hinduism": [
+  "Het hindoeïsme heeft zijn eigen verhalen – bijvoorbeeld over Rama en Sita en over Krishna."
+ ],
+ "step_own_stories_humanism": [
+  "Het humanisme heeft geen heilige verhalen. Veel humanisten leren van ervaring, wetenschap en van elkaar."
+ ],
+ "step_side_asalha_puja": [
+  "Meerdere tradities herdenken een belangrijke les: met het feest Sjavoeot herdenken veel joden dat Mozes op de berg Sinaï de wet ontving."
+ ],
+ "step_side_bandi_chhor_divas": [
+  "Op dezelfde avond vieren veel hindoes en jains Divali – ook met lichtjes."
+ ],
+ "step_side_bodhi_day": [
+  "Veel boeddhisten in andere landen vieren de verlichting juist met Vesak, samen met de geboorte van de Boeddha – en meerdere religies herdenken een belangrijk moment in het leven van hun stichter."
+ ],
+ "step_side_books": [
+  "Veel religies hebben heilige geschriften – maar niet allemaal: het shintoïsme, de Noordse religie en veel inheemse volken geven hun verhalen op andere manieren door, en humanisten hebben geen heilig boek."
+ ],
+ "step_side_branches": [
+  "Bijna elke religie heeft stromingen – en ook binnen elke stroming beleven mensen hun geloof verschillend."
+ ],
+ "step_side_buildings": [
+  "Veel tradities hebben een plek om samen te komen – van de synagoge, de kerk en de moskee tot de gurdwara en het heiligdom. Sommige hebben geen heilig gebouw, zoals het humanisme en de Noordse religie."
+ ],
+ "step_side_chinese_new_year": [
+  "Nieuwjaar wordt op veel manieren gevierd: veel bahá'ís hebben Naw-Rúz, en in het shintoïsme bezoeken velen met nieuwjaar een heiligdom."
+ ],
+ "step_side_christmas": [
+  "Anderen vieren ook een geboorte: met Vesak herdenken veel boeddhisten dat de Boeddha werd geboren."
+ ],
+ "step_side_critique": [
+  "In een vrije samenleving mag je kritiek hebben op religies – en gelovigen mogen kritiek hebben op de samenleving. Het gaat erom ideeën te bekritiseren, niet mensen aan te vallen."
+ ],
+ "step_side_day_of_the_covenant": [
+  "Ook andere tradities herdenken hoe de leiding werd doorgegeven: in het sikhisme zei de tiende goeroe dat het heilige boek, de Guru Granth Sahib, na hem de goeroe zou zijn."
+ ],
+ "step_side_dialogue": [
+  "Bij dialoog gaat het erom elkaar beter te begrijpen – niet om te winnen of hetzelfde te worden."
+ ],
+ "step_side_diwali": [
+  "Veel sikhs en jains vieren rond dezelfde tijd een lichtfeest. En het jodendom heeft zijn lichtfeest, Chanoeka, in de winter."
+ ],
+ "step_side_dongzhi": [
+  "Velen vieren de donkerste tijd van het jaar: in de Noordse religie met het midwinterblót, en veel christenen een paar dagen later met Kerstmis."
+ ],
+ "step_side_easter": [
+  "Pasen ligt dicht bij het joodse Pesach, en die twee hangen samen. Veel hindoes vieren ook de lente – met Holi, het feest van de kleuren."
+ ],
+ "step_side_eid_al_adha": [
+  "Ibrahim heet in het jodendom en christendom Abraham – het verhaal over hem wordt in alle drie verteld. Islamitische feesten volgen de maan en vallen elk jaar ongeveer elf dagen eerder."
+ ],
+ "step_side_eid_al_fitr": [
+  "Vasten komt in meerdere religies voor: veel christenen vasten voor Pasen, en veel joden vasten op de heilige dag Jom Kipoer."
+ ],
+ "step_side_extremism": [
+  "Bij extremisme gaat het erom anderen met geweld of dreiging te willen dwingen. De grote meerderheid in elke religie en levensbeschouwing wijst dat af."
+ ],
+ "step_side_fasts": [
+  "Vasten komt in veel tradities voor, maar op verschillende manieren – van een dag tot een maand, en van helemaal niet eten tot iets laten. Veel sikhs en humanisten vasten niet als deel van hun geloof of levensbeschouwing."
+ ],
+ "step_side_founders": [
+  "Sommige tradities gaan terug op één persoon. Andere, zoals het jodendom, het hindoeïsme, het shintoïsme en de Noordse religie, zijn over een heel lange tijd gegroeid."
+ ],
+ "step_side_freedom": [
+  "Godsdienstvrijheid staat in de mensenrechten van de VN: je mag geloven, van geloof veranderen of niet geloven – en de vrijheid van anderen is de grens van je eigen vrijheid."
+ ],
+ "step_side_gods": [
+  "Religies en levensbeschouwingen antwoorden verschillend: één God, veel goden, geen god – of dat je het niet kunt weten."
+ ],
+ "step_side_gurpurab": [
+  "Veel tradities vieren de geboorte van een stichter: veel christenen vieren Jezus met Kerstmis, en veel boeddhisten de Boeddha met Vesak."
+ ],
+ "step_side_hanukkah": [
+  "Lichtjes in de donkere tijd van het jaar kent men ook elders: het hindoeïsme heeft het lichtfeest Divali, en veel christenen steken met Kerstmis kaarsen aan."
+ ],
+ "step_side_holi": [
+  "De lente wordt in veel tradities gevierd: veel joden vieren in de lente Pesach en veel christenen Pasen."
+ ],
+ "step_side_humanist_confirmation": [
+  "Veel jonge christenen doen in de kerk belijdenis of hun vormsel, en veel jonge joden hebben een bar of bat mitswa."
+ ],
+ "step_side_islamic_new_year": [
+  "Veel tradities hebben hun eigen nieuwjaar: het joodse nieuwjaar, Rosj Hasjana, valt in de herfst, en Chinees Nieuwjaar in de winter."
+ ],
+ "step_side_methods": [
+  "De religiewetenschap beschrijft en vergelijkt religies – ze beslist niet wie gelijk heeft. Dat probeert deze leraar ook te doen."
+ ],
+ "step_side_midsummer_blot": [
+  "In de Noordse landen vieren velen rond dezelfde tijd midzomer – een oud feest dat de kerk later aan Johannes de Doper verbond."
+ ],
+ "step_side_midwinter_blot": [
+  "Lichtjes in de donkere tijd van het jaar ken je ook van Kerstmis, Chanoeka en Divali."
+ ],
+ "step_side_naming_ceremony": [
+  "Veel tradities verwelkomen een nieuw kind: veel christenen hebben de doop, en ook het jodendom, de islam en het hindoeïsme hebben gebruiken wanneer een kind zijn naam krijgt."
+ ],
+ "step_side_naw_ruz": [
+  "Veel Iraniërs en anderen vieren ook nieuwjaar, Nowruz, bij de lente-equinox, welke religie ze ook hebben."
+ ],
+ "step_side_pentecost": [
+  "Pinksteren en het joodse Sjavoeot horen bij elkaar: beide vallen zeven weken na een lentefeest, en het Nieuwe Testament vertelt dat de leerlingen voor Sjavoeot in Jeruzalem waren."
+ ],
+ "step_side_pesach": [
+  "Pesach en het christelijke Pasen liggen in de lente dicht bij elkaar en hangen samen: het Nieuwe Testament vertelt dat Jezus Pesach vierde in Jeruzalem."
+ ],
+ "step_side_phenomena": [
+  "Mythen, rituelen en heilige plaatsen komen in bijna elke religie voor – daarom kun je ze vergelijken zonder te zeggen wie gelijk heeft."
+ ],
+ "step_side_qingming": [
+  "Veel tradities herdenken de doden: veel christenen steken met Allerheiligen kaarsen aan op graven."
+ ],
+ "step_side_raksha_bandhan": [
+  "Veel sikhs en jains in India vieren ook Raksha Bandhan – en veel tradities hebben dagen voor de familie: veel Chinese families komen met nieuwjaar samen."
+ ],
+ "step_side_ridvan": [
+  "Zoals veel christenen Jezus herdenken en veel moslims de profeet Mohammed, herdenken veel bahá'ís hun stichter met Ridván."
+ ],
+ "step_side_rites": [
+  "Niet elke traditie heeft één ceremonie: in de islam en het bahá'í-geloof is er geen vaste viering – veel jongeren beginnen gewoon te bidden en te vasten als ze ouder worden."
+ ],
+ "step_side_setsubun": [
+  "Veel tradities vieren een nieuw begin: veel Chinese families vieren rond dezelfde tijd nieuwjaar, en veel bahá'ís vieren Naw-Rúz bij de lente-equinox."
+ ],
+ "step_side_shavuot": [
+  "Ook het christelijke Pinksteren valt zeven weken na een lentefeest, Pasen – en het Nieuwe Testament vertelt dat de leerlingen voor Sjavoeot in Jeruzalem bijeen waren toen Pinksteren gebeurde."
+ ],
+ "step_side_shichi_go_san": [
+  "Veel tradities vieren kinderen: veel christenen hebben de doop, en humanisten hebben de naamgevingsceremonie."
+ ],
+ "step_side_shogatsu": [
+  "Veel mensen in Japan bezoeken met nieuwjaar ook een boeddhistische tempel – shintoïsme en boeddhisme leven daar naast elkaar."
+ ],
+ "step_side_spread": [
+  "Van alle mensen in de wereld is ongeveer {pct_christianity} christen, {pct_islam} moslim, {pct_unaffiliated} zonder religie, {pct_hinduism} hindoe, {pct_buddhism} boeddhist en {pct_judaism} joods. De rest hoort bij veel andere religies."
+ ],
+ "step_side_states": [
+  "De verhouding tussen staat en religie verschilt van land tot land – en godsdienstvrijheid bestaat met en zonder staatskerk."
+ ],
+ "step_side_symbols": [
+  "Elke traditie heeft haar tekens, en hier worden ze allemaal even groot getoond – geen enkel is belangrijker dan de andere."
+ ],
+ "step_side_timeline": [
+  "Veel religies hebben zich over duizenden jaren ontwikkeld, en er ontstaan nog steeds nieuwe stromingen en levensbeschouwingen."
+ ],
+ "step_side_vaisakhi": [
+  "Vaisakhi is ook een oogstfeest in Punjab dat veel hindoes vieren. En de lente wordt in veel tradities gevierd: veel joden vieren Pesach en veel christenen Pasen."
+ ],
+ "step_side_vesak": [
+  "Zoals veel christenen met Kerstmis de geboorte van Jezus vieren, vieren veel boeddhisten de geboorte van de Boeddha."
+ ],
+ "step_side_winter_nights": [
+  "Veel tradities herdenken in de herfst de doden: veel christenen hebben begin november Allerheiligen – en in China verzorgen veel families in de lente met Qingming de graven."
+ ],
+ "step_side_world_humanist_day": [
+  "Hij valt rond de zomerzonnewende, die veel anderen ook vieren: in de Noordse religie met het midzomerblót, en in de Noordse landen met midzomer."
+ ],
+ "step_spread_where": [
+  "{People} wonen over de hele wereld, maar de meesten – ongeveer {pct} van hen – wonen in {answer}."
+ ],
+ "step_spread_where_two": [
+  "{People} wonen over de hele wereld. De meesten – ongeveer {pct} van hen – wonen in {answer}, en bijna net zoveel – ongeveer {pct_second} – in {second}."
+ ],
+ "step_story_abraham": [
+  "Abraham leefde heel lang geleden. De verhalen zeggen dat hij in één God geloofde en zijn huis verliet voor een nieuw land."
+ ],
+ "step_story_moses": [
+  "Het verhaal van Mozes vertelt hoe hij de Israëlieten uit de slavernij in Egypte leidde en op een berg de geboden van God ontving."
+ ],
+ "step_story_noah": [
+  "In het verhaal van Noach zegt God tegen Noach dat hij een grote boot moet bouwen, een ark. Noach neemt zijn familie en de dieren mee, en ze komen door een grote overstroming heen."
+ ],
+ "step_when_both": [
+  "{A}: {when_a}. {B}: {when_b}."
+ ],
+ "step_where_abraham": [
+  "Hij staat in het boek Genesis, in de joodse Tenach en in de christelijke Bijbel. In de Koran heet hij Ibrahim, en een soera draagt zijn naam."
+ ],
+ "step_where_moses": [
+  "Het staat in het boek Exodus, in de joodse Tenach en in de christelijke Bijbel. In de Koran heet hij Musa, en hij is de profeet die het vaakst wordt genoemd."
+ ],
+ "step_where_noah": [
+  "Het verhaal staat in het boek Genesis, dat deel is van zowel de joodse Tenach als de christelijke Bijbel. De Koran vertelt over Nuh – onder andere in de soera die Nuh heet."
+ ],
+ "step_why_asalha_puja": [
+  "Asalha Puja hoort bij het boeddhisme. Bij volle maan in de zomer herdenken veel boeddhisten – vooral in landen als Thailand en Sri Lanka – de eerste keer dat de Boeddha onderwijs gaf."
+ ],
+ "step_why_bandi_chhor_divas": [
+  "Bandi Chhor Divas hoort bij het sikhisme. Het valt op dezelfde dag als Divali en herdenkt hoe goeroe Hargobind uit de gevangenis werd bevrijd. Velen steken lampjes aan bij de gurdwara."
+ ],
+ "step_why_bodhi_day": [
+  "Bodhi-dag hoort bij het boeddhisme. Op 8 december herdenken veel boeddhisten, vooral in Japan, dat de Boeddha verlicht werd terwijl hij onder een bodhiboom zat. Velen mediteren, en sommigen versieren een boompje."
+ ],
+ "step_why_book_bahai_writings": [
+  "De geschriften van Bahá'u'lláh, zoals de Kitáb-i-Aqdas, zijn de heilige teksten van het bahá'í-geloof. Veel bahá'ís lezen ook de geschriften van andere religies."
+ ],
+ "step_why_book_bible": [
+  "De Bijbel is het heilige boek van het christendom. Hij bevat het Oude Testament, dat bijna hetzelfde is als de joodse Tenach, en het Nieuwe Testament over Jezus."
+ ],
+ "step_why_book_guru_granth_sahib": [
+  "De Guru Granth Sahib is het heilige boek van het sikhisme. Veel sikhs zien het als hun eeuwige goeroe, en het heeft een eigen plek in de gurdwara."
+ ],
+ "step_why_book_quran": [
+  "De Koran is het heilige boek van de islam. Moslims geloven dat hij aan de profeet Mohammed werd geopenbaard, en velen leren delen ervan uit hun hoofd in het Arabisch."
+ ],
+ "step_why_book_tanakh": [
+  "De Tenach is het heilige geschrift van het jodendom: de Thora, de Profeten en de Geschriften. De Thora wordt in de synagoge voorgelezen."
+ ],
+ "step_why_book_tao_te_ching": [
+  "De Tao Te Ching is een oud Chinees boek over de tao, de weg, dat volgens het verhaal door Laozi is geschreven. De woorden van Confucius komen ook uit de Chinese tradities."
+ ],
+ "step_why_book_tipitaka": [
+  "De Tipitaka, de drie manden, is de oudste verzameling van de leer van de Boeddha. Veel mahayana-boeddhisten hebben ook andere geschriften, de soetra's."
+ ],
+ "step_why_book_vedas": [
+  "De Veda's zijn de oudste heilige teksten van het hindoeïsme, duizenden jaren oud. Veel hindoes lezen ook de Bhagavad Gita en de verhalen van de Ramayana en de Mahabharata."
+ ],
+ "step_why_branch_catholic": [
+  "Het katholicisme is de grootste stroming van het christendom, met de paus in Rome als hoofd."
+ ],
+ "step_why_branch_conservative_judaism": [
+  "Het conservatief jodendom ligt tussen het orthodox en het liberaal jodendom in: het houdt vast aan de wet, maar vindt dat die zich kan ontwikkelen."
+ ],
+ "step_why_branch_mahayana": [
+  "Mahayana is de grootste stroming van het boeddhisme, vooral in China, Korea, Japan en Vietnam."
+ ],
+ "step_why_branch_orthodox": [
+  "De orthodoxe kerk vind je vooral in Oost-Europa, Griekenland en Rusland. Zij en de katholieke kerk gingen in 1054 elk hun eigen weg."
+ ],
+ "step_why_branch_orthodox_judaism": [
+  "In het orthodox jodendom volgen velen de joodse wetten nauwgezet, zoals ze door de eeuwen heen zijn uitgelegd."
+ ],
+ "step_why_branch_protestant": [
+  "Het protestantisme ontstond bij de Reformatie in de zestiende eeuw. In Nederland is de Protestantse Kerk de grootste protestantse kerk."
+ ],
+ "step_why_branch_reform_judaism": [
+  "Het liberaal jodendom ontstond in de negentiende eeuw in Duitsland. Velen passen de traditie aan aan deze tijd, en vrouwen kunnen rabbijn zijn."
+ ],
+ "step_why_branch_shaivism": [
+  "In het shivaïsme vereren velen vooral de god Shiva."
+ ],
+ "step_why_branch_shia": [
+  "De sjiitische islam is de op één na grootste stroming binnen de islam, vooral in Iran en Irak. Veel sjiieten vinden dat Ali, de schoonzoon van de profeet, na hem de gelovigen had moeten leiden."
+ ],
+ "step_why_branch_sunni": [
+  "De soennitische islam is de grootste stroming binnen de islam. De splitsing met de sjia begon na de dood van de profeet Mohammed, over de vraag wie de gelovigen moest leiden."
+ ],
+ "step_why_branch_theravada": [
+  "Theravada is de oudste stroming binnen het boeddhisme, vooral in Sri Lanka, Thailand en Myanmar."
+ ],
+ "step_why_branch_vaishnavism": [
+  "In het vishnuïsme vereren velen vooral de god Vishnu – en Rama en Krishna, die velen zien als vormen van Vishnu."
+ ],
+ "step_why_branch_vajrayana": [
+  "Vajrayana is de boeddhistische stroming die je vooral vindt in Tibet, Bhutan en Mongolië."
+ ],
+ "step_why_building_chinese_temple": [
+  "Een Chinese tempel kan taoïstisch, boeddhistisch of voor de volksreligie zijn. Velen branden er wierook en bidden om geluk en hulp voor de familie."
+ ],
+ "step_why_building_church": [
+  "Een kerk is de plek waar veel christenen samenkomen voor de kerkdienst, doop, bruiloften en Kerstmis."
+ ],
+ "step_why_building_gurdwara": [
+  "Een gurdwara is de plek waar veel sikhs samenkomen om te bidden en te zingen. In de langar, de keuken, krijgt iedereen die komt gratis eten."
+ ],
+ "step_why_building_house_of_worship": [
+  "Een bahá'í-huis van aanbidding heeft negen zijden en een koepel, en het staat open voor mensen van alle religies. Veel bahá'ís komen ook bij elkaar thuis samen."
+ ],
+ "step_why_building_mandir": [
+  "Een mandir is een hindoeïstische tempel. Veel hindoes komen er om te bidden, bloemen en eten te geven en feesten te vieren."
+ ],
+ "step_why_building_mosque": [
+  "Een moskee is de plek waar veel moslims samenkomen om te bidden – vooral op vrijdag rond het middaguur. Je trekt je schoenen uit voordat je de gebedsruimte in gaat."
+ ],
+ "step_why_building_none_humanism": [
+  "Het humanisme heeft geen heilig gebouw. Veel humanisten komen samen waar ruimte is – in een buurthuis of een park bijvoorbeeld – voor feesten en gesprekken."
+ ],
+ "step_why_building_none_indigenous": [
+  "De religies van inheemse volken hebben vaak geen gebouw. Voor velen zijn bergen, meren, bossen en andere plekken in de natuur heilig."
+ ],
+ "step_why_building_none_norse": [
+  "De Noordse religie heeft zelden een vast gebouw. Veel aanhangers komen samen in de natuur – bij een meer, in een bos of op een heuvel."
+ ],
+ "step_why_building_shrine": [
+  "Een shintoschrijn heeft bij de ingang een poort, een torii. Velen wassen hun handen en mond voordat ze bidden, en in het shinto geloven velen dat er kami – goddelijke krachten – wonen."
+ ],
+ "step_why_building_synagogue": [
+  "Een synagoge is de plek waar veel joden samenkomen om te bidden, de heilige teksten te lezen en elkaar te ontmoeten."
+ ],
+ "step_why_building_vihara": [
+  "Een boeddhistische tempel is een plek waar veel boeddhisten mediteren, luisteren naar de leer van de Boeddha en monniken en nonnen ontmoeten."
+ ],
+ "step_why_chinese_new_year": [
+  "Chinees Nieuwjaar, het Lentefeest, hoort bij de Chinese tradities. Het volgt de maan en valt tussen eind januari en half februari. Veel families komen samen, geven rode enveloppen met geld en eren hun voorouders."
+ ],
+ "step_why_christmas": [
+  "Kerstmis hoort bij het christendom. Christenen vieren dat Jezus werd geboren. Velen gaan naar de kerk, en veel families vieren het met lichtjes, eten en cadeaus – ook veel mensen die geen christen zijn."
+ ],
+ "step_why_day_of_the_covenant": [
+  "De Dag van het Verbond hoort bij het bahá'í-geloof. Op 26 november herdenken veel bahá'ís dat Bahá'u'lláh zijn zoon 'Abdu'l-Bahá aanwees om de gemeenschap na hem te leiden, zodat die bij elkaar bleef."
+ ],
+ "step_why_diwali": [
+  "Divali hoort bij het hindoeïsme. Het is het lichtfeest in de herfst, wanneer velen kleine olielampjes aansteken, kleurige patronen maken en zoetigheid eten. Velen vertellen over Rama en Sita, die weer thuiskwamen."
+ ],
+ "step_why_dongzhi": [
+  "Dongzhi is het feest van de winterzonnewende en hoort bij de Chinese tradities. Op de kortste dag van het jaar komen veel families samen om te eten – in het zuiden vaak zoete rijstballetjes, tangyuan, en in het noorden dumplings."
+ ],
+ "step_why_easter": [
+  "Pasen hoort bij het christendom. Het wordt in het voorjaar gevierd, en christenen geloven dat Jezus stierf en op paasmorgen opstond uit de dood."
+ ],
+ "step_why_eid_al_adha": [
+  "Het Offerfeest hoort bij de islam. Het herdenkt Ibrahim, die bereid was te doen wat God hem vroeg. Veel moslims delen eten met familie, vrienden en mensen die minder hebben."
+ ],
+ "step_why_eid_al_fitr": [
+  "Het Suikerfeest hoort bij de islam. Het is het feest aan het einde van de vastenmaand ramadan. Veel moslims hebben gevast van zonsopgang tot zonsondergang, en met het Suikerfeest krijgen velen nieuwe kleren, bezoeken ze familie en geven ze aan mensen die minder hebben."
+ ],
+ "step_why_fast_lent": [
+  "De vastentijd zijn de 40 dagen voor Pasen. Veel christenen laten iets staan, zoals vlees of snoep, en sommigen vasten op bepaalde dagen."
+ ],
+ "step_why_fast_nineteen_day_fast": [
+  "Het bahá'í-vasten duurt 19 dagen in maart, voor het nieuwjaar Naw-Rúz. Veel volwassen bahá'ís eten en drinken niet van zonsopgang tot zonsondergang."
+ ],
+ "step_why_fast_ramadan": [
+  "Ramadan is de vastenmaand in de islam. Veel volwassen moslims eten en drinken niet van zonsopgang tot zonsondergang, en 's avonds eet de familie samen."
+ ],
+ "step_why_fast_uposatha": [
+  "De uposatha-dagen zijn boeddhistische feestdagen bij nieuwe maan en volle maan. Veel boeddhisten eten op die dagen niet meer na het middaguur en bezoeken de tempel."
+ ],
+ "step_why_fast_yom_kippur": [
+  "Jom Kipoer is de Grote Verzoendag, de heiligste dag in het jodendom. Veel volwassen joden vasten ongeveer 25 uur en bidden om vergeving."
+ ],
+ "step_why_founder_bahaullah": [
+  "Bahá'u'lláh leefde in de negentiende eeuw in Perzië, het huidige Iran. Bahá'ís zien hem als Gods boodschapper voor onze tijd, en voor hem kwam de Báb, die ze ook eren."
+ ],
+ "step_why_founder_confucius": [
+  "Confucius was zo'n 2500 jaar geleden een leraar in China. Hij leerde over respect in de familie, goede manieren en hoe je een goed mens bent."
+ ],
+ "step_why_founder_guru_nanak": [
+  "Guru Nanak leefde zo'n 500 jaar geleden in Punjab. Hij leerde dat er één God is en dat alle mensen evenveel waard zijn. Hij was de eerste van de tien goeroes van de sikhs."
+ ],
+ "step_why_founder_jesus": [
+  "Jezus leefde zo'n 2000 jaar geleden in het land dat nu Israël en Palestina is. Christenen geloven dat hij de Zoon van God is. In de islam heet hij Isa en geldt hij als profeet."
+ ],
+ "step_why_founder_laozi": [
+  "Laozi was zo'n 2500 jaar geleden een wijze in China. Volgens het verhaal schreef hij de Tao Te Tsjing, en hij geldt als de stichter van het taoïsme."
+ ],
+ "step_why_founder_muhammad": [
+  "De profeet Mohammed leefde zo'n 1400 jaar geleden in Mekka en Medina. Moslims zien hem als de laatste profeet, en velen zeggen dat hij dezelfde boodschap bracht als de profeten voor hem. Veel moslims beelden hem niet af, en dat doen wij hier ook niet."
+ ],
+ "step_why_founder_siddhartha": [
+  "Siddhartha Gautama was zo'n 2500 jaar geleden een prins in India. Hij zocht naar een antwoord op de vraag waarom mensen lijden, en hij werd de Boeddha genoemd, de ontwaakte."
+ ],
+ "step_why_god_agnosticism": [
+  "Veel agnosten vinden dat je niet kunt weten of er een god is."
+ ],
+ "step_why_god_atheism": [
+  "Atheïsten geloven niet in een god – dat is wat het woord betekent."
+ ],
+ "step_why_god_bahai": [
+  "Veel bahá'ís geloven in één God, die in veel religies boodschappers heeft gestuurd."
+ ],
+ "step_why_god_buddhism": [
+  "Dat verschilt: het boeddhisme draait niet om een scheppende god. Veel boeddhisten volgen de leer van de Boeddha, en in sommige scholen worden ook goddelijke wezens vereerd."
+ ],
+ "step_why_god_chinese": [
+  "Dat verschilt: het taoïsme spreekt over de tao, de weg, en velen eren goden en voorouders. Het confucianisme gaat vooral over hoe je goed samenleeft."
+ ],
+ "step_why_god_christianity": [
+  "Veel christenen geloven in één God – en dat God de Vader, de Zoon en de Heilige Geest is, en toch één."
+ ],
+ "step_why_god_hinduism": [
+  "Dat verschilt: veel hindoes vereren veel goden, zoals Vishnu, Shiva en Lakshmi, en velen zien hen als vormen van één goddelijke werkelijkheid."
+ ],
+ "step_why_god_humanism": [
+  "Veel humanisten geloven niet in een god. Ze vinden dat mensen zelf zin moeten vinden en goed voor elkaar moeten zijn."
+ ],
+ "step_why_god_indigenous": [
+  "Dat verschilt van volk tot volk: velen geloven in geesten in de natuur en in de voorouders, sommigen in een schepper."
+ ],
+ "step_why_god_islam": [
+  "Veel moslims geloven in één God, Allah – het Arabische woord voor God."
+ ],
+ "step_why_god_judaism": [
+  "Veel joden geloven in één God, die de wereld schiep en de Thora gaf."
+ ],
+ "step_why_god_norse": [
+  "Veel aanhangers van de Noordse religie geloven in veel goden, zoals Odin, Thor en Freya."
+ ],
+ "step_why_god_shinto": [
+  "In het shinto geloven velen in kami: veel goddelijke krachten in de natuur, op plekken en in de voorouders."
+ ],
+ "step_why_god_sikhism": [
+  "Veel sikhs geloven in één God, die in alles en iedereen is."
+ ],
+ "step_why_gurpurab": [
+  "Guru Nanak Gurpurab hoort bij het sikhisme. Bij volle maan in november vieren veel sikhs de geboorte van Guru Nanak, de eerste goeroe. Velen lezen de hele Guru Granth Sahib hardop voor in de gurdwara, lopen in een processie mee en delen eten in de langar."
+ ],
+ "step_why_hanukkah": [
+  "Chanoeka hoort bij het jodendom. Het is een lichtfeest in de winter dat acht dagen duurt, en veel joden steken elke avond een kaars meer aan."
+ ],
+ "step_why_holi": [
+  "Holi hoort bij het hindoeïsme. Het is het feest van de kleuren in het voorjaar, wanneer velen met gekleurd poeder en water gooien en vieren dat het goede wint van het kwade."
+ ],
+ "step_why_humanist_confirmation": [
+  "Humanistische confirmatie hoort bij het humanisme. Jongeren die niet in de kerk gevormd willen worden, kunnen in plaats daarvan een cursus volgen over het leven en over zelf nadenken – en daarna feestvieren. Dat is bijvoorbeeld in Noorwegen gebruikelijk."
+ ],
+ "step_why_islamic_new_year": [
+  "Het islamitisch nieuwjaar hoort bij de islam. Het is de eerste dag van de maand moeharram, en de jaren worden geteld vanaf het moment dat de profeet Mohammed van Mekka naar Medina trok. Veel moslims staan er rustig bij stil, en voor veel sjiieten zijn de eerste dagen van moeharram een tijd van rouw."
+ ],
+ "step_why_midsummer_blot": [
+  "De midzomerblót hoort bij de Noordse religie. Die wordt gehouden bij de zomerzonnewende, de lichtste tijd van het jaar, en veel aanhangers komen samen in de natuur."
+ ],
+ "step_why_midwinter_blot": [
+  "De midwinterblót hoort bij de Noordse religie. Die wordt gehouden bij de winterzonnewende, als de dagen weer langer worden, en veel aanhangers komen samen, vaak buiten. Het oude woord joel komt van dat feest."
+ ],
+ "step_why_naming_ceremony": [
+  "De humanistische naamgevingsceremonie hoort bij het humanisme. Een nieuw kind wordt welkom geheten en krijgt zijn naam – zonder religie – samen met familie en vrienden."
+ ],
+ "step_why_naw_ruz": [
+  "Naw-Rúz hoort bij het bahá'í-geloof. Het is het nieuwjaar bij de lente-equinox, rond 21 maart, na 19 dagen vasten. Velen vieren het met gebed, eten en een feest."
+ ],
+ "step_why_pentecost": [
+  "Pinksteren hoort bij het christendom. Het komt zeven weken na Pasen, en veel christenen vieren dat de Heilige Geest kwam bij de leerlingen van Jezus. Velen noemen het de verjaardag van de kerk. De naam komt van het Griekse woord voor de vijftigste."
+ ],
+ "step_why_pesach": [
+  "Pesach, het joodse paasfeest, hoort bij het jodendom. Het wordt in het voorjaar gevierd, en bij een feestmaaltijd vertellen veel joden hoe Mozes de Israëlieten uit de slavernij in Egypte leidde."
+ ],
+ "step_why_phen_alms_round": [
+  "Een ritueel: 's ochtends lopen boeddhistische monniken, bijvoorbeeld in Thailand, rond en krijgen eten, en wie geeft, doet een goede daad."
+ ],
+ "step_why_phen_amaterasu": [
+  "Een mythe: in het shinto wordt verteld dat de zonnegodin Amaterasu zich verstopte in een grot, zodat de wereld donker werd, tot de andere kami haar naar buiten lokten."
+ ],
+ "step_why_phen_baptism": [
+  "Een ritueel: met de doop word je opgenomen in de christelijke kerk – vaak als baby."
+ ],
+ "step_why_phen_bethlehem": [
+  "Een heilige plek: de Geboortekerk in Bethlehem staat waar volgens de christelijke traditie Jezus werd geboren."
+ ],
+ "step_why_phen_blot": [
+  "Een ritueel: een blót is een offer in de Noordse religie – nu vaak met eten en drinken en een toost op de goden."
+ ],
+ "step_why_phen_bodh_gaya": [
+  "Een heilige plek: in Bodh Gaya werd de Boeddha onder een boom verlicht, vertelt de traditie, en veel boeddhisten reizen erheen."
+ ],
+ "step_why_phen_creation_genesis": [
+  "Een mythe: het scheppingsverhaal vertelt hoe God de wereld in zes dagen schiep en op de zevende rustte. Het is heilig in het jodendom en het christendom."
+ ],
+ "step_why_phen_golden_temple": [
+  "Een heilige plek: de Gouden Tempel in Amritsar is de belangrijkste gurdwara van het sikhisme, en de langar daar geeft elke dag tienduizenden mensen te eten."
+ ],
+ "step_why_phen_ise": [
+  "Een heilige plek: het Ise-heiligdom is een van de belangrijkste heiligdommen van het shinto, gewijd aan de zonnegodin Amaterasu."
+ ],
+ "step_why_phen_langar": [
+  "Een ritueel: in de langar eet iedereen samen op de grond en krijgt hetzelfde eten, wie je ook bent – een teken dat mensen gelijk zijn."
+ ],
+ "step_why_phen_mecca": [
+  "Een heilige plek: Mekka is de heiligste stad van de islam. Veel moslims reizen erheen voor de hadj, de bedevaart."
+ ],
+ "step_why_phen_naming": [
+  "Een ritueel: er zijn ook rituelen zonder religie – de humanistische naamgevingsceremonie is er een."
+ ],
+ "step_why_phen_puja": [
+  "Een ritueel: puja is hindoeïstische verering met bloemen, licht, wierook en eten, thuis of in de tempel."
+ ],
+ "step_why_phen_ragnarok": [
+  "Een mythe: in de Noordse mythologie is Ragnarok het laatste gevecht van de goden, als de wereld vergaat – en er een nieuwe wereld opkomt."
+ ],
+ "step_why_phen_ramayana": [
+  "Een mythe: de Ramayana is het grote hindoeïstische epos over prins Rama, zijn vrouw Sita en de strijd tegen de demonenkoning Ravana."
+ ],
+ "step_why_phen_salat": [
+  "Een ritueel: salat is het islamitische gebed, vijf keer per dag, gericht op Mekka."
+ ],
+ "step_why_phen_seder": [
+  "Een ritueel: de sedermaaltijd wordt gehouden op de eerste avond van Pesach, als de familie vertelt over de uittocht uit Egypte."
+ ],
+ "step_why_phen_uluru": [
+  "Een heilige plek: Uluru in Australië is heilig voor het Anangu-volk, en sinds 2019 mogen bezoekers er niet meer op klimmen."
+ ],
+ "step_why_phen_varanasi": [
+  "Een heilige plek: Varanasi aan de rivier de Ganges is een van de heiligste steden van het hindoeïsme, en velen baden in de rivier."
+ ],
+ "step_why_phen_western_wall": [
+  "Een heilige plek: de Klaagmuur is een deel van de muur rond de oude Tempelberg in Jeruzalem, en veel joden bidden er."
+ ],
+ "step_why_qingming": [
+  "Qingming hoort bij de Chinese tradities. Rond 5 april bezoeken veel families de graven van hun voorouders, maken ze schoon en brengen eten en bloemen."
+ ],
+ "step_why_raksha_bandhan": [
+  "Raksha Bandhan hoort bij het hindoeïsme. Bij volle maan aan het eind van de zomer knopen veel zussen een draadje, een rakhi, om de pols van hun broer, en de broer belooft goed voor zijn zus te zorgen. Ook veel neven, nichten en vrienden knopen rakhi's."
+ ],
+ "step_why_ridvan": [
+  "Ridván hoort bij het bahá'í-geloof. Het feest duurt 12 dagen vanaf ongeveer 21 april en herdenkt hoe Bahá'u'lláh in 1863, in een tuin in Bagdad, zijn volgelingen over zijn zending vertelde."
+ ],
+ "step_why_rite_amrit_sanchar": [
+  "Amrit sanchar is de inwijding van sikhs in de khalsa. Je kunt die op elke leeftijd ontvangen, als je je er klaar voor voelt, en daarna draag je de vijf K's."
+ ],
+ "step_why_rite_bar_bat_mitzvah": [
+  "Bar mitswa voor jongens van 13 en bat mitswa voor meisjes van 12 of 13: de jongere wordt volwassen in het geloof, en velen lezen in de synagoge hardop voor uit de Thora."
+ ],
+ "step_why_rite_confirmation": [
+  "Bij de belijdenis of het vormsel bevestigen veel jonge christenen de doop die ze als kind kregen. De leeftijd verschilt per kerk en per land."
+ ],
+ "step_why_rite_humanist_confirmation": [
+  "Humanistische confirmatie is voor jongeren die zonder religie willen vieren dat ze volwassen worden – met een cursus over het leven en een feest."
+ ],
+ "step_why_rite_seijin_shiki": [
+  "Seijin shiki is het Japanse feest voor jongeren die volwassen worden. Het is een officiële feestdag, en velen bezoeken een shintoschrijn."
+ ],
+ "step_why_rite_shinbyu": [
+  "Shinbyu is een boeddhistisch gebruik, vooral in Myanmar: een jongen wordt een tijdje novice in een klooster, zoals prins Siddhartha zijn paleis verliet."
+ ],
+ "step_why_rite_upanayana": [
+  "Upanayana is een hindoeïstische ceremonie waarbij sommige jongens – en tegenwoordig ook sommige meisjes – een heilig koord krijgen en de heilige teksten beginnen te leren."
+ ],
+ "step_why_setsubun": [
+  "Setsubun hoort bij het shinto en wordt ook bij veel boeddhistische tempels in Japan gevierd. Het markeert het begin van de lente volgens de oude kalender: velen gooien geroosterde bonen en roepen dat het ongeluk naar buiten moet en het geluk naar binnen."
+ ],
+ "step_why_shavuot": [
+  "Sjavoeot hoort bij het jodendom. Het komt zeven weken na Pesach, en veel joden herdenken dat God Mozes op de berg Sinaï de Thora gaf. Velen eten zuivelgerechten en versieren met bloemen en groen."
+ ],
+ "step_why_shichi_go_san": [
+  "Shichi-go-san betekent zeven-vijf-drie en hoort bij het shinto. Op 15 november nemen veel families kinderen van drie, vijf en zeven jaar mee naar een schrijn en bidden om een goed leven voor hen."
+ ],
+ "step_why_shogatsu": [
+  "Shogatsu is het Japanse nieuwjaar en hoort bij het shinto. Op 1 januari en de dagen erna bezoeken velen een schrijn en bidden om een goed jaar."
+ ],
+ "step_why_state_de": [
+  "Duitsland heeft geen staatskerk, maar de staat en de kerken werken samen: de staat int kerkbelasting voor de kerken die dat willen."
+ ],
+ "step_why_state_dk": [
+  "In Denemarken is de evangelisch-lutherse kerk de volkskerk en wordt ze door de staat gesteund, zo staat in de grondwet. De grondwet geeft ook godsdienstvrijheid."
+ ],
+ "step_why_state_fr": [
+  "Frankrijk is een seculiere staat: sinds een wet uit 1905 worden staat en religie gescheiden gehouden – dat heet laïcité."
+ ],
+ "step_why_state_gb": [
+  "In Engeland is de Church of England de staatskerk, en de vorst is er het hoogste gezag van. In Schotland en Wales is het anders."
+ ],
+ "step_why_state_in": [
+  "India is volgens de grondwet een seculiere staat, ook al zijn veel Indiërs religieus – de meesten hindoe, en velen moslim, christen, sikh of iets anders."
+ ],
+ "step_why_state_ir": [
+  "Iran is een islamitische republiek: de grondwet maakt de sjiitische islam tot staatsgodsdienst."
+ ],
+ "step_why_state_no": [
+  "In Noorwegen is de Noorse kerk de volkskerk en wordt ze door de staat gesteund, zo staat in de grondwet – en er is godsdienstvrijheid."
+ ],
+ "step_why_state_sa": [
+  "In Saoedi-Arabië is de islam staatsgodsdienst, en de basiswet van het land berust op de Koran en de soenna van de profeet."
+ ],
+ "step_why_state_se": [
+  "Zweden scheidde kerk en staat in 2000. De Zweedse kerk is nu een geloofsgemeenschap zoals de andere, alleen de grootste."
+ ],
+ "step_why_state_us": [
+  "De Verenigde Staten zijn een seculiere staat: de grondwet zegt dat de staat geen officiële godsdienst mag hebben en dat er godsdienstvrijheid is."
+ ],
+ "step_why_statement_anything_goes": [
+  "Onwaar: je mag geloven wat je wilt, maar de wet stelt grenzen aan wat je mag doen – bijvoorbeeld om de veiligheid en de rechten van anderen te beschermen."
+ ],
+ "step_why_statement_blasphemy_2017": [
+  "Waar: het Deense parlement schafte die in 2017 af. In 2023 kwam er een nieuwe wet tegen de ongepaste behandeling van geschriften met een wezenlijke religieuze betekenis, zoals ze in het openbaar verbranden – ook daarover verschillen de meningen."
+ ],
+ "step_why_statement_both_sides": [
+  "Waar: velen vochten vanwege hun geloof tegen de slavernij en voor burgerrechten – en anderen gebruikten religie om de slavernij te verdedigen. Religie kan beide kanten op gebruikt worden."
+ ],
+ "step_why_statement_critique_is_hate": [
+  "Onwaar: je kunt de ideeën van een religie bekritiseren en toch de mensen respecteren die geloven. Maar sommigen ervaren kritiek als een aanval – daarom maakt het uit hoe je het zegt."
+ ],
+ "step_why_statement_dk_freedom": [
+  "Waar: de Deense grondwet maakt de volkskerk tot kerk van de staat en geeft tegelijk iedereen het recht om zijn geloof te belijden – of geen."
+ ],
+ "step_why_statement_insider_outsider": [
+  "Waar: dat heet het insider- en outsiderperspectief. Allebei kunnen ze iets leren, en een goede beschrijving is er een waarin de gelovige zich herkent."
+ ],
+ "step_why_statement_keep_own": [
+  "Waar: velen merken dat ze hun eigen traditie beter begrijpen nadat ze met anderen hebben gepraat."
+ ],
+ "step_why_statement_many_kinds": [
+  "Waar: er zijn gewelddadige extremisten geweest met veel verschillende religies en politieke ideologieën achter zich. Geen enkele religie of levensbeschouwing heeft daar het monopolie op."
+ ],
+ "step_why_statement_must_agree": [
+  "Onwaar: dialoog gaat over elkaar begrijpen – je kunt het daarna nog steeds oneens zijn en toch iets geleerd hebben."
+ ],
+ "step_why_statement_northern_ireland": [
+  "Onwaar: het wordt vaak een conflict tussen katholieken en protestanten genoemd, maar het ging ook over bij welk land Noord-Ierland moest horen, en over gelijke rechten."
+ ],
+ "step_why_statement_not_decide_truth": [
+  "Waar: godsdienstwetenschappers beschrijven wat mensen geloven en doen, zonder te beslissen of het waar is – dat heet methodologisch agnosticisme."
+ ],
+ "step_why_statement_not_only_faith": [
+  "Waar: religie kan deel zijn van een conflict, maar het gaat vaak ook over land, macht, armoede en oud onrecht."
+ ],
+ "step_why_statement_not_to_believe": [
+  "Waar: godsdienstvrijheid geldt ook voor atheïsten, agnosten en humanisten – je mag geloven, van geloof veranderen of niet geloven."
+ ],
+ "step_why_statement_oldest_best": [
+  "Onwaar: een oude bron kan dicht bij de gebeurtenissen staan, maar kan ook gekleurd zijn door wie hem schreef en waarom. Bronnenkritiek vraagt naar allebei."
+ ],
+ "step_why_statement_secular_means": [
+  "Waar: dat is wat seculier betekent. Het betekent niet dat mensen niet religieus zijn – alleen dat de staat geen officiële godsdienst heeft."
+ ],
+ "step_why_statement_self_critique": [
+  "Waar: de Reformatie begon als kritiek van binnen de kerk, en in veel religies praten gelovigen nu over hoe hun traditie begrepen moet worden."
+ ],
+ "step_why_statement_speaks_for_all": [
+  "Onwaar: een extremist spreekt voor zichzelf en zijn groep. De grote meerderheid binnen de religie wijst het af – en velen zijn zelf slachtoffer van extremisme."
+ ],
+ "step_why_statement_talk_and_listen": [
+  "Waar: luisteren naar hoe de ander zijn eigen geloof uitlegt, is minstens zo belangrijk als vertellen over je eigen geloof."
+ ],
+ "step_why_statement_text_and_practice": [
+  "Waar: godsdienstwetenschappers lezen de heilige teksten, maar bestuderen ook geleefde religie – wat mensen echt geloven en doen."
+ ],
+ "step_why_symbol_crescent_star": [
+  "De halve maan en de ster zie je op veel moskeeën en vlaggen, en ze worden vaak met de islam verbonden. Het teken staat niet in de Koran, en sommige moslims gebruiken het niet."
+ ],
+ "step_why_symbol_cross": [
+  "Het kruis is het teken van het christendom. Het herinnert veel christenen eraan dat Jezus aan een kruis stierf – en, zoals christenen geloven, weer opstond."
+ ],
+ "step_why_symbol_dharma_wheel": [
+  "Het dharmawiel is het teken van het boeddhisme. De acht spaken staan voor de leer van de Boeddha over het achtvoudige pad."
+ ],
+ "step_why_symbol_happy_human": [
+  "De Happy Human, een figuurtje met de armen omhoog, is een teken dat veel humanisten gebruiken. Het staat voor een leven waarin mensen zelf nadenken en voor elkaar zorgen."
+ ],
+ "step_why_symbol_khanda": [
+  "De khanda is het teken van het sikhisme: een tweesnijdend zwaard in het midden, een ring en twee zwaarden aan de zijkanten. De ring staat ervoor dat God geen begin en geen einde heeft, en de twee zwaarden voor het geestelijke en het wereldlijke leven."
+ ],
+ "step_why_symbol_mjolnir": [
+  "De hamer van Thor, Mjölnir, is een teken dat veel aanhangers van de Noordse religie dragen. In de oude verhalen is het de hamer van Thor, de god van de donder."
+ ],
+ "step_why_symbol_nine_star": [
+  "De negenpuntige ster is een teken dat veel bahá'ís gebruiken. Negen is het hoogste getal van één cijfer, en het staat voor iets wat heel en volledig is."
+ ],
+ "step_why_symbol_om": [
+  "Om is een heilige klank en een heilig teken in het hindoeïsme. Veel hindoes zeggen het als ze bidden en mediteren."
+ ],
+ "step_why_symbol_star_of_david": [
+  "De davidster is een teken dat velen met het jodendom verbinden. De zevenarmige kandelaar, de menora, is een nog ouder joods teken."
+ ],
+ "step_why_symbol_torii": [
+  "De torii, de poort van een schrijn, is het teken dat velen met het shinto verbinden. Als je erdoorheen loopt, stap je een heilige plek binnen."
+ ],
+ "step_why_symbol_yin_yang": [
+  "Yin en yang is een teken uit de Chinese tradities, vooral het taoïsme: twee tegenpolen, donker en licht, die bij elkaar horen en elk een beetje van de ander in zich hebben."
+ ],
+ "step_why_vaisakhi": [
+  "Vaisakhi hoort bij het sikhisme. Het wordt rond 14 april gevierd en herdenkt hoe Guru Gobind Singh in 1699 de eerste leden van de khalsa, de gemeenschap van de sikhs, bijeenbracht. Velen gaan naar de gurdwara en lopen mee in processies."
+ ],
+ "step_why_vesak": [
+  "Vesak hoort bij het boeddhisme. Bij volle maan in het voorjaar herdenken veel boeddhisten dat de Boeddha werd geboren, verlicht werd en stierf. Velen steken kaarsen en lantaarns aan en doen iets goeds voor anderen. In sommige landen wordt de geboorte van de Boeddha op een andere dag gevierd."
+ ],
+ "step_why_winter_nights": [
+  "De Winternachten horen bij de Noordse religie. Eind oktober, als volgens de oude IJslandse kalender de winter begint, houden veel aanhangers van Ásatrú een blót en herdenken ze hun voorouders en het jaar dat voorbij is."
+ ],
+ "step_why_world_humanist_day": [
+  "Wereldhumanistendag hoort bij het humanisme. Op 21 juni vieren veel humanisten menselijke waarden – zelf nadenken, vriendelijkheid en wetenschap – en humanistische groepen over de hele wereld houden bijeenkomsten en feesten."
+ ],
+ "subject": [
+  "Religie"
+ ],
+ "the_chinese_temple": [
+  "de tempel"
+ ],
+ "the_church": [
+  "de kerk"
+ ],
+ "the_gurdwara": [
+  "de gurdwara"
+ ],
+ "the_house_of_worship": [
+  "het huis van aanbidding"
+ ],
+ "the_mandir": [
+  "de mandir"
+ ],
+ "the_mosque": [
+  "de moskee"
+ ],
+ "the_shrine": [
+  "de schrijn"
+ ],
+ "the_synagogue": [
+  "de synagoge"
+ ],
+ "the_vihara": [
+  "de boeddhistische tempel"
+ ],
+ "topic_branches": [
+  "stromingen"
+ ],
+ "topic_buildings": [
+  "gebouwen"
+ ],
+ "topic_coming_of_age": [
+  "volwassen worden in het geloof"
+ ],
+ "topic_critique": [
+  "kritiek op en vanuit religie"
+ ],
+ "topic_dialogue": [
+  "interreligieuze dialoog"
+ ],
+ "topic_extremism": [
+  "conflicten en extremisme"
+ ],
+ "topic_fasting": [
+  "vasten"
+ ],
+ "topic_festivals": [
+  "feesten"
+ ],
+ "topic_founders": [
+  "stichters"
+ ],
+ "topic_freedom": [
+  "godsdienstvrijheid"
+ ],
+ "topic_gods": [
+  "God, goden of geen"
+ ],
+ "topic_methods": [
+  "hoe godsdienstwetenschappers werken"
+ ],
+ "topic_phenomena": [
+  "mythe, ritueel en heilige plekken"
+ ],
+ "topic_same_or_different": [
+  "gemeenschappelijk of verschillend"
+ ],
+ "topic_scriptures": [
+  "heilige teksten"
+ ],
+ "topic_spread": [
+  "waar in de wereld"
+ ],
+ "topic_states": [
+  "staat en religie"
+ ],
+ "topic_stories": [
+  "verhalen"
+ ],
+ "topic_symbols": [
+  "symbolen"
+ ],
+ "topic_timeline": [
+  "de geschiedenis van de religies"
+ ],
+ "when_christmas": [
+  "Eerste Kerstdag is elk jaar op 25 december, en in sommige landen, zoals Denemarken, vieren velen kerstavond op de 24e. Veel orthodoxe christenen vieren Kerstmis op 7 januari."
+ ],
+ "when_easter": [
+  "In {year} valt Eerste Paasdag op {date}. Die wordt berekend als de eerste zondag na de eerste volle maan na het begin van de lente. Veel orthodoxe christenen vieren Pasen op {other}."
+ ],
+ "when_easter_same": [
+  "In {year} valt Eerste Paasdag op {date} – en dat jaar vieren veel orthodoxe christenen Pasen op dezelfde dag. Die wordt berekend als de eerste zondag na de eerste volle maan na het begin van de lente."
+ ],
+ "when_exact": [
+  "In {year} valt {festival} op {date}."
+ ],
+ "when_hebrew": [
+  "In {year} begint {festival} op de avond van {eve}, en de eerste dag is {date}. De joodse kalender kan precies worden uitgerekend."
+ ],
+ "when_islamic": [
+  "In {year} valt {festival} rond {date}. Islamitische maanden beginnen als de nieuwe maansikkel wordt gezien, dus het kan een dag eerder of later zijn. Islamitische feesten vallen elk jaar ongeveer elf dagen eerder."
+ ],
+ "when_lent": [
+  "In {year} begint de vastentijd op Aswoensdag, {date}, en duurt tot Pasen. Veel orthodoxe christenen beginnen hun vasten op een andere dag."
+ ],
+ "when_moon": [
+  "In {year} valt {festival} rond {date}. De datum volgt de maan, dus op sommige plekken wordt een dag eerder of later gevierd."
+ ],
+ "when_none": [
+  "{Festival} heeft geen vaste datum – de familie kiest de dag."
+ ],
+ "when_none_humanist_confirmation": [
+  "Humanistische confirmatie heeft geen vaste datum. Velen houden die in het voorjaar."
+ ],
+ "when_pentecost": [
+  "In {year} valt Eerste Pinksterdag op {date}, zeven weken na Pasen. Veel orthodoxe christenen vieren Pinksteren op {other}."
+ ],
+ "when_pentecost_same": [
+  "In {year} valt Eerste Pinksterdag op {date}, zeven weken na Pasen – en dat jaar vieren veel orthodoxe christenen Pinksteren op dezelfde dag."
+ ],
+ "when_ramadan": [
+  "In {year} begint de ramadan rond {date} en duurt een maand, tot het Suikerfeest. De precieze dag hangt af van wanneer de maansikkel wordt gezien."
+ ],
+ "when_setsubun": [
+  "In {year} valt Setsubun op {date} – meestal 3 februari, de dag voor het begin van de lente in de oude Japanse kalender."
+ ],
+ "when_solstice": [
+  "In {year} valt de zonnewende rond {date}, en velen vieren dan {festival} – elke groep kiest de dag, dus het kan verschillen."
+ ],
+ "when_sun": [
+  "In {year} valt {festival} rond {date}. De datum volgt de zon – de lente-equinox – dus het kan een dag eerder of later zijn."
+ ],
+ "when_vaisakhi": [
+  "Vaisakhi wordt elk jaar rond 14 april gevierd – op sommige plekken op de 13e."
+ ],
+ "when_winter_nights": [
+  "In {year} valt de eerste winterdag van de oude IJslandse kalender op {date}, en velen houden rond die tijd de blót van de Winternachten – elke groep kiest de dag."
+ ],
+ "when_winter_solstice": [
+  "In {year} valt {festival} rond {date}, bij de winterzonnewende – de kortste dag van het jaar."
+ ],
+ "world_ask": [
+  "Vraag me bijvoorbeeld waar de meeste hindoes wonen, of hoeveel moslims er in de wereld zijn."
+ ],
+ "world_intro": [
+  "Hier zijn de grote groepen in elk deel van de wereld, volgens cijfers voor 2020."
+ ],
+ "world_regions": [
+  "In Europa, Amerika en Afrika ten zuiden van de Sahara zijn de meeste mensen christen – en in Afrika ten zuiden van de Sahara is ongeveer een derde moslim. In het Midden-Oosten en Noord-Afrika zijn de meesten moslim. In Azië en het Pacifisch gebied is geen enkele groep in de meerderheid: er zijn veel mensen zonder religie, moslims, hindoes en boeddhisten. In Europa en Noord-Amerika heeft ongeveer een kwart of meer geen religie."
+ ],
+ "world_title": [
+  "Religies en levensbeschouwingen in de wereld"
+ ],
+ "world_title_group": [
+  "Waar wonen {people}?"
+ ],
+ "write_q_book": [
+  "{Book} – wiens heilige tekst?"
+ ],
+ "write_q_branch": [
+  "{Branch}?"
+ ],
+ "write_q_building": [
+  "Wie komen hier samen?"
+ ],
+ "write_q_fast": [
+  "{Fast} – wiens vasten?"
+ ],
+ "write_q_festival": [
+  "{Festival} – waar hoort het bij?"
+ ],
+ "write_q_founder": [
+  "{Founder}?"
+ ],
+ "write_q_god": [
+  "God, goden of geen?"
+ ],
+ "write_q_no_building": [
+  "Geen heilig gebouw – wie?"
+ ],
+ "write_q_phenomenon": [
+  "{Item}?"
+ ],
+ "write_q_rite": [
+  "{Rite} – wiens feest?"
+ ],
+ "write_q_same_or_different": [
+  "Gemeenschappelijk of verschillend?"
+ ],
+ "write_q_state": [
+  "{Country}?"
+ ],
+ "write_q_story_name": [
+  "{Story} in de islam?"
+ ],
+ "write_q_story_third": [
+  "Het verhaal van {story}"
+ ],
+ "write_q_symbol": [
+  "Wiens teken is het?"
+ ],
+ "write_q_timeline": [
+  "Wat kwam eerst?"
+ ],
+ "year_about_bce": [
+  "rond {n} voor onze jaartelling"
+ ],
+ "year_about_ce": [
+  "rond het jaar {n}"
+ ],
+ "year_bce": [
+  "{n} voor onze jaartelling"
+ ],
+ "year_ce": [
+  "het jaar {n}"
+ ]
+}

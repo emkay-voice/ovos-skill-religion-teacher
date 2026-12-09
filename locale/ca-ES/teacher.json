@@ -1,0 +1,1980 @@
+{
+ "about_freedom_of_religion": [
+  "La llibertat religiosa vol dir que cadascú pot triar una religió o una visió del món – o cap – i practicar-la sol o amb altres persones, dins de la llei. És als drets humans de l'ONU i a la Constitució espanyola."
+ ],
+ "about_secular": [
+  "Un Estat laic manté separats l'Estat i la religió: l'Estat no té cap religió oficial i tracta igual les religions i les visions del món. França, els Estats Units i l'Índia en són exemples."
+ ],
+ "answer_god": [
+  "Doncs la resposta és: {answer}."
+ ],
+ "calendar_ask": [
+  "Pregunta'm, per exemple, quan és el Diwali, o quines festes hi ha al desembre."
+ ],
+ "calendar_intro": [
+  "Aquí tens les festes de les religions i les visions del món el {year}, una al costat de l'altra, mes a mes."
+ ],
+ "calendar_next": [
+  "Les properes són:"
+ ],
+ "calendar_title": [
+  "Festes del {year}"
+ ],
+ "calendar_undated": [
+  "Sense data fixa: {items}"
+ ],
+ "cmp_building": [
+  "el seu edifici sagrat"
+ ],
+ "cmp_fasting": [
+  "el dejuni"
+ ],
+ "cmp_festivals": [
+  "tenir festes"
+ ],
+ "cmp_god": [
+  "el que creuen sobre Déu"
+ ],
+ "cmp_golden_rule": [
+  "la regla d'or"
+ ],
+ "cmp_scripture": [
+  "tenir escriptures sagrades"
+ ],
+ "cmp_story_abraham": [
+  "la història d'Abraham"
+ ],
+ "cmp_story_moses": [
+  "la història de Moisès"
+ ],
+ "cmp_story_noah": [
+  "la història de Noè"
+ ],
+ "cmp_symbol": [
+  "el seu signe"
+ ],
+ "date": [
+  "el {day} de {month}"
+ ],
+ "decimal_mark": [
+  ","
+ ],
+ "god_view_dont_know": [
+  "pensen que no es pot saber si hi ha un déu"
+ ],
+ "god_view_many": [
+  "creuen en molts déus"
+ ],
+ "god_view_none": [
+  "no creuen en cap déu"
+ ],
+ "god_view_one": [
+  "creuen en un sol Déu"
+ ],
+ "hint_compare": [
+  "Pensa si tots dos tenen el mateix – o cadascun el seu."
+ ],
+ "hint_critique": [
+  "Pensa en la diferència entre criticar una idea i atacar una persona."
+ ],
+ "hint_dialogue": [
+  "Pensa què es pot treure d'una bona conversa amb algú que pensa diferent."
+ ],
+ "hint_extremism": [
+  "Pensa que persones de la mateixa religió poden tenir opinions molt diferents."
+ ],
+ "hint_freedom": [
+  "Pensa que la llibertat també és per als qui creuen una altra cosa que tu."
+ ],
+ "hint_methods": [
+  "Pensa en la diferència entre descriure una religió i jutjar-la."
+ ],
+ "hint_not_it": [
+  "Una petita pista: no és {not_it}."
+ ],
+ "hint_phenomena": [
+  "Un mite s'explica, un ritual es fa, i a un lloc sagrat s'hi pot viatjar."
+ ],
+ "hint_timeline": [
+  "Pensa en com d'antic és cadascun."
+ ],
+ "in_agnosticism": [
+  "per als agnòstics"
+ ],
+ "in_atheism": [
+  "per als ateus"
+ ],
+ "in_bahai": [
+  "en la fe bahá'í"
+ ],
+ "in_buddhism": [
+  "en el budisme"
+ ],
+ "in_chinese": [
+  "en les tradicions xineses"
+ ],
+ "in_christianity": [
+  "en el cristianisme"
+ ],
+ "in_hinduism": [
+  "en l'hinduisme"
+ ],
+ "in_humanism": [
+  "en l'humanisme"
+ ],
+ "in_indigenous": [
+  "en les religions dels pobles indígenes"
+ ],
+ "in_islam": [
+  "en l'islam"
+ ],
+ "in_judaism": [
+  "en el judaisme"
+ ],
+ "in_norse": [
+  "en la religió nòrdica"
+ ],
+ "in_shinto": [
+  "en el xintoisme"
+ ],
+ "in_sikhism": [
+  "en el sikhisme"
+ ],
+ "intro_branches": [
+  "Dins de cada religió hi ha corrents en què la gent viu la seva fe de manera diferent. Jo dic un corrent i tu dius a quina religió pertany."
+ ],
+ "intro_buildings": [
+  "Moltes religions tenen un edifici on la gent es troba. Jo dic el nom i mostro l'edifici."
+ ],
+ "intro_coming_of_age": [
+  "Moltes tradicions celebren quan un infant es fa jove i adult. Jo dic una celebració i tu dius a què pertany."
+ ],
+ "intro_critique": [
+  "Ara parlem de crítica – a la religió, i des de la religió. És un tema amb molts punts de vista, així que ho explico en els dos sentits. Digues si és veritat o mentida."
+ ],
+ "intro_dialogue": [
+  "Per acabar, parlem del diàleg entre religions i visions del món. Digues si és veritat o mentida."
+ ],
+ "intro_extremism": [
+  "Ara parlem de conflictes i extremisme. És difícil, així que ho explico amb calma i sense culpar tota una religió. Digues si és veritat o mentida."
+ ],
+ "intro_fasting": [
+  "Moltes religions coneixen el dejuni – però de maneres diferents. Jo dic un dejuni i tu dius a què pertany."
+ ],
+ "intro_festivals": [
+  "Les religions i les visions del món tenen cadascuna les seves festes. Mirem a què pertanyen les festes – i com ho fan els altres."
+ ],
+ "intro_founders": [
+  "Algunes religions es remunten a una sola persona. Jo en dic una i tu dius a quina religió pertany. Aquí no hi ha imatges seves – només noms."
+ ],
+ "intro_freedom": [
+  "Ara parlem de la llibertat religiosa. Jo dic una cosa i tu dius si és veritat o mentida."
+ ],
+ "intro_gods": [
+  "Les religions i les visions del món responen de manera diferent a la gran pregunta sobre Déu. Jo pregunto i després explico què creuen molts – mai què és correcte."
+ ],
+ "intro_methods": [
+  "Ara parlem de com treballen els estudiosos de les religions – i de la crítica de fonts. Digues si és veritat o mentida."
+ ],
+ "intro_phenomena": [
+  "Els estudiosos de les religions comparen entre tradicions: mites, rituals i llocs sagrats. Aquí un mite és un relat sagrat – la paraula no diu que sigui fals. Jo dic una cosa i tu dius què és."
+ ],
+ "intro_same_or_different": [
+  "Ara agafem dues religions o visions del món i un tema. Tu dius si és comú o diferent – i després jo t'explico les dues coses."
+ ],
+ "intro_scriptures": [
+  "Moltes religions tenen escriptures sagrades. Jo en dic una i tu dius a què pertany."
+ ],
+ "intro_spread": [
+  "Hi ha religions i visions del món arreu del món. Jo dic un grup i tu dius en quina part del món viu la majoria. Les xifres són del Pew Research Center i corresponen al 2020."
+ ],
+ "intro_states": [
+  "Els països tenen relacions diferents entre l'Estat i la religió. Jo dic un país i tu dius com és allà."
+ ],
+ "intro_stories": [
+  "Algunes històries s'expliquen en tres religions: el judaisme, el cristianisme i l'islam. Mirem la mateixa història una al costat de l'altra."
+ ],
+ "intro_symbols": [
+  "Moltes religions i visions del món tenen un signe pel qual molta gent les reconeix. Jo mostro el signe a la pantalla i dic com es diu."
+ ],
+ "intro_timeline": [
+  "Les religions i les visions del món van sorgir en èpoques molt diferents. Jo dic dos fets i tu dius quin va ser primer."
+ ],
+ "item_approx": [
+  "{festival} cap a {date}"
+ ],
+ "item_exact": [
+  "{festival} {date}"
+ ],
+ "item_hebrew": [
+  "{festival} des del vespre anterior ({eve})"
+ ],
+ "month_list": [
+  "El mes de {month} de {year} hi ha {items}."
+ ],
+ "month_none": [
+  "El mes de {month} de {year} no hi ha cap de les festes que conec."
+ ],
+ "month_none_other": [
+  "No hi ha altres festes que conegui el mes de {month} de {year}."
+ ],
+ "month_other": [
+  "Altres festes el mes de {month} de {year}: {items}."
+ ],
+ "name_abraham": [
+  "Abraham"
+ ],
+ "name_agnosticism": [
+  "l'agnosticisme"
+ ],
+ "name_alms_round": [
+  "la ronda matinal d'almoines dels monjos"
+ ],
+ "name_amaterasu": [
+  "la història de la deessa del sol Amaterasu"
+ ],
+ "name_amrit_sanchar": [
+  "l'Amrit Sanchar"
+ ],
+ "name_asalha_puja": [
+  "l'Asalha Puja"
+ ],
+ "name_asatru_iceland": [
+  "la fundació de la comunitat islandesa Ásatrú"
+ ],
+ "name_asia_pacific": [
+  "l'Àsia i el Pacífic"
+ ],
+ "name_atheism": [
+  "l'ateisme"
+ ],
+ "name_bahai": [
+  "la fe bahá'í"
+ ],
+ "name_bahai_writings": [
+  "els escrits de Bahá'u'lláh"
+ ],
+ "name_bahaullah": [
+  "Bahá'u'lláh"
+ ],
+ "name_bahaullah_1863": [
+  "la declaració de Bahá'u'lláh a Bagdad"
+ ],
+ "name_bandi_chhor_divas": [
+  "el Bandi Chhor Divas"
+ ],
+ "name_baptism": [
+  "el baptisme"
+ ],
+ "name_bar_bat_mitzvah": [
+  "el bar i bat mitsvà"
+ ],
+ "name_bce": [
+  "aC"
+ ],
+ "name_bethlehem": [
+  "la basílica de la Nativitat a Betlem"
+ ],
+ "name_bible": [
+  "la Bíblia"
+ ],
+ "name_blot": [
+  "un blót"
+ ],
+ "name_bodh_gaya": [
+  "Bodh Gaya"
+ ],
+ "name_bodhi_day": [
+  "el dia de Bodhi"
+ ],
+ "name_buddha_life": [
+  "la vida de Buda"
+ ],
+ "name_buddhism": [
+  "el budisme"
+ ],
+ "name_catholic": [
+  "el catolicisme"
+ ],
+ "name_chinese": [
+  "les tradicions xineses"
+ ],
+ "name_chinese_new_year": [
+  "l'Any Nou xinès"
+ ],
+ "name_chinese_temple": [
+  "un temple xinès"
+ ],
+ "name_christianity": [
+  "el cristianisme"
+ ],
+ "name_christmas": [
+  "el Nadal"
+ ],
+ "name_church": [
+  "una església"
+ ],
+ "name_common": [
+  "comú"
+ ],
+ "name_confirmation": [
+  "la confirmació a l'església"
+ ],
+ "name_confucius": [
+  "Confuci"
+ ],
+ "name_confucius_life": [
+  "la vida de Confuci"
+ ],
+ "name_conservative_judaism": [
+  "el judaisme conservador"
+ ],
+ "name_cooperation": [
+  "la cooperació entre l'Estat i les esglésies"
+ ],
+ "name_creation_genesis": [
+  "el relat de la creació al Gènesi"
+ ],
+ "name_crescent_star": [
+  "la mitja lluna i l'estrella"
+ ],
+ "name_cross": [
+  "la creu"
+ ],
+ "name_danish_freedom": [
+  "la llibertat religiosa a la Constitució danesa"
+ ],
+ "name_danish_reformation": [
+  "la Reforma a Dinamarca"
+ ],
+ "name_day_of_the_covenant": [
+  "el Dia de l'Aliança"
+ ],
+ "name_de": [
+  "Alemanya"
+ ],
+ "name_dharma_wheel": [
+  "la roda del dharma"
+ ],
+ "name_different": [
+  "diferent"
+ ],
+ "name_diwali": [
+  "el Diwali"
+ ],
+ "name_dk": [
+  "Dinamarca"
+ ],
+ "name_dongzhi": [
+  "el Dongzhi"
+ ],
+ "name_dont_know": [
+  "que no es pot saber"
+ ],
+ "name_easter": [
+  "la Pasqua"
+ ],
+ "name_eid_al_adha": [
+  "l'Eid al-Adha"
+ ],
+ "name_eid_al_fitr": [
+  "l'Eid al-Fitr"
+ ],
+ "name_europe": [
+  "Europa"
+ ],
+ "name_false": [
+  "mentida"
+ ],
+ "name_fasting_days": [
+  "el dejuni en certs dies"
+ ],
+ "name_first_revelation": [
+  "la primera revelació de Mahoma"
+ ],
+ "name_fr": [
+  "França"
+ ],
+ "name_freedom_of_religion": [
+  "la llibertat religiosa"
+ ],
+ "name_gb": [
+  "Anglaterra"
+ ],
+ "name_golden_temple": [
+  "el Temple Daurat d'Amritsar"
+ ],
+ "name_gurdwara": [
+  "un gurdwara"
+ ],
+ "name_gurpurab": [
+  "el Gurpurab de Guru Nanak"
+ ],
+ "name_guru_granth_sahib": [
+  "el Guru Granth Sahib"
+ ],
+ "name_guru_nanak": [
+  "Guru Nanak"
+ ],
+ "name_hanukkah": [
+  "la Hanukkà"
+ ],
+ "name_happy_human": [
+  "l'humà feliç"
+ ],
+ "name_hinduism": [
+  "l'hinduisme"
+ ],
+ "name_holi": [
+  "el Holi"
+ ],
+ "name_holy_place": [
+  "un lloc sagrat"
+ ],
+ "name_house_of_worship": [
+  "una casa d'adoració bahá'í"
+ ],
+ "name_humanism": [
+  "l'humanisme"
+ ],
+ "name_humanist_confirmation": [
+  "la confirmació humanista"
+ ],
+ "name_humanists_international": [
+  "la fundació de Humanists International"
+ ],
+ "name_ibrahim": [
+  "Ibrahim"
+ ],
+ "name_iceland_1000": [
+  "la cristianització d'Islàndia"
+ ],
+ "name_in": [
+  "l'Índia"
+ ],
+ "name_indigenous": [
+  "les religions dels pobles indígenes"
+ ],
+ "name_ir": [
+  "l'Iran"
+ ],
+ "name_ise": [
+  "el santuari d'Ise"
+ ],
+ "name_islam": [
+  "l'islam"
+ ],
+ "name_islamic_new_year": [
+  "l'Any Nou islàmic"
+ ],
+ "name_jesus": [
+  "Jesús"
+ ],
+ "name_jesus_death": [
+  "la mort de Jesús"
+ ],
+ "name_judaism": [
+  "el judaisme"
+ ],
+ "name_khanda": [
+  "el khanda"
+ ],
+ "name_kojiki": [
+  "el Kojiki, l'antiga crònica japonesa"
+ ],
+ "name_langar": [
+  "el langar, l'àpat compartit al gurdwara"
+ ],
+ "name_laozi": [
+  "Laozi"
+ ],
+ "name_latin_america": [
+  "l'Amèrica Llatina i el Carib"
+ ],
+ "name_lent": [
+  "la Quaresma"
+ ],
+ "name_mahayana": [
+  "el mahayana"
+ ],
+ "name_mandir": [
+  "un mandir"
+ ],
+ "name_many": [
+  "molts déus"
+ ],
+ "name_mecca": [
+  "la Meca"
+ ],
+ "name_middle_east": [
+  "l'Orient Mitjà i el nord d'Àfrica"
+ ],
+ "name_midsummer_blot": [
+  "el blót del solstici d'estiu"
+ ],
+ "name_midwinter_blot": [
+  "el blót del solstici d'hivern"
+ ],
+ "name_mjolnir": [
+  "el martell de Thor"
+ ],
+ "name_moses": [
+  "Moisès"
+ ],
+ "name_mosque": [
+  "una mesquita"
+ ],
+ "name_muhammad": [
+  "el profeta Mahoma"
+ ],
+ "name_musa": [
+  "Musa"
+ ],
+ "name_myth": [
+  "un mite"
+ ],
+ "name_naming": [
+  "la cerimònia humanista del nom"
+ ],
+ "name_naming_ceremony": [
+  "la cerimònia humanista del nom"
+ ],
+ "name_nanak_born": [
+  "el naixement de Guru Nanak"
+ ],
+ "name_naw_ruz": [
+  "el Naw-Rúz"
+ ],
+ "name_nine_star": [
+  "l'estrella de nou puntes"
+ ],
+ "name_nineteen_day_fast": [
+  "el dejuni bahá'í"
+ ],
+ "name_no": [
+  "Noruega"
+ ],
+ "name_noah": [
+  "Noè"
+ ],
+ "name_none": [
+  "cap déu"
+ ],
+ "name_norse": [
+  "la religió nòrdica"
+ ],
+ "name_north_america": [
+  "l'Amèrica del Nord"
+ ],
+ "name_nuh": [
+  "Nuh"
+ ],
+ "name_om": [
+  "l'Om"
+ ],
+ "name_one": [
+  "un sol Déu"
+ ],
+ "name_orthodox": [
+  "l'Església ortodoxa"
+ ],
+ "name_orthodox_judaism": [
+  "el judaisme ortodox"
+ ],
+ "name_pentecost": [
+  "la Pentecosta"
+ ],
+ "name_pesach": [
+  "el Pésah"
+ ],
+ "name_protestant": [
+  "el protestantisme"
+ ],
+ "name_puja": [
+  "la puja"
+ ],
+ "name_qingming": [
+  "el Qingming"
+ ],
+ "name_quran": [
+  "l'Alcorà"
+ ],
+ "name_ragnarok": [
+  "el Ragnarök"
+ ],
+ "name_raksha_bandhan": [
+  "el Raksha Bandhan"
+ ],
+ "name_ramadan": [
+  "el ramadà"
+ ],
+ "name_ramayana": [
+  "el Ramayana"
+ ],
+ "name_reform_judaism": [
+  "el judaisme reformista"
+ ],
+ "name_reformation": [
+  "les tesis de Luter"
+ ],
+ "name_ridvan": [
+  "el Ridván"
+ ],
+ "name_ritual": [
+  "un ritual"
+ ],
+ "name_sa": [
+  "l'Aràbia Saudita"
+ ],
+ "name_salat": [
+  "la salat, l'oració diària"
+ ],
+ "name_schism": [
+  "la separació entre les Esglésies d'Occident i d'Orient"
+ ],
+ "name_se": [
+  "Suècia"
+ ],
+ "name_second_temple": [
+  "la destrucció del Segon Temple de Jerusalem"
+ ],
+ "name_secular": [
+  "un Estat laic"
+ ],
+ "name_secular_state": [
+  "el laïcisme"
+ ],
+ "name_seder": [
+  "el sopar del Séder"
+ ],
+ "name_seijin_shiki": [
+  "el Seijin Shiki"
+ ],
+ "name_setsubun": [
+  "el Setsubun"
+ ],
+ "name_shaivism": [
+  "el xivaisme"
+ ],
+ "name_shavuot": [
+  "el Xavuot"
+ ],
+ "name_shia": [
+  "l'islam xiïta"
+ ],
+ "name_shichi_go_san": [
+  "el Shichi-go-san"
+ ],
+ "name_shinbyu": [
+  "el shinbyu"
+ ],
+ "name_shinto": [
+  "el xintoisme"
+ ],
+ "name_shogatsu": [
+  "el Shogatsu"
+ ],
+ "name_shrine": [
+  "un santuari xintoista"
+ ],
+ "name_siddhartha": [
+  "Siddhartha Gautama, el Buda"
+ ],
+ "name_sikhism": [
+  "el sikhisme"
+ ],
+ "name_star_of_david": [
+  "l'estrella de David"
+ ],
+ "name_state_church": [
+  "una església que l'Estat recolza"
+ ],
+ "name_state_religion": [
+  "una religió oficial de l'Estat"
+ ],
+ "name_sub_saharan_africa": [
+  "l'Àfrica subsahariana"
+ ],
+ "name_sunni": [
+  "l'islam sunnita"
+ ],
+ "name_synagogue": [
+  "una sinagoga"
+ ],
+ "name_tanakh": [
+  "el Tanakh"
+ ],
+ "name_tao_te_ching": [
+  "el Tao Te King"
+ ],
+ "name_theravada": [
+  "el theravada"
+ ],
+ "name_tipitaka": [
+  "el Tipitaka"
+ ],
+ "name_torii": [
+  "el portal torii"
+ ],
+ "name_true": [
+  "veritat"
+ ],
+ "name_uluru": [
+  "Uluru"
+ ],
+ "name_unaffiliated": [
+  "les persones sense religió"
+ ],
+ "name_upanayana": [
+  "l'upanayana"
+ ],
+ "name_uposatha": [
+  "els dies d'uposatha"
+ ],
+ "name_us": [
+  "els Estats Units"
+ ],
+ "name_vaisakhi": [
+  "el Vaisakhi"
+ ],
+ "name_vaishnavism": [
+  "el vixnuisme"
+ ],
+ "name_vajrayana": [
+  "el vajrayana"
+ ],
+ "name_varanasi": [
+  "Benarés, a la vora del Ganges"
+ ],
+ "name_vedas": [
+  "els Vedes"
+ ],
+ "name_vedas_oldest": [
+  "els Vedes més antics"
+ ],
+ "name_vesak": [
+  "el Vesak"
+ ],
+ "name_vihara": [
+  "un temple budista"
+ ],
+ "name_western_wall": [
+  "el Mur Occidental de Jerusalem"
+ ],
+ "name_winter_nights": [
+  "les Nits d'hivern"
+ ],
+ "name_world_humanist_day": [
+  "el Dia Mundial de l'Humanisme"
+ ],
+ "name_yin_yang": [
+  "el yin i el yang"
+ ],
+ "name_yom_kippur": [
+  "el Iom Kippur"
+ ],
+ "not_reviewed_mark": [
+  "Esborrany – encara no revisat per estudiosos de les religions ni per representants"
+ ],
+ "people_agnostics": [
+  "agnòstics"
+ ],
+ "people_atheists": [
+  "ateus"
+ ],
+ "people_bahais": [
+  "bahá'ís"
+ ],
+ "people_buddhists": [
+  "budistes"
+ ],
+ "people_chinese_people": [
+  "seguidors de les tradicions xineses"
+ ],
+ "people_christians": [
+  "cristians"
+ ],
+ "people_hindus": [
+  "hindús"
+ ],
+ "people_humanists": [
+  "humanistes"
+ ],
+ "people_indigenous_people": [
+  "persones de les religions dels pobles indígenes"
+ ],
+ "people_jews": [
+  "jueus"
+ ],
+ "people_muslims": [
+  "musulmans"
+ ],
+ "people_norse_people": [
+  "seguidors de la religió nòrdica"
+ ],
+ "people_shinto_people": [
+  "seguidors del xintoisme"
+ ],
+ "people_sikhs": [
+  "sikhs"
+ ],
+ "people_unaffiliated_people": [
+  "persones sense religió"
+ ],
+ "percent": [
+  "{n} %"
+ ],
+ "progress_covered": [
+  "{name} i jo hem vist {topics}."
+ ],
+ "progress_none": [
+  "{name} i jo encara no hem vist res sobre religions i visions del món."
+ ],
+ "q_book": [
+  "{Book} – de qui són aquestes escriptures sagrades: {choices}?"
+ ],
+ "q_branch": [
+  "{Branch} – de quina religió és aquest corrent: {choices}?"
+ ],
+ "q_building": [
+  "Aquest edifici és {building}. A què pertany: {choices}?"
+ ],
+ "q_fast": [
+  "{Fast} – qui el fa: {choices}?"
+ ],
+ "q_festival": [
+  "{Festival} – a què pertany aquesta festa: {choices}?",
+  "A què pertany {festival}: {choices}?"
+ ],
+ "q_founder": [
+  "{Founder} – a quina religió pertany: {choices}?"
+ ],
+ "q_god": [
+  "Molts {people} – en què creuen: {choices}?"
+ ],
+ "q_no_building": [
+  "Una d'elles no té cap edifici sagrat. Quina: {choices}?"
+ ],
+ "q_phenomenon": [
+  "{Item} – és un mite, un ritual o un lloc sagrat?"
+ ],
+ "q_rite": [
+  "{Rite} – a què pertany: {choices}?"
+ ],
+ "q_same_or_different": [
+  "{A} i {b} – i {theme}. Comú o diferent?"
+ ],
+ "q_spread": [
+  "En quina part del món viu la majoria dels {people}: {choices}?"
+ ],
+ "q_state": [
+  "{Country} – com és allà: {choices}?"
+ ],
+ "q_statement_anything_goes": [
+  "La llibertat religiosa vol dir que es pot fer qualsevol cosa, sempre que formi part de la pròpia religió. Veritat o mentida?"
+ ],
+ "q_statement_blasphemy_2017": [
+  "Dinamarca va abolir la seva llei contra la blasfèmia el 2017. Veritat o mentida?"
+ ],
+ "q_statement_both_sides": [
+  "Les religions han impulsat canvis a la societat i també s'hi han oposat. Veritat o mentida?"
+ ],
+ "q_statement_critique_is_hate": [
+  "Criticar una religió és el mateix que odiar les persones religioses. Veritat o mentida?"
+ ],
+ "q_statement_dk_freedom": [
+  "A Dinamarca hi ha llibertat religiosa, encara que l'Estat recolza l'església nacional. Veritat o mentida?"
+ ],
+ "q_statement_insider_outsider": [
+  "Una persona creient i una de fora poden veure la mateixa religió de manera diferent. Veritat o mentida?"
+ ],
+ "q_statement_keep_own": [
+  "En el diàleg es pot aprendre els uns dels altres sense renunciar a la pròpia fe o visió del món. Veritat o mentida?"
+ ],
+ "q_statement_many_kinds": [
+  "L'extremisme existeix en moltes religions i ideologies – també en algunes sense religió. Veritat o mentida?"
+ ],
+ "q_statement_must_agree": [
+  "El diàleg interreligiós vol dir que cal estar d'acord en tot. Veritat o mentida?"
+ ],
+ "q_statement_northern_ireland": [
+  "El conflicte d'Irlanda del Nord era només sobre la fe. Veritat o mentida?"
+ ],
+ "q_statement_not_decide_truth": [
+  "Un estudiós de les religions no ha de decidir si una religió és vertadera. Veritat o mentida?"
+ ],
+ "q_statement_not_only_faith": [
+  "Els conflictes anomenats religiosos sovint també tracten de terra, poder i història. Veritat o mentida?"
+ ],
+ "q_statement_not_to_believe": [
+  "La llibertat religiosa també vol dir el dret a no tenir cap religió. Veritat o mentida?"
+ ],
+ "q_statement_oldest_best": [
+  "La font més antiga és sempre la més fiable. Veritat o mentida?"
+ ],
+ "q_statement_secular_means": [
+  "En un país laic, l'Estat i la religió es mantenen separats. Veritat o mentida?"
+ ],
+ "q_statement_self_critique": [
+  "Moltes persones religioses critiquen elles mateixes parts de la seva pròpia tradició. Veritat o mentida?"
+ ],
+ "q_statement_speaks_for_all": [
+  "Quan un extremista diu que actua en nom d'una religió, parla per tothom d'aquella religió. Veritat o mentida?"
+ ],
+ "q_statement_talk_and_listen": [
+  "El diàleg és parlar i també escoltar. Veritat o mentida?"
+ ],
+ "q_statement_text_and_practice": [
+  "El que diuen les escriptures sagrades i el que la gent fa a la pràctica pot ser diferent – i s'estudien totes dues coses. Veritat o mentida?"
+ ],
+ "q_story_name": [
+  "{Story} té un altre nom a l'islam. Com es diu allà: {choices}?"
+ ],
+ "q_story_third": [
+  "La història de {story} s'explica {in_a} i {in_b}. On més s'explica: {choices}?"
+ ],
+ "q_symbol": [
+  "Mira el signe: {symbol}. A què pertany: {choices}?"
+ ],
+ "q_timeline": [
+  "Què va ser primer: {a} o {b}?"
+ ],
+ "qa_diff_catholic_protestant": [
+  "Els catòlics i els protestants són tots cristians. El protestantisme va néixer amb la Reforma al segle XVI, quan Martí Luter i d'altres van criticar l'Església. L'Església catòlica té el papa com a cap; les esglésies protestants no tenen un sol líder."
+ ],
+ "qa_diff_sunni_shia": [
+  "Els sunnites i els xiïtes són els dos corrents més grans de l'islam. La divisió va començar després de la mort del profeta Mahoma, per la qüestió de qui havia de guiar els creients: molts xiïtes creuen que hauria d'haver estat Alí, el gendre del Profeta. La majoria dels musulmans són sunnites, i molts xiïtes viuen a l'Iran i a l'Iraq. Tots dos llegeixen l'Alcorà i preguen Déu."
+ ],
+ "qa_offer_compare": [
+  "Vols sentir què tenen en comú les religions i les visions del món, i què és diferent?"
+ ],
+ "qa_offer_learn": [
+  "Aprenem més sobre {topic}?"
+ ],
+ "qa_offer_month": [
+  "Vols saber quines altres festes hi ha el mes de {month}?"
+ ],
+ "qa_which_right": [
+  "La gent creu coses diferents, i jo no trio cap religió ni visió del món com la correcta. És una pregunta molt bona per parlar-ne amb la teva família i amb altres persones de confiança."
+ ],
+ "qa_you_believe": [
+  "Sóc un petit ordinador, així que jo no crec en res. Però et puc explicar què creu molta gent de religions i visions del món diferents."
+ ],
+ "rule_bahai": [
+  "en la fe bahá'í, en els escrits de Bahá'u'lláh"
+ ],
+ "rule_buddhism": [
+  "en el budisme, en l'ensenyament de Buda"
+ ],
+ "rule_chinese": [
+  "en les tradicions xineses, per Confuci"
+ ],
+ "rule_christianity": [
+  "en el cristianisme, per Jesús a la Bíblia"
+ ],
+ "rule_hinduism": [
+  "en l'hinduisme, al Mahabharata"
+ ],
+ "rule_humanism": [
+  "en l'humanisme, com una regla a la qual es pot arribar pensant per un mateix"
+ ],
+ "rule_islam": [
+  "en l'islam, en un dels hadits del Profeta"
+ ],
+ "rule_judaism": [
+  "en el judaisme, per exemple pel rabí Hil·lel al Talmud"
+ ],
+ "rule_sikhism": [
+  "en el sikhisme, al Guru Granth Sahib"
+ ],
+ "spread_how_many": [
+  "Al voltant del {pct_world} de totes les persones del món són {people}, segons les xifres del Pew Research Center per al 2020."
+ ],
+ "spread_source": [
+  "Xifres del 2020: Pew Research Center, 2025. Mapa: Natural Earth."
+ ],
+ "step_both_ask": [
+  "En comú: totes dues donen una resposta a la gran pregunta sobre Déu."
+ ],
+ "step_both_fasting": [
+  "En comú: totes dues coneixen el dejuni."
+ ],
+ "step_both_festivals": [
+  "En comú: totes dues tenen festes en què es reuneixen la família i els amics."
+ ],
+ "step_both_god": [
+  "En comú: molts {people_a} i molts {people_b} {view_a}."
+ ],
+ "step_both_golden_rule": [
+  "En comú: totes dues coneixen la regla d'or – tracta els altres com t'agradaria que et tractessin."
+ ],
+ "step_both_meet": [
+  "En comú: molts {people_a} i molts {people_b} es troben amb altres per celebrar i parlar junts."
+ ],
+ "step_both_scripture": [
+  "En comú: totes dues tenen escriptures sagrades."
+ ],
+ "step_both_story": [
+  "En comú: la història de {story} s'explica {in_a} i també {in_b}."
+ ],
+ "step_both_symbol": [
+  "En comú: totes dues tenen un signe pel qual molta gent les reconeix."
+ ],
+ "step_diff_abraham": [
+  "Molts jueus, cristians i musulmans l'anomenen pare en la fe. L'islam explica també que Ibrahim i el seu fill Ismael van construir la Kaaba a la Meca."
+ ],
+ "step_diff_moses": [
+  "Molts jueus recorden la història cada any per Pésah. Els cristians la llegeixen a l'Antic Testament, i molts musulmans diuen que Musa és un dels grans profetes."
+ ],
+ "step_diff_noah": [
+  "També hi ha diferències: al Gènesi la història acaba amb un arc de Sant Martí. L'Alcorà explica també com Nuh va avisar el seu poble durant molt de temps."
+ ],
+ "step_each_building": [
+  "Diferent: per a molts {people_a}, el lloc de trobada és {building_a}, i per a molts {people_b}, és {building_b}."
+ ],
+ "step_each_building_none_humanism": [
+  "Diferent: per a molts {people_other}, el lloc de trobada és {building_other}. Els {people_none} no tenen cap edifici sagrat."
+ ],
+ "step_each_building_none_norse": [
+  "Diferent: per a molts {people_other}, el lloc de trobada és {building_other}. Molts seguidors de la religió nòrdica es troben a la natura."
+ ],
+ "step_each_fasting": [
+  "Diferent: {in_a} hi ha {fast_a}, i {in_b}, {fast_b}."
+ ],
+ "step_each_fasting_none": [
+  "Diferent: {in_other} hi ha {fast_other}. Molts {people_none} no dejunen com a part de la seva fe o visió del món."
+ ],
+ "step_each_festivals": [
+  "Diferent: {in_a} se celebra {festivals_a}; {in_b}, {festivals_b}."
+ ],
+ "step_each_god": [
+  "Diferent: molts {people_a} {view_a}, mentre que molts {people_b} {view_b}."
+ ],
+ "step_each_golden_rule": [
+  "Diferent: es diu amb paraules pròpies – {rule_a} i {rule_b}."
+ ],
+ "step_each_same_view": [
+  "Diferent: cadascuna és una tradició pròpia, amb la seva història, les seves festes i les seves maneres de creure."
+ ],
+ "step_each_same_view_none": [
+  "Diferent: l'humanisme és tota una visió del món sobre com viure bé amb els altres. L'ateisme només diu que no es creu en cap déu."
+ ],
+ "step_each_scripture": [
+  "Diferent: {in_a} es llegeix {book_a}; {in_b}, {book_b}."
+ ],
+ "step_each_scripture_judaism_christianity": [
+  "Diferent – i tanmateix a prop: el Tanakh jueu també forma part de la Bíblia cristiana, on s'anomena Antic Testament. La Bíblia té a més el Nou Testament."
+ ],
+ "step_each_scripture_none_humanism": [
+  "Diferent: {in_other} es llegeix {book_other}. Els {people_none} no tenen cap llibre sagrat – molts es basen en l'experiència, la raó i la conversa."
+ ],
+ "step_each_scripture_none_norse": [
+  "Diferent: {in_other} es llegeix {book_other}. La religió nòrdica no té cap llibre sagrat – molt del que sabem és a les Eddes, escrites a l'edat mitjana."
+ ],
+ "step_each_scripture_none_shinto": [
+  "Diferent: {in_other} es llegeix {book_other}. El xintoisme no té cap llibre sagrat – les antigues històries dels kami són al Kojiki."
+ ],
+ "step_each_story": [
+  "Diferent: la història de {story} s'explica {in_teller}, però no {in_other}."
+ ],
+ "step_each_story_islam_abraham": [
+  "Diferent: a l'islam s'anomena Ibrahim, i s'explica que ell i el seu fill Ismael van construir la Kaaba a la Meca."
+ ],
+ "step_each_story_islam_moses": [
+  "Diferent: a l'islam s'anomena Musa, i la història és a l'Alcorà."
+ ],
+ "step_each_story_islam_noah": [
+  "Diferent: a l'islam s'anomena Nuh, i la història és a l'Alcorà. Al Gènesi acaba amb un arc de Sant Martí."
+ ],
+ "step_each_story_jc": [
+  "Diferent: en el judaisme el llibre s'anomena Tanakh. En el cristianisme la mateixa història és a l'Antic Testament de la Bíblia."
+ ],
+ "step_each_symbol": [
+  "Diferent: {in_a} el signe és {symbol_a}; {in_b} és {symbol_b}."
+ ],
+ "step_own_stories_buddhism": [
+  "El budisme té les seves pròpies històries – per exemple, la del príncep Siddhartha, que es va convertir en el Buda."
+ ],
+ "step_own_stories_hinduism": [
+  "L'hinduisme té les seves pròpies històries – per exemple, les de Rama i Sita i les de Krixna."
+ ],
+ "step_own_stories_humanism": [
+  "L'humanisme no té històries sagrades. Molts humanistes aprenen de l'experiència, de la ciència i els uns dels altres."
+ ],
+ "step_side_asalha_puja": [
+  "Diverses tradicions recorden un ensenyament important: per la festa de Xavuot, molts jueus recorden que Moisès va rebre la llei a la muntanya del Sinaí."
+ ],
+ "step_side_bandi_chhor_divas": [
+  "La mateixa nit, molts hindús i jainistes celebren el Diwali – també amb llums."
+ ],
+ "step_side_bodhi_day": [
+  "Molts budistes d'altres països celebren en canvi la il·luminació pel Vesak, juntament amb el naixement de Buda – i diverses religions recorden un moment important de la vida del seu fundador."
+ ],
+ "step_side_books": [
+  "Moltes religions tenen escriptures sagrades – però no totes: el xintoisme, la religió nòrdica i molts pobles indígenes transmeten les seves històries d'altres maneres, i els humanistes no tenen cap llibre sagrat."
+ ],
+ "step_side_branches": [
+  "Gairebé totes les religions tenen corrents – i dins de cada corrent la gent també viu la seva fe de manera diferent."
+ ],
+ "step_side_buildings": [
+  "Moltes tradicions tenen un lloc per trobar-se – de la sinagoga, l'església i la mesquita al gurdwara i el santuari. Algunes no tenen cap edifici sagrat, com l'humanisme i la religió nòrdica."
+ ],
+ "step_side_chinese_new_year": [
+  "L'Any Nou es celebra de moltes maneres: molts bahá'ís tenen el Naw-Rúz, i en el xintoisme molts visiten un santuari per Any Nou."
+ ],
+ "step_side_christmas": [
+  "Altres també celebren un naixement: pel Vesak, molts budistes recorden que Buda va néixer."
+ ],
+ "step_side_critique": [
+  "En una societat lliure es poden criticar les religions – i les persones religioses poden criticar la societat. L'important és criticar idees, no atacar persones."
+ ],
+ "step_side_day_of_the_covenant": [
+  "Altres tradicions també recorden com es va transmetre el lideratge: en el sikhisme, el desè guru va dir que el llibre sagrat, el Guru Granth Sahib, seria el guru després d'ell."
+ ],
+ "step_side_dialogue": [
+  "El diàleg serveix per entendre's millor – no per guanyar ni per tornar-se iguals."
+ ],
+ "step_side_diwali": [
+  "Molts sikhs i jainistes celebren una festa de les llums a la mateixa època. I el judaisme té la seva festa de les llums, la Hanukkà, a l'hivern."
+ ],
+ "step_side_dongzhi": [
+  "Molts celebren l'època més fosca de l'any: en la religió nòrdica amb el blót del solstici d'hivern, i molts cristians amb el Nadal uns dies després."
+ ],
+ "step_side_easter": [
+  "La Pasqua és a prop del Pésah jueu, i totes dues estan relacionades. Molts hindús també celebren la primavera – amb el Holi, la festa dels colors."
+ ],
+ "step_side_eid_al_adha": [
+  "Ibrahim s'anomena Abraham en el judaisme i el cristianisme – la seva història s'explica en totes tres. Les festes islàmiques segueixen la lluna i arriben uns onze dies abans cada any."
+ ],
+ "step_side_eid_al_fitr": [
+  "El dejuni existeix en diverses religions: molts cristians dejunen abans de Pasqua, i molts jueus dejunen el dia sant del Iom Kippur."
+ ],
+ "step_side_extremism": [
+  "L'extremisme és voler obligar els altres amb violència o amenaces. La gran majoria de cada religió i visió del món el rebutja."
+ ],
+ "step_side_fasts": [
+  "El dejuni existeix en moltes tradicions, però de maneres diferents – d'un dia a un mes, i de no menjar res a renunciar a alguna cosa. Molts sikhs i humanistes no dejunen com a part de la seva fe o visió del món."
+ ],
+ "step_side_founders": [
+  "Algunes tradicions es remunten a una sola persona. D'altres, com el judaisme, l'hinduisme, el xintoisme i la religió nòrdica, van créixer durant moltíssim temps."
+ ],
+ "step_side_freedom": [
+  "La llibertat religiosa és als drets humans de l'ONU: es pot creure, canviar de creença o no creure – i la llibertat dels altres marca el límit de la pròpia."
+ ],
+ "step_side_gods": [
+  "Les religions i les visions del món responen de manera diferent: un sol Déu, molts déus, cap déu – o que no es pot saber."
+ ],
+ "step_side_gurpurab": [
+  "Moltes tradicions celebren el naixement d'un fundador: molts cristians celebren Jesús per Nadal, i molts budistes Buda pel Vesak."
+ ],
+ "step_side_hanukkah": [
+  "Les llums a l'època fosca de l'any també existeixen en altres llocs: l'hinduisme té la festa de les llums, el Diwali, i molts cristians encenen espelmes per Nadal."
+ ],
+ "step_side_holi": [
+  "La primavera se celebra en moltes tradicions: molts jueus celebren el Pésah i molts cristians la Pasqua a la primavera."
+ ],
+ "step_side_humanist_confirmation": [
+  "Molts joves cristians es confirmen a l'església, i molts joves jueus celebren el bar o bat mitsvà."
+ ],
+ "step_side_islamic_new_year": [
+  "Moltes tradicions tenen el seu propi Any Nou: l'Any Nou jueu, Roix ha-Xanà, arriba a la tardor, i l'Any Nou xinès a l'hivern."
+ ],
+ "step_side_methods": [
+  "L'estudi de les religions descriu i compara religions – no decideix qui té raó. Això és el que també intenta fer aquest mestre."
+ ],
+ "step_side_midsummer_blot": [
+  "Als països nòrdics molts celebren la festa de mig estiu per les mateixes dates – una antiga festa que l'Església després va lligar a sant Joan Baptista."
+ ],
+ "step_side_midwinter_blot": [
+  "Les llums a l'època fosca de l'any també es coneixen pel Nadal, la Hanukkà i el Diwali."
+ ],
+ "step_side_naming_ceremony": [
+  "Moltes tradicions donen la benvinguda a un infant: molts cristians tenen el baptisme, i el judaisme, l'islam i l'hinduisme també tenen costums quan un infant rep el nom."
+ ],
+ "step_side_naw_ruz": [
+  "Molts iranians i altres persones també celebren l'Any Nou, Nowruz, a l'equinocci de primavera, sigui quina sigui la seva religió."
+ ],
+ "step_side_pentecost": [
+  "La Pentecosta i el Xavuot jueu estan relacionats: tots dos arriben set setmanes després d'una festa de primavera, i el Nou Testament explica que els deixebles eren a Jerusalem per Xavuot."
+ ],
+ "step_side_pesach": [
+  "El Pésah i la Pasqua cristiana són a prop a la primavera i estan relacionats: el Nou Testament explica que Jesús va celebrar el Pésah a Jerusalem."
+ ],
+ "step_side_phenomena": [
+  "Els mites, els rituals i els llocs sagrats existeixen en gairebé totes les religions – per això es poden comparar sense dir qui té raó."
+ ],
+ "step_side_qingming": [
+  "Moltes tradicions recorden els morts: molts cristians encenen espelmes a les tombes per Tots Sants."
+ ],
+ "step_side_raksha_bandhan": [
+  "Molts sikhs i jainistes de l'Índia també celebren el Raksha Bandhan – i moltes tradicions tenen dies per a la família: moltes famílies xineses es reuneixen per Any Nou."
+ ],
+ "step_side_ridvan": [
+  "Igual que molts cristians recorden Jesús i molts musulmans el profeta Mahoma, molts bahá'ís recorden el seu fundador pel Ridván."
+ ],
+ "step_side_rites": [
+  "No totes les tradicions tenen una cerimònia: en l'islam i la fe bahá'í no hi ha cap celebració fixa – molts joves simplement comencen a pregar i a dejunar quan es fan grans."
+ ],
+ "step_side_setsubun": [
+  "Moltes tradicions celebren un nou començament: moltes famílies xineses celebren l'Any Nou per les mateixes dates, i molts bahá'ís celebren el Naw-Rúz a l'equinocci de primavera."
+ ],
+ "step_side_shavuot": [
+  "La Pentecosta cristiana també arriba set setmanes després d'una festa de primavera, la Pasqua – i el Nou Testament explica que els deixebles eren reunits a Jerusalem per Xavuot quan va passar la Pentecosta."
+ ],
+ "step_side_shichi_go_san": [
+  "Moltes tradicions celebren els infants: molts cristians tenen el baptisme, i els humanistes la cerimònia del nom."
+ ],
+ "step_side_shogatsu": [
+  "Molts al Japó també visiten un temple budista per Any Nou – allà el xintoisme i el budisme viuen l'un al costat de l'altre."
+ ],
+ "step_side_spread": [
+  "De totes les persones del món, al voltant del {pct_christianity} són cristianes, el {pct_islam} musulmanes, el {pct_unaffiliated} sense religió, el {pct_hinduism} hindús, el {pct_buddhism} budistes i el {pct_judaism} jueves. La resta pertany a moltes altres religions."
+ ],
+ "step_side_states": [
+  "La relació entre l'Estat i la religió canvia d'un país a un altre – i la llibertat religiosa existeix amb església d'Estat i sense."
+ ],
+ "step_side_symbols": [
+  "Cada tradició té els seus signes, i aquí es mostren tots de la mateixa mida – cap no compta més que els altres."
+ ],
+ "step_side_timeline": [
+  "Moltes religions s'han desenvolupat durant milers d'anys, i encara sorgeixen nous corrents i visions del món."
+ ],
+ "step_side_vaisakhi": [
+  "El Vaisakhi és també una festa de la collita al Panjab que celebren molts hindús. I la primavera se celebra en moltes tradicions: molts jueus celebren el Pésah i molts cristians la Pasqua."
+ ],
+ "step_side_vesak": [
+  "Igual que molts cristians celebren el naixement de Jesús per Nadal, molts budistes celebren el naixement de Buda."
+ ],
+ "step_side_winter_nights": [
+  "Moltes tradicions recorden els morts a la tardor: molts cristians tenen Tots Sants a principis de novembre – i a la Xina moltes famílies cuiden les tombes pel Qingming, a la primavera."
+ ],
+ "step_side_world_humanist_day": [
+  "Cau cap al solstici d'estiu, que molts altres també celebren: en la religió nòrdica amb el blót del solstici d'estiu, i en molts llocs amb la nit de Sant Joan."
+ ],
+ "step_spread_where": [
+  "Els {people} viuen arreu del món, però la majoria – al voltant del {pct} – viu en aquesta regió: {answer}."
+ ],
+ "step_spread_where_two": [
+  "Els {people} viuen arreu del món. La major part – al voltant del {pct} – viu en aquesta regió: {answer}, i gairebé tants – al voltant del {pct_second} – en aquesta: {second}."
+ ],
+ "step_story_abraham": [
+  "Abraham va viure fa moltíssim temps. Les històries diuen que creia en un sol Déu i que va deixar casa seva per anar a una terra nova."
+ ],
+ "step_story_moses": [
+  "La història de Moisès explica com va treure els israelites de l'esclavitud a Egipte i va rebre els manaments de Déu en una muntanya."
+ ],
+ "step_story_noah": [
+  "En la història de Noè, Déu diu a Noè que construeixi un gran vaixell, una arca. Noè s'emporta la família i els animals, i sobreviuen a un gran diluvi."
+ ],
+ "step_when_both": [
+  "{A}: {when_a}. {B}: {when_b}."
+ ],
+ "step_where_abraham": [
+  "Apareix al Gènesi, al Tanakh jueu i a la Bíblia cristiana. A l'Alcorà s'anomena Ibrahim, i una sura porta el seu nom."
+ ],
+ "step_where_moses": [
+  "És a l'Èxode, al Tanakh jueu i a la Bíblia cristiana. A l'Alcorà s'anomena Musa, i és el profeta que s'anomena més sovint."
+ ],
+ "step_where_noah": [
+  "La història és al Gènesi, que forma part tant del Tanakh jueu com de la Bíblia cristiana. L'Alcorà parla de Nuh – entre altres llocs, a la sura que es diu Nuh."
+ ],
+ "step_why_asalha_puja": [
+  "L'Asalha Puja pertany al budisme. A la lluna plena d'estiu, molts budistes – sobretot en països com Tailàndia i Sri Lanka – recorden la primera vegada que Buda va ensenyar."
+ ],
+ "step_why_bandi_chhor_divas": [
+  "El Bandi Chhor Divas pertany al sikhisme. Cau el mateix dia que el Diwali i recorda com el guru Hargobind va ser alliberat de la presó. Molts encenen llànties al gurdwara."
+ ],
+ "step_why_bodhi_day": [
+  "El dia de Bodhi pertany al budisme. El 8 de desembre, molts budistes, sobretot al Japó, recorden que Buda va arribar a la il·luminació assegut sota un arbre bodhi. Molts mediten, i alguns decoren un arbret."
+ ],
+ "step_why_book_bahai_writings": [
+  "Els escrits de Bahá'u'lláh, com el Kitáb-i-Aqdas, són els textos sagrats de la fe bahá'í. Molts bahá'ís també llegeixen les escriptures d'altres religions."
+ ],
+ "step_why_book_bible": [
+  "La Bíblia és el llibre sagrat del cristianisme. Té l'Antic Testament, que és gairebé igual al Tanakh jueu, i el Nou Testament sobre Jesús."
+ ],
+ "step_why_book_guru_granth_sahib": [
+  "El Guru Granth Sahib és el llibre sagrat del sikhisme. Molts sikhs el consideren el seu guru etern, i té un lloc propi al gurdwara."
+ ],
+ "step_why_book_quran": [
+  "L'Alcorà és el llibre sagrat de l'islam. Els musulmans creuen que va ser revelat al profeta Mahoma, i molts n'aprenen parts de memòria en àrab."
+ ],
+ "step_why_book_tanakh": [
+  "El Tanakh és l'escriptura sagrada del judaisme: la Torà, els Profetes i els Escrits. La Torà es llegeix en veu alta a la sinagoga."
+ ],
+ "step_why_book_tao_te_ching": [
+  "El Tao Te King és un antic llibre xinès sobre el Tao, el camí, que segons la tradició va escriure Laozi. Les paraules de Confuci també vénen de les tradicions xineses."
+ ],
+ "step_why_book_tipitaka": [
+  "El Tipitaka, els tres cistells, és la col·lecció més antiga de l'ensenyament de Buda. Molts budistes del mahayana tenen també altres escriptures, els sutres."
+ ],
+ "step_why_book_vedas": [
+  "Els Vedes són els textos sagrats més antics de l'hinduisme, de milers d'anys. Molts hindús també llegeixen la Bhagavad Gita i les històries del Ramayana i el Mahabharata."
+ ],
+ "step_why_branch_catholic": [
+  "El catolicisme és el corrent més gran del cristianisme, amb el papa a Roma com a cap."
+ ],
+ "step_why_branch_conservative_judaism": [
+  "El judaisme conservador és entre el judaisme ortodox i el reformista: manté la llei, però creu que pot evolucionar."
+ ],
+ "step_why_branch_mahayana": [
+  "El mahayana és el corrent més gran del budisme, sobretot a la Xina, Corea, el Japó i el Vietnam."
+ ],
+ "step_why_branch_orthodox": [
+  "L'Església ortodoxa és present sobretot a l'Europa de l'Est, a Grècia i a Rússia. Ella i l'Església catòlica es van separar l'any 1054."
+ ],
+ "step_why_branch_orthodox_judaism": [
+  "En el judaisme ortodox, molts segueixen de prop les lleis jueves, tal com s'han interpretat al llarg del temps."
+ ],
+ "step_why_branch_protestant": [
+  "El protestantisme va néixer amb la Reforma al segle XVI. Hi ha moltes esglésies protestants, per exemple luteranes i reformades."
+ ],
+ "step_why_branch_reform_judaism": [
+  "El judaisme reformista va néixer al segle XIX a Alemanya. Molts adapten la tradició als nostres dies, i les dones poden ser rabines."
+ ],
+ "step_why_branch_shaivism": [
+  "En el xivaisme, molts veneren sobretot el déu Xiva."
+ ],
+ "step_why_branch_shia": [
+  "L'islam xiïta és la segona branca més gran de l'islam, sobretot a l'Iran i l'Iraq. Molts xiïtes pensen que Alí, el gendre del Profeta, hauria d'haver guiat els creients després d'ell."
+ ],
+ "step_why_branch_sunni": [
+  "L'islam sunnita és la branca més gran de l'islam. La separació amb els xiïtes va començar després de la mort del profeta Mahoma, per la qüestió de qui havia de guiar els creients."
+ ],
+ "step_why_branch_theravada": [
+  "El theravada és la branca més antiga del budisme, sobretot a Sri Lanka, Tailàndia i Myanmar."
+ ],
+ "step_why_branch_vaishnavism": [
+  "En el vixnuisme, molts veneren sobretot el déu Vixnu, i Rama i Krixna, que molts veuen com a formes de Vixnu."
+ ],
+ "step_why_branch_vajrayana": [
+  "El vajrayana és la branca del budisme que és present sobretot al Tibet, Bhutan i Mongòlia."
+ ],
+ "step_why_building_chinese_temple": [
+  "Un temple xinès pot ser taoista, budista o de la religió popular. Molts hi cremen encens i demanen sort i ajuda per a la família."
+ ],
+ "step_why_building_church": [
+  "Una església és el lloc on molts cristians es reuneixen per a la missa o el culte, els bateigs, els casaments i Nadal."
+ ],
+ "step_why_building_gurdwara": [
+  "Un gurdwara és el lloc on molts sikhs es reuneixen per resar i cantar. Al langar, la cuina, se serveix menjar gratis a tothom qui hi va."
+ ],
+ "step_why_building_house_of_worship": [
+  "Una casa d'adoració bahá'í té nou costats i una cúpula, i és oberta a persones de totes les religions. Molts bahá'ís també es reuneixen a casa seva."
+ ],
+ "step_why_building_mandir": [
+  "Un mandir és un temple hindú. Molts hindús hi van a resar, oferir flors i menjar i celebrar les festes."
+ ],
+ "step_why_building_mosque": [
+  "Una mesquita és el lloc on molts musulmans es reuneixen per resar, sobretot els divendres al migdia. Cal treure's les sabates abans d'entrar a la sala d'oració."
+ ],
+ "step_why_building_none_humanism": [
+  "L'humanisme no té cap edifici sagrat. Molts humanistes es troben on hi ha lloc, per exemple en un local o en un parc, per a festes i converses."
+ ],
+ "step_why_building_none_indigenous": [
+  "Les religions dels pobles indígenes sovint no tenen edifici. Per a molts, les muntanyes, els llacs, els boscos i altres llocs de la natura són sagrats."
+ ],
+ "step_why_building_none_norse": [
+  "La religió nòrdica rarament té un edifici fix. Molts dels seus seguidors es troben a la natura: vora un llac, en un bosc o dalt d'un turó."
+ ],
+ "step_why_building_shrine": [
+  "Un santuari xintoista té una porta, un torii, a l'entrada. Molts es renten les mans i la boca abans de resar, i en el xintoisme molts creuen que hi viuen kami, forces divines."
+ ],
+ "step_why_building_synagogue": [
+  "Una sinagoga és el lloc on molts jueus es reuneixen per resar, llegir els textos sagrats i trobar-se."
+ ],
+ "step_why_building_vihara": [
+  "Un temple budista és un lloc on molts budistes mediten, escolten l'ensenyament de Buda i es troben amb monjos i monges."
+ ],
+ "step_why_chinese_new_year": [
+  "El Cap d'Any xinès, la Festa de la Primavera, pertany a les tradicions xineses. Segueix la lluna i cau entre finals de gener i mitjan febrer. Moltes famílies es reuneixen, regalen sobres vermells amb diners i honoren els avantpassats."
+ ],
+ "step_why_christmas": [
+  "Nadal pertany al cristianisme. Els cristians celebren que va néixer Jesús. Molts van a l'església, i moltes famílies ho celebren amb llums, menjar i regals, també moltes persones que no són cristianes."
+ ],
+ "step_why_day_of_the_covenant": [
+  "El Dia de l'Aliança pertany a la fe bahá'í. El 26 de novembre, molts bahá'ís recorden que Bahá'u'lláh va designar el seu fill 'Abdu'l-Bahá per guiar la comunitat després d'ell, perquè es mantingués unida."
+ ],
+ "step_why_diwali": [
+  "Diwali pertany a l'hinduisme. És la festa de les llums a la tardor, quan molts encenen llumetes d'oli, fan dibuixos de colors i mengen dolços. Molts expliquen la història de Rama i Sita, que van tornar a casa."
+ ],
+ "step_why_dongzhi": [
+  "Dongzhi és la festa del solstici d'hivern i pertany a les tradicions xineses. El dia més curt de l'any, moltes famílies es reuneixen per menjar juntes: al sud sovint boletes dolces d'arròs, tangyuan, i al nord, raviolis."
+ ],
+ "step_why_easter": [
+  "La Pasqua pertany al cristianisme. Se celebra a la primavera, i els cristians creuen que Jesús va morir i va ressuscitar el matí de Pasqua."
+ ],
+ "step_why_eid_al_adha": [
+  "L'Eid al-Adha pertany a l'islam. Recorda Ibrahim, que estava disposat a fer el que Déu li demanava. Molts musulmans comparteixen menjar amb la família, els amics i els qui tenen menys."
+ ],
+ "step_why_eid_al_fitr": [
+  "L'Eid al-Fitr pertany a l'islam. És la festa del final del mes de dejuni del ramadà. Molts musulmans han dejunat des de la sortida fins a la posta del sol, i per l'Eid molts estrenen roba, visiten la família i donen als qui tenen menys."
+ ],
+ "step_why_fast_lent": [
+  "La Quaresma són els 40 dies abans de Pasqua. Molts cristians renuncien a alguna cosa, com la carn o els dolços, i alguns dejunen certs dies."
+ ],
+ "step_why_fast_nineteen_day_fast": [
+  "El dejuni bahá'í dura 19 dies al març, abans de l'any nou Naw-Rúz. Molts bahá'ís adults no mengen ni beuen des de la sortida fins a la posta del sol."
+ ],
+ "step_why_fast_ramadan": [
+  "El ramadà és el mes de dejuni de l'islam. Molts musulmans adults no mengen ni beuen des de la sortida fins a la posta del sol, i al vespre la família menja junta."
+ ],
+ "step_why_fast_uposatha": [
+  "Els dies d'uposatha són dies sagrats budistes de lluna nova i lluna plena. Molts budistes no mengen després del migdia aquests dies i visiten el temple."
+ ],
+ "step_why_fast_yom_kippur": [
+  "El Iom Kippur és el Dia de l'Expiació, el dia més sagrat del judaisme. Molts jueus adults dejunen unes 25 hores i demanen perdó."
+ ],
+ "step_why_founder_bahaullah": [
+  "Bahá'u'lláh va viure al segle XIX a Pèrsia, l'Iran actual. Els bahá'ís el veuen com el missatger de Déu per al nostre temps, i abans d'ell va venir el Báb, a qui també honoren."
+ ],
+ "step_why_founder_confucius": [
+  "Confuci va ser un mestre a la Xina fa uns 2.500 anys. Ensenyava el respecte a la família, les bones maneres i com ser una bona persona."
+ ],
+ "step_why_founder_guru_nanak": [
+  "Guru Nanak va viure fa uns 500 anys al Panjab. Ensenyava que hi ha un sol Déu i que totes les persones valen el mateix. Va ser el primer dels deu gurus dels sikhs."
+ ],
+ "step_why_founder_jesus": [
+  "Jesús va viure fa uns 2.000 anys a la terra que avui és Israel i Palestina. Els cristians creuen que és el Fill de Déu. En l'islam es diu Issa i se'l considera un profeta."
+ ],
+ "step_why_founder_laozi": [
+  "Laozi va ser un savi a la Xina fa uns 2.500 anys. Segons la tradició, va escriure el Tao Te King, i se'l considera el fundador del taoisme."
+ ],
+ "step_why_founder_muhammad": [
+  "El profeta Mahoma va viure fa uns 1.400 anys a la Meca i Medina. Els musulmans el veuen com l'últim profeta, i molts diuen que va portar el mateix missatge que els profetes anteriors. Molts musulmans no el representen en imatges, i aquí tampoc ho fem."
+ ],
+ "step_why_founder_siddhartha": [
+  "Siddhartha Gautama va ser un príncep a l'Índia fa uns 2.500 anys. Va buscar per què les persones pateixen, i el van anomenar Buda, el despert."
+ ],
+ "step_why_god_agnosticism": [
+  "Molts agnòstics pensen que no es pot saber si existeix un déu."
+ ],
+ "step_why_god_atheism": [
+  "Els ateus no creuen en cap déu: això és el que vol dir la paraula."
+ ],
+ "step_why_god_bahai": [
+  "Molts bahá'ís creuen en un sol Déu, que ha enviat missatgers en moltes religions."
+ ],
+ "step_why_god_buddhism": [
+  "Depèn: el budisme no gira al voltant d'un déu creador. Molts budistes segueixen l'ensenyament de Buda, i en algunes escoles també s'honoren éssers divins."
+ ],
+ "step_why_god_chinese": [
+  "Depèn: el taoisme parla del tao, el camí, i molts honoren déus i avantpassats. El confucianisme parla sobretot de com viure bé junts."
+ ],
+ "step_why_god_christianity": [
+  "Molts cristians creuen en un sol Déu, i que Déu és el Pare, el Fill i l'Esperit Sant, i tanmateix un."
+ ],
+ "step_why_god_hinduism": [
+  "Depèn: molts hindús veneren molts déus, com Vixnu, Xiva i Lakxmi, i molts els veuen com a formes d'una sola realitat divina."
+ ],
+ "step_why_god_humanism": [
+  "Molts humanistes no creuen en cap déu. Pensen que les persones han de trobar sentit per si mateixes i ser bones les unes amb les altres."
+ ],
+ "step_why_god_indigenous": [
+  "Varia d'un poble a un altre: molts creuen en esperits de la natura i en els avantpassats, alguns en un creador."
+ ],
+ "step_why_god_islam": [
+  "Molts musulmans creuen en un sol Déu, Al·là, la paraula àrab per a Déu."
+ ],
+ "step_why_god_judaism": [
+  "Molts jueus creuen en un sol Déu, que va crear el món i va donar la Torà."
+ ],
+ "step_why_god_norse": [
+  "Molts seguidors de la religió nòrdica creuen en molts déus, com Odin, Thor i Freya."
+ ],
+ "step_why_god_shinto": [
+  "En el xintoisme, molts creuen en els kami: moltes forces divines a la natura, als llocs i en els avantpassats."
+ ],
+ "step_why_god_sikhism": [
+  "Molts sikhs creuen en un sol Déu, que és en tot i en tothom."
+ ],
+ "step_why_gurpurab": [
+  "El gurpurab de Guru Nanak pertany al sikhisme. A la lluna plena de novembre, molts sikhs celebren el naixement de Guru Nanak, el primer guru. Molts llegeixen en veu alta tot el Guru Granth Sahib al gurdwara, surten en processó i comparteixen menjar al langar."
+ ],
+ "step_why_hanukkah": [
+  "Hanukkà pertany al judaisme. És una festa de les llums a l'hivern que dura vuit dies, i molts jueus encenen una espelma més cada vespre."
+ ],
+ "step_why_holi": [
+  "Holi pertany a l'hinduisme. És la festa dels colors a la primavera, quan molts es llancen pols de colors i aigua i celebren que el bé venç el mal."
+ ],
+ "step_why_humanist_confirmation": [
+  "La confirmació humanista pertany a l'humanisme. Els joves que no volen confirmar-se a l'església poden fer en canvi un curs sobre la vida i sobre pensar per un mateix, i després fer festa. És habitual, per exemple, a Noruega."
+ ],
+ "step_why_islamic_new_year": [
+  "El Cap d'Any islàmic pertany a l'islam. És el primer dia del mes de muharram, i els anys es compten des que el profeta Mahoma es va traslladar de la Meca a Medina. Molts musulmans el viuen amb calma, i per a molts xiïtes els primers dies de muharram són un temps de dol."
+ ],
+ "step_why_midsummer_blot": [
+  "El blót de mig estiu pertany a la religió nòrdica. Se celebra al solstici d'estiu, l'època més lluminosa de l'any, i molts seguidors es reuneixen a la natura."
+ ],
+ "step_why_midwinter_blot": [
+  "El blót de mig hivern pertany a la religió nòrdica. Se celebra al solstici d'hivern, quan els dies tornen a allargar-se, i molts seguidors es reuneixen, sovint a l'aire lliure. L'antiga paraula nòrdica jul, que a Escandinàvia vol dir Nadal, ve d'aquesta festa."
+ ],
+ "step_why_naming_ceremony": [
+  "La cerimònia humanista del nom pertany a l'humanisme. Es dona la benvinguda a un nadó i rep el seu nom, sense religió, amb la família i els amics."
+ ],
+ "step_why_naw_ruz": [
+  "Naw-Rúz pertany a la fe bahá'í. És l'any nou a l'equinocci de primavera, cap al 21 de març, després de 19 dies de dejuni. Molts ho celebren amb pregària, menjar i festa."
+ ],
+ "step_why_pentecost": [
+  "La Pentecosta pertany al cristianisme. Arriba set setmanes després de Pasqua, i molts cristians celebren que l'Esperit Sant va venir sobre els deixebles de Jesús. Molts en diuen l'aniversari de l'Església. El nom ve de la paraula grega per a cinquantè."
+ ],
+ "step_why_pesach": [
+  "Pésah, la Pasqua jueva, pertany al judaisme. Se celebra a la primavera, i en un àpat de festa molts jueus expliquen com Moisès va treure els israelites de l'esclavitud a Egipte."
+ ],
+ "step_why_phen_alms_round": [
+  "Un ritual: al matí, monjos budistes, per exemple a Tailàndia, passen a recollir menjar, i qui dona fa una bona acció."
+ ],
+ "step_why_phen_amaterasu": [
+  "Un mite: en el xintoisme s'explica que la deessa del sol Amaterasu es va amagar en una cova i el món es va quedar a les fosques, fins que els altres kami la van fer sortir."
+ ],
+ "step_why_phen_baptism": [
+  "Un ritual: amb el baptisme s'entra a l'Església cristiana, sovint de nadó."
+ ],
+ "step_why_phen_bethlehem": [
+  "Un lloc sagrat: la basílica de la Nativitat a Betlem és on, segons la tradició cristiana, va néixer Jesús."
+ ],
+ "step_why_phen_blot": [
+  "Un ritual: un blót és una ofrena en la religió nòrdica, avui sovint amb menjar i beure i un brindis pels déus."
+ ],
+ "step_why_phen_bodh_gaya": [
+  "Un lloc sagrat: a Bodh Gaya, Buda va assolir la il·luminació sota un arbre, segons la tradició, i molts budistes hi viatgen."
+ ],
+ "step_why_phen_creation_genesis": [
+  "Un mite: el relat de la creació explica com Déu va crear el món en sis dies i va descansar el setè. És sagrat en el judaisme i el cristianisme."
+ ],
+ "step_why_phen_golden_temple": [
+  "Un lloc sagrat: el Temple Daurat d'Amritsar és el gurdwara més important del sikhisme, i el seu langar dona menjar a desenes de milers de persones cada dia."
+ ],
+ "step_why_phen_ise": [
+  "Un lloc sagrat: el santuari d'Ise és un dels santuaris més importants del xintoisme, dedicat a la deessa del sol Amaterasu."
+ ],
+ "step_why_phen_langar": [
+  "Un ritual: al langar tothom menja junt assegut a terra i rep el mateix menjar, sigui qui sigui: un senyal que les persones són iguals."
+ ],
+ "step_why_phen_mecca": [
+  "Un lloc sagrat: la Meca és la ciutat més sagrada de l'islam. Molts musulmans hi viatgen per fer el hajj, el pelegrinatge."
+ ],
+ "step_why_phen_naming": [
+  "Un ritual: també hi ha rituals sense religió; la cerimònia humanista del nom n'és un."
+ ],
+ "step_why_phen_puja": [
+  "Un ritual: la puja és un culte hindú amb flors, llum, encens i menjar, a casa o al temple."
+ ],
+ "step_why_phen_ragnarok": [
+  "Un mite: en la mitologia nòrdica, el Ragnarök és l'última batalla dels déus, quan el món s'acaba i en sorgeix un de nou."
+ ],
+ "step_why_phen_ramayana": [
+  "Un mite: el Ramayana és la gran epopeia hindú del príncep Rama, la seva esposa Sita i la lluita contra el rei dimoni Ravana."
+ ],
+ "step_why_phen_salat": [
+  "Un ritual: la salat és la pregària islàmica cinc vegades al dia, mirant cap a la Meca."
+ ],
+ "step_why_phen_seder": [
+  "Un ritual: el sopar del Séder se celebra la primera nit de Pésah, quan la família explica la sortida d'Egipte."
+ ],
+ "step_why_phen_uluru": [
+  "Un lloc sagrat: Uluru, a Austràlia, és sagrat per al poble anangu, i des del 2019 els visitants no hi poden pujar."
+ ],
+ "step_why_phen_varanasi": [
+  "Un lloc sagrat: Benarés, vora el riu Ganges, és una de les ciutats més sagrades de l'hinduisme, i molts es banyen al riu."
+ ],
+ "step_why_phen_western_wall": [
+  "Un lloc sagrat: el Mur de les Lamentacions forma part del mur que envoltava l'antic mont del Temple de Jerusalem, i molts jueus hi resen."
+ ],
+ "step_why_qingming": [
+  "Qingming pertany a les tradicions xineses. Cap al 5 d'abril, moltes famílies visiten les tombes dels avantpassats, les netegen i hi porten menjar i flors."
+ ],
+ "step_why_raksha_bandhan": [
+  "Raksha Bandhan pertany a l'hinduisme. A la lluna plena de finals d'estiu, moltes germanes lliguen un fil, un rakhi, al canell del seu germà, i el germà promet tenir cura de la seva germana. Molts cosins i amics també es lliguen rakhis."
+ ],
+ "step_why_ridvan": [
+  "Ridván pertany a la fe bahá'í. La festa dura 12 dies a partir del 21 d'abril, aproximadament, i recorda com, el 1863, en un jardí de Bagdad, Bahá'u'lláh va anunciar la seva missió als seus seguidors."
+ ],
+ "step_why_rite_amrit_sanchar": [
+  "L'amrit sanchar és la iniciació dels sikhs al khalsa. Es pot rebre a qualsevol edat, quan un se sent preparat, i després es porten les cinc K."
+ ],
+ "step_why_rite_bar_bat_mitzvah": [
+  "Bar mitsvà per als nois als 13 anys i bat mitsvà per a les noies als 12 o 13: el jove es fa adult en la fe, i molts llegeixen en veu alta de la Torà a la sinagoga."
+ ],
+ "step_why_rite_confirmation": [
+  "Amb la confirmació, molts joves cristians confirmen el baptisme que van rebre de petits. L'edat varia segons l'església i el país."
+ ],
+ "step_why_rite_humanist_confirmation": [
+  "La confirmació humanista és per a joves que volen celebrar que es fan adults sense religió, amb un curs sobre la vida i una festa."
+ ],
+ "step_why_rite_seijin_shiki": [
+  "El seijin shiki és la festa japonesa dels joves que es fan adults. És un dia festiu oficial, i molts visiten un santuari xintoista."
+ ],
+ "step_why_rite_shinbyu": [
+  "El shinbyu és un costum budista, sobretot a Myanmar: un noi es fa novici en un monestir durant un temps, igual que el príncep Siddhartha va deixar el seu palau."
+ ],
+ "step_why_rite_upanayana": [
+  "L'upanayana és una cerimònia hindú en què alguns nois, i avui també algunes noies, reben un cordó sagrat i comencen a aprendre els textos sagrats."
+ ],
+ "step_why_setsubun": [
+  "Setsubun pertany al xintoisme i també se celebra en molts temples budistes del Japó. Marca l'inici de la primavera segons l'antic calendari: molts llancen mongetes torrades i criden que la mala sort surti i la bona sort entri."
+ ],
+ "step_why_shavuot": [
+  "Xavuot pertany al judaisme. Arriba set setmanes després de Pésah, i molts jueus recorden que Déu va donar la Torà a Moisès al mont Sinaí. Molts mengen plats amb llet i decoren amb flors i verd."
+ ],
+ "step_why_shichi_go_san": [
+  "Shichi-go-san vol dir set-cinc-tres i pertany al xintoisme. El 15 de novembre, moltes famílies porten els nens de tres, cinc i set anys a un santuari i demanen una bona vida per a ells."
+ ],
+ "step_why_shogatsu": [
+  "Shogatsu és el Cap d'Any japonès i pertany al xintoisme. L'1 de gener i els dies següents, molts visiten un santuari i demanen un bon any."
+ ],
+ "step_why_state_de": [
+  "Alemanya no té església d'Estat, però l'Estat i les esglésies col·laboren: l'Estat recapta l'impost eclesiàstic per a les esglésies que ho volen."
+ ],
+ "step_why_state_dk": [
+  "A Dinamarca, l'Església evangèlica luterana és l'església del poble i rep el suport de l'Estat, segons la Constitució. La Constitució també garanteix la llibertat religiosa."
+ ],
+ "step_why_state_fr": [
+  "França és un Estat laic: des d'una llei del 1905, l'Estat i la religió es mantenen separats; això es diu laïcité."
+ ],
+ "step_why_state_gb": [
+  "A Anglaterra, l'Església d'Anglaterra és l'església d'Estat, i el monarca n'és el governador suprem. A Escòcia i Gal·les és diferent."
+ ],
+ "step_why_state_in": [
+  "L'Índia és, segons la seva Constitució, un Estat laic, tot i que molts indis són religiosos: la majoria hindús, i molts musulmans, cristians, sikhs i altres."
+ ],
+ "step_why_state_ir": [
+  "L'Iran és una república islàmica: la Constitució fa de l'islam xiïta la religió de l'Estat."
+ ],
+ "step_why_state_no": [
+  "A Noruega, l'Església de Noruega és l'església del poble i rep el suport de l'Estat, segons la Constitució, i hi ha llibertat religiosa."
+ ],
+ "step_why_state_sa": [
+  "A l'Aràbia Saudita, l'islam és la religió de l'Estat, i la llei fonamental del país es basa en l'Alcorà i la sunna del Profeta."
+ ],
+ "step_why_state_se": [
+  "Suècia va separar l'Església i l'Estat l'any 2000. L'Església de Suècia és ara una comunitat religiosa com les altres, només que la més gran."
+ ],
+ "step_why_state_us": [
+  "Els Estats Units són un Estat laic: la Constitució diu que l'Estat no pot tenir cap religió oficial i que hi ha llibertat religiosa."
+ ],
+ "step_why_statement_anything_goes": [
+  "Fals: es pot creure el que es vulgui, però la llei posa límits al que es pot fer, per exemple per protegir la seguretat i els drets dels altres."
+ ],
+ "step_why_statement_blasphemy_2017": [
+  "Cert: el Parlament danès la va derogar el 2017. El 2023 va arribar una nova llei contra el tracte indegut d'escrits d'importància religiosa essencial, com cremar-los en públic; sobre aquesta també hi ha opinions diferents."
+ ],
+ "step_why_statement_both_sides": [
+  "Cert: molts van lluitar contra l'esclavitud i pels drets civils a causa de la seva fe, i d'altres van fer servir la religió per defensar l'esclavitud. La religió es pot fer servir en tots dos sentits."
+ ],
+ "step_why_statement_critique_is_hate": [
+  "Fals: es poden criticar les idees d'una religió i alhora respectar les persones que hi creuen. Però alguns viuen la crítica com un atac, i per això importa com es diu."
+ ],
+ "step_why_statement_dk_freedom": [
+  "Cert: la Constitució danesa fa de l'església del poble l'església de l'Estat i alhora dona a tothom el dret de practicar la seva fe, o cap."
+ ],
+ "step_why_statement_insider_outsider": [
+  "Cert: se'n diu perspectiva de dins i de fora. Totes dues poden aprendre alguna cosa, i una bona descripció és aquella en què el creient s'hi reconeix."
+ ],
+ "step_why_statement_keep_own": [
+  "Cert: molts troben que entenen millor la seva pròpia tradició després de parlar amb altres."
+ ],
+ "step_why_statement_many_kinds": [
+  "Cert: hi ha hagut extremistes violents que invocaven moltes religions i ideologies polítiques. Cap religió ni visió del món no en té el monopoli."
+ ],
+ "step_why_statement_must_agree": [
+  "Fals: el diàleg serveix per entendre's; després es pot seguir sense estar d'acord i haver après alguna cosa."
+ ],
+ "step_why_statement_northern_ireland": [
+  "Fals: sovint se'n diu un conflicte entre catòlics i protestants, però també tractava de a quin país havia de pertànyer Irlanda del Nord, i de la igualtat de drets."
+ ],
+ "step_why_statement_not_decide_truth": [
+  "Cert: els estudiosos de les religions descriuen el que la gent creu i fa, sense decidir si és veritat; se'n diu agnosticisme metodològic."
+ ],
+ "step_why_statement_not_only_faith": [
+  "Cert: la religió pot formar part d'un conflicte, però sovint també es tracta de terra, poder, pobresa i injustícies antigues."
+ ],
+ "step_why_statement_not_to_believe": [
+  "Cert: la llibertat religiosa també és per als ateus, els agnòstics i els humanistes: es pot creure, canviar de creença o no creure."
+ ],
+ "step_why_statement_oldest_best": [
+  "Fals: una font antiga pot ser a prop del que explica, però també pot estar influïda per qui la va escriure i per què. La crítica de fonts pregunta per totes dues coses."
+ ],
+ "step_why_statement_secular_means": [
+  "Cert: això és el que vol dir laic. No vol dir que la gent no sigui religiosa, només que l'Estat no té cap religió oficial."
+ ],
+ "step_why_statement_self_critique": [
+  "Cert: la Reforma va començar com una crítica des de dins de l'Església, i en moltes religions els creients debaten avui com entendre la seva tradició."
+ ],
+ "step_why_statement_speaks_for_all": [
+  "Fals: un extremista parla per ell mateix i pel seu grup. La gran majoria de la religió ho rebutja, i molts en són també víctimes."
+ ],
+ "step_why_statement_talk_and_listen": [
+  "Cert: escoltar com l'altre explica la seva fe és almenys tan important com parlar de la pròpia."
+ ],
+ "step_why_statement_text_and_practice": [
+  "Cert: els estudiosos de les religions llegeixen els textos sagrats, però també estudien la religió viscuda: el que la gent creu i fa de debò."
+ ],
+ "step_why_symbol_crescent_star": [
+  "La mitja lluna i l'estrella es veuen en moltes mesquites i banderes, i sovint s'associen amb l'islam. El signe no és a l'Alcorà, i alguns musulmans no el fan servir."
+ ],
+ "step_why_symbol_cross": [
+  "La creu és el signe del cristianisme. Recorda a molts cristians que Jesús va morir en una creu i, segons creuen els cristians, va ressuscitar."
+ ],
+ "step_why_symbol_dharma_wheel": [
+  "La roda del dharma és el signe del budisme. Els seus vuit radis representen l'ensenyament de Buda sobre el noble camí òctuple."
+ ],
+ "step_why_symbol_happy_human": [
+  "L'humà feliç, una figura amb els braços enlaire, és un signe que fan servir molts humanistes. Representa una vida en què les persones pensen per si mateixes i es cuiden les unes a les altres."
+ ],
+ "step_why_symbol_khanda": [
+  "El khanda és el signe del sikhisme: una espasa de doble tall al mig, un anell i dues espases als costats. L'anell vol dir que Déu no té principi ni fi, i les dues espases, la vida espiritual i la vida en el món."
+ ],
+ "step_why_symbol_mjolnir": [
+  "El martell de Thor, Mjölnir, és un signe que porten molts seguidors de la religió nòrdica. A les velles històries és el martell de Thor, el déu del tro."
+ ],
+ "step_why_symbol_nine_star": [
+  "L'estrella de nou puntes és un signe que fan servir molts bahá'ís. El nou és la xifra més alta, i representa una cosa sencera i completa."
+ ],
+ "step_why_symbol_om": [
+  "Om és un so i un signe sagrats en l'hinduisme. Molts hindús el diuen quan resen i mediten."
+ ],
+ "step_why_symbol_star_of_david": [
+  "L'estrella de David és un signe que molts associen amb el judaisme. El canelobre de set braços, la menorà, és un signe jueu encara més antic."
+ ],
+ "step_why_symbol_torii": [
+  "El torii, la porta d'un santuari, és el signe que molts associen amb el xintoisme. Quan hi passes per sota, entres en un lloc sagrat."
+ ],
+ "step_why_symbol_yin_yang": [
+  "El yin i el yang és un signe de les tradicions xineses, sobretot del taoisme: dos contraris, fosc i clar, que van junts i tenen cadascun una mica de l'altre."
+ ],
+ "step_why_vaisakhi": [
+  "Vaisakhi pertany al sikhisme. Se celebra cap al 14 d'abril i recorda com Guru Gobind Singh va reunir el 1699 els primers membres del khalsa, la comunitat sikh. Molts van al gurdwara i participen en processons."
+ ],
+ "step_why_vesak": [
+  "El Vesak pertany al budisme. A la lluna plena de primavera, molts budistes recorden que Buda va néixer, va assolir la il·luminació i va morir. Molts encenen espelmes i fanalets i fan alguna cosa bona pels altres. En alguns països, el naixement de Buda se celebra un altre dia."
+ ],
+ "step_why_winter_nights": [
+  "Les Nits d'hivern pertanyen a la religió nòrdica. A finals d'octubre, quan comença l'hivern segons l'antic calendari islandès, molts seguidors de l'Ásatrú celebren un blót i recorden els avantpassats i l'any que ha passat."
+ ],
+ "step_why_world_humanist_day": [
+  "El Dia Mundial de l'Humanisme pertany a l'humanisme. El 21 de juny, molts humanistes celebren els valors humans —pensar per un mateix, l'amabilitat i la ciència— i grups humanistes de tot el món organitzen trobades i festes."
+ ],
+ "subject": [
+  "Religió"
+ ],
+ "the_chinese_temple": [
+  "el temple"
+ ],
+ "the_church": [
+  "l'església"
+ ],
+ "the_gurdwara": [
+  "el gurdwara"
+ ],
+ "the_house_of_worship": [
+  "la casa d'adoració"
+ ],
+ "the_mandir": [
+  "el mandir"
+ ],
+ "the_mosque": [
+  "la mesquita"
+ ],
+ "the_shrine": [
+  "el santuari"
+ ],
+ "the_synagogue": [
+  "la sinagoga"
+ ],
+ "the_vihara": [
+  "el temple budista"
+ ],
+ "topic_branches": [
+  "els corrents"
+ ],
+ "topic_buildings": [
+  "els edificis"
+ ],
+ "topic_coming_of_age": [
+  "fer-se adult en la fe"
+ ],
+ "topic_critique": [
+  "la crítica a la religió i des de la religió"
+ ],
+ "topic_dialogue": [
+  "el diàleg interreligiós"
+ ],
+ "topic_extremism": [
+  "conflictes i extremisme"
+ ],
+ "topic_fasting": [
+  "el dejuni"
+ ],
+ "topic_festivals": [
+  "les festes"
+ ],
+ "topic_founders": [
+  "els fundadors"
+ ],
+ "topic_freedom": [
+  "la llibertat religiosa"
+ ],
+ "topic_gods": [
+  "Déu, déus o cap"
+ ],
+ "topic_methods": [
+  "com treballen els estudiosos de les religions"
+ ],
+ "topic_phenomena": [
+  "mite, ritual i llocs sagrats"
+ ],
+ "topic_same_or_different": [
+  "en comú o diferent"
+ ],
+ "topic_scriptures": [
+  "els textos sagrats"
+ ],
+ "topic_spread": [
+  "on al món"
+ ],
+ "topic_states": [
+  "Estat i religió"
+ ],
+ "topic_stories": [
+  "els relats"
+ ],
+ "topic_symbols": [
+  "els símbols"
+ ],
+ "topic_timeline": [
+  "la història de les religions"
+ ],
+ "when_christmas": [
+  "El dia de Nadal és el 25 de desembre cada any, i en alguns països, com Dinamarca, molts celebren la nit de Nadal, el 24. Molts cristians ortodoxos celebren Nadal el 7 de gener."
+ ],
+ "when_easter": [
+  "El {year}, el diumenge de Pasqua és {date}. Es calcula com el primer diumenge després de la primera lluna plena després de l'equinocci de primavera. Molts cristians ortodoxos celebren la Pasqua {other}."
+ ],
+ "when_easter_same": [
+  "El {year}, el diumenge de Pasqua és {date}, i aquell any molts cristians ortodoxos celebren la Pasqua el mateix dia. Es calcula com el primer diumenge després de la primera lluna plena després de l'equinocci de primavera."
+ ],
+ "when_exact": [
+  "El {year}, {festival} és {date}."
+ ],
+ "when_hebrew": [
+  "El {year}, {festival} comença al vespre del dia abans, {eve}, i el primer dia és {date}. El calendari jueu es pot calcular exactament."
+ ],
+ "when_islamic": [
+  "El {year}, {festival} cau més o menys {date}. Els mesos islàmics comencen quan es veu la lluna nova, així que pot ser un dia abans o després. Les festes islàmiques arriben uns onze dies abans cada any."
+ ],
+ "when_lent": [
+  "El {year}, la Quaresma comença el Dimecres de Cendra, {date}, i dura fins a Pasqua. Molts cristians ortodoxos comencen el dejuni un altre dia."
+ ],
+ "when_moon": [
+  "El {year}, {festival} cau més o menys {date}. La data segueix la lluna, així que en alguns llocs se celebra un dia abans o després."
+ ],
+ "when_none": [
+  "{Festival} no té data fixa: la família tria el dia."
+ ],
+ "when_none_humanist_confirmation": [
+  "La confirmació humanista no té data fixa. Molts la fan a la primavera."
+ ],
+ "when_pentecost": [
+  "El {year}, el diumenge de Pentecosta és {date}, set setmanes després de Pasqua. Molts cristians ortodoxos celebren la Pentecosta {other}."
+ ],
+ "when_pentecost_same": [
+  "El {year}, el diumenge de Pentecosta és {date}, set setmanes després de Pasqua, i aquell any molts cristians ortodoxos celebren la Pentecosta el mateix dia."
+ ],
+ "when_ramadan": [
+  "El {year}, el ramadà comença més o menys {date} i dura un mes, fins a l'Eid al-Fitr. El dia exacte depèn de quan es veu la lluna nova."
+ ],
+ "when_setsubun": [
+  "El {year}, el Setsubun és {date}: normalment el 3 de febrer, el dia abans de l'inici de la primavera en l'antic calendari japonès."
+ ],
+ "when_solstice": [
+  "El {year}, el solstici cau més o menys {date}, i molts celebren llavors {festival}; cada grup tria el dia, així que pot variar."
+ ],
+ "when_sun": [
+  "El {year}, {festival} cau més o menys {date}. La data segueix el sol, l'equinocci de primavera, així que pot ser un dia abans o després."
+ ],
+ "when_vaisakhi": [
+  "Vaisakhi se celebra cada any cap al 14 d'abril; en alguns llocs, el 13."
+ ],
+ "when_winter_nights": [
+  "El {year}, el primer dia d'hivern de l'antic calendari islandès és {date}, i molts celebren el blót de les Nits d'hivern per aquelles dates; cada grup tria el dia."
+ ],
+ "when_winter_solstice": [
+  "El {year}, {festival} cau més o menys {date}, al solstici d'hivern, el dia més curt de l'any."
+ ],
+ "world_ask": [
+  "Pregunta'm, per exemple, on viu la majoria dels hindús, o quants musulmans hi ha al món."
+ ],
+ "world_intro": [
+  "Aquests són els grans grups de cada part del món, segons xifres del 2020."
+ ],
+ "world_regions": [
+  "A Europa, Amèrica i l'Àfrica subsahariana, la majoria són cristians, i a l'Àfrica subsahariana al voltant d'un terç són musulmans. A l'Orient Mitjà i el nord d'Àfrica, la majoria són musulmans. A l'Àsia i el Pacífic cap grup no és majoritari: hi ha moltes persones sense religió, musulmans, hindús i budistes. A Europa i l'Amèrica del Nord, al voltant d'una quarta part o més no té religió."
+ ],
+ "world_title": [
+  "Religions i visions del món arreu del planeta"
+ ],
+ "world_title_group": [
+  "On viuen els {people}?"
+ ],
+ "write_q_book": [
+  "{Book}: text sagrat de qui?"
+ ],
+ "write_q_branch": [
+  "{Branch}?"
+ ],
+ "write_q_building": [
+  "Qui es reuneix aquí?"
+ ],
+ "write_q_fast": [
+  "{Fast}: dejuni de qui?"
+ ],
+ "write_q_festival": [
+  "{Festival}: a què pertany?"
+ ],
+ "write_q_founder": [
+  "{Founder}?"
+ ],
+ "write_q_god": [
+  "Déu, déus o cap?"
+ ],
+ "write_q_no_building": [
+  "Sense edifici sagrat: qui?"
+ ],
+ "write_q_phenomenon": [
+  "{Item}?"
+ ],
+ "write_q_rite": [
+  "{Rite}: festa de qui?"
+ ],
+ "write_q_same_or_different": [
+  "En comú o diferent?"
+ ],
+ "write_q_state": [
+  "{Country}?"
+ ],
+ "write_q_story_name": [
+  "{Story} a l'islam?"
+ ],
+ "write_q_story_third": [
+  "La història de {story}"
+ ],
+ "write_q_symbol": [
+  "De qui és aquest signe?"
+ ],
+ "write_q_timeline": [
+  "Què va ser primer?"
+ ],
+ "year_about_bce": [
+  "cap al {n} abans de Crist"
+ ],
+ "year_about_ce": [
+  "cap a l'any {n}"
+ ],
+ "year_bce": [
+  "{n} abans de Crist"
+ ],
+ "year_ce": [
+  "any {n}"
+ ]
+}

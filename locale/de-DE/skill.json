@@ -1,0 +1,30 @@
+{
+ "skill_id": "ovos-skill-religion-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-religion-teacher",
+ "package_name": "ovos-skill-religion-teacher",
+ "pip_spec": "ovos-skill-religion-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Religionslehrer",
+ "description": "Religionen und Weltanschauungen Seite an Seite, für alle – Feste, Geschichten, Symbole und Gebäude, was Menschen glauben, heilige Schriften, Fasten und der Kalender. Beschreibt, predigt nie. Die Texte sind maschinell übersetzt und noch nicht von Religionswissenschaftlern und Vertretern geprüft.",
+ "examples": [
+  "Bring mir Religion bei.",
+  "Kannst du mir Feste beibringen?",
+  "Erklär mir Symbole noch mal.",
+  "Es ist Schulzeit!",
+  "Was lernen wir heute?",
+  "Wann ist Pessach dieses Jahr?",
+  "Was ist Diwali?",
+  "Wer war Noah?",
+  "Was glauben Buddhisten?",
+  "Was ist der Unterschied zwischen Sunniten und Schiiten?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "religion",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png"
+}

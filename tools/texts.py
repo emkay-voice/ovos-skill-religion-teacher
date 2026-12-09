@@ -6,6 +6,7 @@ so review.json and the review packs name the same text as before it was packed.
 """
 import json
 import os
+from functools import lru_cache
 from os.path import isdir, join
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -17,12 +18,32 @@ def langs() -> list:
     return sorted(d for d in os.listdir(LOCALE) if isdir(join(LOCALE, d)))
 
 
-def _pack(lang: str) -> dict:
+@lru_cache(maxsize=None)
+def _read(path: str, stamp: int):
+    """A file's text, read once for as long as it is unchanged (None if it isn't there)."""
     try:
-        with open(join(LOCALE, lang, PACK), encoding="utf-8") as f:
-            return json.load(f)
+        with open(path, encoding="utf-8") as f:
+            return f.read()
     except FileNotFoundError:
-        return {}
+        return None
+
+
+def _text(path: str):
+    try:
+        stamp = os.stat(path).st_mtime_ns
+    except FileNotFoundError:
+        return None
+    return _read(path, stamp)
+
+
+@lru_cache(maxsize=None)
+def _parse(text: str) -> dict:
+    return json.loads(text)
+
+
+def _pack(lang: str) -> dict:
+    text = _text(join(LOCALE, lang, PACK))
+    return _parse(text) if text else {}
 
 
 def names(lang: str) -> list:
@@ -37,8 +58,7 @@ def lines(lang: str, name: str) -> list:
         packed = _pack(lang).get(name[:-len(".dialog")])
         if packed is not None:
             return [ln.strip() for ln in packed if ln.strip() and not ln.startswith("#")]
-    try:
-        with open(join(LOCALE, lang, name), encoding="utf-8") as f:
-            return [ln.strip() for ln in f if ln.strip() and not ln.startswith("#")]
-    except FileNotFoundError:
+    text = _text(join(LOCALE, lang, name))
+    if text is None:
         return []
+    return [ln.strip() for ln in text.splitlines() if ln.strip() and not ln.startswith("#")]

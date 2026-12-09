@@ -1,0 +1,30 @@
+{
+ "skill_id": "ovos-skill-religion-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-religion-teacher",
+ "package_name": "ovos-skill-religion-teacher",
+ "pip_spec": "ovos-skill-religion-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de religió",
+ "description": "Les religions i les visions del món una al costat de l'altra, per a tothom: festes, relats, símbols i edificis, el que creu la gent, textos sagrats, dejuni i el calendari. Descriu, mai no predica. Els textos estan traduïts automàticament i encara no els han revisat estudiosos de les religions ni representants.",
+ "examples": [
+  "Ensenya'm religió.",
+  "Em pots ensenyar les festes?",
+  "Explica'm els símbols una altra vegada.",
+  "És hora d'anar a l'escola!",
+  "Què aprendrem avui?",
+  "Quan és Pésah aquest any?",
+  "Què és Diwali?",
+  "Qui era Noè?",
+  "En què creuen els budistes?",
+  "Quina diferència hi ha entre sunnites i xiïtes?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "religion",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png"
+}

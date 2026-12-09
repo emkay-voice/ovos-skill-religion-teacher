@@ -1,0 +1,30 @@
+{
+ "skill_id": "ovos-skill-religion-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-religion-teacher",
+ "package_name": "ovos-skill-religion-teacher",
+ "pip_spec": "ovos-skill-religion-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mestre de relixión",
+ "description": "As relixións e as visións do mundo lado a lado, para todos: festas, relatos, símbolos e edificios, o que cre a xente, textos sagrados, xaxún e o calendario. Describe, nunca predica. Os textos están traducidos automaticamente e aínda non os revisaron estudosos das relixións nin representantes.",
+ "examples": [
+  "Ensíname relixión.",
+  "Podes ensinarme as festas?",
+  "Explícame os símbolos outra vez.",
+  "É hora da escola!",
+  "Que imos aprender hoxe?",
+  "Cando é o Pésaj este ano?",
+  "Que é o Diwali?",
+  "Quen foi Noé?",
+  "En que cren os budistas?",
+  "Cal é a diferenza entre sunitas e xiítas?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "religion",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png"
+}

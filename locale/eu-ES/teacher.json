@@ -1,0 +1,1980 @@
+{
+ "about_freedom_of_religion": [
+  "Erlijio-askatasunak esan nahi du norberak aukera dezakeela erlijio bat edo mundu-ikuskera bat – edo bat ere ez – eta bakarrik edo besteekin praktikatu, legearen barruan. NBEren giza eskubideetan eta Espainiako Konstituzioan jasota dago."
+ ],
+ "about_secular": [
+  "Estatu laiko batek Estatua eta erlijioa bereizita mantentzen ditu: Estatuak ez du erlijio ofizialik, eta berdin tratatzen ditu erlijioak eta mundu-ikuskerak. Frantzia, Estatu Batuak eta India adibideak dira."
+ ],
+ "answer_god": [
+  "Beraz, erantzuna hau da: {answer}."
+ ],
+ "calendar_ask": [
+  "Galdetu iezadazu, adibidez, noiz den Diwali, edo zer jai dauden abenduan."
+ ],
+ "calendar_intro": [
+  "Hona hemen erlijioen eta mundu-ikuskeren jaiak, {year}: elkarren ondoan, hilabetez hilabete."
+ ],
+ "calendar_next": [
+  "Hurrengoak hauek dira:"
+ ],
+ "calendar_title": [
+  "Jaiak – {year}"
+ ],
+ "calendar_undated": [
+  "Data finkorik gabe: {items}"
+ ],
+ "cmp_building": [
+  "haien eraikin sakratua"
+ ],
+ "cmp_fasting": [
+  "barau egitea"
+ ],
+ "cmp_festivals": [
+  "jaiak izatea"
+ ],
+ "cmp_god": [
+  "Jainkoari buruz sinesten dutena"
+ ],
+ "cmp_golden_rule": [
+  "urrezko araua"
+ ],
+ "cmp_scripture": [
+  "idazteunak izatea"
+ ],
+ "cmp_story_abraham": [
+  "Abrahamen istorioa"
+ ],
+ "cmp_story_moses": [
+  "Moisesen istorioa"
+ ],
+ "cmp_story_noah": [
+  "Noeren istorioa"
+ ],
+ "cmp_symbol": [
+  "haien ikurra"
+ ],
+ "date": [
+  "{month}ren {day}a"
+ ],
+ "decimal_mark": [
+  ","
+ ],
+ "god_view_dont_know": [
+  "uste dute ezin dela jakin jainkorik dagoen"
+ ],
+ "god_view_many": [
+  "jainko askotan sinesten dute"
+ ],
+ "god_view_none": [
+  "ez dute inongo jainkotan sinesten"
+ ],
+ "god_view_one": [
+  "Jainko bakarrean sinesten dute"
+ ],
+ "hint_compare": [
+  "Pentsa ea biek gauza bera duten – edo bakoitzak berea."
+ ],
+ "hint_critique": [
+  "Pentsa ideia bat kritikatzearen eta pertsona bati erasotzearen arteko aldean."
+ ],
+ "hint_dialogue": [
+  "Pentsa zer atera daitekeen beste modu batera pentsatzen duen norbaitekin izandako elkarrizketa on batetik."
+ ],
+ "hint_extremism": [
+  "Pentsa erlijio bereko pertsonek iritzi oso desberdinak izan ditzaketela."
+ ],
+ "hint_freedom": [
+  "Pentsa askatasuna zuk ez bezalako zerbait sinesten dutenentzat ere badela."
+ ],
+ "hint_methods": [
+  "Pentsa erlijio bat deskribatzearen eta epaitzearen arteko aldean."
+ ],
+ "hint_not_it": [
+  "Pista txiki bat: ez da {not_it}."
+ ],
+ "hint_phenomena": [
+  "Mito bat kontatu egiten da, errito bat egin, eta leku sakratu batera bidaiatu daiteke."
+ ],
+ "hint_timeline": [
+  "Pentsa zenbat urte dituen bakoitzak."
+ ],
+ "in_agnosticism": [
+  "agnostikoentzat"
+ ],
+ "in_atheism": [
+  "ateoentzat"
+ ],
+ "in_bahai": [
+  "bahá'í fedean"
+ ],
+ "in_buddhism": [
+  "budismoan"
+ ],
+ "in_chinese": [
+  "txinatar tradizioetan"
+ ],
+ "in_christianity": [
+  "kristautasunean"
+ ],
+ "in_hinduism": [
+  "hinduismoan"
+ ],
+ "in_humanism": [
+  "humanismoan"
+ ],
+ "in_indigenous": [
+  "herri indigenen erlijioetan"
+ ],
+ "in_islam": [
+  "islamean"
+ ],
+ "in_judaism": [
+  "judaismoan"
+ ],
+ "in_norse": [
+  "erlijio nordikoan"
+ ],
+ "in_shinto": [
+  "sintoismoan"
+ ],
+ "in_sikhism": [
+  "sikhismoan"
+ ],
+ "intro_branches": [
+  "Erlijio bakoitzaren barruan korronteak daude, eta horietan jendeak bere fedea modu desberdinean bizi du. Nik korronte bat esango dut, eta zuk zein erlijiotakoa den esango duzu."
+ ],
+ "intro_buildings": [
+  "Erlijio askok eraikin bat dute jendea elkartzeko. Nik izena esango dut eta eraikina erakutsi."
+ ],
+ "intro_coming_of_age": [
+  "Tradizio askok ospatzen dute haur bat gazte eta heldu bihurtzen denean. Nik ospakizun bat esango dut, eta zuk norena den esango duzu."
+ ],
+ "intro_critique": [
+  "Orain kritikari buruz – erlijioari egindakoa, eta erlijiotik egindakoa. Ikuspegi asko dituen gaia da, beraz bi norabideetan azalduko dut. Esan egia ala gezurra den."
+ ],
+ "intro_dialogue": [
+  "Azkenik, erlijioen eta mundu-ikuskeren arteko elkarrizketari buruz. Esan egia ala gezurra den."
+ ],
+ "intro_extremism": [
+  "Orain gatazkei eta muturreko jarrerei buruz. Zaila da, beraz lasai azalduko dut, erlijio oso bati errua bota gabe. Esan egia ala gezurra den."
+ ],
+ "intro_fasting": [
+  "Erlijio askok ezagutzen dute baraua – baina modu desberdinetan. Nik barau bat esango dut, eta zuk norena den esango duzu."
+ ],
+ "intro_festivals": [
+  "Erlijioek eta mundu-ikuskerek beren jaiak dituzte. Ikus dezagun jaiak norenak diren – eta besteek nola egiten duten."
+ ],
+ "intro_founders": [
+  "Erlijio batzuk pertsona bakar batengana itzultzen dira. Nik bat esango dut, eta zuk zein erlijiotakoa den esango duzu. Hemen ez dago haien irudirik – izenak bakarrik."
+ ],
+ "intro_freedom": [
+  "Orain erlijio-askatasunari buruz. Nik zerbait esango dut, eta zuk egia ala gezurra den esango duzu."
+ ],
+ "intro_gods": [
+  "Erlijioek eta mundu-ikuskerek modu desberdinean erantzuten diote Jainkoari buruzko galdera handiari. Nik galdetu egingo dut, eta gero askok zer sinesten duten kontatuko dut – inoiz ez zer den zuzena."
+ ],
+ "intro_methods": [
+  "Orain erlijio-ikertzaileek nola lan egiten duten – eta iturrien kritikari buruz. Esan egia ala gezurra den."
+ ],
+ "intro_phenomena": [
+  "Erlijio-ikertzaileek tradizioak alderatzen dituzte: mitoak, erritoak eta leku sakratuak. Hemen mito bat istorio sakratu bat da – hitzak ez du esaten gezurra denik. Nik zerbait esango dut, eta zuk zer den esango duzu."
+ ],
+ "intro_same_or_different": [
+  "Orain bi erlijio edo mundu-ikuskera eta gai bat hartuko ditugu. Zuk esango duzu komuna ala desberdina den – eta gero nik biak kontatuko ditut."
+ ],
+ "intro_scriptures": [
+  "Erlijio askok idazteunak dituzte. Nik bat esango dut, eta zuk norena den esango duzu."
+ ],
+ "intro_spread": [
+  "Erlijioak eta mundu-ikuskerak mundu osoan daude. Nik talde bat esango dut, eta zuk munduko zein lekutan bizi diren gehienak esango duzu. Datuak Pew Research Centerrenak dira, 2020koak."
+ ],
+ "intro_states": [
+  "Herrialdeek harreman desberdinak dituzte Estatuaren eta erlijioaren artean. Nik herrialde bat esango dut, eta zuk han nola den esango duzu."
+ ],
+ "intro_stories": [
+  "Istorio batzuk hiru erlijiotan kontatzen dira: judaismoan, kristautasunean eta islamean. Ikus dezagun istorio bera elkarren ondoan."
+ ],
+ "intro_symbols": [
+  "Erlijio eta mundu-ikuskera askok ikur bat dute, eta jende askok ikur horren bidez ezagutzen ditu. Nik ikurra pantailan erakutsiko dut eta nola deitzen den esango dut."
+ ],
+ "intro_timeline": [
+  "Erlijioak eta mundu-ikuskerak garai oso desberdinetan sortu ziren. Nik bi gertaera esango ditut, eta zuk zein izan zen lehena esango duzu."
+ ],
+ "item_approx": [
+  "{festival}: {date} inguruan"
+ ],
+ "item_exact": [
+  "{festival}: {date}"
+ ],
+ "item_hebrew": [
+  "{festival}: aurreko arratsaldetik ({eve})"
+ ],
+ "month_list": [
+  "{year}: {month} – {items}."
+ ],
+ "month_none": [
+  "{year}: {month} – ez dago nik ezagutzen dudan jairik."
+ ],
+ "month_none_other": [
+  "{year}: {month} – ez dago nik ezagutzen dudan beste jairik."
+ ],
+ "month_other": [
+  "Beste jai batzuk, {year}: {month} – {items}."
+ ],
+ "name_abraham": [
+  "Abraham"
+ ],
+ "name_agnosticism": [
+  "agnostizismoa"
+ ],
+ "name_alms_round": [
+  "fraideen goizeko limosna-ibilaldia"
+ ],
+ "name_amaterasu": [
+  "Amaterasu eguzki-jainkosaren istorioa"
+ ],
+ "name_amrit_sanchar": [
+  "Amrit Sanchar"
+ ],
+ "name_asalha_puja": [
+  "Asalha Puja"
+ ],
+ "name_asatru_iceland": [
+  "Islandiako Ásatrú elkartearen sorrera"
+ ],
+ "name_asia_pacific": [
+  "Asia eta Pazifikoa"
+ ],
+ "name_atheism": [
+  "ateismoa"
+ ],
+ "name_bahai": [
+  "bahá'í fedea"
+ ],
+ "name_bahai_writings": [
+  "Bahá'u'lláhren idazkiak"
+ ],
+ "name_bahaullah": [
+  "Bahá'u'lláh"
+ ],
+ "name_bahaullah_1863": [
+  "Bahá'u'lláhren adierazpena Bagdaden"
+ ],
+ "name_bandi_chhor_divas": [
+  "Bandi Chhor Divas"
+ ],
+ "name_baptism": [
+  "bataioa"
+ ],
+ "name_bar_bat_mitzvah": [
+  "bar eta bat mitzva"
+ ],
+ "name_bce": [
+  "K.a."
+ ],
+ "name_bethlehem": [
+  "Belengo Jaiotzaren basilika"
+ ],
+ "name_bible": [
+  "Biblia"
+ ],
+ "name_blot": [
+  "blót bat"
+ ],
+ "name_bodh_gaya": [
+  "Bodh Gaya"
+ ],
+ "name_bodhi_day": [
+  "Bodhi eguna"
+ ],
+ "name_buddha_life": [
+  "Budaren bizitza"
+ ],
+ "name_buddhism": [
+  "budismoa"
+ ],
+ "name_catholic": [
+  "katolizismoa"
+ ],
+ "name_chinese": [
+  "txinatar tradizioak"
+ ],
+ "name_chinese_new_year": [
+  "Txinako urte berria"
+ ],
+ "name_chinese_temple": [
+  "tenplu txinatar bat"
+ ],
+ "name_christianity": [
+  "kristautasuna"
+ ],
+ "name_christmas": [
+  "Eguberriak"
+ ],
+ "name_church": [
+  "eliza bat"
+ ],
+ "name_common": [
+  "komuna"
+ ],
+ "name_confirmation": [
+  "elizako konfirmazioa"
+ ],
+ "name_confucius": [
+  "Konfuzio"
+ ],
+ "name_confucius_life": [
+  "Konfuzioren bizitza"
+ ],
+ "name_conservative_judaism": [
+  "judaismo kontserbadorea"
+ ],
+ "name_cooperation": [
+  "Estatuaren eta elizen arteko lankidetza"
+ ],
+ "name_creation_genesis": [
+  "Genesiseko sorkuntzaren kontakizuna"
+ ],
+ "name_crescent_star": [
+  "ilargierdia eta izarra"
+ ],
+ "name_cross": [
+  "gurutzea"
+ ],
+ "name_danish_freedom": [
+  "erlijio-askatasuna Danimarkako Konstituzioan"
+ ],
+ "name_danish_reformation": [
+  "Erreforma Danimarkan"
+ ],
+ "name_day_of_the_covenant": [
+  "Itunaren eguna"
+ ],
+ "name_de": [
+  "Alemania"
+ ],
+ "name_dharma_wheel": [
+  "dharmaren gurpila"
+ ],
+ "name_different": [
+  "desberdina"
+ ],
+ "name_diwali": [
+  "Diwali"
+ ],
+ "name_dk": [
+  "Danimarka"
+ ],
+ "name_dongzhi": [
+  "Dongzhi"
+ ],
+ "name_dont_know": [
+  "ezin dela jakin"
+ ],
+ "name_easter": [
+  "Pazkoa"
+ ],
+ "name_eid_al_adha": [
+  "Eid al-Adha"
+ ],
+ "name_eid_al_fitr": [
+  "Eid al-Fitr"
+ ],
+ "name_europe": [
+  "Europa"
+ ],
+ "name_false": [
+  "gezurra"
+ ],
+ "name_fasting_days": [
+  "egun jakin batzuetako baraua"
+ ],
+ "name_first_revelation": [
+  "Mahomaren lehen errebelazioa"
+ ],
+ "name_fr": [
+  "Frantzia"
+ ],
+ "name_freedom_of_religion": [
+  "erlijio-askatasuna"
+ ],
+ "name_gb": [
+  "Ingalaterra"
+ ],
+ "name_golden_temple": [
+  "Amritsarko Urrezko Tenplua"
+ ],
+ "name_gurdwara": [
+  "gurdwara bat"
+ ],
+ "name_gurpurab": [
+  "Guru Nanaken Gurpurab"
+ ],
+ "name_guru_granth_sahib": [
+  "Guru Granth Sahib"
+ ],
+ "name_guru_nanak": [
+  "Guru Nanak"
+ ],
+ "name_hanukkah": [
+  "Hanuka"
+ ],
+ "name_happy_human": [
+  "gizaki zoriontsua"
+ ],
+ "name_hinduism": [
+  "hinduismoa"
+ ],
+ "name_holi": [
+  "Holi"
+ ],
+ "name_holy_place": [
+  "leku sakratu bat"
+ ],
+ "name_house_of_worship": [
+  "bahá'í gurtza-etxe bat"
+ ],
+ "name_humanism": [
+  "humanismoa"
+ ],
+ "name_humanist_confirmation": [
+  "konfirmazio humanista"
+ ],
+ "name_humanists_international": [
+  "Humanists International-en sorrera"
+ ],
+ "name_ibrahim": [
+  "Ibrahim"
+ ],
+ "name_iceland_1000": [
+  "Islandia kristau bihurtzea"
+ ],
+ "name_in": [
+  "India"
+ ],
+ "name_indigenous": [
+  "herri indigenen erlijioak"
+ ],
+ "name_ir": [
+  "Iran"
+ ],
+ "name_ise": [
+  "Iseko santutegia"
+ ],
+ "name_islam": [
+  "islama"
+ ],
+ "name_islamic_new_year": [
+  "urte berri islamiarra"
+ ],
+ "name_jesus": [
+  "Jesus"
+ ],
+ "name_jesus_death": [
+  "Jesusen heriotza"
+ ],
+ "name_judaism": [
+  "judaismoa"
+ ],
+ "name_khanda": [
+  "khanda"
+ ],
+ "name_kojiki": [
+  "Kojiki, Japoniako antzinako kronika"
+ ],
+ "name_langar": [
+  "langarra, gurdwarako otordu partekatua"
+ ],
+ "name_laozi": [
+  "Laozi"
+ ],
+ "name_latin_america": [
+  "Latinoamerika eta Karibea"
+ ],
+ "name_lent": [
+  "Garizuma"
+ ],
+ "name_mahayana": [
+  "mahayana"
+ ],
+ "name_mandir": [
+  "mandir bat"
+ ],
+ "name_many": [
+  "jainko asko"
+ ],
+ "name_mecca": [
+  "Meka"
+ ],
+ "name_middle_east": [
+  "Ekialde Hurbila eta Afrika iparraldea"
+ ],
+ "name_midsummer_blot": [
+  "udako solstizioko blóta"
+ ],
+ "name_midwinter_blot": [
+  "neguko solstizioko blóta"
+ ],
+ "name_mjolnir": [
+  "Thorren mailua"
+ ],
+ "name_moses": [
+  "Moises"
+ ],
+ "name_mosque": [
+  "meskita bat"
+ ],
+ "name_muhammad": [
+  "Mahoma profeta"
+ ],
+ "name_musa": [
+  "Musa"
+ ],
+ "name_myth": [
+  "mito bat"
+ ],
+ "name_naming": [
+  "izena emateko zeremonia humanista"
+ ],
+ "name_naming_ceremony": [
+  "izena emateko zeremonia humanista"
+ ],
+ "name_nanak_born": [
+  "Guru Nanaken jaiotza"
+ ],
+ "name_naw_ruz": [
+  "Naw-Rúz"
+ ],
+ "name_nine_star": [
+  "bederatzi puntako izarra"
+ ],
+ "name_nineteen_day_fast": [
+  "bahá'í baraua"
+ ],
+ "name_no": [
+  "Norvegia"
+ ],
+ "name_noah": [
+  "Noe"
+ ],
+ "name_none": [
+  "jainkorik ez"
+ ],
+ "name_norse": [
+  "erlijio nordikoa"
+ ],
+ "name_north_america": [
+  "Ipar Amerika"
+ ],
+ "name_nuh": [
+  "Nuh"
+ ],
+ "name_om": [
+  "Om"
+ ],
+ "name_one": [
+  "Jainko bakarra"
+ ],
+ "name_orthodox": [
+  "Eliza ortodoxoa"
+ ],
+ "name_orthodox_judaism": [
+  "judaismo ortodoxoa"
+ ],
+ "name_pentecost": [
+  "Mendekoste"
+ ],
+ "name_pesach": [
+  "Pesach"
+ ],
+ "name_protestant": [
+  "protestantismoa"
+ ],
+ "name_puja": [
+  "puja"
+ ],
+ "name_qingming": [
+  "Qingming"
+ ],
+ "name_quran": [
+  "Korana"
+ ],
+ "name_ragnarok": [
+  "Ragnarök"
+ ],
+ "name_raksha_bandhan": [
+  "Raksha Bandhan"
+ ],
+ "name_ramadan": [
+  "Ramadana"
+ ],
+ "name_ramayana": [
+  "Ramayana"
+ ],
+ "name_reform_judaism": [
+  "judaismo erreformista"
+ ],
+ "name_reformation": [
+  "Luteroren tesiak"
+ ],
+ "name_ridvan": [
+  "Ridván"
+ ],
+ "name_ritual": [
+  "errito bat"
+ ],
+ "name_sa": [
+  "Saudi Arabia"
+ ],
+ "name_salat": [
+  "salata, eguneroko otoitza"
+ ],
+ "name_schism": [
+  "Mendebaldeko eta Ekialdeko elizen arteko banaketa"
+ ],
+ "name_se": [
+  "Suedia"
+ ],
+ "name_second_temple": [
+  "Jerusalemgo Bigarren Tenpluaren suntsipena"
+ ],
+ "name_secular": [
+  "estatu laiko bat"
+ ],
+ "name_secular_state": [
+  "laikotasuna"
+ ],
+ "name_seder": [
+  "Seder afaria"
+ ],
+ "name_seijin_shiki": [
+  "Seijin Shiki"
+ ],
+ "name_setsubun": [
+  "Setsubun"
+ ],
+ "name_shaivism": [
+  "xibaismoa"
+ ],
+ "name_shavuot": [
+  "Shavuot"
+ ],
+ "name_shia": [
+  "islam xiita"
+ ],
+ "name_shichi_go_san": [
+  "Shichi-go-san"
+ ],
+ "name_shinbyu": [
+  "shinbyu"
+ ],
+ "name_shinto": [
+  "sintoismoa"
+ ],
+ "name_shogatsu": [
+  "Shogatsu"
+ ],
+ "name_shrine": [
+  "santutegi sintoista bat"
+ ],
+ "name_siddhartha": [
+  "Siddhartha Gautama, Buda"
+ ],
+ "name_sikhism": [
+  "sikhismoa"
+ ],
+ "name_star_of_david": [
+  "Daviden izarra"
+ ],
+ "name_state_church": [
+  "Estatuak babesten duen eliza bat"
+ ],
+ "name_state_religion": [
+  "Estatuko erlijio ofizial bat"
+ ],
+ "name_sub_saharan_africa": [
+  "Saharaz hegoaldeko Afrika"
+ ],
+ "name_sunni": [
+  "islam sunita"
+ ],
+ "name_synagogue": [
+  "sinagoga bat"
+ ],
+ "name_tanakh": [
+  "Tanakh"
+ ],
+ "name_tao_te_ching": [
+  "Tao Te Ching"
+ ],
+ "name_theravada": [
+  "theravada"
+ ],
+ "name_tipitaka": [
+  "Tipitaka"
+ ],
+ "name_torii": [
+  "torii atea"
+ ],
+ "name_true": [
+  "egia"
+ ],
+ "name_uluru": [
+  "Uluru"
+ ],
+ "name_unaffiliated": [
+  "erlijiorik gabeko pertsonak"
+ ],
+ "name_upanayana": [
+  "upanayana"
+ ],
+ "name_uposatha": [
+  "uposatha egunak"
+ ],
+ "name_us": [
+  "Estatu Batuak"
+ ],
+ "name_vaisakhi": [
+  "Vaisakhi"
+ ],
+ "name_vaishnavism": [
+  "vishnuismoa"
+ ],
+ "name_vajrayana": [
+  "vajrayana"
+ ],
+ "name_varanasi": [
+  "Varanasi, Ganges ibaiaren ertzean"
+ ],
+ "name_vedas": [
+  "Vedak"
+ ],
+ "name_vedas_oldest": [
+  "Veda zaharrenak"
+ ],
+ "name_vesak": [
+  "Vesak"
+ ],
+ "name_vihara": [
+  "tenplu budista bat"
+ ],
+ "name_western_wall": [
+  "Jerusalemgo Mendebaldeko Harresia"
+ ],
+ "name_winter_nights": [
+  "Neguko Gauak"
+ ],
+ "name_world_humanist_day": [
+  "Humanismoaren Mundu Eguna"
+ ],
+ "name_yin_yang": [
+  "yin eta yang"
+ ],
+ "name_yom_kippur": [
+  "Yom Kippur"
+ ],
+ "not_reviewed_mark": [
+  "Zirriborroa – erlijio-ikertzaileek eta ordezkariek oraindik berrikusi gabea"
+ ],
+ "people_agnostics": [
+  "agnostikoak"
+ ],
+ "people_atheists": [
+  "ateoak"
+ ],
+ "people_bahais": [
+  "bahá'íak"
+ ],
+ "people_buddhists": [
+  "budistak"
+ ],
+ "people_chinese_people": [
+  "txinatar tradizioen jarraitzaileak"
+ ],
+ "people_christians": [
+  "kristauak"
+ ],
+ "people_hindus": [
+  "hinduak"
+ ],
+ "people_humanists": [
+  "humanistak"
+ ],
+ "people_indigenous_people": [
+  "herri indigenen erlijioetako pertsonak"
+ ],
+ "people_jews": [
+  "juduak"
+ ],
+ "people_muslims": [
+  "musulmanak"
+ ],
+ "people_norse_people": [
+  "erlijio nordikoaren jarraitzaileak"
+ ],
+ "people_shinto_people": [
+  "sintoismoaren jarraitzaileak"
+ ],
+ "people_sikhs": [
+  "sikhak"
+ ],
+ "people_unaffiliated_people": [
+  "erlijiorik gabeko pertsonak"
+ ],
+ "percent": [
+  "% {n}"
+ ],
+ "progress_covered": [
+  "{name} eta biok hau landu dugu: {topics}."
+ ],
+ "progress_none": [
+  "{name} eta biok oraindik ez dugu ezer landu erlijioei eta mundu-ikuskerei buruz."
+ ],
+ "q_book": [
+  "{Book} – norenak dira idazteun hauek: {choices}?"
+ ],
+ "q_branch": [
+  "{Branch} – zein erlijiotako korrontea da: {choices}?"
+ ],
+ "q_building": [
+  "Jende asko {building} elkartzen da. Norena da: {choices}?"
+ ],
+ "q_fast": [
+  "{Fast} – nork egiten du: {choices}?"
+ ],
+ "q_festival": [
+  "{Festival} – norena da jai hau: {choices}?",
+  "{Festival}: norena da – {choices}?"
+ ],
+ "q_founder": [
+  "{Founder} – zein erlijiotakoa da: {choices}?"
+ ],
+ "q_god": [
+  "{People}: horietako askok zertan sinesten dute – {choices}?"
+ ],
+ "q_no_building": [
+  "Horietako batek ez du eraikin sakraturik. Zeinek: {choices}?"
+ ],
+ "q_phenomenon": [
+  "{Item} – mito bat, errito bat ala leku sakratu bat da?"
+ ],
+ "q_rite": [
+  "{Rite} – norena da: {choices}?"
+ ],
+ "q_same_or_different": [
+  "{A} eta {b} – eta {theme}. Komuna ala desberdina?"
+ ],
+ "q_spread": [
+  "{People}: munduko zein lekutan bizi dira gehienak – {choices}?"
+ ],
+ "q_state": [
+  "{Country} – nolakoa da han: {choices}?"
+ ],
+ "q_statement_anything_goes": [
+  "Erlijio-askatasunak esan nahi du edozer egin daitekeela, norberaren erlijioaren parte bada. Egia ala gezurra?"
+ ],
+ "q_statement_blasphemy_2017": [
+  "Danimarkak 2017an indargabetu zuen blasfemiaren aurkako legea. Egia ala gezurra?"
+ ],
+ "q_statement_both_sides": [
+  "Erlijioek gizartean aldaketak bultzatu dituzte, eta haien aurka ere egin dute. Egia ala gezurra?"
+ ],
+ "q_statement_critique_is_hate": [
+  "Erlijio bat kritikatzea pertsona erlijiosoak gorrotatzea bezala da. Egia ala gezurra?"
+ ],
+ "q_statement_dk_freedom": [
+  "Danimarkan erlijio-askatasuna dago, nahiz eta Estatuak eliza nazionala babestu. Egia ala gezurra?"
+ ],
+ "q_statement_insider_outsider": [
+  "Fededun batek eta kanpoko batek erlijio bera modu desberdinean ikus dezakete. Egia ala gezurra?"
+ ],
+ "q_statement_keep_own": [
+  "Elkarrizketan elkarrengandik ikas daiteke, norberaren fedea edo mundu-ikuskera utzi gabe. Egia ala gezurra?"
+ ],
+ "q_statement_many_kinds": [
+  "Muturreko jarrerak erlijio eta ideologia askotan daude – baita erlijiorik gabeko batzuetan ere. Egia ala gezurra?"
+ ],
+ "q_statement_must_agree": [
+  "Erlijioen arteko elkarrizketak esan nahi du denean ados egon behar dela. Egia ala gezurra?"
+ ],
+ "q_statement_northern_ireland": [
+  "Ipar Irlandako gatazka fedeari buruzkoa baino ez zen. Egia ala gezurra?"
+ ],
+ "q_statement_not_decide_truth": [
+  "Erlijio-ikertzaile batek ez luke erabaki behar erlijio bat egia den ala ez. Egia ala gezurra?"
+ ],
+ "q_statement_not_only_faith": [
+  "Erlijiosoak deitzen diren gatazkak askotan lurrari, boterearei eta historiari buruzkoak ere badira. Egia ala gezurra?"
+ ],
+ "q_statement_not_to_believe": [
+  "Erlijio-askatasunak esan nahi du erlijiorik ez izateko eskubidea ere badagoela. Egia ala gezurra?"
+ ],
+ "q_statement_oldest_best": [
+  "Iturri zaharrena da beti fidagarriena. Egia ala gezurra?"
+ ],
+ "q_statement_secular_means": [
+  "Herrialde laiko batean Estatua eta erlijioa bereizita daude. Egia ala gezurra?"
+ ],
+ "q_statement_self_critique": [
+  "Pertsona erlijioso askok beraiek kritikatzen dituzte beren tradizioaren zati batzuk. Egia ala gezurra?"
+ ],
+ "q_statement_speaks_for_all": [
+  "Muturreko batek erlijio baten izenean ari dela esaten duenean, erlijio horretako guztien izenean hitz egiten du. Egia ala gezurra?"
+ ],
+ "q_statement_talk_and_listen": [
+  "Elkarrizketa hitz egitea eta entzutea da. Egia ala gezurra?"
+ ],
+ "q_statement_text_and_practice": [
+  "Idazteunek diotena eta jendeak praktikan egiten duena desberdinak izan daitezke – eta biak aztertzen dira. Egia ala gezurra?"
+ ],
+ "q_story_name": [
+  "{Story}: beste izen bat du islamean. Nola deitzen da han – {choices}?"
+ ],
+ "q_story_third": [
+  "{Story}: istorio hori {in_a} eta {in_b} kontatzen da. Non kontatzen da gainera – {choices}?"
+ ],
+ "q_symbol": [
+  "Begiratu ikurrari: {symbol}. Norena da: {choices}?"
+ ],
+ "q_timeline": [
+  "Zer izan zen lehenago: {a} ala {b}?"
+ ],
+ "qa_diff_catholic_protestant": [
+  "Katolikoak eta protestanteak kristauak dira. Protestantismoa XVI. mendeko Erreformarekin sortu zen, Martin Luterok eta beste batzuek eliza kritikatu zutenean. Eliza katolikoak aita santua du buru; eliza protestanteek ez dute buruzagi bakarrik."
+ ],
+ "qa_diff_sunni_shia": [
+  "Sunitak eta xiitak dira islameko bi korronte handienak. Banaketa Mahoma profetaren heriotzaren ondoren hasi zen, fededunak nork gidatu behar zituen galderaren inguruan: xiita askoren ustez Ali izan behar zuen, profetaren suhia. Musulman gehienak sunitak dira, eta xiita asko Iranen eta Iraken bizi dira. Biek irakurtzen dute Korana eta Jainkoari otoitz egiten diote."
+ ],
+ "qa_offer_compare": [
+  "Entzun nahi duzu zer duten komunean erlijioek eta mundu-ikuskerek, eta zer den desberdina?"
+ ],
+ "qa_offer_learn": [
+  "Gehiago ikasiko dugu honi buruz: {topic}?"
+ ],
+ "qa_offer_month": [
+  "Jakin nahi duzu zer beste jai dauden hilabete honetan: {month}?"
+ ],
+ "qa_which_right": [
+  "Jendeak gauza desberdinak sinesten ditu, eta nik ez dut erlijio edo mundu-ikuskera bat aukeratzen zuzena bezala. Oso galdera ona da zure familiarekin eta konfiantzazko beste pertsona batzuekin hitz egiteko."
+ ],
+ "qa_you_believe": [
+  "Ordenagailu txiki bat naiz, beraz nik ez dut ezertan sinesten. Baina konta diezazuket erlijio eta mundu-ikuskera desberdinetako jende askok zer sinesten duen."
+ ],
+ "rule_bahai": [
+  "bahá'í fedean, Bahá'u'lláhren idazkietan"
+ ],
+ "rule_buddhism": [
+  "budismoan, Budaren irakaspenean"
+ ],
+ "rule_chinese": [
+  "txinatar tradizioetan, Konfuziok"
+ ],
+ "rule_christianity": [
+  "kristautasunean, Jesusek Biblian"
+ ],
+ "rule_hinduism": [
+  "hinduismoan, Mahabharatan"
+ ],
+ "rule_humanism": [
+  "humanismoan, norberak pentsatuz irits daitekeen arau gisa"
+ ],
+ "rule_islam": [
+  "islamean, profetaren hadizetako batean"
+ ],
+ "rule_judaism": [
+  "judaismoan, adibidez Hillel errabinoak Talmuden"
+ ],
+ "rule_sikhism": [
+  "sikhismoan, Guru Granth Sahiben"
+ ],
+ "spread_how_many": [
+  "Munduko pertsona guztien % {pct_world} inguru {people} dira, Pew Research Centerren 2020ko datuen arabera."
+ ],
+ "spread_source": [
+  "2020ko datuak: Pew Research Center, 2025. Mapa: Natural Earth."
+ ],
+ "step_both_ask": [
+  "Komuna: biek erantzuten diote Jainkoari buruzko galdera handiari."
+ ],
+ "step_both_fasting": [
+  "Komuna: biek ezagutzen dute baraua."
+ ],
+ "step_both_festivals": [
+  "Komuna: biek dituzte jaiak, familia eta lagunak elkartzen diren jaiak."
+ ],
+ "step_both_god": [
+  "Komuna: {people_a} eta {people_b} – horietako askok {view_a}."
+ ],
+ "step_both_golden_rule": [
+  "Komuna: biek ezagutzen dute urrezko araua – tratatu besteak zuk tratatua izan nahi zenukeen bezala."
+ ],
+ "step_both_meet": [
+  "Komuna: {people_a} eta {people_b} – horietako asko besteekin elkartzen dira ospatzeko eta elkarrekin hitz egiteko."
+ ],
+ "step_both_scripture": [
+  "Komuna: biek dituzte idazteunak."
+ ],
+ "step_both_story": [
+  "Komuna: {story} – istorio hori {in_a} eta {in_b} kontatzen da."
+ ],
+ "step_both_symbol": [
+  "Komuna: biek dute ikur bat, eta jende askok horren bidez ezagutzen ditu."
+ ],
+ "step_diff_abraham": [
+  "Judu, kristau eta musulman askok fedeko aitatzat dute. Islamak kontatzen du, gainera, Ibrahimek eta bere seme Ismaelek Mekako Kaaba eraiki zutela."
+ ],
+ "step_diff_moses": [
+  "Judu askok urtero gogoratzen dute istorioa Pesach-en. Kristauek Itun Zaharrean irakurtzen dute, eta musulman askoren ustez Musa profeta handietako bat da."
+ ],
+ "step_diff_noah": [
+  "Desberdintasunak ere badaude: Genesisean istorioa ostadar batekin amaitzen da. Koranak kontatzen du, gainera, Nuhek denbora luzez ohartarazi ziola bere herriari."
+ ],
+ "step_each_building": [
+  "Desberdina: {people_a} – asko {building_a} elkartzen dira; {people_b} – asko {building_b}."
+ ],
+ "step_each_building_none_humanism": [
+  "Desberdina: {people_other} – asko {building_other} elkartzen dira. {People_none}: ez dute eraikin sakraturik."
+ ],
+ "step_each_building_none_norse": [
+  "Desberdina: {people_other} – asko {building_other} elkartzen dira. Erlijio nordikoaren jarraitzaile asko kanpoan, naturan, elkartzen dira."
+ ],
+ "step_each_fasting": [
+  "Desberdina: {in_a} {fast_a} dago, eta {in_b} {fast_b}."
+ ],
+ "step_each_fasting_none": [
+  "Desberdina: {in_other} {fast_other} dago. {People_none}: askok ez dute barau egiten beren fedearen edo mundu-ikuskeraren parte gisa."
+ ],
+ "step_each_festivals": [
+  "Desberdina: {in_a} hauek ospatzen dira: {festivals_a}; {in_b}, {festivals_b}."
+ ],
+ "step_each_god": [
+  "Desberdina: {people_a} – askok {view_a}; {people_b} – askok, aldiz, {view_b}."
+ ],
+ "step_each_golden_rule": [
+  "Desberdina: bakoitzak bere hitzekin esaten du – {rule_a} eta {rule_b}."
+ ],
+ "step_each_same_view": [
+  "Desberdina: bakoitza bere tradizioa da, bere historia, jai eta sinesteko moduekin."
+ ],
+ "step_each_same_view_none": [
+  "Desberdina: humanismoa besteekin ondo bizitzeari buruzko mundu-ikuskera oso bat da. Ateismoak esaten du, besterik gabe, ez dela inongo jainkotan sinesten."
+ ],
+ "step_each_scripture": [
+  "Desberdina: {in_a} hau irakurtzen da: {book_a}; {in_b}, {book_b}."
+ ],
+ "step_each_scripture_judaism_christianity": [
+  "Desberdina – eta, hala ere, hurbil: Tanakh judua Biblia kristauaren parte ere bada, eta han Itun Zaharra deitzen da. Bibliak Itun Berria ere badu."
+ ],
+ "step_each_scripture_none_humanism": [
+  "Desberdina: {in_other} hau irakurtzen da: {book_other}. {People_none}: ez dute liburu sakraturik – askok esperientzian, arrazoian eta elkarrizketan oinarritzen dira."
+ ],
+ "step_each_scripture_none_norse": [
+  "Desberdina: {in_other} hau irakurtzen da: {book_other}. Erlijio nordikoak ez du liburu sakraturik – dakigunaren zati handi bat Eddetan dago, Erdi Aroan idatzita."
+ ],
+ "step_each_scripture_none_shinto": [
+  "Desberdina: {in_other} hau irakurtzen da: {book_other}. Sintoismoak ez du liburu sakraturik – kamien antzinako istorioak Kojikian daude."
+ ],
+ "step_each_story": [
+  "Desberdina: {story} – istorio hori {in_teller} kontatzen da, baina ez {in_other}."
+ ],
+ "step_each_story_islam_abraham": [
+  "Desberdina: islamean Ibrahim deitzen da, eta kontatzen da berak eta bere seme Ismaelek Mekako Kaaba eraiki zutela."
+ ],
+ "step_each_story_islam_moses": [
+  "Desberdina: islamean Musa deitzen da, eta istorioa Koranean dago."
+ ],
+ "step_each_story_islam_noah": [
+  "Desberdina: islamean Nuh deitzen da, eta istorioa Koranean dago. Genesisean ostadar batekin amaitzen da."
+ ],
+ "step_each_story_jc": [
+  "Desberdina: judaismoan liburuari Tanakh deitzen zaio. Kristautasunean istorio bera Bibliako Itun Zaharrean dago."
+ ],
+ "step_each_symbol": [
+  "Desberdina: {in_a} ikurra hau da: {symbol_a}; {in_b}, hau: {symbol_b}."
+ ],
+ "step_own_stories_buddhism": [
+  "Budismoak bere istorioak ditu – adibidez, Siddhartha printzearena, Buda bihurtu zena."
+ ],
+ "step_own_stories_hinduism": [
+  "Hinduismoak bere istorioak ditu – adibidez, Rama eta Sitarenak eta Krishnarenak."
+ ],
+ "step_own_stories_humanism": [
+  "Humanismoak ez du istorio sakraturik. Humanista askok esperientziatik, zientziatik eta elkarrengandik ikasten dute."
+ ],
+ "step_side_asalha_puja": [
+  "Hainbat tradiziok irakaspen garrantzitsu bat gogoratzen dute: Shavuot jaian, judu askok gogoratzen dute Moisesek Sinai mendian legea jaso zuela."
+ ],
+ "step_side_bandi_chhor_divas": [
+  "Gau berean, hindu eta jainista askok Diwali ospatzen dute – haiek ere argiekin."
+ ],
+ "step_side_bodhi_day": [
+  "Beste herrialde batzuetako budista askok, ordea, Vesak-en ospatzen dute argitzea, Budaren jaiotzarekin batera – eta hainbat erlijiok gogoratzen dute beren sortzailearen bizitzako une garrantzitsu bat."
+ ],
+ "step_side_books": [
+  "Erlijio askok dituzte idazteunak – baina ez guztiek: sintoismoak, erlijio nordikoak eta herri indigena askok beste modu batzuetan transmititzen dituzte beren istorioak, eta humanistek ez dute liburu sakraturik."
+ ],
+ "step_side_branches": [
+  "Ia erlijio guztiek dituzte korronteak – eta korronte bakoitzaren barruan ere jendeak modu desberdinean bizi du fedea."
+ ],
+ "step_side_buildings": [
+  "Tradizio askok dute elkartzeko leku bat – sinagoga, eliza eta meskitatik hasi eta gurdwara eta santutegiraino. Batzuek ez dute eraikin sakraturik, humanismoak eta erlijio nordikoak, adibidez."
+ ],
+ "step_side_chinese_new_year": [
+  "Urte berria modu askotara ospatzen da: bahá'í askok Naw-Rúz dute, eta sintoismoan askok santutegi bat bisitatzen dute urte berrian."
+ ],
+ "step_side_christmas": [
+  "Beste batzuek ere jaiotza bat ospatzen dute: Vesak-en, budista askok gogoratzen dute Buda jaio zela."
+ ],
+ "step_side_critique": [
+  "Gizarte aske batean erlijioak kritika daitezke – eta pertsona erlijiosoek gizartea kritika dezakete. Garrantzitsuena ideiak kritikatzea da, ez pertsonei erasotzea."
+ ],
+ "step_side_day_of_the_covenant": [
+  "Beste tradizio batzuek ere gogoratzen dute nola transmititu zen gidaritza: sikhismoan, hamargarren guruak esan zuen liburu sakratua, Guru Granth Sahib, izango zela guru bera hil ondoren."
+ ],
+ "step_side_dialogue": [
+  "Elkarrizketa elkar hobeto ulertzeko da – ez irabazteko edo berdin bihurtzeko."
+ ],
+ "step_side_diwali": [
+  "Sikh eta jainista askok argien jai bat ospatzen dute garai berean. Eta judaismoak bere argien jaia du, Hanuka, neguan."
+ ],
+ "step_side_dongzhi": [
+  "Askok urteko garairik ilunena ospatzen dute: erlijio nordikoan neguko solstizioko blótarekin, eta kristau askok Eguberriekin, egun batzuk geroago."
+ ],
+ "step_side_easter": [
+  "Pazkoa Pesach judutik hurbil dago, eta biak lotuta daude. Hindu askok udaberria ere ospatzen dute – Holirekin, koloreen jaiarekin."
+ ],
+ "step_side_eid_al_adha": [
+  "Ibrahimi Abraham deitzen zaio judaismoan eta kristautasunean – haren istorioa hiruretan kontatzen da. Jai islamiarrek ilargiari jarraitzen diote, eta urtero hamaika bat egun lehenago iristen dira."
+ ],
+ "step_side_eid_al_fitr": [
+  "Baraua hainbat erlijiotan dago: kristau askok barau egiten dute Pazkoa aurretik, eta judu askok Yom Kippur egun sakratuan."
+ ],
+ "step_side_extremism": [
+  "Muturreko jarrera besteak indarkeriaz edo mehatxuz behartu nahi izatea da. Erlijio eta mundu-ikuskera bakoitzeko gehiengo handiak baztertu egiten du."
+ ],
+ "step_side_fasts": [
+  "Baraua tradizio askotan dago, baina modu desberdinetan – egun batetik hilabete batera, eta ezer ez jatetik zerbaiti uko egiteraino. Sikh eta humanista askok ez dute barau egiten beren fedearen edo mundu-ikuskeraren parte gisa."
+ ],
+ "step_side_founders": [
+  "Tradizio batzuk pertsona bakar batengana itzultzen dira. Beste batzuk, judaismoa, hinduismoa, sintoismoa eta erlijio nordikoa kasu, denbora oso luzean hazi ziren."
+ ],
+ "step_side_freedom": [
+  "Erlijio-askatasuna NBEren giza eskubideetan dago: sinetsi daiteke, sinesmena aldatu edo ez sinetsi – eta besteen askatasunak jartzen dio muga norberarenari."
+ ],
+ "step_side_gods": [
+  "Erlijioek eta mundu-ikuskerek modu desberdinean erantzuten dute: Jainko bakarra, jainko asko, jainkorik ez – edo ezin dela jakin."
+ ],
+ "step_side_gurpurab": [
+  "Tradizio askok ospatzen dute sortzaile baten jaiotza: kristau askok Jesus ospatzen dute Eguberrietan, eta budista askok Buda Vesak-en."
+ ],
+ "step_side_hanukkah": [
+  "Urteko garai ilunean argiak beste leku batzuetan ere ezagutzen dira: hinduismoak argien jaia du, Diwali, eta kristau askok kandelak pizten dituzte Eguberrietan."
+ ],
+ "step_side_holi": [
+  "Udaberria tradizio askotan ospatzen da: judu askok Pesach ospatzen dute eta kristau askok Pazkoa udaberrian."
+ ],
+ "step_side_humanist_confirmation": [
+  "Kristau gazte asko elizan konfirmatzen dira, eta judu gazte askok bar edo bat mitzva ospatzen dute."
+ ],
+ "step_side_islamic_new_year": [
+  "Tradizio askok dute beren urte berria: urte berri judua, Rosh Hashana, udazkenean iristen da, eta Txinako urte berria neguan."
+ ],
+ "step_side_methods": [
+  "Erlijioen ikerketak erlijioak deskribatu eta alderatu egiten ditu – ez du erabakitzen nork duen arrazoia. Hori bera egiten saiatzen da irakasle hau ere."
+ ],
+ "step_side_midsummer_blot": [
+  "Herrialde nordikoetan askok uda erdiko jaia ospatzen dute garai berean – antzinako jai bat, elizak gero San Joan Bataiatzailearekin lotu zuena."
+ ],
+ "step_side_midwinter_blot": [
+  "Urteko garai ilunean argiak Eguberrietatik, Hanukatik eta Diwalitik ere ezagutzen dira."
+ ],
+ "step_side_naming_ceremony": [
+  "Tradizio askok ongi etorria ematen diote haur berri bati: kristau askok bataioa dute, eta judaismoak, islamak eta hinduismoak ere ohiturak dituzte haur batek izena jasotzen duenean."
+ ],
+ "step_side_naw_ruz": [
+  "Iraniar askok eta beste batzuek ere urte berria ospatzen dute, Nowruz, udaberriko ekinokzioan, edozein dela ere beren erlijioa."
+ ],
+ "step_side_pentecost": [
+  "Mendekoste eta Shavuot judua lotuta daude: biak udaberriko jai baten ondoren zazpi astera iristen dira, eta Itun Berriak kontatzen du ikasleak Jerusalemen zeudela Shavuot-erako."
+ ],
+ "step_side_pesach": [
+  "Pesach eta Pazkoa kristaua hurbil daude udaberrian eta lotuta daude: Itun Berriak kontatzen du Jesusek Pesach ospatu zuela Jerusalemen."
+ ],
+ "step_side_phenomena": [
+  "Mitoak, erritoak eta leku sakratuak ia erlijio guztietan daude – horregatik alderatu daitezke, nork duen arrazoia esan gabe."
+ ],
+ "step_side_qingming": [
+  "Tradizio askok gogoratzen dituzte hildakoak: kristau askok kandelak pizten dituzte hilobietan Santu Guztien egunean."
+ ],
+ "step_side_raksha_bandhan": [
+  "Indiako sikh eta jainista askok ere ospatzen dute Raksha Bandhan – eta tradizio askok dituzte familiarentzako egunak: txinatar familia asko urte berrian elkartzen dira."
+ ],
+ "step_side_ridvan": [
+  "Kristau askok Jesus gogoratzen duten bezala eta musulman askok Mahoma profeta, bahá'í askok beren sortzailea gogoratzen dute Ridván-en."
+ ],
+ "step_side_rites": [
+  "Tradizio guztiek ez dute zeremonia bat: islamean eta bahá'í fedean ez dago ospakizun finkorik – gazte asko, besterik gabe, otoitz eta barau egiten hasten dira handitzen direnean."
+ ],
+ "step_side_setsubun": [
+  "Tradizio askok hasiera berri bat ospatzen dute: txinatar familia askok urte berria ospatzen dute garai berean, eta bahá'í askok Naw-Rúz udaberriko ekinokzioan."
+ ],
+ "step_side_shavuot": [
+  "Mendekoste kristaua ere udaberriko jai baten, Pazkoaren, ondoren zazpi astera iristen da – eta Itun Berriak kontatzen du ikasleak Jerusalemen bilduta zeudela Shavuot-erako Mendekoste gertatu zenean."
+ ],
+ "step_side_shichi_go_san": [
+  "Tradizio askok haurrak ospatzen dituzte: kristau askok bataioa dute, eta humanistek izena emateko zeremonia."
+ ],
+ "step_side_shogatsu": [
+  "Japoniako askok tenplu budista bat ere bisitatzen dute urte berrian – han sintoismoa eta budismoa elkarren ondoan bizi dira."
+ ],
+ "step_side_spread": [
+  "Munduko pertsona guztietatik, {pct_christianity} inguru kristauak dira, {pct_islam} musulmanak, {pct_unaffiliated} erlijiorik gabeak, {pct_hinduism} hinduak, {pct_buddhism} budistak eta {pct_judaism} juduak. Gainerakoak beste erlijio askotakoak dira."
+ ],
+ "step_side_states": [
+  "Estatuaren eta erlijioaren arteko harremana desberdina da herrialde batetik bestera – eta erlijio-askatasuna badago estatu-elizarekin eta gabe."
+ ],
+ "step_side_symbols": [
+  "Tradizio bakoitzak bere ikurrak ditu, eta hemen denak tamaina berean erakusten dira – bat ere ez da besteak baino garrantzitsuagoa."
+ ],
+ "step_side_timeline": [
+  "Erlijio asko milaka urtetan garatu dira, eta oraindik ere korronte eta mundu-ikuskera berriak sortzen dira."
+ ],
+ "step_side_vaisakhi": [
+  "Vaisakhi uzta-jaia ere bada Punjaben, eta hindu askok ospatzen dute. Eta udaberria tradizio askotan ospatzen da: judu askok Pesach ospatzen dute eta kristau askok Pazkoa."
+ ],
+ "step_side_vesak": [
+  "Kristau askok Eguberrietan Jesusen jaiotza ospatzen duten bezala, budista askok Budaren jaiotza ospatzen dute."
+ ],
+ "step_side_winter_nights": [
+  "Tradizio askok udazkenean gogoratzen dituzte hildakoak: kristau askok Santu Guztien eguna dute azaroaren hasieran – eta Txinan familia askok hilobiak zaintzen dituzte Qingming-en, udaberrian."
+ ],
+ "step_side_world_humanist_day": [
+  "Udako solstizioaren inguruan da, eta beste askok ere ospatzen dute hura: erlijio nordikoan udako solstizioko blótarekin, eta leku askotan San Joan gauarekin."
+ ],
+ "step_spread_where": [
+  "{People}: mundu osoan bizi dira, baina gehienak – {pct} inguru – eskualde honetan bizi dira: {answer}."
+ ],
+ "step_spread_where_two": [
+  "{People}: mundu osoan bizi dira. Gehienak – {pct} inguru – eskualde honetan bizi dira: {answer}; eta ia beste horrenbeste – {pct_second} inguru – honetan: {second}."
+ ],
+ "step_story_abraham": [
+  "Abraham duela oso aspaldi bizi izan zen. Istorioek diote Jainko bakarrean sinesten zuela eta bere etxea utzi zuela lurralde berri batera joateko."
+ ],
+ "step_story_moses": [
+  "Moisesen istorioak kontatzen du nola atera zituen israeldarrak Egiptoko esklabotzatik eta nola jaso zituen Jainkoaren aginduak mendi batean."
+ ],
+ "step_story_noah": [
+  "Noeren istorioan, Jainkoak Noeri esaten dio itsasontzi handi bat eraikitzeko, arka bat. Noek bere familia eta animaliak eramaten ditu, eta uholde handi batetik bizirik ateratzen dira."
+ ],
+ "step_when_both": [
+  "{A}: {when_a}. {B}: {when_b}."
+ ],
+ "step_where_abraham": [
+  "Genesisean agertzen da, Tanakh juduan eta Biblia kristauan. Koranean Ibrahim deitzen da, eta sura batek du bere izena."
+ ],
+ "step_where_moses": [
+  "Irteeran dago, Tanakh juduan eta Biblia kristauan. Koranean Musa deitzen da, eta gehien aipatzen den profeta da."
+ ],
+ "step_where_noah": [
+  "Istorioa Genesisean dago, Tanakh juduaren eta Biblia kristauaren parte dena. Koranak Nuhi buruz hitz egiten du – besteak beste, Nuh izeneko suran."
+ ],
+ "step_why_asalha_puja": [
+  "Asalha Puja budismoarena da. Udako ilargi betean, budista askok – batez ere Thailandia eta Sri Lanka bezalako herrialdeetan – gogoratzen dute Budak lehen aldiz irakatsi zuen aldia."
+ ],
+ "step_why_bandi_chhor_divas": [
+  "Bandi Chhor Divas sikhismoarena da. Diwaliren egun berean da, eta gogoratzen du nola askatu zuten Guru Hargobind kartzelatik. Askok lanparak pizten dituzte gurdwaran."
+ ],
+ "step_why_bodhi_day": [
+  "Bodhi eguna budismoarena da. Abenduaren 8an, budista askok, batez ere Japonian, gogoratzen dute Buda argitu egin zela bodhi zuhaitz baten azpian eserita zegoela. Askok meditatzen dute, eta batzuek zuhaitz txiki bat apaintzen dute."
+ ],
+ "step_why_book_bahai_writings": [
+  "Bahá'u'lláhren idazkiak, Kitáb-i-Aqdas adibidez, bahá'í fedearen testu sakratuak dira. Bahá'í askok beste erlijioen idazteunak ere irakurtzen dituzte."
+ ],
+ "step_why_book_bible": [
+  "Biblia kristautasunaren liburu sakratua da. Itun Zaharra du, ia Tanakh juduaren berdina dena, eta Itun Berria, Jesusi buruzkoa."
+ ],
+ "step_why_book_guru_granth_sahib": [
+  "Guru Granth Sahib sikhismoaren liburu sakratua da. Sikh askok beren betiko gurutzat dute, eta gurdwaran bere lekua du."
+ ],
+ "step_why_book_quran": [
+  "Korana islamaren liburu sakratua da. Musulmanek uste dute Mahoma profetari errebelatu zitzaiola, eta askok zati batzuk buruz ikasten dituzte arabieraz."
+ ],
+ "step_why_book_tanakh": [
+  "Tanakh judaismoaren idazteuna da: Tora, Profetak eta Idazkiak. Tora ozen irakurtzen da sinagogan."
+ ],
+ "step_why_book_tao_te_ching": [
+  "Tao Te Ching Taoari, bideari, buruzko liburu txinatar zaharra da, eta tradizioaren arabera Laozik idatzi zuen. Konfuzioren hitzak ere txinatar tradizioetatik datoz."
+ ],
+ "step_why_book_tipitaka": [
+  "Tipitaka, hiru saskiak, Budaren irakaspenaren bilduma zaharrena da. Mahayana budista askok beste idazteun batzuk ere badituzte, sutrak."
+ ],
+ "step_why_book_vedas": [
+  "Vedak hinduismoaren testu sakratu zaharrenak dira, milaka urtekoak. Hindu askok Bhagavad Gita eta Ramayana eta Mahabharataren istorioak ere irakurtzen dituzte."
+ ],
+ "step_why_branch_catholic": [
+  "Katolizismoa kristautasunaren korronterik handiena da, eta Erromako aita santua du buru."
+ ],
+ "step_why_branch_conservative_judaism": [
+  "Judaismo kontserbadorea judaismo ortodoxoaren eta erreformistaren artean dago: legeari eusten dio, baina uste du garatu daitekeela."
+ ],
+ "step_why_branch_mahayana": [
+  "Mahayana budismoaren korronterik handiena da, batez ere Txinan, Korean, Japonian eta Vietnamen."
+ ],
+ "step_why_branch_orthodox": [
+  "Eliza ortodoxoa batez ere Ekialdeko Europan, Grezian eta Errusian dago. Bera eta Eliza katolikoa 1054an banandu ziren."
+ ],
+ "step_why_branch_orthodox_judaism": [
+  "Judaismo ortodoxoan, askok lege juduak zorrotz betetzen dituzte, mendeetan zehar interpretatu diren bezala."
+ ],
+ "step_why_branch_protestant": [
+  "Protestantismoa XVI. mendeko Erreformarekin sortu zen. Eliza protestante asko daude, adibidez luteranoak eta erreformatuak."
+ ],
+ "step_why_branch_reform_judaism": [
+  "Judaismo erreformatua XIX. mendean sortu zen Alemanian. Askok tradizioa gaur egunera egokitzen dute, eta emakumeak rabino izan daitezke."
+ ],
+ "step_why_branch_shaivism": [
+  "Xibaismoan, askok batez ere Xiva jainkoa gurtzen dute."
+ ],
+ "step_why_branch_shia": [
+  "Islam xiita islamaren bigarren adar handiena da, batez ere Iranen eta Iraken. Xiita askoren ustez, Alik, Profetaren suhiak, gidatu behar zituen fededunak haren ondoren."
+ ],
+ "step_why_branch_sunni": [
+  "Islam sunita islamaren adar handiena da. Xiitekiko banaketa Mahoma profeta hil ondoren hasi zen, fededunak nork gidatu behar zituen galderarekin."
+ ],
+ "step_why_branch_theravada": [
+  "Theravada budismoaren adarrik zaharrena da, batez ere Sri Lankan, Thailandian eta Myanmarren."
+ ],
+ "step_why_branch_vaishnavism": [
+  "Bixnuismoan, askok batez ere Vixnu jainkoa gurtzen dute, baita Rama eta Krixna ere, askok Vixnuren formatzat dituztenak."
+ ],
+ "step_why_branch_vajrayana": [
+  "Vajrayana batez ere Tibeten, Bhutanen eta Mongolian dagoen budismoaren adarra da."
+ ],
+ "step_why_building_chinese_temple": [
+  "Tenplu txinatar bat taoista, budista edo herri-erlijiokoa izan daiteke. Askok intsentsua erretzen dute eta zortea eta laguntza eskatzen dute familiarentzat."
+ ],
+ "step_why_building_church": [
+  "Eliza da kristau asko elkartzen diren lekua meza edo gurtzarako, bataioetarako, ezkontzetarako eta Gabonetarako."
+ ],
+ "step_why_building_gurdwara": [
+  "Gurdwara da sikh asko otoitz egiteko eta abesteko elkartzen diren lekua. Langarrean, sukaldean, doako janaria ematen zaie datozen guztiei."
+ ],
+ "step_why_building_house_of_worship": [
+  "Bahá'í gurtza-etxe batek bederatzi alde eta kupula bat ditu, eta erlijio guztietako jendearentzat dago irekita. Bahá'í asko elkarren etxeetan ere biltzen dira."
+ ],
+ "step_why_building_mandir": [
+  "Mandirra tenplu hindu bat da. Hindu asko hara joaten dira otoitz egitera, loreak eta janaria eskaintzera eta jaiak ospatzera."
+ ],
+ "step_why_building_mosque": [
+  "Meskita da musulman asko otoitz egiteko elkartzen diren lekua, batez ere ostiraletan eguerdian. Oinetakoak kentzen dira otoitz-gelan sartu aurretik."
+ ],
+ "step_why_building_none_humanism": [
+  "Humanismoak ez du eraikin sakraturik. Humanista asko lekua dagoen tokian elkartzen dira, adibidez lokal batean edo parke batean, jaietarako eta solasaldietarako."
+ ],
+ "step_why_building_none_indigenous": [
+  "Herri indigenen erlijioek askotan ez dute eraikinik. Askorentzat, mendiak, lakuak, basoak eta naturako beste leku batzuk sakratuak dira."
+ ],
+ "step_why_building_none_norse": [
+  "Erlijio nordikoak gutxitan du eraikin finkorik. Jarraitzaile asko naturan elkartzen dira: laku baten ondoan, baso batean edo muino batean."
+ ],
+ "step_why_building_shrine": [
+  "Santutegi xintoista batek ate bat du sarreran, torii bat. Askok eskuak eta ahoa garbitzen dituzte otoitz egin aurretik, eta xintoismoan askoren ustez kamiak, indar jainkotiarrak, bizi dira han."
+ ],
+ "step_why_building_synagogue": [
+  "Sinagoga da judu asko otoitz egiteko, testu sakratuak irakurtzeko eta elkartzeko biltzen diren lekua."
+ ],
+ "step_why_building_vihara": [
+  "Tenplu budista bat leku bat da non budista askok meditatzen duten, Budaren irakaspena entzuten duten eta fraide eta mojekin elkartzen diren."
+ ],
+ "step_why_chinese_new_year": [
+  "Urte berri txinatarra, Udaberriko jaia, tradizio txinatarrena da. Ilargiari jarraitzen dio eta urtarrilaren amaieraren eta otsailaren erdialdearen artean izaten da. Familia asko elkartzen dira, dirua duten gutun-azal gorriak oparitzen dituzte eta arbasoak ohoratzen dituzte."
+ ],
+ "step_why_christmas": [
+  "Gabonak kristautasunarenak dira. Kristauek Jesus jaio zela ospatzen dute. Asko elizara joaten dira, eta familia askok argiekin, janariarekin eta opariekin ospatzen dute, baita kristauak ez diren askok ere."
+ ],
+ "step_why_day_of_the_covenant": [
+  "Itunaren eguna bahá'í fedearena da. Azaroaren 26an, bahá'í askok gogoratzen dute Bahá'u'lláhek bere seme 'Abdu'l-Bahá izendatu zuela komunitatea haren ondoren gidatzeko, batuta jarrai zezan."
+ ],
+ "step_why_diwali": [
+  "Diwali hinduismoarena da. Udazkeneko argien jaia da: askok olio-lanpara txikiak pizten dituzte, koloretako marrazkiak egiten dituzte eta gozokiak jaten dituzte. Askok Rama eta Sitaren istorioa kontatzen dute, etxera itzuli zirenak."
+ ],
+ "step_why_dongzhi": [
+  "Dongzhi neguko solstizioaren jaia da eta tradizio txinatarrena da. Urteko egunik laburrenean, familia asko elkartzen dira elkarrekin jateko: hegoaldean askotan arroz-bola gozoak, tangyuanak, eta iparraldean dumplingak."
+ ],
+ "step_why_easter": [
+  "Pazkoa kristautasunarena da. Udaberrian ospatzen da, eta kristauen ustez Jesus hil eta hildakoen artetik piztu zen Pazko goizean."
+ ],
+ "step_why_eid_al_adha": [
+  "Eid al-Adha islamarena da. Ibrahim gogoratzen du, Jainkoak eskatzen ziona egiteko prest zegoena. Musulman askok janaria partekatzen dute familiarekin, lagunekin eta gutxiago dutenekin."
+ ],
+ "step_why_eid_al_fitr": [
+  "Eid al-Fitr islamarena da. Ramadan barau-hilabetearen amaierako jaia da. Musulman askok baraua egin dute eguzki-irteeratik ilunabarrera arte, eta Eidean askok arropa berria jasotzen dute, familia bisitatzen dute eta gutxiago dutenei ematen diete."
+ ],
+ "step_why_fast_lent": [
+  "Garizuma Pazko aurreko 40 egunak dira. Kristau askok zerbaiti uko egiten diote, haragiari edo gozokiei adibidez, eta batzuek baraua egiten dute zenbait egunetan."
+ ],
+ "step_why_fast_nineteen_day_fast": [
+  "Bahá'í baraua 19 egunekoa da martxoan, Naw-Rúz urte berriaren aurretik. Bahá'í heldu askok ez dute jaten ez edaten eguzki-irteeratik ilunabarrera arte."
+ ],
+ "step_why_fast_ramadan": [
+  "Ramadana islamaren barau-hilabetea da. Musulman heldu askok ez dute jaten ez edaten eguzki-irteeratik ilunabarrera arte, eta gauean familiak elkarrekin jaten du."
+ ],
+ "step_why_fast_uposatha": [
+  "Uposatha egunak ilberri eta ilbeteko egun sakratu budistak dira. Budista askok ez dute jaten eguerditik aurrera egun horietan eta tenplura joaten dira."
+ ],
+ "step_why_fast_yom_kippur": [
+  "Yom Kippur Barkamenaren eguna da, judaismoko egunik sakratuena. Judu heldu askok 25 bat orduko baraua egiten dute eta barkamena eskatzen dute."
+ ],
+ "step_why_founder_bahaullah": [
+  "Bahá'u'lláh XIX. mendean bizi izan zen Persian, gaurko Iranen. Bahá'íentzat gure garairako Jainkoaren mezularia da, eta haren aurretik Báb etorri zen, hura ere ohoratzen dutena."
+ ],
+ "step_why_founder_confucius": [
+  "Konfuzio maisu bat izan zen Txinan duela 2.500 bat urte. Familian errespetua, ohitura onak eta pertsona ona izatea irakasten zituen."
+ ],
+ "step_why_founder_guru_nanak": [
+  "Guru Nanak duela 500 bat urte bizi izan zen Punjaben. Jainko bakarra dagoela eta pertsona guztiek balio bera dutela irakatsi zuen. Sikhen hamar guruetatik lehena izan zen."
+ ],
+ "step_why_founder_jesus": [
+  "Jesus duela 2.000 bat urte bizi izan zen gaur Israel eta Palestina diren lurraldean. Kristauen ustez Jainkoaren Semea da. Islamean Isa du izena eta profetatzat hartzen da."
+ ],
+ "step_why_founder_laozi": [
+  "Laozi jakintsu bat izan zen Txinan duela 2.500 bat urte. Tradizioaren arabera Tao Te Ching idatzi zuen, eta taoismoaren sortzailetzat hartzen da."
+ ],
+ "step_why_founder_muhammad": [
+  "Mahoma profeta duela 1.400 bat urte bizi izan zen Mekan eta Medinan. Musulmanentzat azken profeta da, eta askoren esanetan aurreko profeten mezu bera ekarri zuen. Musulman askok ez dute irudietan erakusten, eta guk ere ez dugu hemen egiten."
+ ],
+ "step_why_founder_siddhartha": [
+  "Siddhartha Gautama printze bat izan zen Indian duela 2.500 bat urte. Pertsonek zergatik sufritzen duten bilatu zuen, eta Buda deitu zioten, esnatua."
+ ],
+ "step_why_god_agnosticism": [
+  "Agnostiko askoren ustez ezin da jakin jainkorik dagoen."
+ ],
+ "step_why_god_atheism": [
+  "Ateoek ez dute inolako jainkotan sinesten: hori esan nahi du hitzak."
+ ],
+ "step_why_god_bahai": [
+  "Bahá'í askok Jainko bakarrean sinesten dute, erlijio askotan mezulariak bidali dituena."
+ ],
+ "step_why_god_buddhism": [
+  "Aldatu egiten da: budismoa ez da jainko sortzaile baten inguruan ari. Budista askok Budaren irakaspena jarraitzen dute, eta eskola batzuetan izaki jainkotiarrak ere ohoratzen dira."
+ ],
+ "step_why_god_chinese": [
+  "Aldatu egiten da: taoismoak taoaz hitz egiten du, bideaz, eta askok jainkoak eta arbasoak ohoratzen dituzte. Konfuzianismoak batez ere elkarrekin ondo bizitzeaz hitz egiten du."
+ ],
+ "step_why_god_christianity": [
+  "Kristau askok Jainko bakarrean sinesten dute, eta Jainkoa Aita, Semea eta Espiritu Santua dela, eta hala ere bat."
+ ],
+ "step_why_god_hinduism": [
+  "Aldatu egiten da: hindu askok jainko asko gurtzen dituzte, Vixnu, Xiva eta Lakxmi adibidez, eta askok errealitate jainkotiar bakar baten formatzat dituzte."
+ ],
+ "step_why_god_humanism": [
+  "Humanista askok ez dute inolako jainkotan sinesten. Haien ustez pertsonek beraiek aurkitu behar dute zentzua eta onak izan elkarrekin."
+ ],
+ "step_why_god_indigenous": [
+  "Herri batetik bestera aldatzen da: askok naturako espiritu eta arbasoetan sinesten dute, batzuek sortzaile batean."
+ ],
+ "step_why_god_islam": [
+  "Musulman askok Jainko bakarrean sinesten dute, Alan, Jainkoaren arabierazko hitza."
+ ],
+ "step_why_god_judaism": [
+  "Judu askok Jainko bakarrean sinesten dute, mundua sortu eta Tora eman zuena."
+ ],
+ "step_why_god_norse": [
+  "Erlijio nordikoko jarraitzaile askok jainko askotan sinesten dute, Odin, Thor eta Freya adibidez."
+ ],
+ "step_why_god_shinto": [
+  "Xintoismoan, askok kamietan sinesten dute: naturako, lekuetako eta arbasoetako indar jainkotiar askotan."
+ ],
+ "step_why_god_sikhism": [
+  "Sikh askok Jainko bakarrean sinesten dute, guztian eta guztiengan dagoena."
+ ],
+ "step_why_gurpurab": [
+  "Guru Nanaken gurpurab sikhismoarena da. Azaroko ilbetean, sikh askok Guru Nanaken jaiotza ospatzen dute, lehen guruarena. Askok Guru Granth Sahib osoa ozen irakurtzen dute gurdwaran, prozesioan ibiltzen dira eta langarrean janaria partekatzen dute."
+ ],
+ "step_why_hanukkah": [
+  "Hanuka judaismoarena da. Neguko argien jaia da, zortzi egun irauten duena, eta judu askok kandela bat gehiago pizten dute gauero."
+ ],
+ "step_why_holi": [
+  "Holi hinduismoarena da. Udaberriko koloreen jaia da: askok koloretako hautsa eta ura botatzen dizkiote elkarri eta ospatzen dute onak gaitza garaitzen duela."
+ ],
+ "step_why_humanist_confirmation": [
+  "Berrespen humanista humanismoarena da. Elizan berretsi nahi ez duten gazteek bizitzari eta norberak pentsatzeari buruzko ikastaro bat egin dezakete horren ordez, eta gero jaia egin. Ohikoa da, adibidez, Norvegian."
+ ],
+ "step_why_islamic_new_year": [
+  "Urte berri islamiarra islamarena da. Muharram hilabetearen lehen eguna da, eta urteak Mahoma profeta Mekatik Medinara joan zenetik zenbatzen dira. Musulman askok lasai ospatzen dute, eta xiita askorentzat muharramen lehen egunak dolu-garaia dira."
+ ],
+ "step_why_midsummer_blot": [
+  "Uda erdiko blóta erlijio nordikoarena da. Udako solstizioan egiten da, urteko garairik argitsuenean, eta jarraitzaile asko naturan elkartzen dira."
+ ],
+ "step_why_midwinter_blot": [
+  "Negu erdiko blóta erlijio nordikoarena da. Neguko solstizioan egiten da, egunak berriro luzatzen hasten direnean, eta jarraitzaile asko elkartzen dira, askotan kanpoan. Jul hitz nordiko zaharra, Eskandinavian Gabonak esan nahi duena, jai horretatik dator."
+ ],
+ "step_why_naming_ceremony": [
+  "Izen-emate humanista humanismoarena da. Haur berri bati ongietorria ematen zaio eta bere izena jasotzen du, erlijiorik gabe, familiarekin eta lagunekin."
+ ],
+ "step_why_naw_ruz": [
+  "Naw-Rúz bahá'í fedearena da. Udaberriko ekinokzioko urte berria da, martxoaren 21 inguruan, 19 eguneko baraualdiaren ondoren. Askok otoitzarekin, janariarekin eta jaiarekin ospatzen dute."
+ ],
+ "step_why_pentecost": [
+  "Mendekoste kristautasunarena da. Pazko ondoko zazpi astetara izaten da, eta kristau askok ospatzen dute Espiritu Santua Jesusen ikasleengana etorri zela. Askok Elizaren urtebetetzea deitzen diote. Izena grekoko berrogeita hamargarren hitzetik dator."
+ ],
+ "step_why_pesach": [
+  "Pesah, Pazko judua, judaismoarena da. Udaberrian ospatzen da, eta jai-otordu batean judu askok kontatzen dute nola atera zituen Moisesek israeldarrak Egiptoko esklabotzatik."
+ ],
+ "step_why_phen_alms_round": [
+  "Erritu bat: goizean, fraide budistak, Thailandian adibidez, janaria jasotzera pasatzen dira, eta ematen duenak egintza ona egiten du."
+ ],
+ "step_why_phen_amaterasu": [
+  "Mito bat: xintoismoan kontatzen da Amaterasu eguzki-jainkosa kobazulo batean ezkutatu zela eta mundua ilun geratu zela, beste kamiek kanpora erakarri zuten arte."
+ ],
+ "step_why_phen_baptism": [
+  "Erritu bat: bataioarekin Eliza kristauan sartzen da norbera, askotan haurtxoa denean."
+ ],
+ "step_why_phen_bethlehem": [
+  "Leku sakratu bat: Belengo Jaiotzaren basilika tradizio kristauaren arabera Jesus jaio zen tokian dago."
+ ],
+ "step_why_phen_blot": [
+  "Erritu bat: blóta erlijio nordikoko eskaintza bat da, gaur egun askotan janariarekin, edariarekin eta jainkoentzako topa batekin."
+ ],
+ "step_why_phen_bodh_gaya": [
+  "Leku sakratu bat: Bodh Gayan, tradizioaren arabera, Budak argialdia lortu zuen zuhaitz baten azpian, eta budista asko joaten dira hara."
+ ],
+ "step_why_phen_creation_genesis": [
+  "Mito bat: sorkuntzaren kontakizunak dio Jainkoak mundua sei egunetan sortu zuela eta zazpigarrenean atseden hartu zuela. Judaismoan eta kristautasunean sakratua da."
+ ],
+ "step_why_phen_golden_temple": [
+  "Leku sakratu bat: Amritsarko Urrezko Tenplua sikhismoaren gurdwara garrantzitsuena da, eta bertako langarrak hamarnaka mila pertsonari ematen die jaten egunero."
+ ],
+ "step_why_phen_ise": [
+  "Leku sakratu bat: Iseko santutegia xintoismoaren santutegi garrantzitsuenetako bat da, Amaterasu eguzki-jainkosari eskainia."
+ ],
+ "step_why_phen_langar": [
+  "Erritu bat: langarrean denek elkarrekin jaten dute lurrean eserita eta janari bera jasotzen dute, nor diren ere: pertsonak berdinak direla adierazten du."
+ ],
+ "step_why_phen_mecca": [
+  "Leku sakratu bat: Meka islamaren hiririk sakratuena da. Musulman asko joaten dira hara hajj egitera, erromesaldira."
+ ],
+ "step_why_phen_naming": [
+  "Erritu bat: erlijiorik gabeko errituak ere badaude; izen-emate humanista horietako bat da."
+ ],
+ "step_why_phen_puja": [
+  "Erritu bat: puja gurtza hindua da, loreekin, argiarekin, intsentsuarekin eta janariarekin, etxean edo tenpluan."
+ ],
+ "step_why_phen_ragnarok": [
+  "Mito bat: mitologia nordikoan Ragnarök jainkoen azken borroka da, mundua amaitzen denean, eta mundu berri bat sortzen da."
+ ],
+ "step_why_phen_ramayana": [
+  "Mito bat: Ramayana Rama printzeari, haren emazte Sitari eta Ravana deabru-erregearen aurkako borrokari buruzko epopeia hindu handia da."
+ ],
+ "step_why_phen_salat": [
+  "Erritu bat: salata egunean bost aldiz egiten den otoitz islamiarra da, Mekarantz begira."
+ ],
+ "step_why_phen_seder": [
+  "Erritu bat: Seder afaria Pesahen lehen gauean egiten da, familiak Egiptotik irtetea kontatzen duenean."
+ ],
+ "step_why_phen_uluru": [
+  "Leku sakratu bat: Uluru, Australian, anangu herriarentzat sakratua da, eta 2019az geroztik bisitariek ezin dute gora igo."
+ ],
+ "step_why_phen_varanasi": [
+  "Leku sakratu bat: Varanasi, Ganges ibaiaren ertzean, hinduismoaren hiririk sakratuenetako bat da, eta asko ibaian bainatzen dira."
+ ],
+ "step_why_phen_western_wall": [
+  "Leku sakratu bat: Negarren Harresia Jerusalemgo Tenpluaren mendi zaharraren inguruko harresiaren zati bat da, eta judu asko han otoitz egiten dute."
+ ],
+ "step_why_qingming": [
+  "Qingming tradizio txinatarrena da. Apirilaren 5 inguruan, familia askok arbasoen hilobiak bisitatzen dituzte, garbitzen dituzte eta janaria eta loreak eramaten dituzte."
+ ],
+ "step_why_raksha_bandhan": [
+  "Raksha Bandhan hinduismoarena da. Uda amaierako ilbetean, arreba askok hari bat, rakhi bat, lotzen diote anaiari eskumuturrean, eta anaiak bere arreba zaintzeko hitza ematen du. Lehengusu eta lagun askok ere rakhiak lotzen dituzte."
+ ],
+ "step_why_ridvan": [
+  "Ridván bahá'í fedearena da. Jaiak 12 egun irauten du apirilaren 21 inguruan hasita, eta gogoratzen du nola, 1863an, Bagdadeko lorategi batean, Bahá'u'lláhek bere eginkizuna iragarri zien jarraitzaileei."
+ ],
+ "step_why_rite_amrit_sanchar": [
+  "Amrit sanchar sikhen khalsarako hastapena da. Edozein adinetan jaso daiteke, prest sentitzen denean, eta ondoren bost Kak eramaten dira."
+ ],
+ "step_why_rite_bar_bat_mitzvah": [
+  "Bar mitzva mutilentzat 13 urterekin eta bat mitzva neskentzat 12 edo 13 urterekin: gaztea fedean heldu bihurtzen da, eta askok Toratik ozen irakurtzen dute sinagogan."
+ ],
+ "step_why_rite_confirmation": [
+  "Sendotzan, kristau gazte askok txikitan jaso zuten bataioa berresten dute. Adina eliza eta herrialde batetik bestera aldatzen da."
+ ],
+ "step_why_rite_humanist_confirmation": [
+  "Berrespen humanista erlijiorik gabe heldu bihurtzea ospatu nahi duten gazteentzat da, bizitzari buruzko ikastaro batekin eta jai batekin."
+ ],
+ "step_why_rite_seijin_shiki": [
+  "Seijin shiki gazteak heldu bihurtzen direneko japoniar jaia da. Jai-egun ofiziala da, eta askok santutegi xintoista bat bisitatzen dute."
+ ],
+ "step_why_rite_shinbyu": [
+  "Shinbyu ohitura budista bat da, batez ere Myanmarren: mutil bat nobizio bihurtzen da monasterio batean denbora batez, Siddhartha printzeak bere jauregia utzi zuen bezala."
+ ],
+ "step_why_rite_upanayana": [
+  "Upanayana zeremonia hindu bat da, non mutil batzuek, eta gaur egun neska batzuek ere, hari sakratu bat jasotzen duten eta testu sakratuak ikasten hasten diren."
+ ],
+ "step_why_setsubun": [
+  "Setsubun xintoismoarena da eta Japoniako tenplu budista askotan ere ospatzen da. Egutegi zaharraren arabera udaberriaren hasiera markatzen du: askok babarrun txigortuak botatzen dituzte eta oihu egiten dute zorte txarra kanpora eta zorte ona barrura."
+ ],
+ "step_why_shavuot": [
+  "Xavuot judaismoarena da. Pesah ondoko zazpi astetara izaten da, eta judu askok gogoratzen dute Jainkoak Tora eman ziola Moisesi Sinai mendian. Askok esneko janariak jaten dituzte eta loreekin eta berdeekin apaintzen dute."
+ ],
+ "step_why_shichi_go_san": [
+  "Shichi-go-san zazpi-bost-hiru esan nahi du eta xintoismoarena da. Azaroaren 15ean, familia askok hiru, bost eta zazpi urteko haurrak santutegi batera eramaten dituzte eta bizitza ona eskatzen dute haientzat."
+ ],
+ "step_why_shogatsu": [
+  "Shogatsu urte berri japoniarra da eta xintoismoarena da. Urtarrilaren 1ean eta hurrengo egunetan, askok santutegi bat bisitatzen dute eta urte ona eskatzen dute."
+ ],
+ "step_why_state_de": [
+  "Alemaniak ez du estatu-elizarik, baina estatuak eta elizek elkarlanean dihardute: estatuak eliza-zerga biltzen du nahi duten elizentzat."
+ ],
+ "step_why_state_dk": [
+  "Danimarkan, Eliza ebanjeliko luteranoa herriaren eliza da eta estatuak babesten du, Konstituzioak dioenez. Konstituzioak erlijio-askatasuna ere bermatzen du."
+ ],
+ "step_why_state_fr": [
+  "Frantzia estatu laikoa da: 1905eko lege batez geroztik, estatua eta erlijioa bereizita daude; horri laïcité deitzen zaio."
+ ],
+ "step_why_state_gb": [
+  "Ingalaterran, Ingalaterrako Eliza estatu-eliza da, eta monarka haren gobernari gorena da. Eskozian eta Galesen beste modu batera da."
+ ],
+ "step_why_state_in": [
+  "India, bere Konstituzioaren arabera, estatu laikoa da, nahiz eta indiar asko erlijiosoak izan: gehienak hinduak, eta asko musulmanak, kristauak, sikhak eta beste batzuk."
+ ],
+ "step_why_state_ir": [
+  "Iran errepublika islamiarra da: Konstituzioak islam xiita estatu-erlijio bihurtzen du."
+ ],
+ "step_why_state_no": [
+  "Norvegian, Norvegiako Eliza herriaren eliza da eta estatuak babesten du, Konstituzioak dioenez, eta erlijio-askatasuna dago."
+ ],
+ "step_why_state_sa": [
+  "Saudi Arabian, islama estatu-erlijioa da, eta herrialdearen oinarrizko legea Koranean eta Profetaren sunnan oinarritzen da."
+ ],
+ "step_why_state_se": [
+  "Suediak eliza eta estatua bereizi zituen 2000. urtean. Suediako Eliza orain beste batzuk bezalako erlijio-komunitate bat da, handiena besterik ez."
+ ],
+ "step_why_state_us": [
+  "Estatu Batuak estatu laikoa dira: Konstituzioak dio estatuak ezin duela erlijio ofizialik izan eta erlijio-askatasuna dagoela."
+ ],
+ "step_why_statement_anything_goes": [
+  "Gezurra: nahi duguna sinets dezakegu, baina legeak mugak jartzen dizkio egin daitekeenari, adibidez besteen segurtasuna eta eskubideak babesteko."
+ ],
+ "step_why_statement_blasphemy_2017": [
+  "Egia: Danimarkako Parlamentuak 2017an indargabetu zuen. 2023an lege berri bat etorri zen garrantzi erlijioso handiko idazkiak modu desegokian tratatzearen aurka, adibidez jendaurrean erretzearen aurka; horri buruz ere iritzi desberdinak daude."
+ ],
+ "step_why_statement_both_sides": [
+  "Egia: askok esklabotzaren aurka eta eskubide zibilen alde borrokatu zuten beren fedeagatik, eta beste batzuek erlijioa erabili zuten esklabotza defendatzeko. Erlijioa bi norabideetan erabil daiteke."
+ ],
+ "step_why_statement_critique_is_hate": [
+  "Gezurra: erlijio baten ideiak kritika daitezke eta, hala ere, sinesten duten pertsonak errespetatu. Baina batzuek kritika eraso gisa bizi dute, eta horregatik garrantzitsua da nola esaten den."
+ ],
+ "step_why_statement_dk_freedom": [
+  "Egia: Danimarkako Konstituzioak herriaren eliza estatuaren eliza bihurtzen du, eta, aldi berean, denei ematen die beren fedea praktikatzeko eskubidea, edo batere ez."
+ ],
+ "step_why_statement_insider_outsider": [
+  "Egia: barruko eta kanpoko ikuspegia deitzen zaio. Biek ikas dezakete zerbait, eta deskribapen ona da fededunak bere burua ezagutzen duen hura."
+ ],
+ "step_why_statement_keep_own": [
+  "Egia: askok sentitzen dute beren tradizioa hobeto ulertzen dutela besteekin hitz egin ondoren."
+ ],
+ "step_why_statement_many_kinds": [
+  "Egia: erlijio eta ideologia politiko askotan oinarritzen ziren muturreko bortitzak egon dira. Ez dago erlijio edo mundu-ikuskera bakar bat horren monopolioa duenik."
+ ],
+ "step_why_statement_must_agree": [
+  "Gezurra: elkarrizketa elkar ulertzeko da; ondoren ados ez egotea ere posible da, eta zerbait ikasi izana."
+ ],
+ "step_why_statement_northern_ireland": [
+  "Gezurra: askotan katolikoen eta protestanteen arteko gatazka deitzen zaio, baina Ipar Irlanda zein herrialderena izan behar zen eta eskubide berdintasuna ere bazeuden auzian."
+ ],
+ "step_why_statement_not_decide_truth": [
+  "Egia: erlijioen ikertzaileek jendeak sinesten eta egiten duena deskribatzen dute, egia den erabaki gabe; agnostizismo metodologikoa deitzen zaio."
+ ],
+ "step_why_statement_not_only_faith": [
+  "Egia: erlijioa gatazka baten parte izan daiteke, baina askotan lurra, boterea, pobrezia eta aspaldiko bidegabekeriak ere badaude tartean."
+ ],
+ "step_why_statement_not_to_believe": [
+  "Egia: erlijio-askatasuna ateoentzat, agnostikoentzat eta humanistentzat ere bada: sinestea, sinesmena aldatzea edo ez sinestea."
+ ],
+ "step_why_statement_oldest_best": [
+  "Gezurra: iturri zahar bat kontatzen duenetik hurbil egon daiteke, baina nork eta zergatik idatzi zuen horren eragina ere izan dezake. Iturrien kritikak bi gauzei buruz galdetzen du."
+ ],
+ "step_why_statement_secular_means": [
+  "Egia: hori esan nahi du laikoak. Ez du esan nahi jendea erlijiosoa ez denik, estatuak erlijio ofizialik ez duela baizik."
+ ],
+ "step_why_statement_self_critique": [
+  "Egia: Erreforma Elizaren barruko kritika gisa hasi zen, eta erlijio askotan fededunek gaur egun eztabaidatzen dute nola ulertu beren tradizioa."
+ ],
+ "step_why_statement_speaks_for_all": [
+  "Gezurra: muturreko batek bere izenean eta bere taldearen izenean hitz egiten du. Erlijioko gehiengo handiak baztertu egiten du, eta asko muturrekotasunaren biktima dira."
+ ],
+ "step_why_statement_talk_and_listen": [
+  "Egia: besteak bere fedea nola azaltzen duen entzutea norberaren fedeaz hitz egitea bezain garrantzitsua da, gutxienez."
+ ],
+ "step_why_statement_text_and_practice": [
+  "Egia: erlijioen ikertzaileek testu sakratuak irakurtzen dituzte, baina bizitako erlijioa ere aztertzen dute: jendeak benetan sinesten eta egiten duena."
+ ],
+ "step_why_symbol_crescent_star": [
+  "Ilargierdia eta izarra meskita eta bandera askotan ikusten dira, eta askotan islamarekin lotzen dira. Ikurra ez dago Koranean, eta musulman batzuek ez dute erabiltzen."
+ ],
+ "step_why_symbol_cross": [
+  "Gurutzea kristautasunaren ikurra da. Kristau askori gogorarazten die Jesus gurutze batean hil zela eta, kristauek sinesten dutenez, berpiztu egin zela."
+ ],
+ "step_why_symbol_dharma_wheel": [
+  "Dharmaren gurpila budismoaren ikurra da. Bere zortzi erradioek Budak zortzi urratseko bideari buruz irakatsitakoa adierazten dute."
+ ],
+ "step_why_symbol_happy_human": [
+  "Gizaki pozik, besoak gora dituen irudi bat, humanista askok erabiltzen duten ikurra da. Pertsonek beren kabuz pentsatzen eta elkar zaintzen duten bizitza adierazten du."
+ ],
+ "step_why_symbol_khanda": [
+  "Khanda sikhismoaren ikurra da: bi ahoko ezpata bat erdian, eraztun bat eta bi ezpata alboetan. Eraztunak adierazten du Jainkoak ez duela ez hasierarik ez amaierarik, eta bi ezpatek bizitza espirituala eta munduko bizitza."
+ ],
+ "step_why_symbol_mjolnir": [
+  "Thorren mailua, Mjölnir, erlijio nordikoko jarraitzaile askok daramaten ikurra da. Istorio zaharretan, Thor trumoiaren jainkoaren mailua da."
+ ],
+ "step_why_symbol_nine_star": [
+  "Bederatzi puntako izarra bahá'í askok erabiltzen duten ikurra da. Bederatzi zifra bakarreko zenbakirik handiena da, eta zerbait oso eta osatua adierazten du."
+ ],
+ "step_why_symbol_om": [
+  "Om soinu eta ikur sakratua da hinduismoan. Hindu askok esaten dute otoitz egiten eta meditatzen dutenean."
+ ],
+ "step_why_symbol_star_of_david": [
+  "Daviden izarra askok judaismoarekin lotzen duten ikurra da. Zazpi besoko kandelabroa, menora, are zaharragoa den ikur judua da."
+ ],
+ "step_why_symbol_torii": [
+  "Torii, santutegi baten atea, askok xintoismoarekin lotzen duten ikurra da. Bertatik igarotzean, leku sakratu batean sartzen zara."
+ ],
+ "step_why_symbol_yin_yang": [
+  "Yin eta yang tradizio txinatarren ikurra da, batez ere taoismoarena: bi aurkako, iluna eta argia, elkarrekin doazenak eta bakoitzak bestearen zati txiki bat duena."
+ ],
+ "step_why_vaisakhi": [
+  "Vaisakhi sikhismoarena da. Apirilaren 14 inguruan ospatzen da, eta gogoratzen du nola bildu zituen Guru Gobind Singhek 1699an khalsaren, sikhen komunitatearen, lehen kideak. Asko gurdwarara joaten dira eta prozesioetan parte hartzen dute."
+ ],
+ "step_why_vesak": [
+  "Vesak budismoarena da. Udaberriko ilbetean, budista askok gogoratzen dute Buda jaio zela, argialdia lortu zuela eta hil zela. Askok kandelak eta farolak pizten dituzte eta besteentzat zerbait ona egiten dute. Herrialde batzuetan Budaren jaiotza beste egun batean ospatzen da."
+ ],
+ "step_why_winter_nights": [
+  "Neguko Gauak erlijio nordikoarenak dira. Urriaren amaieran, Islandiako egutegi zaharraren arabera negua hasten denean, Ásatrú-ko jarraitzaile askok blót bat egiten dute eta arbasoak eta igarotako urtea gogoratzen dituzte."
+ ],
+ "step_why_world_humanist_day": [
+  "Munduko Humanismoaren Eguna humanismoarena da. Ekainaren 21ean, humanista askok giza balioak ospatzen dituzte —norberak pentsatzea, adeitasuna eta zientzia—, eta mundu osoko talde humanistek topaketak eta jaiak egiten dituzte."
+ ],
+ "subject": [
+  "Erlijioa"
+ ],
+ "the_chinese_temple": [
+  "tenpluan"
+ ],
+ "the_church": [
+  "elizan"
+ ],
+ "the_gurdwara": [
+  "gurdwaran"
+ ],
+ "the_house_of_worship": [
+  "gurtza-etxean"
+ ],
+ "the_mandir": [
+  "mandirrean"
+ ],
+ "the_mosque": [
+  "meskitan"
+ ],
+ "the_shrine": [
+  "santutegian"
+ ],
+ "the_synagogue": [
+  "sinagogan"
+ ],
+ "the_vihara": [
+  "tenplu budistan"
+ ],
+ "topic_branches": [
+  "korronteak"
+ ],
+ "topic_buildings": [
+  "eraikinak"
+ ],
+ "topic_coming_of_age": [
+  "fedean heldu bihurtzea"
+ ],
+ "topic_critique": [
+  "erlijioari eta erlijiotik egindako kritika"
+ ],
+ "topic_dialogue": [
+  "erlijioen arteko elkarrizketa"
+ ],
+ "topic_extremism": [
+  "gatazkak eta muturrekotasuna"
+ ],
+ "topic_fasting": [
+  "baraua"
+ ],
+ "topic_festivals": [
+  "jaiak"
+ ],
+ "topic_founders": [
+  "sortzaileak"
+ ],
+ "topic_freedom": [
+  "erlijio-askatasuna"
+ ],
+ "topic_gods": [
+  "Jainkoa, jainkoak edo bat ere ez"
+ ],
+ "topic_methods": [
+  "erlijioen ikertzaileek nola lan egiten duten"
+ ],
+ "topic_phenomena": [
+  "mitoa, erritua eta leku sakratuak"
+ ],
+ "topic_same_or_different": [
+  "komuna ala desberdina"
+ ],
+ "topic_scriptures": [
+  "testu sakratuak"
+ ],
+ "topic_spread": [
+  "munduko zein tokitan"
+ ],
+ "topic_states": [
+  "estatua eta erlijioa"
+ ],
+ "topic_stories": [
+  "kontakizunak"
+ ],
+ "topic_symbols": [
+  "ikurrak"
+ ],
+ "topic_timeline": [
+  "erlijioen historia"
+ ],
+ "when_christmas": [
+  "Eguberri eguna abenduaren 25a da urtero, eta herrialde batzuetan, Danimarkan adibidez, askok Gabon gaua ospatzen dute, 24an. Kristau ortodoxo askok urtarrilaren 7an ospatzen dituzte Eguberriak."
+ ],
+ "when_easter": [
+  "{year}: Pazko igandea {date} da. Udaberriko ekinokzioaren ondorengo lehen ilbetearen ondorengo lehen igandea da. Kristau ortodoxo askorentzat Pazko eguna {other} da."
+ ],
+ "when_easter_same": [
+  "{year}: Pazko igandea {date} da, eta urte horretan kristau ortodoxo askok egun berean ospatzen dute Pazkoa. Udaberriko ekinokzioaren ondorengo lehen ilbetearen ondorengo lehen igandea da."
+ ],
+ "when_exact": [
+  "{year}: {festival} – {date}."
+ ],
+ "when_hebrew": [
+  "{year}: {festival} aurreko egunaren arratsaldean hasten da ({eve}), eta lehen eguna {date} da. Egutegi judua zehatz kalkula daiteke."
+ ],
+ "when_islamic": [
+  "{year}: {festival} – {date} inguruan. Hilabete islamiarrak ilberria ikusten denean hasten dira, beraz egun bat lehenago edo beranduago izan daiteke. Jai islamiarrak urtero hamaika bat egun lehenago iristen dira."
+ ],
+ "when_lent": [
+  "{year}: Garizuma Hausterre egunean hasten da ({date}) eta Pazkora arte irauten du. Kristau ortodoxo askok beste egun batean hasten dute baraua."
+ ],
+ "when_moon": [
+  "{year}: {festival} – {date} inguruan. Data ilargiari jarraitzen dio, beraz leku batzuetan egun bat lehenago edo beranduago ospatzen da."
+ ],
+ "when_none": [
+  "{Festival}: ez du data finkorik; familiak aukeratzen du eguna."
+ ],
+ "when_none_humanist_confirmation": [
+  "Berrespen humanistak ez du data finkorik. Askok udaberrian egiten dute."
+ ],
+ "when_pentecost": [
+  "{year}: Mendekoste igandea {date} da, Pazko ondoko zazpi astetara. Kristau ortodoxo askorentzat Mendekoste eguna {other} da."
+ ],
+ "when_pentecost_same": [
+  "{year}: Mendekoste igandea {date} da, Pazko ondoko zazpi astetara, eta urte horretan kristau ortodoxo askok egun berean ospatzen dute."
+ ],
+ "when_ramadan": [
+  "{year}: ramadana {date} inguruan hasten da eta hilabete irauten du, Eid al-Fitr arte. Eguna zehatz ilberria noiz ikusten den araberakoa da."
+ ],
+ "when_setsubun": [
+  "{year}: Setsubun {date} da; normalean otsailaren 3a, Japoniako egutegi zaharrean udaberria hasi aurreko eguna."
+ ],
+ "when_solstice": [
+  "{year}: solstizioa {date} inguruan da, eta askok orduan ospatzen dute {festival}; talde bakoitzak aukeratzen du eguna, beraz alda daiteke."
+ ],
+ "when_sun": [
+  "{year}: {festival} – {date} inguruan. Data eguzkiari jarraitzen dio, udaberriko ekinokzioari, beraz egun bat lehenago edo beranduago izan daiteke."
+ ],
+ "when_vaisakhi": [
+  "Vaisakhi urtero ospatzen da apirilaren 14 inguruan; leku batzuetan 13an."
+ ],
+ "when_winter_nights": [
+  "{year}: Islandiako egutegi zaharreko neguko lehen eguna {date} da, eta askok garai horretan egiten dute Neguko Gauen blóta; talde bakoitzak aukeratzen du eguna."
+ ],
+ "when_winter_solstice": [
+  "{year}: {festival} – {date} inguruan, neguko solstizioan, urteko egunik laburrenean."
+ ],
+ "world_ask": [
+  "Galdetu, adibidez, non bizi den hindu gehienak, edo zenbat musulman dauden munduan."
+ ],
+ "world_intro": [
+  "Hona hemen munduko zati bakoitzeko talde handiak, 2020ko datuen arabera."
+ ],
+ "world_regions": [
+  "Europan, Amerikan eta Saharaz hegoaldeko Afrikan gehienak kristauak dira, eta Saharaz hegoaldeko Afrikan herena inguru musulmanak dira. Ekialde Hurbilean eta Ipar Afrikan gehienak musulmanak dira. Asian eta Pazifikoan ez dago talde nagusirik: erlijiorik gabeko jende asko, musulmanak, hinduak eta budistak daude. Europan eta Ipar Amerikan laurden batek edo gehiagok ez du erlijiorik."
+ ],
+ "world_title": [
+  "Erlijioak eta mundu-ikuskerak munduan"
+ ],
+ "world_title_group": [
+  "Non bizi dira {people}?"
+ ],
+ "write_q_book": [
+  "{Book}: noren testu sakratua?"
+ ],
+ "write_q_branch": [
+  "{Branch}?"
+ ],
+ "write_q_building": [
+  "Nor biltzen da hemen?"
+ ],
+ "write_q_fast": [
+  "{Fast}: noren baraua?"
+ ],
+ "write_q_festival": [
+  "{Festival}: norena da?"
+ ],
+ "write_q_founder": [
+  "{Founder}?"
+ ],
+ "write_q_god": [
+  "Jainkoa, jainkoak edo bat ere ez?"
+ ],
+ "write_q_no_building": [
+  "Eraikin sakraturik gabe: nor?"
+ ],
+ "write_q_phenomenon": [
+  "{Item}?"
+ ],
+ "write_q_rite": [
+  "{Rite}: noren jaia?"
+ ],
+ "write_q_same_or_different": [
+  "Komuna ala desberdina?"
+ ],
+ "write_q_state": [
+  "{Country}?"
+ ],
+ "write_q_story_name": [
+  "{Story} islamean?"
+ ],
+ "write_q_story_third": [
+  "{Story}: istorioa"
+ ],
+ "write_q_symbol": [
+  "Noren ikurra da?"
+ ],
+ "write_q_timeline": [
+  "Zer izan zen lehenago?"
+ ],
+ "year_about_bce": [
+  "Kristo aurreko {n} inguruan"
+ ],
+ "year_about_ce": [
+  "{n} urte inguruan"
+ ],
+ "year_bce": [
+  "Kristo aurreko {n}"
+ ],
+ "year_ce": [
+  "{n} urtea"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "skill_id": "ovos-skill-religion-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-religion-teacher",
+ "package_name": "ovos-skill-religion-teacher",
+ "pip_spec": "ovos-skill-religion-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Religionsläraren",
+ "description": "Religioner och livsåskådningar sida vid sida, för alla – högtider, berättelser, symboler och byggnader, vad människor tror, heliga skrifter, fasta och kalendern. Beskriver, predikar aldrig. Texterna är maskinöversatta och ännu inte granskade av religionsforskare och företrädare.",
+ "examples": [
+  "Lär mig religion.",
+  "Kan du lära mig högtider?",
+  "Förklara symboler en gång till.",
+  "Skoldags!",
+  "Vad ska vi lära oss idag?",
+  "När är pesach i år?",
+  "Vad är diwali?",
+  "Vem var Noa?",
+  "Vad tror buddhister på?",
+  "Vad är skillnaden mellan sunni och shia?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "religion",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png"
+}

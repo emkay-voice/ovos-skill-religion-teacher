@@ -1,0 +1,30 @@
+{
+ "skill_id": "ovos-skill-religion-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-religion-teacher",
+ "package_name": "ovos-skill-religion-teacher",
+ "pip_spec": "ovos-skill-religion-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Erlijio irakaslea",
+ "description": "Erlijioak eta mundu-ikuskerak elkarren ondoan, guztiontzat: jaiak, kontakizunak, ikurrak eta eraikinak, jendeak zer sinesten duen, testu sakratuak, baraua eta egutegia. Deskribatu egiten du, inoiz ez du predikatzen. Testuak automatikoki itzuli dira, eta erlijioen ikertzaileek eta ordezkariek ez dituzte oraindik berrikusi.",
+ "examples": [
+  "Irakatsi iezadazu erlijioa.",
+  "Jaiak irakatsiko al didazu?",
+  "Azaldu iezadazu ikurrak berriro.",
+  "Eskola ordua da!",
+  "Zer ikasiko dugu gaur?",
+  "Noiz da Pesah aurten?",
+  "Zer da Diwali?",
+  "Nor zen Noe?",
+  "Zertan sinesten dute budistek?",
+  "Zer alde dago sunita eta xiiten artean?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "religion",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png"
+}

@@ -5,7 +5,8 @@ import json
 import os
 import re
 from collections import Counter
-from os.path import dirname, join
+from os import listdir
+from os.path import dirname, isdir, join
 
 import pytest
 from ovos_bus_client.message import Message
@@ -19,16 +20,51 @@ from ovos_skill_religion_teacher.engines import all_engines
 ROOT = dirname(dirname(__file__))
 LOCALE = join(ROOT, "locale")
 CURRICULUM = join(ROOT, "curriculum")
-LANGS = ["da-DK", "en-US"]
+LANGS = sorted(d for d in listdir(LOCALE) if isdir(join(LOCALE, d)))
 
 #: the groups no text may say "all …" about
 GROUPS = {"da-DK": r"alle (de )?(jøder|kristne|muslimer|hinduer|buddhister|humanister)",
-          "en-US": r"\ball (the )?(jews|christians|muslims|hindus|buddhists|humanists)\b"}
+          "en-US": r"\ball (the )?(jews|christians|muslims|hindus|buddhists|humanists)\b",
+          "sv-SE": r"\balla (de )?(judar|kristna|muslimer|hinduer|buddhister|humanister)\b",
+          "nb-NO": r"\balle (de )?(jøder|kristne|muslimer|hinduer|buddhister|humanister)\b",
+          "de-DE": r"\balle (juden|christen|muslime|hindus|buddhisten|humanisten)\b",
+          "fr-FR": r"\btous les (juifs|chrétiens|musulmans|hindous|bouddhistes|humanistes)\b",
+          "nl-NL": r"\balle (joden|christenen|moslims|hindoes|boeddhisten|humanisten)\b",
+          "es-ES": r"\btodos los (judíos|cristianos|musulmanes|hindúes|budistas|humanistas)\b",
+          "it-IT": r"\btutti (gli|i) (ebrei|cristiani|musulmani|indù|buddhisti|umanisti)\b",
+          "pt-PT": r"\btodos os (judeus|cristãos|muçulmanos|hindus|budistas|humanistas)\b",
+          "pt-BR": r"\btodos os (judeus|cristãos|muçulmanos|hindus|budistas|humanistas)\b",
+          "ca-ES": r"\btots els (jueus|cristians|musulmans|hindús|budistes|humanistes)\b",
+          "gl-ES": r"\btodos os (xudeus|cristiáns|musulmáns|hindús|budistas|humanistas)\b",
+          "eu-ES": r"\b(judu|kristau|musulman|hindu|budista|humanista) guztiak\b"}
 #: what would ask about the listener's own faith
 OWN_FAITH = {"da-DK": r"\b(tror du|hvad tror du på|din tro|din religion|dit livssyn|er du (jøde|kristen|muslim|"
                       r"hindu|buddhist|humanist))\b",
              "en-US": r"\b(do you believe|what do you believe|your faith|your religion|your worldview|are you an? "
-                      r"(jew|christian|muslim|hindu|buddhist|humanist))\b"}
+                      r"(jew|christian|muslim|hindu|buddhist|humanist))\b",
+             "sv-SE": r"\b(tror du|vad tror du på|din tro|din religion|din livsåskådning|är du (jude|kristen|muslim|"
+                      r"hindu|buddhist|humanist))\b",
+             "nb-NO": r"\b(tror du|hva tror du på|din tro|din religion|ditt livssyn|er du (jøde|kristen|muslim|"
+                      r"hindu|buddhist|humanist))\b",
+             "de-DE": r"\b(glaubst du|woran glaubst du|dein glaube|deinen glauben|deine religion|bist du (jude|christ|"
+                      r"muslim|hindu|buddhist|humanist))\b",
+             "fr-FR": r"\b(crois-tu|est-ce que tu crois|ta foi|ta religion|es-tu (juif|chrétien|musulman|hindou|"
+                      r"bouddhiste|humaniste))\b",
+             "nl-NL": r"\b(geloof jij|geloof je|jouw geloof|jouw religie|ben je (joods|christen|moslim|hindoe|"
+                      r"boeddhist|humanist))\b",
+             "es-ES": r"\b(crees en|en qué crees|tu fe|tu religión|eres (judío|cristiano|musulmán|hindú|budista|"
+                      r"humanista))\b",
+             "it-IT": r"\b(credi in|in cosa credi|la tua fede|la tua religione|sei (ebreo|cristiano|musulmano|"
+                      r"induista|buddhista|umanista))\b",
+             "pt-PT": r"\b(acreditas em|em que acreditas|a tua fé|a tua religião|és (judeu|cristão|muçulmano|hindu|"
+                      r"budista|humanista))\b",
+             "pt-BR": r"\b(você acredita|em que você acredita|qual é a sua (fé|religião)|você tem religião|você é (judeu|cristão|muçulmano|"
+                      r"hindu|budista|humanista))\b",
+             "ca-ES": r"\b(creus en|en què creus|la teva fe|la teva religió|ets (jueu|cristià|musulmà|hindú|budista|"
+                      r"humanista))\b",
+             "gl-ES": r"\b(cres en|en que cres|a túa fe|a túa relixión|es (xudeu|cristián|musulmán|hindú|budista|"
+                      r"humanista))\b",
+             "eu-ES": r"\b(sinesten duzu|zertan sinesten duzu|zure fedea|zure erlijioa)\b"}
 
 
 def _texts(lang, ext=(".dialog",)):

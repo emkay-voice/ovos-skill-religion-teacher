@@ -68,25 +68,40 @@ def _words(lang: str, name: str) -> list:
     return [ln.lower() for ln in texts.lines(lang, name)]
 
 
+_PATTERNS = {}
+_STEMS = [(re.compile(rf"(^|_){re.escape(i)}($|_)"), owners) for i, owners in OWNER.items()]
+
+
+def _patterns(lang: str) -> list:
+    """(pattern, owners) for what each religion, its people and its things are
+    called and heard as (not name_<id>.dialog: "om" is also a Danish word – its
+    .voc is careful)."""
+    if lang not in _PATTERNS:
+        out = []
+        for i, owners in OWNER.items():
+            for phrase in _words(lang, f"name_{i}.voc") + _words(lang, f"people_{i}.dialog") + \
+                    _words(lang, f"in_{i}.dialog"):
+                phrase = " ".join(re.sub(r"[^\w\s]", " ", phrase).split())
+                # a longer word also in its other forms: "sikher" in "sikhernes"
+                end = "" if len(phrase) >= 4 else r"\b"
+                if phrase:
+                    out.append((re.compile(rf"\b{re.escape(phrase)}{end}"), owners))
+        _PATTERNS[lang] = out
+    return _PATTERNS[lang]
+
+
 def about(lang: str, name: str) -> list:
     """The religions and worldviews a text is about."""
     found = set()
     stem = name.rsplit(".", 1)[0]
-    for i in OWNER:
-        if re.search(rf"(^|_){re.escape(i)}($|_)", stem):
-            found |= OWNER[i]
+    for pattern, owners in _STEMS:
+        if pattern.search(stem):
+            found |= owners
     text = " " + " ".join(_words(lang, name)) + " "
     text = re.sub(r"[^\w\s]", " ", text)
-    for i, owners in OWNER.items():
-        # what the religion, its people and its things are called and heard as
-        # (not name_<id>.dialog: "om" is also a Danish word – its .voc is careful)
-        for phrase in _words(lang, f"name_{i}.voc") + _words(lang, f"people_{i}.dialog") + \
-                _words(lang, f"in_{i}.dialog"):
-            phrase = " ".join(re.sub(r"[^\w\s]", " ", phrase).split())
-            # a longer word also in its other forms: "sikher" in "sikhernes"
-            end = "" if len(phrase) >= 4 else r"\b"
-            if phrase and re.search(rf"\b{re.escape(phrase)}{end}", text):
-                found |= owners
+    for pattern, owners in _patterns(lang):
+        if not owners <= found and pattern.search(text):
+            found |= owners
     return [r for r in RELIGIONS if r in found]
 
 

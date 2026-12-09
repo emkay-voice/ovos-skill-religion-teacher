@@ -1,0 +1,30 @@
+{
+ "skill_id": "ovos-skill-religion-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-religion-teacher",
+ "package_name": "ovos-skill-religion-teacher",
+ "pip_spec": "ovos-skill-religion-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de religião",
+ "description": "As religiões e as visões do mundo lado a lado, para todos – festas, histórias, símbolos e edifícios, aquilo em que as pessoas acreditam, textos sagrados, jejum e o calendário. Descreve, nunca prega. Os textos foram traduzidos automaticamente e ainda não foram revistos por estudiosos das religiões e representantes.",
+ "examples": [
+  "Ensina-me religião.",
+  "Podes ensinar-me as festas?",
+  "Explica-me os símbolos outra vez.",
+  "É hora da escola!",
+  "O que vamos aprender hoje?",
+  "Quando é o Pessach este ano?",
+  "O que é o Diwali?",
+  "Quem foi Noé?",
+  "Em que acreditam os budistas?",
+  "Qual é a diferença entre sunitas e xiitas?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "religion",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png"
+}

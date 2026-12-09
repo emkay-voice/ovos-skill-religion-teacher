@@ -52,6 +52,7 @@ Our own reading of what a religion lesson can cover, grade by grade, on teacher-
 - branches (all)
 - state and religion (nordic)
 - freedom of religion (all)
+- where in the world (all)
 
 ## Grade 9
 

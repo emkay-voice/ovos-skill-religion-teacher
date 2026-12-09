@@ -1,0 +1,1980 @@
+{
+ "about_freedom_of_religion": [
+  "A liberdade religiosa significa que cada pessoa pode escolher uma religião ou uma mundividência – ou nenhuma – e praticá-la sozinha ou com outras pessoas, dentro da lei. Está nos direitos humanos da ONU e na Constituição portuguesa."
+ ],
+ "about_secular": [
+  "Um Estado laico mantém o Estado e a religião separados: o Estado não tem religião oficial e trata da mesma forma as religiões e as mundividências. A França, os Estados Unidos e a Índia são exemplos."
+ ],
+ "answer_god": [
+  "Então a resposta é: {answer}."
+ ],
+ "calendar_ask": [
+  "Pergunta-me, por exemplo, quando é o Diwali, ou que festas há em dezembro."
+ ],
+ "calendar_intro": [
+  "Aqui estão as festas das religiões e mundividências em {year}, lado a lado, mês a mês."
+ ],
+ "calendar_next": [
+  "As próximas são:"
+ ],
+ "calendar_title": [
+  "Festas em {year}"
+ ],
+ "calendar_undated": [
+  "Sem data fixa: {items}"
+ ],
+ "cmp_building": [
+  "o seu edifício sagrado"
+ ],
+ "cmp_fasting": [
+  "o jejum"
+ ],
+ "cmp_festivals": [
+  "ter festas"
+ ],
+ "cmp_god": [
+  "o que acreditam sobre Deus"
+ ],
+ "cmp_golden_rule": [
+  "a regra de ouro"
+ ],
+ "cmp_scripture": [
+  "ter escrituras sagradas"
+ ],
+ "cmp_story_abraham": [
+  "a história de Abraão"
+ ],
+ "cmp_story_moses": [
+  "a história de Moisés"
+ ],
+ "cmp_story_noah": [
+  "a história de Noé"
+ ],
+ "cmp_symbol": [
+  "o seu sinal"
+ ],
+ "date": [
+  "{day} de {month}"
+ ],
+ "decimal_mark": [
+  ","
+ ],
+ "god_view_dont_know": [
+  "pensam que não se pode saber se existe um deus"
+ ],
+ "god_view_many": [
+  "acreditam em muitos deuses"
+ ],
+ "god_view_none": [
+  "não acreditam em nenhum deus"
+ ],
+ "god_view_one": [
+  "acreditam num só Deus"
+ ],
+ "hint_compare": [
+  "Pensa se os dois têm a mesma coisa – ou cada um a sua."
+ ],
+ "hint_critique": [
+  "Pensa na diferença entre criticar uma ideia e atacar uma pessoa."
+ ],
+ "hint_dialogue": [
+  "Pensa no que se pode ganhar com uma boa conversa com alguém que pensa de outra forma."
+ ],
+ "hint_extremism": [
+  "Pensa que pessoas da mesma religião podem ter opiniões muito diferentes."
+ ],
+ "hint_freedom": [
+  "Pensa que a liberdade também é para quem acredita noutra coisa que não tu."
+ ],
+ "hint_methods": [
+  "Pensa na diferença entre descrever uma religião e julgá-la."
+ ],
+ "hint_not_it": [
+  "Uma pequena dica: não é {not_it}."
+ ],
+ "hint_phenomena": [
+  "Um mito conta-se, um ritual faz-se, e a um lugar sagrado pode-se viajar."
+ ],
+ "hint_timeline": [
+  "Pensa na idade de cada um."
+ ],
+ "in_agnosticism": [
+  "para os agnósticos"
+ ],
+ "in_atheism": [
+  "para os ateus"
+ ],
+ "in_bahai": [
+  "na fé bahá'í"
+ ],
+ "in_buddhism": [
+  "no budismo"
+ ],
+ "in_chinese": [
+  "nas tradições chinesas"
+ ],
+ "in_christianity": [
+  "no cristianismo"
+ ],
+ "in_hinduism": [
+  "no hinduísmo"
+ ],
+ "in_humanism": [
+  "no humanismo"
+ ],
+ "in_indigenous": [
+  "nas religiões dos povos indígenas"
+ ],
+ "in_islam": [
+  "no islão"
+ ],
+ "in_judaism": [
+  "no judaísmo"
+ ],
+ "in_norse": [
+  "na religião nórdica"
+ ],
+ "in_shinto": [
+  "no xintoísmo"
+ ],
+ "in_sikhism": [
+  "no sikhismo"
+ ],
+ "intro_branches": [
+  "Dentro de cada religião há correntes em que as pessoas vivem a sua fé de forma diferente. Eu digo uma corrente e tu dizes a que religião pertence."
+ ],
+ "intro_buildings": [
+  "Muitas religiões têm um edifício onde as pessoas se encontram. Eu digo o nome e mostro o edifício."
+ ],
+ "intro_coming_of_age": [
+  "Muitas tradições celebram quando uma criança se torna jovem e adulta. Eu digo uma celebração e tu dizes a que pertence."
+ ],
+ "intro_critique": [
+  "Agora sobre a crítica – à religião, e vinda da religião. É um tema com muitos pontos de vista, por isso explico nos dois sentidos. Diz se é verdadeiro ou falso."
+ ],
+ "intro_dialogue": [
+  "Por fim, sobre o diálogo entre religiões e mundividências. Diz se é verdadeiro ou falso."
+ ],
+ "intro_extremism": [
+  "Agora sobre conflitos e extremismo. É difícil, por isso explico com calma e sem culpar uma religião inteira. Diz se é verdadeiro ou falso."
+ ],
+ "intro_fasting": [
+  "Muitas religiões conhecem o jejum – mas de formas diferentes. Eu digo um jejum e tu dizes a que pertence."
+ ],
+ "intro_festivals": [
+  "As religiões e mundividências têm cada uma as suas festas. Vamos ver a que pertencem as festas – e como os outros fazem."
+ ],
+ "intro_founders": [
+  "Algumas religiões remontam a uma só pessoa. Eu digo uma e tu dizes a que religião pertence. Aqui não há imagens delas – só nomes."
+ ],
+ "intro_freedom": [
+  "Agora sobre a liberdade religiosa. Eu digo uma coisa e tu dizes se é verdadeira ou falsa."
+ ],
+ "intro_gods": [
+  "As religiões e mundividências respondem de forma diferente à grande pergunta sobre Deus. Eu pergunto e depois conto o que muitos acreditam – nunca o que está certo."
+ ],
+ "intro_methods": [
+  "Agora sobre como trabalham os estudiosos das religiões – e sobre a crítica das fontes. Diz se é verdadeiro ou falso."
+ ],
+ "intro_phenomena": [
+  "Os estudiosos das religiões comparam entre tradições: mitos, rituais e lugares sagrados. Aqui um mito é uma história sagrada – a palavra não diz que é falsa. Eu digo algo e tu dizes o que é."
+ ],
+ "intro_same_or_different": [
+  "Agora pegamos em duas religiões ou mundividências e num tema. Tu dizes se é comum ou diferente – e depois eu conto as duas coisas."
+ ],
+ "intro_scriptures": [
+  "Muitas religiões têm escrituras sagradas. Eu digo uma e tu dizes a que pertence."
+ ],
+ "intro_spread": [
+  "Há religiões e mundividências no mundo inteiro. Eu digo um grupo e tu dizes em que parte do mundo vive a maioria deles. Os números são do Pew Research Center e referem-se a 2020."
+ ],
+ "intro_states": [
+  "Os países têm relações diferentes entre o Estado e a religião. Eu digo um país e tu dizes como é lá."
+ ],
+ "intro_stories": [
+  "Algumas histórias contam-se em três religiões: judaísmo, cristianismo e islão. Vamos ver a mesma história lado a lado."
+ ],
+ "intro_symbols": [
+  "Muitas religiões e mundividências têm um sinal pelo qual muitos as reconhecem. Eu mostro o sinal no ecrã e digo como se chama."
+ ],
+ "intro_timeline": [
+  "As religiões e mundividências surgiram em épocas muito diferentes. Eu digo dois acontecimentos e tu dizes qual veio primeiro."
+ ],
+ "item_approx": [
+  "{festival} por volta de {date}"
+ ],
+ "item_exact": [
+  "{festival} a {date}"
+ ],
+ "item_hebrew": [
+  "{festival} a partir da véspera à noite ({eve})"
+ ],
+ "month_list": [
+  "Em {month} de {year} há {items}."
+ ],
+ "month_none": [
+  "Em {month} de {year} não há nenhuma das festas que conheço."
+ ],
+ "month_none_other": [
+  "Não há outras festas que eu conheça em {month} de {year}."
+ ],
+ "month_other": [
+  "Outras festas em {month} de {year}: {items}."
+ ],
+ "name_abraham": [
+  "Abraão"
+ ],
+ "name_agnosticism": [
+  "o agnosticismo"
+ ],
+ "name_alms_round": [
+  "a ronda matinal de esmolas dos monges"
+ ],
+ "name_amaterasu": [
+  "a história da deusa do sol Amaterasu"
+ ],
+ "name_amrit_sanchar": [
+  "o Amrit Sanchar"
+ ],
+ "name_asalha_puja": [
+  "o Asalha Puja"
+ ],
+ "name_asatru_iceland": [
+  "a fundação da comunidade islandesa Ásatrú"
+ ],
+ "name_asia_pacific": [
+  "a Ásia e o Pacífico"
+ ],
+ "name_atheism": [
+  "o ateísmo"
+ ],
+ "name_bahai": [
+  "a fé bahá'í"
+ ],
+ "name_bahai_writings": [
+  "os escritos de Bahá'u'lláh"
+ ],
+ "name_bahaullah": [
+  "Bahá'u'lláh"
+ ],
+ "name_bahaullah_1863": [
+  "a declaração de Bahá'u'lláh em Bagdade"
+ ],
+ "name_bandi_chhor_divas": [
+  "o Bandi Chhor Divas"
+ ],
+ "name_baptism": [
+  "o batismo"
+ ],
+ "name_bar_bat_mitzvah": [
+  "o bar e bat mitzvá"
+ ],
+ "name_bce": [
+  "a.C."
+ ],
+ "name_bethlehem": [
+  "a Basílica da Natividade em Belém"
+ ],
+ "name_bible": [
+  "a Bíblia"
+ ],
+ "name_blot": [
+  "um blót"
+ ],
+ "name_bodh_gaya": [
+  "Bodh Gaya"
+ ],
+ "name_bodhi_day": [
+  "o Dia de Bodhi"
+ ],
+ "name_buddha_life": [
+  "a vida do Buda"
+ ],
+ "name_buddhism": [
+  "o budismo"
+ ],
+ "name_catholic": [
+  "o catolicismo"
+ ],
+ "name_chinese": [
+  "as tradições chinesas"
+ ],
+ "name_chinese_new_year": [
+  "o Ano Novo chinês"
+ ],
+ "name_chinese_temple": [
+  "um templo chinês"
+ ],
+ "name_christianity": [
+  "o cristianismo"
+ ],
+ "name_christmas": [
+  "o Natal"
+ ],
+ "name_church": [
+  "uma igreja"
+ ],
+ "name_common": [
+  "comum"
+ ],
+ "name_confirmation": [
+  "o crisma na igreja"
+ ],
+ "name_confucius": [
+  "Confúcio"
+ ],
+ "name_confucius_life": [
+  "a vida de Confúcio"
+ ],
+ "name_conservative_judaism": [
+  "o judaísmo conservador"
+ ],
+ "name_cooperation": [
+  "a cooperação entre o Estado e as igrejas"
+ ],
+ "name_creation_genesis": [
+  "o relato da criação no Génesis"
+ ],
+ "name_crescent_star": [
+  "o crescente e a estrela"
+ ],
+ "name_cross": [
+  "a cruz"
+ ],
+ "name_danish_freedom": [
+  "a liberdade religiosa na Constituição dinamarquesa"
+ ],
+ "name_danish_reformation": [
+  "a Reforma na Dinamarca"
+ ],
+ "name_day_of_the_covenant": [
+  "o Dia da Aliança"
+ ],
+ "name_de": [
+  "a Alemanha"
+ ],
+ "name_dharma_wheel": [
+  "a roda do dharma"
+ ],
+ "name_different": [
+  "diferente"
+ ],
+ "name_diwali": [
+  "o Diwali"
+ ],
+ "name_dk": [
+  "a Dinamarca"
+ ],
+ "name_dongzhi": [
+  "o Dongzhi"
+ ],
+ "name_dont_know": [
+  "que não se pode saber"
+ ],
+ "name_easter": [
+  "a Páscoa"
+ ],
+ "name_eid_al_adha": [
+  "o Eid al-Adha"
+ ],
+ "name_eid_al_fitr": [
+  "o Eid al-Fitr"
+ ],
+ "name_europe": [
+  "a Europa"
+ ],
+ "name_false": [
+  "falso"
+ ],
+ "name_fasting_days": [
+  "o jejum em certos dias"
+ ],
+ "name_first_revelation": [
+  "a primeira revelação de Maomé"
+ ],
+ "name_fr": [
+  "a França"
+ ],
+ "name_freedom_of_religion": [
+  "a liberdade religiosa"
+ ],
+ "name_gb": [
+  "a Inglaterra"
+ ],
+ "name_golden_temple": [
+  "o Templo Dourado de Amritsar"
+ ],
+ "name_gurdwara": [
+  "uma gurdwara"
+ ],
+ "name_gurpurab": [
+  "o Gurpurab de Guru Nanak"
+ ],
+ "name_guru_granth_sahib": [
+  "o Guru Granth Sahib"
+ ],
+ "name_guru_nanak": [
+  "Guru Nanak"
+ ],
+ "name_hanukkah": [
+  "o Hanukkah"
+ ],
+ "name_happy_human": [
+  "o humano feliz"
+ ],
+ "name_hinduism": [
+  "o hinduísmo"
+ ],
+ "name_holi": [
+  "o Holi"
+ ],
+ "name_holy_place": [
+  "um lugar sagrado"
+ ],
+ "name_house_of_worship": [
+  "uma casa de adoração bahá'í"
+ ],
+ "name_humanism": [
+  "o humanismo"
+ ],
+ "name_humanist_confirmation": [
+  "a confirmação humanista"
+ ],
+ "name_humanists_international": [
+  "a fundação da Humanists International"
+ ],
+ "name_ibrahim": [
+  "Ibrahim"
+ ],
+ "name_iceland_1000": [
+  "a cristianização da Islândia"
+ ],
+ "name_in": [
+  "a Índia"
+ ],
+ "name_indigenous": [
+  "as religiões dos povos indígenas"
+ ],
+ "name_ir": [
+  "o Irão"
+ ],
+ "name_ise": [
+  "o santuário de Ise"
+ ],
+ "name_islam": [
+  "o islão"
+ ],
+ "name_islamic_new_year": [
+  "o Ano Novo islâmico"
+ ],
+ "name_jesus": [
+  "Jesus"
+ ],
+ "name_jesus_death": [
+  "a morte de Jesus"
+ ],
+ "name_judaism": [
+  "o judaísmo"
+ ],
+ "name_khanda": [
+  "o khanda"
+ ],
+ "name_kojiki": [
+  "o Kojiki, a antiga crónica japonesa"
+ ],
+ "name_langar": [
+  "o langar, a refeição partilhada na gurdwara"
+ ],
+ "name_laozi": [
+  "Laozi"
+ ],
+ "name_latin_america": [
+  "a América Latina e as Caraíbas"
+ ],
+ "name_lent": [
+  "a Quaresma"
+ ],
+ "name_mahayana": [
+  "o mahayana"
+ ],
+ "name_mandir": [
+  "um mandir"
+ ],
+ "name_many": [
+  "muitos deuses"
+ ],
+ "name_mecca": [
+  "Meca"
+ ],
+ "name_middle_east": [
+  "o Médio Oriente e o Norte de África"
+ ],
+ "name_midsummer_blot": [
+  "o blót do solstício de verão"
+ ],
+ "name_midwinter_blot": [
+  "o blót do solstício de inverno"
+ ],
+ "name_mjolnir": [
+  "o martelo de Thor"
+ ],
+ "name_moses": [
+  "Moisés"
+ ],
+ "name_mosque": [
+  "uma mesquita"
+ ],
+ "name_muhammad": [
+  "o profeta Maomé"
+ ],
+ "name_musa": [
+  "Musa"
+ ],
+ "name_myth": [
+  "um mito"
+ ],
+ "name_naming": [
+  "a cerimónia humanista do nome"
+ ],
+ "name_naming_ceremony": [
+  "a cerimónia humanista do nome"
+ ],
+ "name_nanak_born": [
+  "o nascimento de Guru Nanak"
+ ],
+ "name_naw_ruz": [
+  "o Naw-Rúz"
+ ],
+ "name_nine_star": [
+  "a estrela de nove pontas"
+ ],
+ "name_nineteen_day_fast": [
+  "o jejum bahá'í"
+ ],
+ "name_no": [
+  "a Noruega"
+ ],
+ "name_noah": [
+  "Noé"
+ ],
+ "name_none": [
+  "nenhum deus"
+ ],
+ "name_norse": [
+  "a religião nórdica"
+ ],
+ "name_north_america": [
+  "a América do Norte"
+ ],
+ "name_nuh": [
+  "Nuh"
+ ],
+ "name_om": [
+  "o Om"
+ ],
+ "name_one": [
+  "um só Deus"
+ ],
+ "name_orthodox": [
+  "a Igreja Ortodoxa"
+ ],
+ "name_orthodox_judaism": [
+  "o judaísmo ortodoxo"
+ ],
+ "name_pentecost": [
+  "o Pentecostes"
+ ],
+ "name_pesach": [
+  "o Pessach"
+ ],
+ "name_protestant": [
+  "o protestantismo"
+ ],
+ "name_puja": [
+  "a puja"
+ ],
+ "name_qingming": [
+  "o Qingming"
+ ],
+ "name_quran": [
+  "o Corão"
+ ],
+ "name_ragnarok": [
+  "o Ragnarök"
+ ],
+ "name_raksha_bandhan": [
+  "o Raksha Bandhan"
+ ],
+ "name_ramadan": [
+  "o Ramadão"
+ ],
+ "name_ramayana": [
+  "o Ramayana"
+ ],
+ "name_reform_judaism": [
+  "o judaísmo reformista"
+ ],
+ "name_reformation": [
+  "as teses de Lutero"
+ ],
+ "name_ridvan": [
+  "o Ridván"
+ ],
+ "name_ritual": [
+  "um ritual"
+ ],
+ "name_sa": [
+  "a Arábia Saudita"
+ ],
+ "name_salat": [
+  "a salat, a oração diária"
+ ],
+ "name_schism": [
+  "a separação entre as Igrejas do Ocidente e do Oriente"
+ ],
+ "name_se": [
+  "a Suécia"
+ ],
+ "name_second_temple": [
+  "a destruição do Segundo Templo de Jerusalém"
+ ],
+ "name_secular": [
+  "um Estado laico"
+ ],
+ "name_secular_state": [
+  "o laicismo"
+ ],
+ "name_seder": [
+  "a refeição do Seder"
+ ],
+ "name_seijin_shiki": [
+  "o Seijin Shiki"
+ ],
+ "name_setsubun": [
+  "o Setsubun"
+ ],
+ "name_shaivism": [
+  "o xivaísmo"
+ ],
+ "name_shavuot": [
+  "o Shavuot"
+ ],
+ "name_shia": [
+  "o islão xiita"
+ ],
+ "name_shichi_go_san": [
+  "o Shichi-go-san"
+ ],
+ "name_shinbyu": [
+  "o shinbyu"
+ ],
+ "name_shinto": [
+  "o xintoísmo"
+ ],
+ "name_shogatsu": [
+  "o Shogatsu"
+ ],
+ "name_shrine": [
+  "um santuário xintoísta"
+ ],
+ "name_siddhartha": [
+  "Siddhartha Gautama, o Buda"
+ ],
+ "name_sikhism": [
+  "o sikhismo"
+ ],
+ "name_star_of_david": [
+  "a estrela de David"
+ ],
+ "name_state_church": [
+  "uma igreja apoiada pelo Estado"
+ ],
+ "name_state_religion": [
+  "uma religião oficial do Estado"
+ ],
+ "name_sub_saharan_africa": [
+  "a África subsariana"
+ ],
+ "name_sunni": [
+  "o islão sunita"
+ ],
+ "name_synagogue": [
+  "uma sinagoga"
+ ],
+ "name_tanakh": [
+  "o Tanakh"
+ ],
+ "name_tao_te_ching": [
+  "o Tao Te Ching"
+ ],
+ "name_theravada": [
+  "o theravada"
+ ],
+ "name_tipitaka": [
+  "o Tipitaka"
+ ],
+ "name_torii": [
+  "o portal torii"
+ ],
+ "name_true": [
+  "verdadeiro"
+ ],
+ "name_uluru": [
+  "Uluru"
+ ],
+ "name_unaffiliated": [
+  "as pessoas sem religião"
+ ],
+ "name_upanayana": [
+  "o upanayana"
+ ],
+ "name_uposatha": [
+  "os dias de uposatha"
+ ],
+ "name_us": [
+  "os Estados Unidos"
+ ],
+ "name_vaisakhi": [
+  "o Vaisakhi"
+ ],
+ "name_vaishnavism": [
+  "o vaishnavismo"
+ ],
+ "name_vajrayana": [
+  "o vajrayana"
+ ],
+ "name_varanasi": [
+  "Varanasi, junto ao Ganges"
+ ],
+ "name_vedas": [
+  "os Vedas"
+ ],
+ "name_vedas_oldest": [
+  "os Vedas mais antigos"
+ ],
+ "name_vesak": [
+  "o Vesak"
+ ],
+ "name_vihara": [
+  "um templo budista"
+ ],
+ "name_western_wall": [
+  "o Muro Ocidental em Jerusalém"
+ ],
+ "name_winter_nights": [
+  "as Noites de inverno"
+ ],
+ "name_world_humanist_day": [
+  "o Dia Mundial do Humanismo"
+ ],
+ "name_yin_yang": [
+  "o yin e o yang"
+ ],
+ "name_yom_kippur": [
+  "o Yom Kippur"
+ ],
+ "not_reviewed_mark": [
+  "Rascunho – ainda não revisto por estudiosos das religiões nem por representantes"
+ ],
+ "people_agnostics": [
+  "agnósticos"
+ ],
+ "people_atheists": [
+  "ateus"
+ ],
+ "people_bahais": [
+  "bahá'ís"
+ ],
+ "people_buddhists": [
+  "budistas"
+ ],
+ "people_chinese_people": [
+  "seguidores das tradições chinesas"
+ ],
+ "people_christians": [
+  "cristãos"
+ ],
+ "people_hindus": [
+  "hindus"
+ ],
+ "people_humanists": [
+  "humanistas"
+ ],
+ "people_indigenous_people": [
+  "pessoas das religiões dos povos indígenas"
+ ],
+ "people_jews": [
+  "judeus"
+ ],
+ "people_muslims": [
+  "muçulmanos"
+ ],
+ "people_norse_people": [
+  "seguidores da religião nórdica"
+ ],
+ "people_shinto_people": [
+  "seguidores do xintoísmo"
+ ],
+ "people_sikhs": [
+  "sikhs"
+ ],
+ "people_unaffiliated_people": [
+  "pessoas sem religião"
+ ],
+ "percent": [
+  "{n} %"
+ ],
+ "progress_covered": [
+  "Eu e {name} já vimos {topics}."
+ ],
+ "progress_none": [
+  "Eu e {name} ainda não vimos nada sobre religiões e mundividências."
+ ],
+ "q_book": [
+  "{Book} – de quem são estas escrituras sagradas: {choices}?"
+ ],
+ "q_branch": [
+  "{Branch} – de que religião é esta corrente: {choices}?"
+ ],
+ "q_building": [
+  "Este edifício é {building}. A que pertence: {choices}?"
+ ],
+ "q_fast": [
+  "{Fast} – quem o pratica: {choices}?"
+ ],
+ "q_festival": [
+  "{Festival} – a que pertence esta festa: {choices}?",
+  "A que pertence {festival}: {choices}?"
+ ],
+ "q_founder": [
+  "{Founder} – a que religião pertence: {choices}?"
+ ],
+ "q_god": [
+  "Muitos {people} – em que acreditam: {choices}?"
+ ],
+ "q_no_building": [
+  "Uma delas não tem edifício sagrado. Qual: {choices}?"
+ ],
+ "q_phenomenon": [
+  "{Item} – é um mito, um ritual ou um lugar sagrado?"
+ ],
+ "q_rite": [
+  "{Rite} – a que pertence: {choices}?"
+ ],
+ "q_same_or_different": [
+  "{A} e {b} – e {theme}. Comum ou diferente?"
+ ],
+ "q_spread": [
+  "Em que parte do mundo vive a maioria dos {people}: {choices}?"
+ ],
+ "q_state": [
+  "{Country} – como é lá: {choices}?"
+ ],
+ "q_statement_anything_goes": [
+  "A liberdade religiosa significa que se pode fazer tudo, desde que faça parte da própria religião. Verdadeiro ou falso?"
+ ],
+ "q_statement_blasphemy_2017": [
+  "A Dinamarca aboliu a sua lei da blasfémia em 2017. Verdadeiro ou falso?"
+ ],
+ "q_statement_both_sides": [
+  "As religiões tanto impulsionaram mudanças na sociedade como se opuseram a elas. Verdadeiro ou falso?"
+ ],
+ "q_statement_critique_is_hate": [
+  "Criticar uma religião é o mesmo que odiar as pessoas religiosas. Verdadeiro ou falso?"
+ ],
+ "q_statement_dk_freedom": [
+  "Na Dinamarca há liberdade religiosa, embora a igreja nacional seja apoiada pelo Estado. Verdadeiro ou falso?"
+ ],
+ "q_statement_insider_outsider": [
+  "Um crente e alguém de fora podem ver a mesma religião de maneira diferente. Verdadeiro ou falso?"
+ ],
+ "q_statement_keep_own": [
+  "No diálogo pode-se aprender uns com os outros sem abdicar da própria fé ou mundividência. Verdadeiro ou falso?"
+ ],
+ "q_statement_many_kinds": [
+  "O extremismo existe em muitas religiões e ideologias – também em algumas sem religião. Verdadeiro ou falso?"
+ ],
+ "q_statement_must_agree": [
+  "O diálogo inter-religioso significa que é preciso concordar em tudo. Verdadeiro ou falso?"
+ ],
+ "q_statement_northern_ireland": [
+  "O conflito na Irlanda do Norte era só sobre a fé. Verdadeiro ou falso?"
+ ],
+ "q_statement_not_decide_truth": [
+  "Um estudioso das religiões não deve decidir se uma religião é verdadeira. Verdadeiro ou falso?"
+ ],
+ "q_statement_not_only_faith": [
+  "Os conflitos chamados religiosos muitas vezes também têm a ver com terra, poder e história. Verdadeiro ou falso?"
+ ],
+ "q_statement_not_to_believe": [
+  "A liberdade religiosa também significa o direito a não ter nenhuma religião. Verdadeiro ou falso?"
+ ],
+ "q_statement_oldest_best": [
+  "A fonte mais antiga é sempre a mais fiável. Verdadeiro ou falso?"
+ ],
+ "q_statement_secular_means": [
+  "Num país laico, o Estado e a religião são mantidos separados. Verdadeiro ou falso?"
+ ],
+ "q_statement_self_critique": [
+  "Muitas pessoas religiosas criticam elas próprias partes da sua tradição. Verdadeiro ou falso?"
+ ],
+ "q_statement_speaks_for_all": [
+  "Quando um extremista diz que age em nome de uma religião, fala por todos nessa religião. Verdadeiro ou falso?"
+ ],
+ "q_statement_talk_and_listen": [
+  "O diálogo é tanto falar como ouvir. Verdadeiro ou falso?"
+ ],
+ "q_statement_text_and_practice": [
+  "O que as escrituras sagradas dizem e o que as pessoas fazem na prática pode ser diferente – e ambos são estudados. Verdadeiro ou falso?"
+ ],
+ "q_story_name": [
+  "{Story} tem outro nome no islão. Como se chama lá: {choices}?"
+ ],
+ "q_story_third": [
+  "A história de {story} é contada {in_a} e {in_b}. Onde mais é contada: {choices}?"
+ ],
+ "q_symbol": [
+  "Olha para o sinal: {symbol}. A que pertence: {choices}?"
+ ],
+ "q_timeline": [
+  "O que veio primeiro: {a} ou {b}?"
+ ],
+ "qa_diff_catholic_protestant": [
+  "Católicos e protestantes são todos cristãos. O protestantismo surgiu com a Reforma no século XVI, quando Martinho Lutero e outros criticaram a Igreja. A Igreja Católica tem o papa como chefe; as igrejas protestantes não têm um líder único."
+ ],
+ "qa_diff_sunni_shia": [
+  "Sunitas e xiitas são as duas maiores correntes do islão. A divisão começou depois da morte do profeta Maomé, sobre quem devia guiar os crentes: muitos xiitas acreditam que devia ter sido Ali, o genro do Profeta. A maioria dos muçulmanos é sunita, e muitos xiitas vivem no Irão e no Iraque. Ambos leem o Corão e rezam a Deus."
+ ],
+ "qa_offer_compare": [
+  "Queres ouvir o que as religiões e mundividências têm em comum, e o que é diferente?"
+ ],
+ "qa_offer_learn": [
+  "Vamos aprender mais sobre {topic}?"
+ ],
+ "qa_offer_month": [
+  "Queres saber que outras festas há em {month}?"
+ ],
+ "qa_which_right": [
+  "As pessoas acreditam em coisas diferentes, e eu não escolho uma religião ou mundividência como a certa. É uma ótima pergunta para conversar com a tua família e com outras pessoas em quem confias."
+ ],
+ "qa_you_believe": [
+  "Sou um pequeno computador, por isso eu próprio não acredito em nada. Mas posso contar-te aquilo em que muitas pessoas de diferentes religiões e mundividências acreditam."
+ ],
+ "rule_bahai": [
+  "na fé bahá'í, nos escritos de Bahá'u'lláh"
+ ],
+ "rule_buddhism": [
+  "no budismo, no ensinamento do Buda"
+ ],
+ "rule_chinese": [
+  "nas tradições chinesas, por Confúcio"
+ ],
+ "rule_christianity": [
+  "no cristianismo, por Jesus na Bíblia"
+ ],
+ "rule_hinduism": [
+  "no hinduísmo, no Mahabharata"
+ ],
+ "rule_humanism": [
+  "no humanismo, como uma regra a que se pode chegar pensando pela própria cabeça"
+ ],
+ "rule_islam": [
+  "no islão, num dos hadiths do Profeta"
+ ],
+ "rule_judaism": [
+  "no judaísmo, por exemplo pelo rabino Hillel no Talmude"
+ ],
+ "rule_sikhism": [
+  "no sikhismo, no Guru Granth Sahib"
+ ],
+ "spread_how_many": [
+  "Cerca de {pct_world} de todas as pessoas do mundo são {people}, segundo os números do Pew Research Center para 2020."
+ ],
+ "spread_source": [
+  "Números de 2020: Pew Research Center, 2025. Mapa: Natural Earth."
+ ],
+ "step_both_ask": [
+  "Em comum: ambas dão uma resposta à grande pergunta sobre Deus."
+ ],
+ "step_both_fasting": [
+  "Em comum: ambas conhecem o jejum."
+ ],
+ "step_both_festivals": [
+  "Em comum: ambas têm festas em que a família e os amigos se reúnem."
+ ],
+ "step_both_god": [
+  "Em comum: muitos {people_a} e muitos {people_b} {view_a}."
+ ],
+ "step_both_golden_rule": [
+  "Em comum: ambas conhecem a regra de ouro – trata os outros como gostarias de ser tratado."
+ ],
+ "step_both_meet": [
+  "Em comum: muitos {people_a} e muitos {people_b} encontram-se com outros para celebrar e conversar."
+ ],
+ "step_both_scripture": [
+  "Em comum: ambas têm escrituras sagradas."
+ ],
+ "step_both_story": [
+  "Em comum: a história de {story} é contada {in_a} e também {in_b}."
+ ],
+ "step_both_symbol": [
+  "Em comum: ambas têm um sinal pelo qual muitos as reconhecem."
+ ],
+ "step_diff_abraham": [
+  "Muitos judeus, cristãos e muçulmanos chamam-lhe pai na fé. O islão conta também que Ibrahim e o seu filho Ismael construíram a Caaba em Meca."
+ ],
+ "step_diff_moses": [
+  "Muitos judeus recordam a história todos os anos no Pessach. Os cristãos leem-na no Antigo Testamento, e muitos muçulmanos chamam a Musa um dos grandes profetas."
+ ],
+ "step_diff_noah": [
+  "Também há diferenças: no Génesis a história termina com um arco-íris. O Corão conta também como Nuh avisou o seu povo durante muito tempo."
+ ],
+ "step_each_building": [
+  "Diferente: para muitos {people_a}, o lugar de encontro é {building_a}; para muitos {people_b}, é {building_b}."
+ ],
+ "step_each_building_none_humanism": [
+  "Diferente: para muitos {people_other}, o lugar de encontro é {building_other}. Os {people_none} não têm edifício sagrado."
+ ],
+ "step_each_building_none_norse": [
+  "Diferente: para muitos {people_other}, o lugar de encontro é {building_other}. Muitos seguidores da religião nórdica reúnem-se na natureza."
+ ],
+ "step_each_fasting": [
+  "Diferente: {in_a} há {fast_a}, e {in_b}, {fast_b}."
+ ],
+ "step_each_fasting_none": [
+  "Diferente: {in_other} há {fast_other}. Muitos {people_none} não jejuam como parte da sua fé ou mundividência."
+ ],
+ "step_each_festivals": [
+  "Diferente: {in_a} celebra-se {festivals_a}; {in_b}, {festivals_b}."
+ ],
+ "step_each_god": [
+  "Diferente: muitos {people_a} {view_a}, enquanto muitos {people_b} {view_b}."
+ ],
+ "step_each_golden_rule": [
+  "Diferente: é dita com as suas próprias palavras – {rule_a} e {rule_b}."
+ ],
+ "step_each_same_view": [
+  "Diferente: cada uma é a sua própria tradição, com a sua própria história, festas e formas de acreditar."
+ ],
+ "step_each_same_view_none": [
+  "Diferente: o humanismo é toda uma mundividência sobre viver bem com os outros. O ateísmo só diz que não se acredita em nenhum deus."
+ ],
+ "step_each_scripture": [
+  "Diferente: {in_a} lê-se {book_a}; {in_b}, {book_b}."
+ ],
+ "step_each_scripture_judaism_christianity": [
+  "Diferente – e no entanto próximo: o Tanakh judaico também faz parte da Bíblia cristã, onde se chama Antigo Testamento. A Bíblia tem ainda o Novo Testamento."
+ ],
+ "step_each_scripture_none_humanism": [
+  "Diferente: {in_other} lê-se {book_other}. Os {people_none} não têm livro sagrado – muitos baseiam-se na experiência, na razão e no diálogo."
+ ],
+ "step_each_scripture_none_norse": [
+  "Diferente: {in_other} lê-se {book_other}. A religião nórdica não tem livro sagrado – muito do que sabemos está nas Eddas, escritas na Idade Média."
+ ],
+ "step_each_scripture_none_shinto": [
+  "Diferente: {in_other} lê-se {book_other}. O xintoísmo não tem livro sagrado – as antigas histórias dos kami estão no Kojiki."
+ ],
+ "step_each_story": [
+  "Diferente: a história de {story} é contada {in_teller}, mas não {in_other}."
+ ],
+ "step_each_story_islam_abraham": [
+  "Diferente: no islão chama-se Ibrahim, e conta-se que ele e o seu filho Ismael construíram a Caaba em Meca."
+ ],
+ "step_each_story_islam_moses": [
+  "Diferente: no islão chama-se Musa, e a história está no Corão."
+ ],
+ "step_each_story_islam_noah": [
+  "Diferente: no islão chama-se Nuh, e a história está no Corão. No Génesis termina com um arco-íris."
+ ],
+ "step_each_story_jc": [
+  "Diferente: no judaísmo o livro chama-se Tanakh. No cristianismo a mesma história está no Antigo Testamento da Bíblia."
+ ],
+ "step_each_symbol": [
+  "Diferente: {in_a} o sinal é {symbol_a}; {in_b} é {symbol_b}."
+ ],
+ "step_own_stories_buddhism": [
+  "O budismo tem as suas próprias histórias – por exemplo, a do príncipe Siddhartha, que se tornou o Buda."
+ ],
+ "step_own_stories_hinduism": [
+  "O hinduísmo tem as suas próprias histórias – por exemplo, as de Rama e Sita e as de Krishna."
+ ],
+ "step_own_stories_humanism": [
+  "O humanismo não tem histórias sagradas. Muitos humanistas aprendem com a experiência, com a ciência e uns com os outros."
+ ],
+ "step_side_asalha_puja": [
+  "Várias tradições recordam um ensinamento importante: na festa do Shavuot, muitos judeus recordam que Moisés recebeu a lei no monte Sinai."
+ ],
+ "step_side_bandi_chhor_divas": [
+  "Na mesma noite, muitos hindus e jainistas celebram o Diwali – também com luzes."
+ ],
+ "step_side_bodhi_day": [
+  "Muitos budistas de outros países celebram antes a iluminação no Vesak, juntamente com o nascimento do Buda – e várias religiões recordam um momento importante da vida do seu fundador."
+ ],
+ "step_side_books": [
+  "Muitas religiões têm escrituras sagradas – mas não todas: o xintoísmo, a religião nórdica e muitos povos indígenas transmitem as suas histórias de outras formas, e os humanistas não têm livro sagrado."
+ ],
+ "step_side_branches": [
+  "Quase todas as religiões têm correntes – e dentro de cada corrente as pessoas também vivem a sua fé de forma diferente."
+ ],
+ "step_side_buildings": [
+  "Muitas tradições têm um lugar para se reunir – da sinagoga, da igreja e da mesquita à gurdwara e ao santuário. Algumas não têm edifício sagrado, como o humanismo e a religião nórdica."
+ ],
+ "step_side_chinese_new_year": [
+  "O Ano Novo celebra-se de muitas formas: muitos bahá'ís têm o Naw-Rúz, e no xintoísmo muitos visitam um santuário no Ano Novo."
+ ],
+ "step_side_christmas": [
+  "Outros também celebram um nascimento: no Vesak, muitos budistas recordam que o Buda nasceu."
+ ],
+ "step_side_critique": [
+  "Numa sociedade livre pode-se criticar as religiões – e as pessoas religiosas podem criticar a sociedade. O importante é criticar ideias, não atacar pessoas."
+ ],
+ "step_side_day_of_the_covenant": [
+  "Outras tradições também recordam como a liderança foi passada: no sikhismo, o décimo guru disse que o livro sagrado, o Guru Granth Sahib, seria o guru depois dele."
+ ],
+ "step_side_dialogue": [
+  "O diálogo serve para nos compreendermos melhor – não para ganhar nem para ficarmos iguais."
+ ],
+ "step_side_diwali": [
+  "Muitos sikhs e jainistas celebram uma festa das luzes na mesma altura. E o judaísmo tem a sua festa das luzes, o Hanukkah, no inverno."
+ ],
+ "step_side_dongzhi": [
+  "Muitos celebram a altura mais escura do ano: na religião nórdica com o blót do solstício de inverno, e muitos cristãos com o Natal alguns dias depois."
+ ],
+ "step_side_easter": [
+  "A Páscoa está perto do Pessach judaico, e as duas estão ligadas. Muitos hindus também celebram a primavera – com o Holi, a festa das cores."
+ ],
+ "step_side_eid_al_adha": [
+  "Ibrahim chama-se Abraão no judaísmo e no cristianismo – a sua história é contada nas três. As festas islâmicas seguem a lua e chegam cerca de onze dias mais cedo todos os anos."
+ ],
+ "step_side_eid_al_fitr": [
+  "O jejum existe em várias religiões: muitos cristãos jejuam antes da Páscoa, e muitos judeus jejuam no dia santo do Yom Kippur."
+ ],
+ "step_side_extremism": [
+  "O extremismo é querer forçar os outros com violência ou ameaças. A grande maioria em todas as religiões e mundividências rejeita-o."
+ ],
+ "step_side_fasts": [
+  "O jejum existe em muitas tradições, mas de formas diferentes – de um dia a um mês, e de não comer nada a abdicar de alguma coisa. Muitos sikhs e humanistas não jejuam como parte da sua fé ou mundividência."
+ ],
+ "step_side_founders": [
+  "Algumas tradições remontam a uma só pessoa. Outras, como o judaísmo, o hinduísmo, o xintoísmo e a religião nórdica, cresceram durante muitíssimo tempo."
+ ],
+ "step_side_freedom": [
+  "A liberdade religiosa está nos direitos humanos da ONU: pode-se acreditar, mudar de crença ou não acreditar – e a liberdade dos outros marca o limite da nossa."
+ ],
+ "step_side_gods": [
+  "As religiões e mundividências respondem de forma diferente: um só Deus, muitos deuses, nenhum deus – ou que não se pode saber."
+ ],
+ "step_side_gurpurab": [
+  "Muitas tradições celebram o nascimento de um fundador: muitos cristãos celebram Jesus no Natal, e muitos budistas o Buda no Vesak."
+ ],
+ "step_side_hanukkah": [
+  "As luzes na altura escura do ano existem também noutros lugares: o hinduísmo tem a festa das luzes, o Diwali, e muitos cristãos acendem velas no Natal."
+ ],
+ "step_side_holi": [
+  "A primavera celebra-se em muitas tradições: muitos judeus celebram o Pessach e muitos cristãos a Páscoa na primavera."
+ ],
+ "step_side_humanist_confirmation": [
+  "Muitos jovens cristãos fazem o crisma na igreja, e muitos jovens judeus celebram o bar ou bat mitzvá."
+ ],
+ "step_side_islamic_new_year": [
+  "Muitas tradições têm o seu próprio Ano Novo: o Ano Novo judaico, Rosh Hashaná, chega no outono, e o Ano Novo chinês no inverno."
+ ],
+ "step_side_methods": [
+  "O estudo das religiões descreve e compara religiões – não decide quem tem razão. É isso que este professor também tenta fazer."
+ ],
+ "step_side_midsummer_blot": [
+  "Nos países nórdicos, muitos celebram o solstício de verão na mesma altura – uma antiga festa que a Igreja ligou mais tarde a São João Batista."
+ ],
+ "step_side_midwinter_blot": [
+  "As luzes na altura escura do ano também se conhecem do Natal, do Hanukkah e do Diwali."
+ ],
+ "step_side_naming_ceremony": [
+  "Muitas tradições dão as boas-vindas a uma criança: muitos cristãos têm o batismo, e o judaísmo, o islão e o hinduísmo também têm costumes quando uma criança recebe o seu nome."
+ ],
+ "step_side_naw_ruz": [
+  "Muitos iranianos e outras pessoas também celebram o Ano Novo, Nowruz, no equinócio da primavera, seja qual for a sua religião."
+ ],
+ "step_side_pentecost": [
+  "O Pentecostes e o Shavuot judaico estão ligados: ambos chegam sete semanas depois de uma festa de primavera, e o Novo Testamento conta que os discípulos estavam em Jerusalém para o Shavuot."
+ ],
+ "step_side_pesach": [
+  "O Pessach e a Páscoa cristã estão próximos na primavera e estão ligados: o Novo Testamento conta que Jesus celebrou o Pessach em Jerusalém."
+ ],
+ "step_side_phenomena": [
+  "Mitos, rituais e lugares sagrados existem em quase todas as religiões – por isso podem ser comparados sem dizer quem tem razão."
+ ],
+ "step_side_qingming": [
+  "Muitas tradições recordam os mortos: muitos cristãos acendem velas nas campas no Dia de Todos os Santos."
+ ],
+ "step_side_raksha_bandhan": [
+  "Muitos sikhs e jainistas na Índia também celebram o Raksha Bandhan – e muitas tradições têm dias para a família: muitas famílias chinesas reúnem-se no Ano Novo."
+ ],
+ "step_side_ridvan": [
+  "Tal como muitos cristãos recordam Jesus e muitos muçulmanos o profeta Maomé, muitos bahá'ís recordam o seu fundador no Ridván."
+ ],
+ "step_side_rites": [
+  "Nem todas as tradições têm uma cerimónia: no islão e na fé bahá'í não há uma celebração fixa – muitos jovens simplesmente começam a rezar e a jejuar quando crescem."
+ ],
+ "step_side_setsubun": [
+  "Muitas tradições celebram um novo começo: muitas famílias chinesas celebram o Ano Novo na mesma altura, e muitos bahá'ís celebram o Naw-Rúz no equinócio da primavera."
+ ],
+ "step_side_shavuot": [
+  "O Pentecostes cristão também chega sete semanas depois de uma festa de primavera, a Páscoa – e o Novo Testamento conta que os discípulos estavam reunidos em Jerusalém para o Shavuot quando aconteceu o Pentecostes."
+ ],
+ "step_side_shichi_go_san": [
+  "Muitas tradições celebram as crianças: muitos cristãos têm o batismo, e os humanistas a cerimónia do nome."
+ ],
+ "step_side_shogatsu": [
+  "Muitos no Japão visitam também um templo budista no Ano Novo – lá, o xintoísmo e o budismo vivem lado a lado."
+ ],
+ "step_side_spread": [
+  "De todas as pessoas do mundo, cerca de {pct_christianity} são cristãs, {pct_islam} muçulmanas, {pct_unaffiliated} sem religião, {pct_hinduism} hindus, {pct_buddhism} budistas e {pct_judaism} judias. As restantes pertencem a muitas outras religiões."
+ ],
+ "step_side_states": [
+  "A relação entre o Estado e a religião varia de país para país – e a liberdade religiosa existe com e sem igreja do Estado."
+ ],
+ "step_side_symbols": [
+  "Cada tradição tem os seus sinais, e aqui todos aparecem do mesmo tamanho – nenhum vale mais do que os outros."
+ ],
+ "step_side_timeline": [
+  "Muitas religiões desenvolveram-se ao longo de milhares de anos, e ainda surgem novas correntes e mundividências."
+ ],
+ "step_side_vaisakhi": [
+  "O Vaisakhi é também uma festa das colheitas no Punjab que muitos hindus celebram. E a primavera celebra-se em muitas tradições: muitos judeus celebram o Pessach e muitos cristãos a Páscoa."
+ ],
+ "step_side_vesak": [
+  "Tal como muitos cristãos celebram o nascimento de Jesus no Natal, muitos budistas celebram o nascimento do Buda."
+ ],
+ "step_side_winter_nights": [
+  "Muitas tradições recordam os mortos no outono: muitos cristãos têm o Dia de Todos os Santos no início de novembro – e na China muitas famílias cuidam das campas no Qingming, na primavera."
+ ],
+ "step_side_world_humanist_day": [
+  "Calha perto do solstício de verão, que muitos outros também celebram: na religião nórdica com o blót do solstício de verão, e em muitos lugares com o São João."
+ ],
+ "step_spread_where": [
+  "Os {people} vivem no mundo inteiro, mas a maioria – cerca de {pct} – vive nesta região: {answer}."
+ ],
+ "step_spread_where_two": [
+  "Os {people} vivem no mundo inteiro. A maior parte – cerca de {pct} – vive nesta região: {answer}, e quase tantos – cerca de {pct_second} – nesta: {second}."
+ ],
+ "step_story_abraham": [
+  "Abraão viveu há muitíssimo tempo. As histórias dizem que acreditava num só Deus e que deixou a sua casa por uma terra nova."
+ ],
+ "step_story_moses": [
+  "A história de Moisés conta como ele tirou os israelitas da escravidão no Egito e recebeu os mandamentos de Deus numa montanha."
+ ],
+ "step_story_noah": [
+  "Na história de Noé, Deus diz a Noé que construa um grande barco, uma arca. Noé leva a família e os animais, e sobrevivem a um grande dilúvio."
+ ],
+ "step_when_both": [
+  "{A}: {when_a}. {B}: {when_b}."
+ ],
+ "step_where_abraham": [
+  "Aparece no Génesis, no Tanakh judaico e na Bíblia cristã. No Corão chama-se Ibrahim, e uma sura tem o seu nome."
+ ],
+ "step_where_moses": [
+  "Está no Êxodo, no Tanakh judaico e na Bíblia cristã. No Corão chama-se Musa, e é o profeta mais vezes nomeado."
+ ],
+ "step_where_noah": [
+  "A história está no Génesis, que faz parte tanto do Tanakh judaico como da Bíblia cristã. O Corão fala de Nuh – entre outros lugares, na sura que se chama Nuh."
+ ],
+ "step_why_asalha_puja": [
+  "O Asalha Puja pertence ao budismo. Na lua cheia de verão, muitos budistas – sobretudo em países como a Tailândia e o Sri Lanka – recordam a primeira vez que o Buda ensinou."
+ ],
+ "step_why_bandi_chhor_divas": [
+  "O Bandi Chhor Divas pertence ao sikhismo. Calha no mesmo dia que o Diwali e recorda como o guru Hargobind foi libertado da prisão. Muitos acendem lamparinas na gurdwara."
+ ],
+ "step_why_bodhi_day": [
+  "O Dia de Bodhi pertence ao budismo. A 8 de dezembro, muitos budistas, sobretudo no Japão, recordam que o Buda alcançou a iluminação sentado debaixo de uma árvore bodhi. Muitos meditam, e alguns enfeitam uma pequena árvore."
+ ],
+ "step_why_book_bahai_writings": [
+  "Os escritos de Bahá'u'lláh, como o Kitáb-i-Aqdas, são os textos sagrados da fé bahá'í. Muitos bahá'ís leem também as escrituras de outras religiões."
+ ],
+ "step_why_book_bible": [
+  "A Bíblia é o livro sagrado do cristianismo. Tem o Antigo Testamento, que é quase igual ao Tanakh judaico, e o Novo Testamento sobre Jesus."
+ ],
+ "step_why_book_guru_granth_sahib": [
+  "O Guru Granth Sahib é o livro sagrado do sikhismo. Muitos sikhs consideram-no o seu guru eterno, e tem o seu próprio lugar na gurdwara."
+ ],
+ "step_why_book_quran": [
+  "O Corão é o livro sagrado do islão. Os muçulmanos acreditam que foi revelado ao profeta Maomé, e muitos aprendem partes de cor em árabe."
+ ],
+ "step_why_book_tanakh": [
+  "O Tanakh é a escritura sagrada do judaísmo: a Torá, os Profetas e os Escritos. A Torá é lida em voz alta na sinagoga."
+ ],
+ "step_why_book_tao_te_ching": [
+  "O Tao Te Ching é um antigo livro chinês sobre o Tao, o caminho, que segundo a tradição foi escrito por Laozi. As palavras de Confúcio também vêm das tradições chinesas."
+ ],
+ "step_why_book_tipitaka": [
+  "O Tipitaka, os três cestos, é a coleção mais antiga do ensinamento do Buda. Muitos budistas do mahayana têm também outras escrituras, os sutras."
+ ],
+ "step_why_book_vedas": [
+  "Os Vedas são os textos sagrados mais antigos do hinduísmo, com milhares de anos. Muitos hindus leem também a Bhagavad Gita e as histórias do Ramayana e do Mahabharata."
+ ],
+ "step_why_branch_catholic": [
+  "O catolicismo é a maior corrente do cristianismo, com o papa em Roma como chefe."
+ ],
+ "step_why_branch_conservative_judaism": [
+  "O judaísmo conservador fica entre o judaísmo ortodoxo e o reformista: mantém a lei, mas acredita que ela pode evoluir."
+ ],
+ "step_why_branch_mahayana": [
+  "O mahayana é a maior corrente do budismo, sobretudo na China, na Coreia, no Japão e no Vietname."
+ ],
+ "step_why_branch_orthodox": [
+  "A Igreja Ortodoxa existe sobretudo na Europa de Leste, na Grécia e na Rússia. Ela e a Igreja Católica separaram-se em 1054."
+ ],
+ "step_why_branch_orthodox_judaism": [
+  "No judaísmo ortodoxo, muitos seguem de perto as leis judaicas, tal como foram interpretadas ao longo dos tempos."
+ ],
+ "step_why_branch_protestant": [
+  "O protestantismo nasceu com a Reforma no século XVI. Há muitas igrejas protestantes, por exemplo luteranas, reformadas e evangélicas."
+ ],
+ "step_why_branch_reform_judaism": [
+  "O judaísmo reformista nasceu no século XIX na Alemanha. Muitos adaptam a tradição aos dias de hoje, e as mulheres podem ser rabinas."
+ ],
+ "step_why_branch_shaivism": [
+  "No xivaísmo, muitos veneram sobretudo o deus Shiva."
+ ],
+ "step_why_branch_shia": [
+  "O islão xiita é o segundo maior ramo do islão, sobretudo no Irão e no Iraque. Muitos xiitas acham que Ali, o genro do Profeta, deveria ter guiado os crentes depois dele."
+ ],
+ "step_why_branch_sunni": [
+  "O islão sunita é o maior ramo do islão. A separação dos xiitas começou depois da morte do profeta Maomé, na questão de quem devia guiar os crentes."
+ ],
+ "step_why_branch_theravada": [
+  "O theravada é o ramo mais antigo do budismo, sobretudo no Sri Lanka, na Tailândia e em Myanmar."
+ ],
+ "step_why_branch_vaishnavism": [
+  "No vixnuísmo, muitos veneram sobretudo o deus Vishnu – e Rama e Krishna, que muitos veem como formas de Vishnu."
+ ],
+ "step_why_branch_vajrayana": [
+  "O vajrayana é o ramo do budismo que existe sobretudo no Tibete, no Butão e na Mongólia."
+ ],
+ "step_why_building_chinese_temple": [
+  "Um templo chinês pode ser taoista, budista ou da religião popular. Muitos queimam incenso e pedem sorte e ajuda para a família."
+ ],
+ "step_why_building_church": [
+  "Uma igreja é o lugar onde muitos cristãos se reúnem para a missa ou o culto, os batizados, os casamentos e o Natal."
+ ],
+ "step_why_building_gurdwara": [
+  "Um gurdwara é o lugar onde muitos sikhs se reúnem para rezar e cantar. No langar, a cozinha, serve-se comida grátis a todos os que vêm."
+ ],
+ "step_why_building_house_of_worship": [
+  "Uma casa de adoração bahá'í tem nove lados e uma cúpula, e está aberta a pessoas de todas as religiões. Muitos bahá'ís também se reúnem em casa uns dos outros."
+ ],
+ "step_why_building_mandir": [
+  "Um mandir é um templo hindu. Muitos hindus vão lá rezar, oferecer flores e comida e celebrar as festas."
+ ],
+ "step_why_building_mosque": [
+  "Uma mesquita é o lugar onde muitos muçulmanos se reúnem para rezar – sobretudo à sexta-feira ao meio-dia. Tiram-se os sapatos antes de entrar na sala de oração."
+ ],
+ "step_why_building_none_humanism": [
+  "O humanismo não tem nenhum edifício sagrado. Muitos humanistas reúnem-se onde há espaço – numa sala ou num parque, por exemplo – para festas e conversas."
+ ],
+ "step_why_building_none_indigenous": [
+  "As religiões dos povos indígenas muitas vezes não têm edifício. Para muitos, montanhas, lagos, florestas e outros lugares da natureza são sagrados."
+ ],
+ "step_why_building_none_norse": [
+  "A religião nórdica raramente tem um edifício fixo. Muitos dos seus seguidores reúnem-se na natureza – junto a um lago, numa floresta ou numa colina."
+ ],
+ "step_why_building_shrine": [
+  "Um santuário xintoísta tem à entrada um portal, um torii. Muitos lavam as mãos e a boca antes de rezar, e no xintoísmo muitos acreditam que lá vivem kami – forças divinas."
+ ],
+ "step_why_building_synagogue": [
+  "Uma sinagoga é o lugar onde muitos judeus se reúnem para rezar, ler os textos sagrados e encontrar-se."
+ ],
+ "step_why_building_vihara": [
+  "Um templo budista é um lugar onde muitos budistas meditam, ouvem o ensinamento de Buda e se encontram com monges e monjas."
+ ],
+ "step_why_chinese_new_year": [
+  "O Ano Novo chinês, a Festa da Primavera, pertence às tradições chinesas. Segue a lua e calha entre o fim de janeiro e meados de fevereiro. Muitas famílias juntam-se, oferecem envelopes vermelhos com dinheiro e honram os antepassados."
+ ],
+ "step_why_christmas": [
+  "O Natal pertence ao cristianismo. Os cristãos celebram o nascimento de Jesus. Muitos vão à igreja, e muitas famílias festejam com luzes, comida e presentes – também muitas pessoas que não são cristãs."
+ ],
+ "step_why_day_of_the_covenant": [
+  "O Dia da Aliança pertence à fé bahá'í. A 26 de novembro, muitos bahá'ís recordam que Bahá'u'lláh nomeou o filho, 'Abdu'l-Bahá, para guiar a comunidade depois dele, para que se mantivesse unida."
+ ],
+ "step_why_diwali": [
+  "O Diwali pertence ao hinduísmo. É a festa das luzes no outono, quando muitos acendem pequenas lamparinas de azeite, fazem desenhos coloridos e comem doces. Muitos contam a história de Rama e Sita, que voltaram para casa."
+ ],
+ "step_why_dongzhi": [
+  "O Dongzhi é a festa do solstício de inverno e pertence às tradições chinesas. No dia mais curto do ano, muitas famílias juntam-se para comer – no sul, muitas vezes bolinhas doces de arroz, tangyuan, e no norte, pastéis cozidos."
+ ],
+ "step_why_easter": [
+  "A Páscoa pertence ao cristianismo. Celebra-se na primavera, e os cristãos acreditam que Jesus morreu e ressuscitou dos mortos na manhã de Páscoa."
+ ],
+ "step_why_eid_al_adha": [
+  "O Eid al-Adha pertence ao islão. Recorda Ibrahim, que estava disposto a fazer o que Deus lhe pedia. Muitos muçulmanos partilham comida com a família, os amigos e quem tem menos."
+ ],
+ "step_why_eid_al_fitr": [
+  "O Eid al-Fitr pertence ao islão. É a festa do fim do mês de jejum do Ramadão. Muitos muçulmanos jejuaram do nascer ao pôr do sol, e no Eid muitos recebem roupa nova, visitam a família e dão a quem tem menos."
+ ],
+ "step_why_fast_lent": [
+  "A Quaresma são os 40 dias antes da Páscoa. Muitos cristãos abdicam de alguma coisa, como carne ou doces, e alguns jejuam em certos dias."
+ ],
+ "step_why_fast_nineteen_day_fast": [
+  "O jejum bahá'í dura 19 dias em março, antes do ano novo Naw-Rúz. Muitos bahá'ís adultos não comem nem bebem do nascer ao pôr do sol."
+ ],
+ "step_why_fast_ramadan": [
+  "O Ramadão é o mês de jejum do islão. Muitos muçulmanos adultos não comem nem bebem do nascer ao pôr do sol, e à noite a família come junta."
+ ],
+ "step_why_fast_uposatha": [
+  "Os dias de uposatha são dias santos budistas na lua nova e na lua cheia. Muitos budistas não comem depois do meio-dia nesses dias e vão ao templo."
+ ],
+ "step_why_fast_yom_kippur": [
+  "O Yom Kippur é o Dia da Expiação, o dia mais sagrado do judaísmo. Muitos judeus adultos jejuam cerca de 25 horas e pedem perdão."
+ ],
+ "step_why_founder_bahaullah": [
+  "Bahá'u'lláh viveu no século XIX na Pérsia, o atual Irão. Os bahá'ís veem-no como o mensageiro de Deus para o nosso tempo, e antes dele veio o Báb, que também honram."
+ ],
+ "step_why_founder_confucius": [
+  "Confúcio foi um mestre na China há cerca de 2500 anos. Ensinava o respeito na família, as boas maneiras e como ser uma boa pessoa."
+ ],
+ "step_why_founder_guru_nanak": [
+  "Guru Nanak viveu há cerca de 500 anos no Punjab. Ensinava que há um só Deus e que todas as pessoas valem o mesmo. Foi o primeiro dos dez gurus dos sikhs."
+ ],
+ "step_why_founder_jesus": [
+  "Jesus viveu há cerca de 2000 anos na terra que hoje é Israel e a Palestina. Os cristãos acreditam que é o Filho de Deus. No islão chama-se Isa e é visto como um profeta."
+ ],
+ "step_why_founder_laozi": [
+  "Laozi foi um sábio na China há cerca de 2500 anos. Segundo a tradição, escreveu o Tao Te Ching, e é visto como o fundador do taoismo."
+ ],
+ "step_why_founder_muhammad": [
+  "O profeta Maomé viveu há cerca de 1400 anos em Meca e Medina. Os muçulmanos veem-no como o último profeta, e muitos dizem que trouxe a mesma mensagem que os profetas antes dele. Muitos muçulmanos não o representam em imagens, e também não o fazemos aqui."
+ ],
+ "step_why_founder_siddhartha": [
+  "Siddhartha Gautama foi um príncipe na Índia há cerca de 2500 anos. Procurou saber porque é que as pessoas sofrem, e foi chamado Buda, o desperto."
+ ],
+ "step_why_god_agnosticism": [
+  "Muitos agnósticos pensam que não se pode saber se existe um deus."
+ ],
+ "step_why_god_atheism": [
+  "Os ateus não acreditam em nenhum deus – é isso que a palavra quer dizer."
+ ],
+ "step_why_god_bahai": [
+  "Muitos bahá'ís acreditam num só Deus, que enviou mensageiros em muitas religiões."
+ ],
+ "step_why_god_buddhism": [
+  "Varia: o budismo não gira em torno de um deus criador. Muitos budistas seguem o ensinamento de Buda, e em algumas escolas também se honram seres divinos."
+ ],
+ "step_why_god_chinese": [
+  "Varia: o taoismo fala do tao, o caminho, e muitos honram deuses e antepassados. O confucionismo fala sobretudo de como viver bem em conjunto."
+ ],
+ "step_why_god_christianity": [
+  "Muitos cristãos acreditam num só Deus – e que Deus é o Pai, o Filho e o Espírito Santo, e mesmo assim um."
+ ],
+ "step_why_god_hinduism": [
+  "Varia: muitos hindus veneram muitos deuses, como Vishnu, Shiva e Lakshmi, e muitos veem-nos como formas de uma só realidade divina."
+ ],
+ "step_why_god_humanism": [
+  "Muitos humanistas não acreditam em nenhum deus. Acham que as pessoas têm de encontrar sentido por si mesmas e ser boas umas para as outras."
+ ],
+ "step_why_god_indigenous": [
+  "Varia de povo para povo: muitos acreditam em espíritos da natureza e nos antepassados, alguns num criador."
+ ],
+ "step_why_god_islam": [
+  "Muitos muçulmanos acreditam num só Deus, Alá – a palavra árabe para Deus."
+ ],
+ "step_why_god_judaism": [
+  "Muitos judeus acreditam num só Deus, que criou o mundo e deu a Torá."
+ ],
+ "step_why_god_norse": [
+  "Muitos seguidores da religião nórdica acreditam em muitos deuses, como Odin, Thor e Freya."
+ ],
+ "step_why_god_shinto": [
+  "No xintoísmo, muitos acreditam nos kami: muitas forças divinas na natureza, nos lugares e nos antepassados."
+ ],
+ "step_why_god_sikhism": [
+  "Muitos sikhs acreditam num só Deus, que está em tudo e em todos."
+ ],
+ "step_why_gurpurab": [
+  "O gurpurab de Guru Nanak pertence ao sikhismo. Na lua cheia de novembro, muitos sikhs celebram o nascimento de Guru Nanak, o primeiro guru. Muitos leem em voz alta todo o Guru Granth Sahib no gurdwara, saem em procissão e partilham comida no langar."
+ ],
+ "step_why_hanukkah": [
+  "O Hanukkah pertence ao judaísmo. É uma festa das luzes no inverno que dura oito dias, e muitos judeus acendem mais uma vela a cada noite."
+ ],
+ "step_why_holi": [
+  "O Holi pertence ao hinduísmo. É a festa das cores na primavera, quando muitos atiram pó colorido e água e celebram a vitória do bem sobre o mal."
+ ],
+ "step_why_humanist_confirmation": [
+  "A confirmação humanista pertence ao humanismo. Os jovens que não querem ser confirmados na igreja podem fazer em vez disso um curso sobre a vida e sobre pensar pela própria cabeça – e depois fazer uma festa. É comum, por exemplo, na Noruega."
+ ],
+ "step_why_islamic_new_year": [
+  "O Ano Novo islâmico pertence ao islão. É o primeiro dia do mês de muharram, e os anos contam-se a partir de quando o profeta Maomé se mudou de Meca para Medina. Muitos muçulmanos assinalam-no com calma, e para muitos xiitas os primeiros dias de muharram são um tempo de luto."
+ ],
+ "step_why_midsummer_blot": [
+  "O blót de pleno verão pertence à religião nórdica. Realiza-se no solstício de verão, a altura mais luminosa do ano, e muitos seguidores reúnem-se na natureza."
+ ],
+ "step_why_midwinter_blot": [
+  "O blót de pleno inverno pertence à religião nórdica. Realiza-se no solstício de inverno, quando os dias começam a crescer outra vez, e muitos seguidores reúnem-se, muitas vezes ao ar livre. A antiga palavra nórdica jul, que na Escandinávia designa o Natal, vem dessa festa."
+ ],
+ "step_why_naming_ceremony": [
+  "A cerimónia humanista do nome pertence ao humanismo. Um novo bebé é recebido e ganha o seu nome – sem religião – junto da família e dos amigos."
+ ],
+ "step_why_naw_ruz": [
+  "O Naw-Rúz pertence à fé bahá'í. É o ano novo no equinócio da primavera, por volta de 21 de março, depois de 19 dias de jejum. Muitos celebram com oração, comida e festa."
+ ],
+ "step_why_pentecost": [
+  "O Pentecostes pertence ao cristianismo. Chega sete semanas depois da Páscoa, e muitos cristãos celebram a vinda do Espírito Santo sobre os discípulos de Jesus. Muitos chamam-lhe o aniversário da Igreja. O nome vem da palavra grega para quinquagésimo."
+ ],
+ "step_why_pesach": [
+  "O Pessach, a Páscoa judaica, pertence ao judaísmo. Celebra-se na primavera, e numa refeição de festa muitos judeus contam como Moisés levou os israelitas para fora da escravidão no Egito."
+ ],
+ "step_why_phen_alms_round": [
+  "Um ritual: de manhã, monges budistas, por exemplo na Tailândia, passam a receber comida, e quem dá faz uma boa ação."
+ ],
+ "step_why_phen_amaterasu": [
+  "Um mito: no xintoísmo conta-se que a deusa do sol Amaterasu se escondeu numa gruta e o mundo ficou às escuras, até os outros kami a convencerem a sair."
+ ],
+ "step_why_phen_baptism": [
+  "Um ritual: pelo batismo entra-se na Igreja cristã – muitas vezes em bebé."
+ ],
+ "step_why_phen_bethlehem": [
+  "Um lugar sagrado: a Basílica da Natividade em Belém fica onde, segundo a tradição cristã, Jesus nasceu."
+ ],
+ "step_why_phen_blot": [
+  "Um ritual: um blót é uma oferenda na religião nórdica – hoje muitas vezes com comida, bebida e um brinde aos deuses."
+ ],
+ "step_why_phen_bodh_gaya": [
+  "Um lugar sagrado: em Bodh Gaya, Buda alcançou a iluminação debaixo de uma árvore, conta a tradição, e muitos budistas viajam até lá."
+ ],
+ "step_why_phen_creation_genesis": [
+  "Um mito: o relato da criação conta como Deus criou o mundo em seis dias e descansou no sétimo. É sagrado no judaísmo e no cristianismo."
+ ],
+ "step_why_phen_golden_temple": [
+  "Um lugar sagrado: o Templo Dourado de Amritsar é o gurdwara mais importante do sikhismo, e o seu langar dá de comer a dezenas de milhares de pessoas todos os dias."
+ ],
+ "step_why_phen_ise": [
+  "Um lugar sagrado: o santuário de Ise é um dos santuários mais importantes do xintoísmo, dedicado à deusa do sol Amaterasu."
+ ],
+ "step_why_phen_langar": [
+  "Um ritual: no langar, todos comem juntos sentados no chão e recebem a mesma comida, seja quem for – um sinal de que as pessoas são iguais."
+ ],
+ "step_why_phen_mecca": [
+  "Um lugar sagrado: Meca é a cidade mais sagrada do islão. Muitos muçulmanos viajam até lá para o hajj, a peregrinação."
+ ],
+ "step_why_phen_naming": [
+  "Um ritual: também há rituais sem religião – a cerimónia humanista do nome é um deles."
+ ],
+ "step_why_phen_puja": [
+  "Um ritual: a puja é um culto hindu com flores, luz, incenso e comida, em casa ou no templo."
+ ],
+ "step_why_phen_ragnarok": [
+  "Um mito: na mitologia nórdica, o Ragnarök é a última batalha dos deuses, quando o mundo acaba – e surge um mundo novo."
+ ],
+ "step_why_phen_ramayana": [
+  "Um mito: o Ramayana é a grande epopeia hindu do príncipe Rama, da sua mulher Sita e da luta contra o rei-demónio Ravana."
+ ],
+ "step_why_phen_salat": [
+  "Um ritual: o salat é a oração islâmica cinco vezes por dia, virado para Meca."
+ ],
+ "step_why_phen_seder": [
+  "Um ritual: a refeição do Seder faz-se na primeira noite de Pessach, quando a família conta a saída do Egito."
+ ],
+ "step_why_phen_uluru": [
+  "Um lugar sagrado: Uluru, na Austrália, é sagrado para o povo anangu, e desde 2019 os visitantes não podem subir."
+ ],
+ "step_why_phen_varanasi": [
+  "Um lugar sagrado: Varanasi, junto ao rio Ganges, é uma das cidades mais sagradas do hinduísmo, e muitos banham-se no rio."
+ ],
+ "step_why_phen_western_wall": [
+  "Um lugar sagrado: o Muro das Lamentações faz parte do muro à volta do antigo Monte do Templo em Jerusalém, e muitos judeus rezam lá."
+ ],
+ "step_why_qingming": [
+  "O Qingming pertence às tradições chinesas. Por volta de 5 de abril, muitas famílias visitam as campas dos antepassados, limpam-nas e levam comida e flores."
+ ],
+ "step_why_raksha_bandhan": [
+  "O Raksha Bandhan pertence ao hinduísmo. Na lua cheia do fim do verão, muitas irmãs atam um fio, um rakhi, ao pulso do irmão, e o irmão promete cuidar da irmã. Muitos primos e amigos também atam rakhis."
+ ],
+ "step_why_ridvan": [
+  "O Ridván pertence à fé bahá'í. A festa dura 12 dias a partir de cerca de 21 de abril e recorda como, em 1863, num jardim em Bagdade, Bahá'u'lláh anunciou a sua missão aos seus seguidores."
+ ],
+ "step_why_rite_amrit_sanchar": [
+  "O amrit sanchar é a iniciação dos sikhs no khalsa. Pode receber-se em qualquer idade, quando a pessoa se sente pronta, e depois usam-se os cinco K."
+ ],
+ "step_why_rite_bar_bat_mitzvah": [
+  "Bar mitzvá para os rapazes aos 13 anos e bat mitzvá para as raparigas aos 12 ou 13: o jovem torna-se adulto na fé, e muitos leem em voz alta da Torá na sinagoga."
+ ],
+ "step_why_rite_confirmation": [
+  "No crisma ou na confirmação, muitos jovens cristãos confirmam o batismo que receberam em pequenos. A idade varia de igreja para igreja e de país para país."
+ ],
+ "step_why_rite_humanist_confirmation": [
+  "A confirmação humanista é para os jovens que querem celebrar a entrada na idade adulta sem religião – com um curso sobre a vida e uma festa."
+ ],
+ "step_why_rite_seijin_shiki": [
+  "O seijin shiki é a festa japonesa dos jovens que se tornam adultos. É um feriado oficial, e muitos visitam um santuário xintoísta."
+ ],
+ "step_why_rite_shinbyu": [
+  "O shinbyu é um costume budista, sobretudo em Myanmar: um rapaz torna-se noviço num mosteiro durante algum tempo, tal como o príncipe Siddhartha deixou o seu palácio."
+ ],
+ "step_why_rite_upanayana": [
+  "O upanayana é uma cerimónia hindu em que alguns rapazes – e hoje também algumas raparigas – recebem um cordão sagrado e começam a aprender os textos sagrados."
+ ],
+ "step_why_setsubun": [
+  "O Setsubun pertence ao xintoísmo e também se celebra em muitos templos budistas do Japão. Marca o início da primavera segundo o calendário antigo: muitos atiram feijões torrados e gritam que o azar saia e a sorte entre."
+ ],
+ "step_why_shavuot": [
+  "O Shavuot pertence ao judaísmo. Chega sete semanas depois do Pessach, e muitos judeus recordam que Deus deu a Torá a Moisés no monte Sinai. Muitos comem pratos com leite e enfeitam com flores e verdura."
+ ],
+ "step_why_shichi_go_san": [
+  "Shichi-go-san quer dizer sete-cinco-três e pertence ao xintoísmo. A 15 de novembro, muitas famílias levam as crianças de três, cinco e sete anos a um santuário e pedem uma boa vida para elas."
+ ],
+ "step_why_shogatsu": [
+  "O Shogatsu é o Ano Novo japonês e pertence ao xintoísmo. No dia 1 de janeiro e nos dias seguintes, muitos visitam um santuário e pedem um bom ano."
+ ],
+ "step_why_state_de": [
+  "A Alemanha não tem igreja de Estado, mas o Estado e as igrejas colaboram: o Estado cobra o imposto religioso para as igrejas que o desejam."
+ ],
+ "step_why_state_dk": [
+  "Na Dinamarca, a Igreja Evangélica Luterana é a igreja do povo e é apoiada pelo Estado, como diz a Constituição. A Constituição também garante a liberdade religiosa."
+ ],
+ "step_why_state_fr": [
+  "A França é um Estado laico: desde uma lei de 1905, o Estado e a religião são mantidos separados – chama-se laïcité."
+ ],
+ "step_why_state_gb": [
+  "Em Inglaterra, a Igreja de Inglaterra é a igreja de Estado, e o monarca é o seu governador supremo. Na Escócia e no País de Gales é diferente."
+ ],
+ "step_why_state_in": [
+  "A Índia é, segundo a sua Constituição, um Estado laico, embora muitos indianos sejam religiosos – a maioria hindus, e muitos muçulmanos, cristãos, sikhs e outros."
+ ],
+ "step_why_state_ir": [
+  "O Irão é uma república islâmica: a Constituição faz do islão xiita a religião do Estado."
+ ],
+ "step_why_state_no": [
+  "Na Noruega, a Igreja da Noruega é a igreja do povo e é apoiada pelo Estado, como diz a Constituição – e há liberdade religiosa."
+ ],
+ "step_why_state_sa": [
+  "Na Arábia Saudita, o islão é a religião do Estado, e a lei fundamental do país baseia-se no Corão e na suna do Profeta."
+ ],
+ "step_why_state_se": [
+  "A Suécia separou a Igreja e o Estado em 2000. A Igreja da Suécia é agora uma comunidade religiosa como as outras, só que a maior."
+ ],
+ "step_why_state_us": [
+  "Os Estados Unidos são um Estado laico: a Constituição diz que o Estado não pode ter religião oficial e que há liberdade religiosa."
+ ],
+ "step_why_statement_anything_goes": [
+  "Falso: pode-se acreditar no que se quiser, mas a lei impõe limites ao que se pode fazer – por exemplo, para proteger a segurança e os direitos dos outros."
+ ],
+ "step_why_statement_blasphemy_2017": [
+  "Verdadeiro: o Parlamento dinamarquês aboliu-a em 2017. Em 2023 veio uma nova lei contra o tratamento indevido de escritos com importância religiosa essencial, como queimá-los em público – também sobre essa há opiniões diferentes."
+ ],
+ "step_why_statement_both_sides": [
+  "Verdadeiro: muitos lutaram contra a escravatura e pelos direitos civis por causa da sua fé – e outros usaram a religião para defender a escravatura. A religião pode ser usada nos dois sentidos."
+ ],
+ "step_why_statement_critique_is_hate": [
+  "Falso: pode-se criticar as ideias de uma religião e mesmo assim respeitar as pessoas que acreditam. Mas há quem sinta a crítica como um ataque – por isso importa a forma como se diz."
+ ],
+ "step_why_statement_dk_freedom": [
+  "Verdadeiro: a Constituição dinamarquesa faz da igreja do povo a igreja do Estado e, ao mesmo tempo, dá a todos o direito de praticar a sua fé – ou nenhuma."
+ ],
+ "step_why_statement_insider_outsider": [
+  "Verdadeiro: chama-se perspetiva de dentro e de fora. As duas podem aprender alguma coisa, e uma boa descrição é aquela em que o crente se reconhece."
+ ],
+ "step_why_statement_keep_own": [
+  "Verdadeiro: muitos sentem que compreendem melhor a sua própria tradição depois de falar com outros."
+ ],
+ "step_why_statement_many_kinds": [
+  "Verdadeiro: houve extremistas violentos que invocavam muitas religiões e ideologias políticas. Nenhuma religião ou visão do mundo tem o monopólio disso."
+ ],
+ "step_why_statement_must_agree": [
+  "Falso: o diálogo serve para nos compreendermos – depois pode-se continuar a discordar e ter aprendido alguma coisa."
+ ],
+ "step_why_statement_northern_ireland": [
+  "Falso: muitas vezes chama-se-lhe um conflito entre católicos e protestantes, mas também era sobre a que país a Irlanda do Norte devia pertencer, e sobre a igualdade de direitos."
+ ],
+ "step_why_statement_not_decide_truth": [
+  "Verdadeiro: os estudiosos das religiões descrevem o que as pessoas acreditam e fazem, sem decidir se é verdade – chama-se agnosticismo metodológico."
+ ],
+ "step_why_statement_not_only_faith": [
+  "Verdadeiro: a religião pode fazer parte de um conflito, mas muitas vezes trata-se também de terra, poder, pobreza e velhas injustiças."
+ ],
+ "step_why_statement_not_to_believe": [
+  "Verdadeiro: a liberdade religiosa é também para ateus, agnósticos e humanistas – pode-se acreditar, mudar de crença ou não acreditar."
+ ],
+ "step_why_statement_oldest_best": [
+  "Falso: uma fonte antiga pode estar perto do que conta, mas também pode ser influenciada por quem a escreveu e porquê. A crítica das fontes pergunta pelas duas coisas."
+ ],
+ "step_why_statement_secular_means": [
+  "Verdadeiro: é isso que laico quer dizer. Não quer dizer que as pessoas não sejam religiosas – só que o Estado não tem religião oficial."
+ ],
+ "step_why_statement_self_critique": [
+  "Verdadeiro: a Reforma começou como crítica vinda de dentro da Igreja, e em muitas religiões os crentes discutem hoje como entender a sua tradição."
+ ],
+ "step_why_statement_speaks_for_all": [
+  "Falso: um extremista fala por si e pelo seu grupo. A grande maioria dentro da religião rejeita-o – e muitos são eles próprios vítimas do extremismo."
+ ],
+ "step_why_statement_talk_and_listen": [
+  "Verdadeiro: ouvir como o outro explica a sua própria fé importa pelo menos tanto como falar da nossa."
+ ],
+ "step_why_statement_text_and_practice": [
+  "Verdadeiro: os estudiosos das religiões leem os textos sagrados, mas também estudam a religião vivida – aquilo em que as pessoas acreditam e o que fazem de facto."
+ ],
+ "step_why_symbol_crescent_star": [
+  "O crescente e a estrela veem-se em muitas mesquitas e bandeiras e são muitas vezes associados ao islão. O sinal não está no Corão, e alguns muçulmanos não o usam."
+ ],
+ "step_why_symbol_cross": [
+  "A cruz é o sinal do cristianismo. Lembra a muitos cristãos que Jesus morreu numa cruz – e, como os cristãos acreditam, ressuscitou."
+ ],
+ "step_why_symbol_dharma_wheel": [
+  "A roda do dharma é o sinal do budismo. Os seus oito raios representam o ensinamento de Buda sobre o nobre caminho óctuplo."
+ ],
+ "step_why_symbol_happy_human": [
+  "O humano feliz, uma figura de braços levantados, é um sinal usado por muitos humanistas. Representa uma vida em que as pessoas pensam pela própria cabeça e cuidam umas das outras."
+ ],
+ "step_why_symbol_khanda": [
+  "O khanda é o sinal do sikhismo: uma espada de dois gumes ao centro, um anel e duas espadas dos lados. O anel significa que Deus não tem princípio nem fim, e as duas espadas a vida espiritual e a vida no mundo."
+ ],
+ "step_why_symbol_mjolnir": [
+  "O martelo de Thor, Mjölnir, é um sinal que muitos seguidores da religião nórdica usam. Nas histórias antigas, é o martelo de Thor, o deus do trovão."
+ ],
+ "step_why_symbol_nine_star": [
+  "A estrela de nove pontas é um sinal usado por muitos bahá'ís. O nove é o maior algarismo, e representa algo inteiro e completo."
+ ],
+ "step_why_symbol_om": [
+  "Om é um som e um sinal sagrados no hinduísmo. Muitos hindus dizem-no quando rezam e meditam."
+ ],
+ "step_why_symbol_star_of_david": [
+  "A estrela de David é um sinal que muitos associam ao judaísmo. O candelabro de sete braços, a menorá, é um sinal judaico ainda mais antigo."
+ ],
+ "step_why_symbol_torii": [
+  "O torii, o portal de um santuário, é o sinal que muitos associam ao xintoísmo. Ao passar por ele, entra-se num lugar sagrado."
+ ],
+ "step_why_symbol_yin_yang": [
+  "O yin e o yang é um sinal das tradições chinesas, sobretudo do taoismo: dois opostos, escuro e claro, que andam juntos e têm cada um um pouco do outro."
+ ],
+ "step_why_vaisakhi": [
+  "O Vaisakhi pertence ao sikhismo. Celebra-se por volta de 14 de abril e recorda como Guru Gobind Singh reuniu em 1699 os primeiros membros do khalsa, a comunidade sikh. Muitos vão ao gurdwara e participam em procissões."
+ ],
+ "step_why_vesak": [
+  "O Vesak pertence ao budismo. Na lua cheia da primavera, muitos budistas recordam que Buda nasceu, alcançou a iluminação e morreu. Muitos acendem velas e lanternas e fazem algo de bom pelos outros. Em alguns países, o nascimento de Buda celebra-se noutro dia."
+ ],
+ "step_why_winter_nights": [
+  "As Noites de inverno pertencem à religião nórdica. No fim de outubro, quando o inverno começa segundo o antigo calendário islandês, muitos seguidores do Ásatrú fazem um blót e recordam os antepassados e o ano que passou."
+ ],
+ "step_why_world_humanist_day": [
+  "O Dia Mundial do Humanismo pertence ao humanismo. A 21 de junho, muitos humanistas celebram os valores humanos – pensar pela própria cabeça, a bondade e a ciência – e grupos humanistas de todo o mundo organizam encontros e festas."
+ ],
+ "subject": [
+  "Religião"
+ ],
+ "the_chinese_temple": [
+  "o templo"
+ ],
+ "the_church": [
+  "a igreja"
+ ],
+ "the_gurdwara": [
+  "o gurdwara"
+ ],
+ "the_house_of_worship": [
+  "a casa de adoração"
+ ],
+ "the_mandir": [
+  "o mandir"
+ ],
+ "the_mosque": [
+  "a mesquita"
+ ],
+ "the_shrine": [
+  "o santuário"
+ ],
+ "the_synagogue": [
+  "a sinagoga"
+ ],
+ "the_vihara": [
+  "o templo budista"
+ ],
+ "topic_branches": [
+  "as correntes"
+ ],
+ "topic_buildings": [
+  "os edifícios"
+ ],
+ "topic_coming_of_age": [
+  "tornar-se adulto na fé"
+ ],
+ "topic_critique": [
+  "a crítica à religião e vinda da religião"
+ ],
+ "topic_dialogue": [
+  "o diálogo inter-religioso"
+ ],
+ "topic_extremism": [
+  "conflitos e extremismo"
+ ],
+ "topic_fasting": [
+  "o jejum"
+ ],
+ "topic_festivals": [
+  "as festas"
+ ],
+ "topic_founders": [
+  "os fundadores"
+ ],
+ "topic_freedom": [
+  "a liberdade religiosa"
+ ],
+ "topic_gods": [
+  "Deus, deuses ou nenhum"
+ ],
+ "topic_methods": [
+  "como trabalham os estudiosos das religiões"
+ ],
+ "topic_phenomena": [
+  "mito, ritual e lugares sagrados"
+ ],
+ "topic_same_or_different": [
+  "em comum ou diferente"
+ ],
+ "topic_scriptures": [
+  "os textos sagrados"
+ ],
+ "topic_spread": [
+  "onde no mundo"
+ ],
+ "topic_states": [
+  "Estado e religião"
+ ],
+ "topic_stories": [
+  "as histórias"
+ ],
+ "topic_symbols": [
+  "os símbolos"
+ ],
+ "topic_timeline": [
+  "a história das religiões"
+ ],
+ "when_christmas": [
+  "O dia de Natal é a 25 de dezembro todos os anos, e em alguns países, como Portugal, muitos celebram a consoada, a 24. Muitos cristãos ortodoxos celebram o Natal a 7 de janeiro."
+ ],
+ "when_easter": [
+  "Em {year}, o domingo de Páscoa é a {date}. Calcula-se como o primeiro domingo depois da primeira lua cheia a seguir ao equinócio da primavera. Muitos cristãos ortodoxos celebram a Páscoa a {other}."
+ ],
+ "when_easter_same": [
+  "Em {year}, o domingo de Páscoa é a {date} – e nesse ano muitos cristãos ortodoxos celebram a Páscoa no mesmo dia. Calcula-se como o primeiro domingo depois da primeira lua cheia a seguir ao equinócio da primavera."
+ ],
+ "when_exact": [
+  "Em {year}, {festival} é a {date}."
+ ],
+ "when_hebrew": [
+  "Em {year}, {festival} começa ao fim da tarde de {eve}, e o primeiro dia é {date}. O calendário judaico pode calcular-se com exatidão."
+ ],
+ "when_islamic": [
+  "Em {year}, {festival} calha por volta de {date}. Os meses islâmicos começam quando se vê a lua nova, por isso pode ser um dia antes ou depois. As festas islâmicas chegam cerca de onze dias mais cedo todos os anos."
+ ],
+ "when_lent": [
+  "Em {year}, a Quaresma começa na Quarta-feira de Cinzas, {date}, e dura até à Páscoa. Muitos cristãos ortodoxos começam o jejum noutro dia."
+ ],
+ "when_moon": [
+  "Em {year}, {festival} calha por volta de {date}. A data segue a lua, por isso em alguns sítios celebra-se um dia antes ou depois."
+ ],
+ "when_none": [
+  "{Festival} não tem data fixa – a família escolhe o dia."
+ ],
+ "when_none_humanist_confirmation": [
+  "A confirmação humanista não tem data fixa. Muitos fazem-na na primavera."
+ ],
+ "when_pentecost": [
+  "Em {year}, o domingo de Pentecostes é a {date}, sete semanas depois da Páscoa. Muitos cristãos ortodoxos celebram o Pentecostes a {other}."
+ ],
+ "when_pentecost_same": [
+  "Em {year}, o domingo de Pentecostes é a {date}, sete semanas depois da Páscoa – e nesse ano muitos cristãos ortodoxos celebram o Pentecostes no mesmo dia."
+ ],
+ "when_ramadan": [
+  "Em {year}, o Ramadão começa por volta de {date} e dura um mês, até ao Eid al-Fitr. O dia exato depende de quando se vê a lua nova."
+ ],
+ "when_setsubun": [
+  "Em {year}, o Setsubun é a {date} – normalmente a 3 de fevereiro, a véspera do início da primavera no antigo calendário japonês."
+ ],
+ "when_solstice": [
+  "Em {year}, o solstício calha por volta de {date}, e muitos celebram então {festival} – cada grupo escolhe o dia, por isso pode variar."
+ ],
+ "when_sun": [
+  "Em {year}, {festival} calha por volta de {date}. A data segue o sol – o equinócio da primavera – por isso pode ser um dia antes ou depois."
+ ],
+ "when_vaisakhi": [
+  "O Vaisakhi celebra-se todos os anos por volta de 14 de abril – em alguns sítios a 13."
+ ],
+ "when_winter_nights": [
+  "Em {year}, o primeiro dia de inverno do antigo calendário islandês é a {date}, e muitos fazem o blót das Noites de inverno por essa altura – cada grupo escolhe o dia."
+ ],
+ "when_winter_solstice": [
+  "Em {year}, {festival} calha por volta de {date}, no solstício de inverno – o dia mais curto do ano."
+ ],
+ "world_ask": [
+  "Pergunta-me, por exemplo, onde vive a maioria dos hindus, ou quantos muçulmanos há no mundo."
+ ],
+ "world_intro": [
+  "Aqui estão os grandes grupos em cada parte do mundo, segundo números de 2020."
+ ],
+ "world_regions": [
+  "Na Europa, nas Américas e na África subsariana, a maioria das pessoas é cristã – e na África subsariana cerca de um terço é muçulmano. No Médio Oriente e no Norte de África, a maioria é muçulmana. Na Ásia e no Pacífico nenhum grupo é maioritário: há muitas pessoas sem religião, muçulmanos, hindus e budistas. Na Europa e na América do Norte, cerca de um quarto ou mais não tem religião."
+ ],
+ "world_title": [
+  "Religiões e visões do mundo pelo mundo"
+ ],
+ "world_title_group": [
+  "Onde vivem os {people}?"
+ ],
+ "write_q_book": [
+  "{Book} – texto sagrado de quem?"
+ ],
+ "write_q_branch": [
+  "{Branch}?"
+ ],
+ "write_q_building": [
+  "Quem se reúne aqui?"
+ ],
+ "write_q_fast": [
+  "{Fast} – jejum de quem?"
+ ],
+ "write_q_festival": [
+  "{Festival} – a que pertence?"
+ ],
+ "write_q_founder": [
+  "{Founder}?"
+ ],
+ "write_q_god": [
+  "Deus, deuses ou nenhum?"
+ ],
+ "write_q_no_building": [
+  "Sem edifício sagrado – quem?"
+ ],
+ "write_q_phenomenon": [
+  "{Item}?"
+ ],
+ "write_q_rite": [
+  "{Rite} – festa de quem?"
+ ],
+ "write_q_same_or_different": [
+  "Em comum ou diferente?"
+ ],
+ "write_q_state": [
+  "{Country}?"
+ ],
+ "write_q_story_name": [
+  "{Story} no islão?"
+ ],
+ "write_q_story_third": [
+  "A história de {story}"
+ ],
+ "write_q_symbol": [
+  "De quem é este sinal?"
+ ],
+ "write_q_timeline": [
+  "O que veio primeiro?"
+ ],
+ "year_about_bce": [
+  "por volta de {n} antes de Cristo"
+ ],
+ "year_about_ce": [
+  "por volta do ano {n}"
+ ],
+ "year_bce": [
+  "{n} antes de Cristo"
+ ],
+ "year_ce": [
+  "ano {n}"
+ ]
+}

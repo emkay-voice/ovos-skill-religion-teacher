@@ -1,0 +1,5 @@
+{"utterance": "zeig mir den kalender der religionen", "lang": "de-DE", "skill_id": "ovos-skill-religion-teacher.emkay-voice", "intent_label": "calendar.intent", "machine_generated": true}
+{"utterance": "zeig den kalender der religionen", "lang": "de-DE", "skill_id": "ovos-skill-religion-teacher.emkay-voice", "intent_label": "calendar.intent", "machine_generated": true}
+{"utterance": "zeig mir den kalender der religiösen feste", "lang": "de-DE", "skill_id": "ovos-skill-religion-teacher.emkay-voice", "intent_label": "calendar.intent", "machine_generated": true}
+{"utterance": "zeig mir die weltkarte der religionen", "lang": "de-DE", "skill_id": "ovos-skill-religion-teacher.emkay-voice", "intent_label": "world.intent", "machine_generated": true}
+{"utterance": "zeig die weltkarte der religionen", "lang": "de-DE", "skill_id": "ovos-skill-religion-teacher.emkay-voice", "intent_label": "world.intent", "machine_generated": true}
