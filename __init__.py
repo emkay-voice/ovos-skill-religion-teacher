@@ -37,7 +37,9 @@ import time
 from os.path import dirname, join
 
 from ovos_teacher_core import report, speech
+from ovos_teacher_core.answer import Answer
 from ovos_teacher_core.engine import CHOICE
+from ovos_teacher_core.lesson import Lesson
 from ovos_teacher_core.progress import TopicsProgress
 from ovos_teacher_core.skill import TeacherSkill, default_parse
 from ovos_teacher_core.speech import Renderer
@@ -272,6 +274,18 @@ class ReligionTeacherSkill(TeacherSkill):
         self.bus.emit(message.response({"pdf": base64.b64encode(data).decode("ascii"), "file": file or "report"}))
 
     # ---- questions asked of the whole assistant (OVOS common query) ----------------------
+    def _answer(self, lines, conf, eid=None, title="", drawing=None, offer="qa_offer_learn") -> Answer:
+        """An answer (teacher-core's Answer), and "shall we learn more about it?"
+        – a lesson in ``eid`` – afterwards (then_learn)."""
+        r = self._teacher().renderer
+        a = Answer(title or (r.line("topic_" + eid) if eid else r.line("subject")), conf=conf, drawing=drawing)
+        for line in lines:
+            a.add(line)
+        if eid:
+            a.offer, a.then = offer, "learn"
+            a.offer_data = {"topic": r.line("topic_" + eid), "eid": eid}
+        return a
+
     def answer_question(self, utterance):
         """ "Which religion is the right one?" – the kind non-choice, always.
         "What is diwali?", "what is a synagogue?", "who was Noah?" – a short,
@@ -280,12 +294,11 @@ class ReligionTeacherSkill(TeacherSkill):
         said = _norm(utterance)
         r = self._teacher().renderer
         if self._found(said, "qa_which_right", lang):
-            return {"answer": r.line("qa_which_right"), "conf": CONF_NO_CHOICE,
-                    "offer": "qa_offer_compare", "offer_data": {}, "kind": "own", "engine": "same_or_different"}
+            return self._answer([r.pair("qa_which_right")], CONF_NO_CHOICE, "same_or_different",
+                                offer="qa_offer_compare")
         if self._found(said, "qa_you_believe", lang):
             # the assistant's own faith: it has none – it tells what people believe
-            return {"answer": r.line("qa_you_believe"), "conf": CONF_NO_CHOICE,
-                    "offer": "qa_offer_compare", "offer_data": {}, "kind": "own", "engine": "gods"}
+            return self._answer([r.pair("qa_you_believe")], CONF_NO_CHOICE, "gods", offer="qa_offer_compare")
         found = self.when_question(said, lang, r) or self.spread_question(said, lang, r)
         if found:
             return found
@@ -297,15 +310,13 @@ class ReligionTeacherSkill(TeacherSkill):
                         best, size = rel, n
             if best:
                 data = {"religion": best, "people": table.PEOPLE[best]}
-                return {"answer": " ".join([r.line("step_why_god_" + best, data), r.line("step_side_gods", data)]),
-                        "conf": CONF_ABOUT, "offer": "qa_offer_learn",
-                        "offer_data": {"topic": r.line("topic_gods")}, "kind": "own", "engine": "gods"}
+                return self._answer([r.pair("step_why_god_" + best, data), r.pair("step_side_gods", data)],
+                                    CONF_ABOUT, "gods")
         if self._found(said, "qa_diff", lang):
             named = {b for b in BRANCHES if self._found(said, "name_" + b, lang)}
             for pair, key in DIFFERENCES.items():
                 if pair <= named:
-                    return {"answer": r.line(key), "conf": CONF_ABOUT, "offer": "qa_offer_learn",
-                            "offer_data": {"topic": r.line("topic_branches")}, "kind": "own", "engine": "branches"}
+                    return self._answer([r.pair(key)], CONF_ABOUT, "branches")
         if not self._found(said, "qa_what", lang):
             return None
         best, size = None, 0
@@ -315,47 +326,50 @@ class ReligionTeacherSkill(TeacherSkill):
                     best, size = item, n
         if not best:
             return None
-        lines = self.about(best, r)
-        eid = ABOUT[best]
-        return {"answer": " ".join(lines), "conf": CONF_ABOUT, "offer": "qa_offer_learn",
-                "offer_data": {"topic": r.line("topic_" + eid)}, "kind": "own", "engine": eid}
+        title = r.pair("name_" + best)[1] if r.has("name_" + best) else ""
+        return self._answer(self.about(best, r), CONF_ABOUT, ABOUT[best], title=title)
+
+    def then_learn(self, data):
+        """Yes to "shall we learn more?": a lesson in that topic."""
+        eid = (data.get("offer_data") or {}).get("eid")
+        learner = self._learner() if eid in self.engines else None
+        if learner:
+            self.run(Lesson(self._teacher(), learner, eid))
+
+    def then_month(self, data):
+        """Yes to "the other festivals that month?": they are said, side by side."""
+        d = data.get("offer_data") or {}
+        r = self._teacher().renderer
+        self.say_answer(self._answer([self.month_line(d["year"], d["month_n"], r, but=d.get("festival"))],
+                                     CONF_ABOUT, title=r.line("month_" + str(d["month_n"]))))
 
     def about(self, item: str, r) -> list:
         """What is said about a festival, building, symbol or story – the same
-        lines the lessons say, so they are reviewed once."""
+        lines the lessons say, so they are reviewed once. [(said, written)]"""
         if item in table.FESTIVAL_OF or item in table.MORE_OF:
             data = {"festival": item, "answer": CALENDAR_OF[item]}
-            return [r.line("step_why_" + item, data), r.line("step_side_" + item, data)]
+            return [r.pair("step_why_" + item, data), r.pair("step_side_" + item, data)]
         if item in table.BUILDING_OF:
             religion = table.BUILDING_OF[item]
             data = {"building": item, "answer": religion, "people": table.PEOPLE[religion]}
-            return [r.line("step_why_building_" + item, data), r.line("step_side_buildings", data)]
+            return [r.pair("step_why_building_" + item, data), r.pair("step_side_buildings", data)]
         if item in table.SYMBOL_OF:
             data = {"symbol": item, "answer": table.SYMBOL_OF[item]}
-            return [r.line("step_why_symbol_" + item, data), r.line("step_side_symbols", data)]
+            return [r.pair("step_why_symbol_" + item, data), r.pair("step_side_symbols", data)]
         for kind, of in (("book", table.SCRIPTURE_OF), ("founder", table.FOUNDERS), ("fast", table.FAST_OF),
                          ("rite", table.RITE_OF)):
             if item in of:
                 data = {kind: item, "answer": of[item], "people": table.PEOPLE[of[item]]}
-                return [r.line(f"step_why_{kind}_{item}", data), r.line(f"step_side_{kind}s", data)]
+                return [r.pair(f"step_why_{kind}_{item}", data), r.pair(f"step_side_{kind}s", data)]
         if item in BRANCHES:
             data = {"branch": item, "answer": BRANCHES[item]}
-            return [r.line("step_why_branch_" + item, data), r.line("step_side_branches", data)]
+            return [r.pair("step_why_branch_" + item, data), r.pair("step_side_branches", data)]
         if item == "secular_state":
-            return [r.line("about_secular"), r.line("step_side_states")]
+            return [r.pair("about_secular"), r.pair("step_side_states")]
         if item == "freedom_of_religion":
-            return [r.line("about_freedom_of_religion")]
+            return [r.pair("about_freedom_of_religion")]
         data = {"story": item}
-        return [r.line("step_story_" + item, data), r.line("step_where_" + item, data)]
-
-    def after_answer(self, data):
-        """Yes to "shall we learn more?": a lesson in that topic. Yes to "the
-        other festivals that month?": they are said, side by side."""
-        if data.get("month"):
-            r = self._teacher().renderer
-            self.say(self.month_line(data["year"], data["month"], r, but=data.get("festival")))
-            return
-        super().after_answer(data)
+        return [r.pair("step_story_" + item, data), r.pair("step_where_" + item, data)]
 
     # ---- the calendar: when are the festivals? -------------------------------------------
     def _year_in(self, said: str, lang) -> int:
@@ -392,7 +406,8 @@ class ReligionTeacherSkill(TeacherSkill):
                 today = datetime.date.today()
                 # no year said: the next time that month comes ("næste måned" in December is January next year)
                 year = self._year_in(said, lang) or (today.year if month >= today.month else today.year + 1)
-                return {"answer": self.month_line(year, month, r), "conf": CONF_ABOUT}
+                return self._answer([self.month_line(year, month, r)], CONF_ABOUT,
+                                    title=f'{r.line("month_" + str(month))} {year}')
         if not self._found(said, "qa_when", lang):
             return None
         best, size = None, 0
@@ -407,13 +422,13 @@ class ReligionTeacherSkill(TeacherSkill):
         lines = [self.when_line(w, r) for w in found]
         if not lines:
             return None
-        out = {"answer": " ".join(lines), "conf": CONF_ABOUT}
+        a = self._answer(lines, CONF_ABOUT, title=r.pair("name_" + best)[1] if r.has("name_" + best) else "")
         day = found[0].day
         if day:
             month = r.line(f"month_{day.month}")
-            out.update({"offer": _vowel(r, "qa_offer_month", month), "offer_data": {"month": month},
-                        "month": day.month, "year": day.year, "festival": best})
-        return out
+            a.offer, a.then = _vowel(r, "qa_offer_month", month), "month"
+            a.offer_data = {"month": month, "month_n": day.month, "year": day.year, "festival": best}
+        return a
 
     def when_of(self, festival: str, year=None) -> list:
         """The festival in ``year`` – or, with no year asked for, the next time it comes."""
@@ -426,46 +441,46 @@ class ReligionTeacherSkill(TeacherSkill):
                 return found[:1]
         return dates.when(festival, today.year)
 
-    def when_line(self, w, r) -> str:
-        """One festival's date, said with how sure it is and how it is worked out."""
+    def when_line(self, w, r) -> tuple:
+        """One festival's date, said with how sure it is and how it is worked out: (said, written)."""
         data = {"festival": w.festival, "year": w.day.year if w.day else "",
                 "date": w.day.isoformat() if w.day else "",
                 "eve": (w.day - datetime.timedelta(days=1)).isoformat() if w.day else "",
                 "other": w.other.isoformat() if w.other else ""}
         if w.sure == dates.NONE:
             key = "when_none_" + w.festival
-            return r.line(key if r.has(key) else "when_none", data)
+            return r.pair(key if r.has(key) else "when_none", data)
         if w.festival in ("christmas", "easter", "ramadan", "pentecost"):
             key = "when_" + w.festival
             if w.festival in ("easter", "pentecost") and w.other == w.day:
                 key += "_same"
-            return r.line(key, data)
-        return r.line({"hebrew": "when_hebrew", "islamic": "when_islamic", "moon": "when_moon",
+            return r.pair(key, data)
+        return r.pair({"hebrew": "when_hebrew", "islamic": "when_islamic", "moon": "when_moon",
                        "sun": "when_sun", "solstice": "when_solstice", "vaisakhi": "when_vaisakhi",
                        "lent": "when_lent", "winter_solstice": "when_winter_solstice",
                        "setsubun": "when_setsubun", "winter_nights": "when_winter_nights"}
                       .get(w.method, "when_exact"), data)
 
-    def month_line(self, year: int, month: int, r, but=None) -> str:
+    def month_line(self, year: int, month: int, r, but=None) -> tuple:
         """The festivals in a month, side by side: "I december 2026: hanukkah fra
-        aftenen den 4. december og julen den 25. december." """
+        aftenen den 4. december og julen den 25. december." – (said, written)"""
         found = [w for w in dates.in_month(year, month) if w.festival != but]
         data = {"month": r.line(f"month_{month}"), "year": year}
         if not found:
-            return r.line(_vowel(r, "month_none_other" if but else "month_none", data["month"]), data)
+            return r.pair(_vowel(r, "month_none_other" if but else "month_none", data["month"]), data)
         items = []
         for w in found:
             d = {"festival": w.festival, "date": w.day.isoformat(),
                  "eve": (w.day - datetime.timedelta(days=1)).isoformat()}
             key = "item_hebrew" if w.method == "hebrew" else "item_exact" if w.sure == dates.EXACT else "item_approx"
             items.append(r.line(key, d))
-        return r.line(_vowel(r, "month_other" if but else "month_list", data["month"]),
+        return r.pair(_vowel(r, "month_other" if but else "month_list", data["month"]),
                       {**data, "items": r.join(items)})
 
     # ---- the world: where do they live? -------------------------------------------------
-    def spread_question(self, said: str, lang, r) -> dict:
+    def spread_question(self, said: str, lang, r):
         """ "Hvor bor der flest hinduer?", "how many Muslims are there in the world?"
-        – Pew Research Center's figures for 2020, and the map when it is said."""
+        – Pew Research Center's figures for 2020, with the map lit up by where they live."""
         many = self._found(said, "qa_how_many", lang) and self._found(said, "qa_world", lang)
         if not many and not self._found(said, "qa_where_most", lang):
             return None
@@ -474,29 +489,23 @@ class ReligionTeacherSkill(TeacherSkill):
             return None
         group = named[0]
         key, data = where(group)
-        lines = ([r.line("spread_how_many", data)] if many else []) + \
-            [r.line("step_" + key, data), r.line("step_side_spread", data)]
-        return {"answer": " ".join(lines), "conf": CONF_ABOUT, "offer": "qa_offer_learn",
-                "offer_data": {"topic": r.line("topic_spread")}, "kind": "own", "engine": "spread",
-                "map_group": group}
+        lines = ([r.pair("spread_how_many", data)] if many else []) + \
+            [r.pair("step_" + key, data), r.pair("step_side_spread", data)]
+        title, drawing = self.world(group)
+        return self._answer(lines, CONF_ABOUT, "spread", title=title, drawing=drawing)
 
-    def handle_question_action(self, message):
-        # an answer about where a group lives: the map on the screen as it is said
-        data = message.data.get("callback_data") or {}
-        if message.data.get("skill_id") == self.skill_id and data.get("map_group") in GROUPS:
-            self.show_world(data["map_group"])
-        super().handle_question_action(message)
-
-    def show_world(self, group=None):
-        """The world on the screen: lit up by where ``group`` lives, or every
+    def world(self, group=None):
+        """(title, drawing): the world lit up by where ``group`` lives, or every
         region with the symbols of its big groups."""
         r = self._teacher().renderer
         if group:
-            title = r.line("world_title_group", {"people": PEOPLE_OF[group]})
-            drawing = {"scene": "world_page", "shares": SPREAD["live_in"][group], "source": r.line("spread_source")}
-        else:
-            title = r.line("world_title")
-            drawing = {"scene": "world_page", "regions": SPREAD["regions"], "source": r.line("spread_source")}
+            return (r.line("world_title_group", {"people": PEOPLE_OF[group]}),
+                    {"scene": "world_page", "shares": SPREAD["live_in"][group], "source": r.line("spread_source")})
+        return (r.line("world_title"),
+                {"scene": "world_page", "regions": SPREAD["regions"], "source": r.line("spread_source")})
+
+    def show_world(self, group=None):
+        title, drawing = self.world(group)
         self._show_svg(self.draw_board({"title": title, "lines": [], "drawing": drawing, "step": -1}))
 
     def handle_world(self, message):
@@ -532,6 +541,6 @@ class ReligionTeacherSkill(TeacherSkill):
         if coming:
             self.say(r.line("calendar_next"))
             for w in coming:
-                self.say(self.when_line(w, r))
+                self.say(self.when_line(w, r)[0])
         self.say(r.line("calendar_ask"))
 

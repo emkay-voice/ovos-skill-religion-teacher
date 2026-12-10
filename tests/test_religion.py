@@ -295,8 +295,8 @@ def test_which_religion_is_right_gets_the_kind_non_choice(skill, monkeypatch):
         lang(monkeypatch, value)
         for q in questions:
             a = skill.answer_question(q)
-            assert a and a["conf"] >= 0.9, q
-            said = a["answer"].lower()
+            assert a and a.conf >= 0.9, q
+            said = a.said.lower()
             assert ("familie" in said) or ("family" in said)
             # it names no religion or worldview as the one
             for r in table.RELIGIONS + table.POSITIONS:
@@ -306,15 +306,15 @@ def test_which_religion_is_right_gets_the_kind_non_choice(skill, monkeypatch):
 def test_questions_to_the_assistant_are_answered_side_by_side(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
     a = skill.answer_question("Hvad er diwali?")
-    assert "hinduismen" in a["answer"] and "hanukkah" in a["answer"] and a["engine"] == "festivals"
+    assert "hinduismen" in a.said and "hanukkah" in a.said and a.offer_data["eid"] == "festivals"
     a = skill.answer_question("hvem var Noa")
-    assert "Koranen" in a["answer"] and "Tanakh" in a["answer"]
+    assert "Koranen" in a.said and "Tanakh" in a.said
     assert skill.answer_question("hvad er klokken") is None
     # "om" is also a Danish word: "fortæl om kristendom" is not about the Om sign
     assert skill.answer_question("fortæl om kristendom") is None
     lang(monkeypatch, "en-US")
     a = skill.answer_question("What is a mosque?")
-    assert "Muslims" in a["answer"] and "synagogue" in a["answer"]
+    assert "Muslims" in a.said and "synagogue" in a.said
 
 
 def test_answers_are_heard_by_name_or_place(skill, monkeypatch):
@@ -361,17 +361,17 @@ def test_approximate_dates_are_said_as_approximate(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
     for q in ("hvornår er ramadan i 2027", "hvornår er eid al-fitr i 2027", "hvornår er diwali i 2027",
               "hvornår er vesak i 2027"):
-        assert "omkring" in skill.answer_question(q)["answer"], q
-    a = skill.answer_question("hvornår er hanukkah i 2026")["answer"]
+        assert "omkring" in skill.answer_question(q).said, q
+    a = skill.answer_question("hvornår er hanukkah i 2026").said
     assert "4. december" in a and "5. december" in a and "omkring" not in a
     lang(monkeypatch, "en-US")
-    assert "around" in skill.answer_question("when is Holi in 2027")["answer"]
-    assert "April 21" in skill.answer_question("when is Passover in 2027")["answer"]
+    assert "around" in skill.answer_question("when is Holi in 2027").said
+    assert "April 21" in skill.answer_question("when is Passover in 2027").said
 
 
 def test_a_month_is_said_side_by_side(skill, monkeypatch):
     lang(monkeypatch, "en-US")
-    a = skill.answer_question("which festivals are there in April 2026")["answer"]
+    a = skill.answer_question("which festivals are there in April 2026").said
     assert "Pesach" in a and "Easter" in a
 
 
@@ -407,21 +407,21 @@ def test_no_holy_building_is_never_two_choices(engines):
 def test_the_assistant_has_no_faith_of_its_own(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
     a = skill.answer_question("tror du på gud")
-    assert a["conf"] >= 0.9 and "computer" in a["answer"]
+    assert a.conf >= 0.9 and "computer" in a.said
     a = skill.answer_question("hvad tror buddhister på")
-    assert "Det er forskelligt" in a["answer"] and "Buddha" in a["answer"]
+    assert "Det er forskelligt" in a.said and "Buddha" in a.said
     lang(monkeypatch, "en-US")
-    assert "computer" in skill.answer_question("do you believe in god")["answer"]
-    assert "Allah" in skill.answer_question("what do Muslims believe")["answer"]
+    assert "computer" in skill.answer_question("do you believe in god").said
+    assert "Allah" in skill.answer_question("what do Muslims believe").said
 
 
 def test_level_2_questions_to_the_assistant(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
-    assert "langar" in skill.answer_question("hvad er en gurdwara")["answer"]
-    assert "Punjab" in skill.answer_question("hvem var Guru Nanak")["answer"]
-    a = skill.answer_question("hvornår er yom kippur i 2026")["answer"]
+    assert "langar" in skill.answer_question("hvad er en gurdwara").said
+    assert "Punjab" in skill.answer_question("hvem var Guru Nanak").said
+    a = skill.answer_question("hvornår er yom kippur i 2026").said
     assert "20. september" in a and "21. september" in a
-    assert "omkring" in skill.answer_question("hvornår er kinesisk nytår i 2027")["answer"]
+    assert "omkring" in skill.answer_question("hvornår er kinesisk nytår i 2027").said
 
 
 def test_a_wrong_choice_is_never_also_right(engines):
@@ -478,11 +478,11 @@ def test_the_years_are_said_as_years(skill, monkeypatch):
 
 def test_level_3_questions_to_the_assistant(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
-    a = skill.answer_question("hvad er forskellen på sunni og shia")["answer"]
+    a = skill.answer_question("hvad er forskellen på sunni og shia").said
     assert "Ali" in a and "Koranen" in a
-    assert "Frankrig" in skill.answer_question("hvad er sekularisme")["answer"]
+    assert "Frankrig" in skill.answer_question("hvad er sekularisme").said
     lang(monkeypatch, "en-US")
-    a = skill.answer_question("what is the difference between catholics and protestants")["answer"]
+    a = skill.answer_question("what is the difference between catholics and protestants").said
     assert "Reformation" in a
 
 
@@ -548,3 +548,26 @@ def test_where_in_the_world_follows_pew_and_names_a_close_second(engines):
         p = e.generate("all", seed)
         live = SPREAD["live_in"][p.data["group"]]
         assert all(live[c] < live[p.answer] / 2 for c in p.choices if c != p.answer)
+
+
+def test_answers_are_teacher_cores(skill, monkeypatch):
+    """teacher-core's Answer: "where do they live?" with the world map as its
+    drawing, and the offers' yes as then_learn / then_month."""
+    lang(monkeypatch, "da-DK")
+    a = skill.answer_question("hvor bor der flest hinduer")
+    assert a.drawing["scene"] == "world_page" and a.drawing["shares"] and a.then == "learn"
+    boards = []
+    skill.show_board = lambda b: boards.append(b)
+    skill.ask_yesno = lambda *a, **k: "no"
+    skill.say_answer(a)
+    assert boards and all(b["drawing"]["scene"] == "world_page" for b in boards)
+    a = skill.answer_question("hvornår er hanukkah i 2026")
+    assert a.then == "month" and a.offer_data["month_n"] == 12 and a.offer_data["year"] == 2026
+    skill.said.clear()
+    skill.then_month(a.to_data())
+    assert "december" in " ".join(skill.said).lower() and "hanukkah" not in " ".join(skill.said).lower()
+    started = []
+    skill._learner = lambda *a, **k: {"name": "ida", "grade": "g2"}
+    skill.run = lambda session: started.append(session.engine.id)
+    skill.then_learn(skill.answer_question("hvad er diwali").to_data())
+    assert started == ["festivals"]
