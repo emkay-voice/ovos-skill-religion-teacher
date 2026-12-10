@@ -1976,5 +1976,23 @@
  ],
  "year_ce": [
   "het jaar {n}"
+ ],
+ "date_vowel": [
+  "{day} {month}"
+ ],
+ "month_list_vowel": [
+  "In {month} {year} is er {items}."
+ ],
+ "month_none_vowel": [
+  "In {month} {year} is er geen van de feesten die ik ken."
+ ],
+ "month_none_other_vowel": [
+  "Er zijn geen andere feesten die ik ken in {month} {year}."
+ ],
+ "month_other_vowel": [
+  "Andere feesten in {month} {year}: {items}."
+ ],
+ "qa_offer_month_vowel": [
+  "Wil je horen welke andere feesten er in {month} zijn?"
  ]
 }

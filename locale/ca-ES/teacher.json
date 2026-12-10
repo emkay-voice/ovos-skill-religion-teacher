@@ -201,7 +201,7 @@
   "Les religions i les visions del món van sorgir en èpoques molt diferents. Jo dic dos fets i tu dius quin va ser primer."
  ],
  "item_approx": [
-  "{festival} cap a {date}"
+  "{festival}, més o menys {date}"
  ],
  "item_exact": [
   "{festival} {date}"
@@ -1976,5 +1976,23 @@
  ],
  "year_ce": [
   "any {n}"
+ ],
+ "date_vowel": [
+  "el {day} d'{month}"
+ ],
+ "month_list_vowel": [
+  "El mes d'{month} de {year} hi ha {items}."
+ ],
+ "month_none_vowel": [
+  "El mes d'{month} de {year} no hi ha cap de les festes que conec."
+ ],
+ "month_none_other_vowel": [
+  "No hi ha altres festes que conegui el mes d'{month} de {year}."
+ ],
+ "month_other_vowel": [
+  "Altres festes el mes d'{month} de {year}: {items}."
+ ],
+ "qa_offer_month_vowel": [
+  "Vols saber quines altres festes hi ha el mes d'{month}?"
  ]
 }

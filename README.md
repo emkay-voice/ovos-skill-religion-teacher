@@ -265,10 +265,11 @@ Dutch, Spanish, Italian, Portuguese (Portugal and Brazil), Catalan, Galician
 and Basque are **machine-translated and not reviewed** – by a scholar of
 religion nor by a native speaker – and are marked so in
 [review.json](review.json), the control panel and the store. Corrections are
-very welcome, also through OVOS Localize like every other skill. A few known
-rough edges: Catalan doesn't contract "a el"/"de el" before a date; examples
-that are only true in Denmark (the Danish constitution, the 2017 blasphemy law)
-say Denmark in every language.
+very welcome, also through OVOS Localize like every other skill. Examples that are
+only true in Denmark (the Danish constitution, the 2017 blasphemy law) say
+Denmark in every language. The `_vowel` versions of the date
+and month lines are for a month that starts with a vowel; only Catalan needs them – "el 5
+d'abril" but "el 5 de maig".
 
 ## Category
 **Education**

@@ -1976,5 +1976,23 @@
  ],
  "year_ce": [
   "ano {n}"
+ ],
+ "date_vowel": [
+  "{day} de {month}"
+ ],
+ "month_list_vowel": [
+  "Em {month} de {year} há {items}."
+ ],
+ "month_none_vowel": [
+  "Em {month} de {year} não há nenhuma das festas que conheço."
+ ],
+ "month_none_other_vowel": [
+  "Não há outras festas que eu conheça em {month} de {year}."
+ ],
+ "month_other_vowel": [
+  "Outras festas em {month} de {year}: {items}."
+ ],
+ "qa_offer_month_vowel": [
+  "Queres saber que outras festas há em {month}?"
  ]
 }

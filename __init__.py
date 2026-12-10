@@ -72,6 +72,14 @@ DIFFERENCES = {frozenset({"sunni", "shia"}): "qa_diff_sunni_shia",
 CONF_ABOUT, CONF_NO_CHOICE = 0.85, 0.95
 #: data fields that hold a date ("2026-12-05"), said "5. december"
 DATE_FIELDS = ("date", "eve", "other")
+
+
+def _vowel(words, key: str, month: str) -> str:
+    """key, or key_vowel before a month that starts with a vowel where the
+    language has one – Catalan says "el 5 d'abril" but "el 5 de maig"."""
+    if month[:1].lower() in "aàáeèéiíïoòóuúü" and words.has(key + "_vowel"):
+        return key + "_vowel"
+    return key
 #: what "when is …?" can be asked about: the festivals with a date, and Ramadan
 WHEN = list(table.FESTIVAL_OF) + list(table.MORE_OF) + ["ramadan", "yom_kippur", "lent", "nineteen_day_fast"]
 #: which religion a festival or fast in the calendar belongs to
@@ -148,7 +156,8 @@ class ReligionTeacherSkill(TeacherSkill):
             return None
         if field in DATE_FIELDS and re.fullmatch(r"\d{4}-\d\d-\d\d", value):
             d = datetime.date.fromisoformat(value)
-            return words.line("date", {"day": d.day, "month": words.line(f"month_{d.month}")})
+            month = words.line(f"month_{d.month}")
+            return words.line(_vowel(words, "date", month), {"day": d.day, "month": month})
         for prefix, key in (("people", "people_"), ("in_", "in_"), ("theme", "cmp_"), ("building_", "the_"),
                             ("view_", "god_view_"), ("rule_", "rule_")):
             if field.startswith(prefix) and words.has(key + value):
@@ -401,7 +410,8 @@ class ReligionTeacherSkill(TeacherSkill):
         out = {"answer": " ".join(lines), "conf": CONF_ABOUT}
         day = found[0].day
         if day:
-            out.update({"offer": "qa_offer_month", "offer_data": {"month": r.line(f"month_{day.month}")},
+            month = r.line(f"month_{day.month}")
+            out.update({"offer": _vowel(r, "qa_offer_month", month), "offer_data": {"month": month},
                         "month": day.month, "year": day.year, "festival": best})
         return out
 
@@ -442,14 +452,15 @@ class ReligionTeacherSkill(TeacherSkill):
         found = [w for w in dates.in_month(year, month) if w.festival != but]
         data = {"month": r.line(f"month_{month}"), "year": year}
         if not found:
-            return r.line("month_none_other" if but else "month_none", data)
+            return r.line(_vowel(r, "month_none_other" if but else "month_none", data["month"]), data)
         items = []
         for w in found:
             d = {"festival": w.festival, "date": w.day.isoformat(),
                  "eve": (w.day - datetime.timedelta(days=1)).isoformat()}
             key = "item_hebrew" if w.method == "hebrew" else "item_exact" if w.sure == dates.EXACT else "item_approx"
             items.append(r.line(key, d))
-        return r.line("month_other" if but else "month_list", {**data, "items": r.join(items)})
+        return r.line(_vowel(r, "month_other" if but else "month_list", data["month"]),
+                      {**data, "items": r.join(items)})
 
     # ---- the world: where do they live? -------------------------------------------------
     def spread_question(self, said: str, lang, r) -> dict:

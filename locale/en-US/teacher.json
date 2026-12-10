@@ -1976,5 +1976,23 @@
  ],
  "year_ce": [
   "{n} CE"
+ ],
+ "date_vowel": [
+  "{month} {day}"
+ ],
+ "month_list_vowel": [
+  "In {month} {year} there is {items}."
+ ],
+ "month_none_vowel": [
+  "In {month} {year} there are none of the festivals I know."
+ ],
+ "month_none_other_vowel": [
+  "There are no other festivals I know in {month} {year}."
+ ],
+ "month_other_vowel": [
+  "Other festivals in {month} {year}: {items}."
+ ],
+ "qa_offer_month_vowel": [
+  "Would you like to hear which other festivals there are in {month}?"
  ]
 }

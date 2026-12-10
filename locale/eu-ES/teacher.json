@@ -1976,5 +1976,23 @@
  ],
  "year_ce": [
   "{n} urtea"
+ ],
+ "date_vowel": [
+  "{month}ren {day}a"
+ ],
+ "month_list_vowel": [
+  "{year}: {month} – {items}."
+ ],
+ "month_none_vowel": [
+  "{year}: {month} – ez dago nik ezagutzen dudan jairik."
+ ],
+ "month_none_other_vowel": [
+  "{year}: {month} – ez dago nik ezagutzen dudan beste jairik."
+ ],
+ "month_other_vowel": [
+  "Beste jai batzuk, {year}: {month} – {items}."
+ ],
+ "qa_offer_month_vowel": [
+  "Jakin nahi duzu zer beste jai dauden hilabete honetan: {month}?"
  ]
 }

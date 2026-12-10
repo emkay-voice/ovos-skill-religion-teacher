@@ -1976,5 +1976,23 @@
  ],
  "year_ce": [
   "{n} de notre ère"
+ ],
+ "date_vowel": [
+  "le {day} {month}"
+ ],
+ "month_list_vowel": [
+  "En {month} {year}, il y a {items}."
+ ],
+ "month_none_vowel": [
+  "En {month} {year}, il n'y a aucune des fêtes que je connais."
+ ],
+ "month_none_other_vowel": [
+  "Il n'y a pas d'autres fêtes que je connais en {month} {year}."
+ ],
+ "month_other_vowel": [
+  "Autres fêtes en {month} {year} : {items}."
+ ],
+ "qa_offer_month_vowel": [
+  "Veux-tu savoir quelles autres fêtes il y a en {month} ?"
  ]
 }

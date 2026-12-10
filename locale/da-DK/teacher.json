@@ -1976,5 +1976,23 @@
  ],
  "year_ce": [
   "år {n}"
+ ],
+ "date_vowel": [
+  "{day}. {month}"
+ ],
+ "month_list_vowel": [
+  "I {month} {year} er der {items}."
+ ],
+ "month_none_vowel": [
+  "I {month} {year} er der ingen af de fester, jeg kender."
+ ],
+ "month_none_other_vowel": [
+  "Der er ikke andre af de fester, jeg kender, i {month} {year}."
+ ],
+ "month_other_vowel": [
+  "Andre fester i {month} {year}: {items}."
+ ],
+ "qa_offer_month_vowel": [
+  "Vil du høre, hvilke andre fester der er i {month}?"
  ]
 }

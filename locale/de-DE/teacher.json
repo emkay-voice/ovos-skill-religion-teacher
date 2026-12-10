@@ -1976,5 +1976,23 @@
  ],
  "year_ce": [
   "{n} unserer Zeitrechnung"
+ ],
+ "date_vowel": [
+  "{day}. {month}"
+ ],
+ "month_list_vowel": [
+  "Im {month} {year} gibt es {items}."
+ ],
+ "month_none_vowel": [
+  "Im {month} {year} gibt es keines der Feste, die ich kenne."
+ ],
+ "month_none_other_vowel": [
+  "Im {month} {year} gibt es keine anderen Feste, die ich kenne."
+ ],
+ "month_other_vowel": [
+  "Andere Feste im {month} {year}: {items}."
+ ],
+ "qa_offer_month_vowel": [
+  "Möchtest du hören, welche anderen Feste es im {month} gibt?"
  ]
 }

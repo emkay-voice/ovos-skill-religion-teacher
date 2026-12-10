@@ -1976,5 +1976,23 @@
  ],
  "year_ce": [
   "år {n}"
+ ],
+ "date_vowel": [
+  "den {day} {month}"
+ ],
+ "month_list_vowel": [
+  "I {month} {year} finns {items}."
+ ],
+ "month_none_vowel": [
+  "I {month} {year} finns ingen av de högtider jag känner till."
+ ],
+ "month_none_other_vowel": [
+  "Det finns inga andra högtider jag känner till i {month} {year}."
+ ],
+ "month_other_vowel": [
+  "Andra högtider i {month} {year}: {items}."
+ ],
+ "qa_offer_month_vowel": [
+  "Vill du höra vilka andra högtider det finns i {month}?"
  ]
 }

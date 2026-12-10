@@ -306,6 +306,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -1000,6 +1008,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -1016,7 +1032,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -6739,6 +6779,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -12593,6 +12641,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -13252,6 +13308,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -13268,7 +13332,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -18979,6 +19067,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -24677,6 +24773,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -25343,6 +25447,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -25359,7 +25471,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -31051,6 +31187,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -36780,6 +36924,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -37439,6 +37591,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -37455,7 +37615,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -43168,6 +43352,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -48912,6 +49104,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -49571,6 +49771,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -49587,7 +49795,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -55291,6 +55523,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -61000,6 +61240,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -61659,6 +61907,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -61675,7 +61931,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -67360,6 +67640,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -73017,6 +73305,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -73676,6 +73972,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -73692,7 +73996,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -79398,6 +79726,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -85117,6 +85453,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -85776,6 +86120,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -85792,7 +86144,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -91496,6 +91872,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -97205,6 +97589,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -97864,6 +98256,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -97880,7 +98280,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -103596,6 +104020,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -109305,6 +109737,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -109964,6 +110404,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -109980,7 +110428,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -115694,6 +116166,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -121404,6 +121884,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -122063,6 +122551,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -122079,7 +122575,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -127788,6 +128308,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -133547,6 +134075,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -134206,6 +134742,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -134222,7 +134766,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -139931,6 +140499,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -145628,6 +146204,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -146287,6 +146871,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -146303,7 +146895,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -152012,6 +152628,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -157716,6 +158340,14 @@
    },
    "community": {}
   },
+  "date_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "decimal_mark.dialog": {
    "about": [],
    "scholar": {
@@ -158375,6 +159007,14 @@
    },
    "community": {}
   },
+  "month_list_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_none.dialog": {
    "about": [],
    "scholar": {
@@ -158391,7 +159031,31 @@
    },
    "community": {}
   },
+  "month_none_other_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_none_vowel.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
   "month_other.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "month_other_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
@@ -164103,6 +164767,14 @@
    "community": {}
   },
   "qa_offer_month.dialog": {
+   "about": [],
+   "scholar": {
+    "by": null,
+    "date": null
+   },
+   "community": {}
+  },
+  "qa_offer_month_vowel.dialog": {
    "about": [],
    "scholar": {
     "by": null,
