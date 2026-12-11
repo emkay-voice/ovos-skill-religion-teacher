@@ -53,9 +53,6 @@
  "cmp_symbol": [
   "seu símbolo"
  ],
- "date": [
-  "{day} de {month}"
- ],
  "decimal_mark": [
   ","
  ],
@@ -1976,9 +1973,6 @@
  ],
  "year_ce": [
   "ano {n}"
- ],
- "date_vowel": [
-  "{day} de {month}"
  ],
  "month_list_vowel": [
   "Em {month} de {year} há {items}."

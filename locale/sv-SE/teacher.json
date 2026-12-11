@@ -53,9 +53,6 @@
  "cmp_symbol": [
   "deras tecken"
  ],
- "date": [
-  "den {day} {month}"
- ],
  "decimal_mark": [
   ","
  ],
@@ -1976,9 +1973,6 @@
  ],
  "year_ce": [
   "år {n}"
- ],
- "date_vowel": [
-  "den {day} {month}"
  ],
  "month_list_vowel": [
   "I {month} {year} finns {items}."

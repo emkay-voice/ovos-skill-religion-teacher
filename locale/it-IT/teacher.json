@@ -53,9 +53,6 @@
  "cmp_symbol": [
   "il loro segno"
  ],
- "date": [
-  "il {day} {month}"
- ],
  "decimal_mark": [
   ","
  ],
@@ -1976,9 +1973,6 @@
  ],
  "year_ce": [
   "anno {n}"
- ],
- "date_vowel": [
-  "il {day} {month}"
  ],
  "month_list_vowel": [
   "A {month} {year} c'è {items}."

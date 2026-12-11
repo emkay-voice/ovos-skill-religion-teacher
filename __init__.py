@@ -39,10 +39,9 @@ from os.path import dirname, join
 from ovos_teacher_core import report, speech
 from ovos_teacher_core.answer import Answer
 from ovos_teacher_core.engine import CHOICE
-from ovos_teacher_core.lesson import Lesson
 from ovos_teacher_core.progress import TopicsProgress
 from ovos_teacher_core.skill import TeacherSkill, default_parse
-from ovos_teacher_core.speech import Renderer
+from ovos_teacher_core.speech import FullDate, Renderer
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
@@ -72,8 +71,13 @@ DIFFERENCES = {frozenset({"sunni", "shia"}): "qa_diff_sunni_shia",
                frozenset({"catholic", "protestant"}): "qa_diff_catholic_protestant"}
 #: a confident answer: the teacher knows these well – but every text is unreviewed
 CONF_ABOUT, CONF_NO_CHOICE = 0.85, 0.95
-#: data fields that hold a date ("2026-12-05"), said "5. december"
-DATE_FIELDS = ("date", "eve", "other")
+
+
+def _day(day) -> FullDate:
+    """A festival's day, said with teacher-core's date words: the sentences
+    name the year themselves ("I {year} er påskedag den {date}"), so without
+    the year, and without the weekday – "den fjerde april", "el 4 d'abril"."""
+    return FullDate(day, year=False, weekday=False)
 
 
 def _vowel(words, key: str, month: str) -> str:
@@ -156,10 +160,6 @@ class ReligionTeacherSkill(TeacherSkill):
             return words.line("percent", {"n": n.replace(".", words.line("decimal_mark"))})
         if not isinstance(value, str):
             return None
-        if field in DATE_FIELDS and re.fullmatch(r"\d{4}-\d\d-\d\d", value):
-            d = datetime.date.fromisoformat(value)
-            month = words.line(f"month_{d.month}")
-            return words.line(_vowel(words, "date", month), {"day": d.day, "month": month})
         for prefix, key in (("people", "people_"), ("in_", "in_"), ("theme", "cmp_"), ("building_", "the_"),
                             ("view_", "god_view_"), ("rule_", "rule_")):
             if field.startswith(prefix) and words.has(key + value):
@@ -276,13 +276,14 @@ class ReligionTeacherSkill(TeacherSkill):
     # ---- questions asked of the whole assistant (OVOS common query) ----------------------
     def _answer(self, lines, conf, eid=None, title="", drawing=None, offer="qa_offer_learn") -> Answer:
         """An answer (teacher-core's Answer), and "shall we learn more about it?"
-        – a lesson in ``eid`` – afterwards (then_learn)."""
+        – a lesson in ``eid`` – afterwards (teacher-core's then_lesson)."""
         r = self._teacher().renderer
         a = Answer(title or (r.line("topic_" + eid) if eid else r.line("subject")), conf=conf, drawing=drawing)
         for line in lines:
             a.add(line)
         if eid:
-            a.offer, a.then = offer, "learn"
+            # "yes" is teacher-core's then_lesson: a lesson in the topic
+            a.offer, a.then = offer, "lesson"
             a.offer_data = {"topic": r.line("topic_" + eid), "eid": eid}
         return a
 
@@ -328,13 +329,6 @@ class ReligionTeacherSkill(TeacherSkill):
             return None
         title = r.pair("name_" + best)[1] if r.has("name_" + best) else ""
         return self._answer(self.about(best, r), CONF_ABOUT, ABOUT[best], title=title)
-
-    def then_learn(self, data):
-        """Yes to "shall we learn more?": a lesson in that topic."""
-        eid = (data.get("offer_data") or {}).get("eid")
-        learner = self._learner() if eid in self.engines else None
-        if learner:
-            self.run(Lesson(self._teacher(), learner, eid))
 
     def then_month(self, data):
         """Yes to "the other festivals that month?": they are said, side by side."""
@@ -444,9 +438,9 @@ class ReligionTeacherSkill(TeacherSkill):
     def when_line(self, w, r) -> tuple:
         """One festival's date, said with how sure it is and how it is worked out: (said, written)."""
         data = {"festival": w.festival, "year": w.day.year if w.day else "",
-                "date": w.day.isoformat() if w.day else "",
-                "eve": (w.day - datetime.timedelta(days=1)).isoformat() if w.day else "",
-                "other": w.other.isoformat() if w.other else ""}
+                "date": _day(w.day) if w.day else "",
+                "eve": _day(w.day - datetime.timedelta(days=1)) if w.day else "",
+                "other": _day(w.other) if w.other else ""}
         if w.sure == dates.NONE:
             key = "when_none_" + w.festival
             return r.pair(key if r.has(key) else "when_none", data)
@@ -470,8 +464,7 @@ class ReligionTeacherSkill(TeacherSkill):
             return r.pair(_vowel(r, "month_none_other" if but else "month_none", data["month"]), data)
         items = []
         for w in found:
-            d = {"festival": w.festival, "date": w.day.isoformat(),
-                 "eve": (w.day - datetime.timedelta(days=1)).isoformat()}
+            d = {"festival": w.festival, "date": _day(w.day), "eve": _day(w.day - datetime.timedelta(days=1))}
             key = "item_hebrew" if w.method == "hebrew" else "item_exact" if w.sure == dates.EXACT else "item_approx"
             items.append(r.line(key, d))
         return r.pair(_vowel(r, "month_other" if but else "month_list", data["month"]),

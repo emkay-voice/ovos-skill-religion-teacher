@@ -53,9 +53,6 @@
  "cmp_symbol": [
   "their sign"
  ],
- "date": [
-  "{month} {day}"
- ],
  "decimal_mark": [
   "."
  ],
@@ -1976,9 +1973,6 @@
  ],
  "year_ce": [
   "{n} CE"
- ],
- "date_vowel": [
-  "{month} {day}"
  ],
  "month_list_vowel": [
   "In {month} {year} there is {items}."

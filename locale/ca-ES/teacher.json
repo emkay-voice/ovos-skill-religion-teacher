@@ -53,9 +53,6 @@
  "cmp_symbol": [
   "el seu signe"
  ],
- "date": [
-  "el {day} de {month}"
- ],
  "decimal_mark": [
   ","
  ],
@@ -1976,9 +1973,6 @@
  ],
  "year_ce": [
   "any {n}"
- ],
- "date_vowel": [
-  "el {day} d'{month}"
  ],
  "month_list_vowel": [
   "El mes d'{month} de {year} hi ha {items}."

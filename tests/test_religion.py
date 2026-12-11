@@ -362,11 +362,15 @@ def test_approximate_dates_are_said_as_approximate(skill, monkeypatch):
     for q in ("hvornår er ramadan i 2027", "hvornår er eid al-fitr i 2027", "hvornår er diwali i 2027",
               "hvornår er vesak i 2027"):
         assert "omkring" in skill.answer_question(q).said, q
-    a = skill.answer_question("hvornår er hanukkah i 2026").said
-    assert "4. december" in a and "5. december" in a and "omkring" not in a
+    a = skill.answer_question("hvornår er hanukkah i 2026")
+    written = " ".join(w for _, w in a.lines)
+    # teacher-core's date words: written short, said with the day as an ordinal
+    assert "4. december" in written and "5. december" in written and "omkring" not in written
+    assert "fjerde december" in a.said and "femte december" in a.said
     lang(monkeypatch, "en-US")
     assert "around" in skill.answer_question("when is Holi in 2027").said
-    assert "April 21" in skill.answer_question("when is Passover in 2027").said
+    passover = skill.answer_question("when is Passover in 2027")
+    assert "April 21" in passover.lines[0][1] and "April twenty-first" in passover.said
 
 
 def test_a_month_is_said_side_by_side(skill, monkeypatch):
@@ -419,7 +423,7 @@ def test_level_2_questions_to_the_assistant(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
     assert "langar" in skill.answer_question("hvad er en gurdwara").said
     assert "Punjab" in skill.answer_question("hvem var Guru Nanak").said
-    a = skill.answer_question("hvornår er yom kippur i 2026").said
+    a = " ".join(w for _, w in skill.answer_question("hvornår er yom kippur i 2026").lines)
     assert "20. september" in a and "21. september" in a
     assert "omkring" in skill.answer_question("hvornår er kinesisk nytår i 2027").said
 
@@ -552,10 +556,10 @@ def test_where_in_the_world_follows_pew_and_names_a_close_second(engines):
 
 def test_answers_are_teacher_cores(skill, monkeypatch):
     """teacher-core's Answer: "where do they live?" with the world map as its
-    drawing, and the offers' yes as then_learn / then_month."""
+    drawing, and the offers' yes as then_lesson / then_month."""
     lang(monkeypatch, "da-DK")
     a = skill.answer_question("hvor bor der flest hinduer")
-    assert a.drawing["scene"] == "world_page" and a.drawing["shares"] and a.then == "learn"
+    assert a.drawing["scene"] == "world_page" and a.drawing["shares"] and a.then == "lesson"
     boards = []
     skill.show_board = lambda b: boards.append(b)
     skill.ask_yesno = lambda *a, **k: "no"
@@ -569,5 +573,16 @@ def test_answers_are_teacher_cores(skill, monkeypatch):
     started = []
     skill._learner = lambda *a, **k: {"name": "ida", "grade": "g2"}
     skill.run = lambda session: started.append(session.engine.id)
-    skill.then_learn(skill.answer_question("hvad er diwali").to_data())
+    skill.then_lesson(skill.answer_question("hvad er diwali").to_data())
     assert started == ["festivals"]
+
+
+@pytest.mark.parametrize("lang_, said", [
+    ("da-DK", "I 2027 er påskedag den 28. marts."), ("de-DE", "2027 ist der Ostersonntag am 28. März."),
+    ("ca-ES", "el 28 de març"), ("en-US", "Easter Sunday is on March 28"),
+])
+def test_dates_are_teacher_cores_without_year_or_weekday(skill, monkeypatch, lang_, said):
+    """emkay-voice/ovos-teacher-core#63: the year is in the sentence already, so the date has none."""
+    lang(monkeypatch, lang_)
+    w = skill.when_line(skill.when_of("easter", 2027)[0], skill._teacher().renderer)[1]
+    assert said in w and "2027." not in w.split(said)[-1][:6]

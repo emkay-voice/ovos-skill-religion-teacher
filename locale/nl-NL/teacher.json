@@ -53,9 +53,6 @@
  "cmp_symbol": [
   "hun teken"
  ],
- "date": [
-  "{day} {month}"
- ],
  "decimal_mark": [
   ","
  ],
@@ -1976,9 +1973,6 @@
  ],
  "year_ce": [
   "het jaar {n}"
- ],
- "date_vowel": [
-  "{day} {month}"
  ],
  "month_list_vowel": [
   "In {month} {year} is er {items}."
