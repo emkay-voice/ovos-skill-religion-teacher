@@ -61,6 +61,10 @@
     {
      "label": "teacher.calm",
      "send": "ovos.teacher.religion.calm"
+    },
+    {
+     "label": "teacher.faces",
+     "send": "ovos.teacher.religion.faces"
     }
    ]
   },
