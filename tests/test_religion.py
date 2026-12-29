@@ -586,3 +586,13 @@ def test_dates_are_teacher_cores_without_year_or_weekday(skill, monkeypatch, lan
     lang(monkeypatch, lang_)
     w = skill.when_line(skill.when_of("easter", 2027)[0], skill._teacher().renderer)[1]
     assert said in w and "2027." not in w.split(said)[-1][:6]
+
+
+def test_a_face_reaches_the_screen(skill):
+    """ovos-teacher-core sends faces and opens the microphone through a method of its own, _answer. This
+    teacher once had another method by that name, and got the message in its place (December 2026)."""
+    from ovos_teacher_core import faces
+    got = []
+    skill.bus.on(faces.MESSAGE, lambda m: got.append(m.data))
+    skill._send_face({"name": "happy"})
+    assert got == [{"name": "happy"}]
