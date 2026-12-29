@@ -274,7 +274,7 @@ class ReligionTeacherSkill(TeacherSkill):
         self.bus.emit(message.response({"pdf": base64.b64encode(data).decode("ascii"), "file": file or "report"}))
 
     # ---- questions asked of the whole assistant (OVOS common query) ----------------------
-    def _answer(self, lines, conf, eid=None, title="", drawing=None, offer="qa_offer_learn") -> Answer:
+    def _as_answer(self, lines, conf, eid=None, title="", drawing=None, offer="qa_offer_learn") -> Answer:
         """An answer (teacher-core's Answer), and "shall we learn more about it?"
         – a lesson in ``eid`` – afterwards (teacher-core's then_lesson)."""
         r = self._teacher().renderer
@@ -295,11 +295,11 @@ class ReligionTeacherSkill(TeacherSkill):
         said = _norm(utterance)
         r = self._teacher().renderer
         if self._found(said, "qa_which_right", lang):
-            return self._answer([r.pair("qa_which_right")], CONF_NO_CHOICE, "same_or_different",
+            return self._as_answer([r.pair("qa_which_right")], CONF_NO_CHOICE, "same_or_different",
                                 offer="qa_offer_compare")
         if self._found(said, "qa_you_believe", lang):
             # the assistant's own faith: it has none – it tells what people believe
-            return self._answer([r.pair("qa_you_believe")], CONF_NO_CHOICE, "gods", offer="qa_offer_compare")
+            return self._as_answer([r.pair("qa_you_believe")], CONF_NO_CHOICE, "gods", offer="qa_offer_compare")
         found = self.when_question(said, lang, r) or self.spread_question(said, lang, r)
         if found:
             return found
@@ -311,13 +311,13 @@ class ReligionTeacherSkill(TeacherSkill):
                         best, size = rel, n
             if best:
                 data = {"religion": best, "people": table.PEOPLE[best]}
-                return self._answer([r.pair("step_why_god_" + best, data), r.pair("step_side_gods", data)],
+                return self._as_answer([r.pair("step_why_god_" + best, data), r.pair("step_side_gods", data)],
                                     CONF_ABOUT, "gods")
         if self._found(said, "qa_diff", lang):
             named = {b for b in BRANCHES if self._found(said, "name_" + b, lang)}
             for pair, key in DIFFERENCES.items():
                 if pair <= named:
-                    return self._answer([r.pair(key)], CONF_ABOUT, "branches")
+                    return self._as_answer([r.pair(key)], CONF_ABOUT, "branches")
         if not self._found(said, "qa_what", lang):
             return None
         best, size = None, 0
@@ -328,13 +328,13 @@ class ReligionTeacherSkill(TeacherSkill):
         if not best:
             return None
         title = r.pair("name_" + best)[1] if r.has("name_" + best) else ""
-        return self._answer(self.about(best, r), CONF_ABOUT, ABOUT[best], title=title)
+        return self._as_answer(self.about(best, r), CONF_ABOUT, ABOUT[best], title=title)
 
     def then_month(self, data):
         """Yes to "the other festivals that month?": they are said, side by side."""
         d = data.get("offer_data") or {}
         r = self._teacher().renderer
-        self.say_answer(self._answer([self.month_line(d["year"], d["month_n"], r, but=d.get("festival"))],
+        self.say_answer(self._as_answer([self.month_line(d["year"], d["month_n"], r, but=d.get("festival"))],
                                      CONF_ABOUT, title=r.line("month_" + str(d["month_n"]))))
 
     def about(self, item: str, r) -> list:
@@ -400,7 +400,7 @@ class ReligionTeacherSkill(TeacherSkill):
                 today = datetime.date.today()
                 # no year said: the next time that month comes ("næste måned" in December is January next year)
                 year = self._year_in(said, lang) or (today.year if month >= today.month else today.year + 1)
-                return self._answer([self.month_line(year, month, r)], CONF_ABOUT,
+                return self._as_answer([self.month_line(year, month, r)], CONF_ABOUT,
                                     title=f'{r.line("month_" + str(month))} {year}')
         if not self._found(said, "qa_when", lang):
             return None
@@ -416,7 +416,7 @@ class ReligionTeacherSkill(TeacherSkill):
         lines = [self.when_line(w, r) for w in found]
         if not lines:
             return None
-        a = self._answer(lines, CONF_ABOUT, title=r.pair("name_" + best)[1] if r.has("name_" + best) else "")
+        a = self._as_answer(lines, CONF_ABOUT, title=r.pair("name_" + best)[1] if r.has("name_" + best) else "")
         day = found[0].day
         if day:
             month = r.line(f"month_{day.month}")
@@ -485,7 +485,7 @@ class ReligionTeacherSkill(TeacherSkill):
         lines = ([r.pair("spread_how_many", data)] if many else []) + \
             [r.pair("step_" + key, data), r.pair("step_side_spread", data)]
         title, drawing = self.world(group)
-        return self._answer(lines, CONF_ABOUT, "spread", title=title, drawing=drawing)
+        return self._as_answer(lines, CONF_ABOUT, "spread", title=title, drawing=drawing)
 
     def world(self, group=None):
         """(title, drawing): the world lit up by where ``group`` lives, or every
